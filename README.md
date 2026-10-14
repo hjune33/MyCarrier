@@ -1,0 +1,25 @@
+# MyCarrier
+
+DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-10-14에 iCloud `Mycarrier`의 소스와 연구 기록을 가져왔습니다.
+
+- [프로젝트 정의와 진행 기록](projects.md)
+- [DINOv2 베이스라인 코드·사용 방법](dinov2-carrier-baseline/README.md)
+- [기존 회전 영상 예비 실험 보고서](dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md)
+- [CO3Dv2 Suitcase Phase 1 보고서](CO3Dv2_Suitcase_Report.md)
+- [업로드 파일·원본 해시·제외 목록](IMPORT_INVENTORY.json)
+
+베이스라인의 소스·의존성·실험 CSV와 히스토그램을 보존했습니다. 회전 영상 예비 실험은 촬영 조건이 공유된 소규모 실험이며, 실제 공항 환경의 일반화 성능을 입증하지 않습니다. Phase 2 데이터셋 구축과 새로운 모델 실행은 이번 업로드에서 수행하지 않았습니다.
+
+## 데이터와 기록 보존
+
+원본 영상, 등록·Query 이미지, 추출 프레임, 마스크, Evidence ZIP, 원본 메타데이터 ZIP, 전체 ZIP 중앙 디렉터리 목록, IDE 설정은 Git에 포함하지 않습니다. iCloud 원본은 변경하거나 삭제하지 않았습니다. 데이터 폴더 구조는 `.gitkeep`으로 남겼으므로 이미지는 별도로 복원해야 합니다.
+
+`CO3Dv2_Suitcase_Evidence/`는 Evidence ZIP에서 보고서·재현 코드·라이선스·배포 링크·시퀀스 통계·샘플 선정 기록·검증 요약을 추출한 부분 사본입니다. 내부 `README.md`와 `EVIDENCE_README.md`는 원본 자료 그대로이며, 완전한 증빙 묶음에 대한 설명입니다. 특히 `audit_metadata.py`의 전체 오프라인 재현에는 제외된 메타데이터 ZIP과 중앙 디렉터리 JSON이 필요합니다. 저장소 사본만으로 해당 재현 명령이 완료되지는 않습니다. iCloud의 원본 Evidence ZIP을 별도 폴더에 압축 해제해 사용하세요.
+
+`video_baseline_data/manifest.csv`의 개인 절대 경로 70개를 `dinov2-carrier-baseline/` 기준 상대 경로로 바꾸고, `projects.md`의 비공개 다운로드 추출 코드 한 개를 가렸습니다. 원본과 업로드 사본의 SHA-256 및 변경 이유는 `IMPORT_INVENTORY.json`에 기록했습니다. 나머지 가져온 파일의 내용은 변경하지 않았습니다.
+
+## Git 이력과 라이선스
+
+가져오기 전 iCloud 원본과 베이스라인 폴더에는 `.git`이 없었고, 대상 GitHub 저장소에도 커밋·브랜치가 없었습니다. 이 업로드를 최초 `main` 커밋으로 기록합니다. 기존 연구 날짜와 실험 기록은 원래 문서에 유지했습니다.
+
+CO3D 공식 자료의 출처와 CC BY-NC 4.0 라이선스는 [증빙 설명](CO3Dv2_Suitcase_Evidence/EVIDENCE_README.md)과 [원본 LICENSE](CO3Dv2_Suitcase_Evidence/LICENSE)에 보존했습니다. ABO 문서의 출처와 라이선스는 해당 문서와 증빙 설명을 따릅니다. 이 저장소는 별도의 데이터 이용 권한을 부여하지 않습니다.

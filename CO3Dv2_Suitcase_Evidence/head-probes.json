@@ -1,0 +1,190 @@
+[
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_000.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "26545940",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"f98e45f301d12e395822460dd0520221-4\"",
+      "last-modified": "Sun, 12 Feb 2023 17:15:57 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 2b8b2f04652efe087418ae3410008856.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "B14PizCkTkzHFXJJe41NOmUAiKwgrcKkHFv5soeMrSu7MyyvCYP8eg==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "97OiddxpdSNrKiKnAkua4p4GovAdx7P4",
+      "x-cache": "Miss from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_001.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "20166855282",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"ad3f28c1e904bf702aea311c131b273c-2405\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:09 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 43f6c8332324a3eb43ca98242657cabe.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "2CKM6o964sjrjmTFtDazo0jMQPt2r5jL-HzrcRTFZqviCy-qgsigZg==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "RsD1etNRIW1QpfNyl0z.vyc6c60pL5K.",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_002.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "20099516278",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"b3121f076da377489d16517c53db502b-2397\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:09 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 db2836a57743e52ecf464229d73e5002.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "kKJCXpda1ULZOP3DkgbizipTxuQJU0FUhKurTu2oIOOlV1ykBBlHsw==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "YwJtwu.7Aru9jOvXU4gZMeidS.v7yJCQ",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_003.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "19901316096",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"94e5c624dd596f5d89a4db926e70857b-2373\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:11 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 1a2c0f7f5b0f7c540aa04f874ad3f8cc.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "GM8J4V5u7nk7jrWTo7rzIuhTemTUyI32hCyS4L9qGw9g7Km3gx9koA==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "RPeswglyPxYSpw93e5XzpZiPXd2FC._W",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_004.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "19875337051",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"74bd1926bf69f8eb7981489d21d7d43d-2370\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:16 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 8d06b9849d6e2545befa0ccecd32435c.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "SYGKsEpMykpfSBhIEaDuSHl9M60Ln-IZ8ZtIcINZjWMQxBS8VvrNEA==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "yyym9raRz77ZOjX5GpfGb7ruqdNv5PAM",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_005.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "20062733071",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"90b5a0abe95330ee715b8d533060e897-2392\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:28 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 f778dc9ef13f009771db71c003bb9596.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "sA2ALqblFStJQbvp6O_ErVySYu9MxPLn8c7tdxiU4tNl_-EWl5hjBA==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "W7gOaT4U4y7DlPt6c20y0i7YNvNtNRUr",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_006.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "19720292093",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"d8386ff5050db752053944b076df754b-2351\"",
+      "last-modified": "Sun, 12 Feb 2023 17:16:45 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 38b03cae9ebcb4a584f2fa7ce0d966d0.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "d4vn01h6c7yId8hMx__YZTE2F6lFxDLyat25P-sJ2Np3c8kdxUxOqQ==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "5x4S5WXOyNCyeNmxrcnXaGPmGrmMY4de",
+      "x-cache": "RefreshHit from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_000_singlesequence.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "120164",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"8de66bcec88e27fd6288c30cb5b784c9\"",
+      "last-modified": "Sun, 12 Feb 2023 18:29:09 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 b77970b443b85c3870297f35a5741294.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "mPLzuAkmvP7uAOG33WgrlliHP0g3uSpRWlKxMGdsudjRtzCbznImQQ==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "KB0_65KdR6_b3RlkusG77WmqgCVaNk5a",
+      "x-cache": "Miss from cloudfront"
+    }
+  },
+  {
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_001_singlesequence.zip",
+    "status": 200,
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "close",
+      "content-length": "639686277",
+      "content-type": "application/zip",
+      "date": "Wed, 14 Oct 2026 05:15:11 GMT",
+      "etag": "\"2e2e91b7d1efc56e111014c7cb0d4049-77\"",
+      "last-modified": "Sun, 12 Feb 2023 18:29:09 GMT",
+      "server": "AmazonS3",
+      "via": "1.1 3f8ca32ba33b2ea83ece87bf9c622aec.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "qIMG6VNUV_UD-JSuQbsewEsTIdkIK7LAHMJFN3CQtlstqmIGjYfR2Q==",
+      "x-amz-cf-pop": "ICN53-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-storage-class": "INTELLIGENT_TIERING",
+      "x-amz-version-id": "w8C0qkHhVXTPQ_K3Y0I6zDg7wnfhot2Y",
+      "x-cache": "Miss from cloudfront"
+    }
+  }
+]

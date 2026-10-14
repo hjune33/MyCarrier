@@ -1,0 +1,1960 @@
+{
+  "import_date": "2026-10-14",
+  "source_name": "iCloud Drive/Mycarrier",
+  "source_git_history": "No .git directory in source or baseline; target repository had no commits or branches before import.",
+  "archive": {
+    "name": "CO3Dv2_Suitcase_Evidence.zip",
+    "bytes": 42921748,
+    "sha256": "f31e69a52472121a0021523285a2b4d5df28a1a13439b3de6051faffe314be6c",
+    "crc_check": "all 234 members passed"
+  },
+  "included": [
+    {
+      "path": "dinov2-carrier-baseline/README.md",
+      "source": "dinov2-carrier-baseline/README.md",
+      "bytes": 5116,
+      "sha256": "52e59844bdcb03fd4e172c9cd5e852b15596c114dd8661d8261f4ddb95d773c6",
+      "source_sha256": "52e59844bdcb03fd4e172c9cd5e852b15596c114dd8661d8261f4ddb95d773c6"
+    },
+    {
+      "path": "dinov2-carrier-baseline/crops/.gitkeep",
+      "source": "dinov2-carrier-baseline/crops/.gitkeep",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "dinov2-carrier-baseline/extract_frames.py",
+      "source": "dinov2-carrier-baseline/extract_frames.py",
+      "bytes": 2348,
+      "sha256": "383197c37c073acfa628888f13910d5f42a35aa44eee064273db29362236bc3a",
+      "source_sha256": "383197c37c073acfa628888f13910d5f42a35aa44eee064273db29362236bc3a"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/.gitkeep",
+      "source": "dinov2-carrier-baseline/frames/.gitkeep",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "dinov2-carrier-baseline/main.py",
+      "source": "dinov2-carrier-baseline/main.py",
+      "bytes": 12104,
+      "sha256": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b",
+      "source_sha256": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/.gitkeep",
+      "source": "dinov2-carrier-baseline/outputs/.gitkeep",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md",
+      "source": "dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md",
+      "bytes": 2655,
+      "sha256": "e365687d3d9b96b19e15724138475007f7ade583a5abf215acf5831d5577509e",
+      "source_sha256": "e365687d3d9b96b19e15724138475007f7ade583a5abf215acf5831d5577509e"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/video_baseline/ranking_results.csv",
+      "source": "dinov2-carrier-baseline/outputs/video_baseline/ranking_results.csv",
+      "bytes": 3435,
+      "sha256": "19a2baa5d5b0154055e0a6f594ab1d1a76d5bc73ee83b1325709f04202b874fc",
+      "source_sha256": "19a2baa5d5b0154055e0a6f594ab1d1a76d5bc73ee83b1325709f04202b874fc"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/video_baseline/similarity_histogram.png",
+      "source": "dinov2-carrier-baseline/outputs/video_baseline/similarity_histogram.png",
+      "bytes": 49884,
+      "sha256": "b03029ca3f0716309acff3191705df38bc369cdd6f90f7a20466d86a04208473",
+      "source_sha256": "b03029ca3f0716309acff3191705df38bc369cdd6f90f7a20466d86a04208473"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/video_baseline/similarity_results.csv",
+      "source": "dinov2-carrier-baseline/outputs/video_baseline/similarity_results.csv",
+      "bytes": 34164,
+      "sha256": "c15bce2aa9f835d33405a6b152b0404922f1aa0d381521cf359049f46059fc79",
+      "source_sha256": "c15bce2aa9f835d33405a6b152b0404922f1aa0d381521cf359049f46059fc79"
+    },
+    {
+      "path": "dinov2-carrier-baseline/outputs/video_baseline/threshold_metrics.csv",
+      "source": "dinov2-carrier-baseline/outputs/video_baseline/threshold_metrics.csv",
+      "bytes": 6213,
+      "sha256": "b6ec2fc3564a8dce96bdd808ed06bddb45fd99ec4105935f29d8c5a08fcb3e4f",
+      "source_sha256": "b6ec2fc3564a8dce96bdd808ed06bddb45fd99ec4105935f29d8c5a08fcb3e4f"
+    },
+    {
+      "path": "dinov2-carrier-baseline/prepare_video_baseline.py",
+      "source": "dinov2-carrier-baseline/prepare_video_baseline.py",
+      "bytes": 4876,
+      "sha256": "8f7c3ec73b8beb8793186fe9f0eb4846fe98607ff0001e1ada231d5238ffe69b",
+      "source_sha256": "8f7c3ec73b8beb8793186fe9f0eb4846fe98607ff0001e1ada231d5238ffe69b"
+    },
+    {
+      "path": "dinov2-carrier-baseline/requirements.txt",
+      "source": "dinov2-carrier-baseline/requirements.txt",
+      "bytes": 116,
+      "sha256": "9b2f151f8d7f99feece9b7bff7c744e0e0fdb4eb833a0c1f50d34ed21075deae",
+      "source_sha256": "9b2f151f8d7f99feece9b7bff7c744e0e0fdb4eb833a0c1f50d34ed21075deae"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/manifest.csv",
+      "source": "dinov2-carrier-baseline/video_baseline_data/manifest.csv",
+      "bytes": 5949,
+      "sha256": "dd2083ca928a927cc9ee9e898a190b80611fdfe5b2c2391cd2100e5358dba041",
+      "source_sha256": "76fe7d433b4db31b7c4537b9649b6a33cd0b79d550ef9974a608247295389ec1",
+      "change": "Removed original private absolute path prefix from 70 image_path values; paths are relative to dinov2-carrier-baseline."
+    },
+    {
+      "path": "projects.md",
+      "source": "projects.md",
+      "bytes": 14042,
+      "sha256": "1095be20dbde515f484257e52df96c8aeb0da7242a6920891eeb1c2190e97b7d",
+      "source_sha256": "33baa90af156486342e33881dc6777598a1d63a33f4f712a216389e73010e4b3",
+      "change": "Redacted one non-public MVB download extraction code; research history is otherwise preserved."
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/ABO_README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/ABO_README.md",
+      "bytes": 4132,
+      "sha256": "3f42e33f6636704b5670b6a198b0403b2f885cebe459d9620f84e7323a61bc71",
+      "source_sha256": "3f42e33f6636704b5670b6a198b0403b2f885cebe459d9620f84e7323a61bc71"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/ABO_images_README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/ABO_images_README.md",
+      "bytes": 4081,
+      "sha256": "343b342427abca798202af0a6fa583bce33f022847026e7ada48978d109687a5",
+      "source_sha256": "343b342427abca798202af0a6fa583bce33f022847026e7ada48978d109687a5"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/ABO_listings_README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/ABO_listings_README.md",
+      "bytes": 6969,
+      "sha256": "2a1c8c84dbe2e4f419db28be538fc353f22bff3540cbd48fc534497d74b12193",
+      "source_sha256": "2a1c8c84dbe2e4f419db28be538fc353f22bff3540cbd48fc534497d74b12193"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/ABO_spins_README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/ABO_spins_README.md",
+      "bytes": 3857,
+      "sha256": "4ecc32733cd9c3d0f6279109a49097636900852cca2a2deb60c2a287064c6a5f",
+      "source_sha256": "4ecc32733cd9c3d0f6279109a49097636900852cca2a2deb60c2a287064c6a5f"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/CO3Dv2_Suitcase_Report.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/CO3Dv2_Suitcase_Report.md",
+      "bytes": 35458,
+      "sha256": "87d073a8dd4903a557ecc87b4fee7b33a2a2e6fcbb9ba652650e3a57aea1fb06",
+      "source_sha256": "87d073a8dd4903a557ecc87b4fee7b33a2a2e6fcbb9ba652650e3a57aea1fb06"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/EVIDENCE_README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/EVIDENCE_README.md",
+      "bytes": 3572,
+      "sha256": "7c1d3ceae4508e1653c527ae920af90afbdb7690d3cc30a6235e83762e62aad1",
+      "source_sha256": "7c1d3ceae4508e1653c527ae920af90afbdb7690d3cc30a6235e83762e62aad1"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/LICENSE",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/LICENSE",
+      "bytes": 19332,
+      "sha256": "1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00",
+      "source_sha256": "1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/README.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/README.md",
+      "bytes": 11584,
+      "sha256": "af720c43534f541cb1bd8208cc4933cc4f0446fbf89548064a421167f4b1a6f8",
+      "source_sha256": "af720c43534f541cb1bd8208cc4933cc4f0446fbf89548064a421167f4b1a6f8"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/audit_metadata.py",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/audit_metadata.py",
+      "bytes": 2515,
+      "sha256": "b0393229f4a9b1f38286a214419b8b3102f209c8b40cc9777c9745b606070254",
+      "source_sha256": "b0393229f4a9b1f38286a214419b8b3102f209c8b40cc9777c9745b606070254"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/data_types.py",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/data_types.py",
+      "bytes": 12112,
+      "sha256": "87c538500d6eeb2b4ef09f12336fdd0e6e879c89e82d5e5fb1ed125711d293ab",
+      "source_sha256": "87c538500d6eeb2b4ef09f12336fdd0e6e879c89e82d5e5fb1ed125711d293ab"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/download_dataset.py",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/download_dataset.py",
+      "bytes": 1363,
+      "sha256": "0c3e0a3709027fa6a4211374815a32c8f2c0cccd32d09ba37e2c9564bc8b200f",
+      "source_sha256": "0c3e0a3709027fa6a4211374815a32c8f2c0cccd32d09ba37e2c9564bc8b200f"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/download_dataset_impl.py",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/download_dataset_impl.py",
+      "bytes": 11628,
+      "sha256": "3b120cb9588c2f08a2c1fb80ec685410e0870536ed286fd813646a068d6b2e93",
+      "source_sha256": "3b120cb9588c2f08a2c1fb80ec685410e0870536ed286fd813646a068d6b2e93"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/head-probes.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/head-probes.json",
+      "bytes": 7700,
+      "sha256": "7ad12ae1031c3826d8d6177338e4986478175b996a7f421c8bbfd46b2a33986d",
+      "source_sha256": "7ad12ae1031c3826d8d6177338e4986478175b996a7f421c8bbfd46b2a33986d"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/links.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/links.json",
+      "bytes": 34630,
+      "sha256": "3ed4997dc39ac01a20eb97eef03bc15fe49cd9895b8e1b0cad8aa4f7de9ccf97",
+      "source_sha256": "3ed4997dc39ac01a20eb97eef03bc15fe49cd9895b8e1b0cad8aa4f7de9ccf97"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/remote_zip.mjs",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/remote_zip.mjs",
+      "bytes": 2412,
+      "sha256": "8cd5725263af1642a3871112987e3707958742056ff6a660f916dd19f677fcec",
+      "source_sha256": "8cd5725263af1642a3871112987e3707958742056ff6a660f916dd19f677fcec"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/sample_results.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/sample_results.json",
+      "bytes": 5736,
+      "sha256": "882a68cdd756b43b8a956bcf4dc9d187b38d2b4e5a6a6910dcfd0da7917d4690",
+      "source_sha256": "882a68cdd756b43b8a956bcf4dc9d187b38d2b4e5a6a6910dcfd0da7917d4690"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/sample_selection.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/sample_selection.json",
+      "bytes": 36337,
+      "sha256": "322c75796df253fdaad59168dbfc9afbc944d599872582cf1707a552b2602305",
+      "source_sha256": "322c75796df253fdaad59168dbfc9afbc944d599872582cf1707a552b2602305"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/sequence_counts.csv",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/sequence_counts.csv",
+      "bytes": 33416,
+      "sha256": "19920cb394fc9997886a9bfca38cb0f369f0853078e9404c05a00b2af3ceb4a2",
+      "source_sha256": "19920cb394fc9997886a9bfca38cb0f369f0853078e9404c05a00b2af3ceb4a2"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/suitcase_000.zip.stats.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_000.zip.stats.json",
+      "bytes": 35611,
+      "sha256": "3c69626725e0ab3d2b377c5cb0f36a8724d8793a571254a0b9bd0eae75f92a7b",
+      "source_sha256": "3c69626725e0ab3d2b377c5cb0f36a8724d8793a571254a0b9bd0eae75f92a7b"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/suitcase_000_singlesequence.zip.stats.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_000_singlesequence.zip.stats.json",
+      "bytes": 2489,
+      "sha256": "556fc9a0d4ee44ac7d32bc31be982dffc7535d467a52251796ec0552d0875639",
+      "source_sha256": "556fc9a0d4ee44ac7d32bc31be982dffc7535d467a52251796ec0552d0875639"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence/verified_summary.json",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/verified_summary.json",
+      "bytes": 1101,
+      "sha256": "895df20c1349026630a23481b5befa4acea65bef0b02627290315abd4b202f29",
+      "source_sha256": "895df20c1349026630a23481b5befa4acea65bef0b02627290315abd4b202f29"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Report.md",
+      "source": "CO3Dv2_Suitcase_Evidence.zip!/CO3Dv2_Suitcase_Report.md",
+      "bytes": 35458,
+      "sha256": "87d073a8dd4903a557ecc87b4fee7b33a2a2e6fcbb9ba652650e3a57aea1fb06",
+      "source_sha256": "87d073a8dd4903a557ecc87b4fee7b33a2a2e6fcbb9ba652650e3a57aea1fb06"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip",
+      "bytes": 42921748,
+      "reason": "archive retained in iCloud"
+    },
+    {
+      "path": "dinov2-carrier-baseline/.idea/.gitignore",
+      "bytes": 258,
+      "reason": "IDE state"
+    },
+    {
+      "path": "dinov2-carrier-baseline/.idea/dinov2-carrier-baseline.iml",
+      "bytes": 441,
+      "reason": "IDE state"
+    },
+    {
+      "path": "dinov2-carrier-baseline/.idea/inspectionProfiles/profiles_settings.xml",
+      "bytes": 174,
+      "reason": "IDE state"
+    },
+    {
+      "path": "dinov2-carrier-baseline/.idea/modules.xml",
+      "bytes": 298,
+      "reason": "IDE state"
+    },
+    {
+      "path": "dinov2-carrier-baseline/.idea/workspace.xml",
+      "bytes": 2465,
+      "reason": "IDE state"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00000_00000.000s.jpg",
+      "bytes": 371049,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00001_00000.333s.jpg",
+      "bytes": 339898,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00002_00000.667s.jpg",
+      "bytes": 335088,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00003_00001.000s.jpg",
+      "bytes": 311688,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00005_00001.667s.jpg",
+      "bytes": 338258,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00006_00002.000s.jpg",
+      "bytes": 357282,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00007_00002.334s.jpg",
+      "bytes": 345137,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00009_00003.001s.jpg",
+      "bytes": 350051,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00010_00003.334s.jpg",
+      "bytes": 340926,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00011_00003.667s.jpg",
+      "bytes": 359583,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00012_00004.001s.jpg",
+      "bytes": 309554,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00013_00004.334s.jpg",
+      "bytes": 324562,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00014_00004.668s.jpg",
+      "bytes": 321145,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00015_00005.001s.jpg",
+      "bytes": 329602,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00016_00005.334s.jpg",
+      "bytes": 337183,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00017_00005.668s.jpg",
+      "bytes": 338251,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00019_00006.334s.jpg",
+      "bytes": 327728,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00020_00006.668s.jpg",
+      "bytes": 331393,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00021_00007.001s.jpg",
+      "bytes": 265747,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00022_00007.335s.jpg",
+      "bytes": 303244,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00023_00007.668s.jpg",
+      "bytes": 300576,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00024_00008.001s.jpg",
+      "bytes": 340597,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00025_00008.335s.jpg",
+      "bytes": 389518,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00026_00008.668s.jpg",
+      "bytes": 408808,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/frame_00027_00009.002s.jpg",
+      "bytes": 425977,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/test1_angle.jpg",
+      "bytes": 325976,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/test1_back.jpg",
+      "bytes": 341485,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/frames/test1/test1_side.jpg",
+      "bytes": 371500,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/reference/test1/test1_angle.jpg",
+      "bytes": 325976,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/reference/test1/test1_back.jpg",
+      "bytes": 341485,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/reference/test1/test1_side.jpg",
+      "bytes": 371500,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test1/test1_00164.jpg",
+      "bytes": 65786,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test1/test1_00191.jpg",
+      "bytes": 69105,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test1/test1_00218.jpg",
+      "bytes": 62364,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test1/test1_00246.jpg",
+      "bytes": 77367,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test10/test10_00193.jpg",
+      "bytes": 51058,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test10/test10_00225.jpg",
+      "bytes": 51245,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test10/test10_00257.jpg",
+      "bytes": 61030,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test10/test10_00289.jpg",
+      "bytes": 60947,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test2/test2_00184.jpg",
+      "bytes": 61197,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test2/test2_00214.jpg",
+      "bytes": 56009,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test2/test2_00245.jpg",
+      "bytes": 56976,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test2/test2_00275.jpg",
+      "bytes": 65533,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test3/test3_00282.jpg",
+      "bytes": 58173,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test3/test3_00641.jpg",
+      "bytes": 83496,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test3/test3_00688.jpg",
+      "bytes": 61437,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test3/test3_00735.jpg",
+      "bytes": 67091,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test4/test4_00187.jpg",
+      "bytes": 61367,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test4/test4_00218.jpg",
+      "bytes": 56784,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test4/test4_00249.jpg",
+      "bytes": 59037,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test4/test4_00280.jpg",
+      "bytes": 62440,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test5/tes5_00176.jpg",
+      "bytes": 57620,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test5/tes5_00206.jpg",
+      "bytes": 59494,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test5/tes5_00235.jpg",
+      "bytes": 60587,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test5/tes5_00265.jpg",
+      "bytes": 52752,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test6/test6_00176.jpg",
+      "bytes": 70848,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test6/test6_00206.jpg",
+      "bytes": 84042,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test6/test6_00235.jpg",
+      "bytes": 70903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test6/test6_00265.jpg",
+      "bytes": 78724,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test7/test7_00320.jpg",
+      "bytes": 50875,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test7/test7_00373.jpg",
+      "bytes": 62915,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test7/test7_00426.jpg",
+      "bytes": 58349,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test7/test7_00480.jpg",
+      "bytes": 58959,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test8/test8_00296.jpg",
+      "bytes": 81003,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test8/test8_00345.jpg",
+      "bytes": 80833,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test8/test8_00394.jpg",
+      "bytes": 94303,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test8/test8_00444.jpg",
+      "bytes": 73568,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test9/test9_00270.jpg",
+      "bytes": 93054,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test9/test9_00315.jpg",
+      "bytes": 77873,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test9/test9_00360.jpg",
+      "bytes": 61486,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/crops/test9/test9_00405.jpg",
+      "bytes": 79951,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test1/test1_00027.jpg",
+      "bytes": 76516,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test1/test1_00068.jpg",
+      "bytes": 80108,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test1/test1_00109.jpg",
+      "bytes": 83872,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test10/test10_00032.jpg",
+      "bytes": 53163,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test10/test10_00080.jpg",
+      "bytes": 68054,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test10/test10_00128.jpg",
+      "bytes": 57204,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test2/test2_00031.jpg",
+      "bytes": 64675,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test2/test2_00076.jpg",
+      "bytes": 62129,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test2/test2_00122.jpg",
+      "bytes": 60854,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test3/test3_00047.jpg",
+      "bytes": 76866,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test3/test3_00125.jpg",
+      "bytes": 60884,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test3/test3_00203.jpg",
+      "bytes": 69053,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test4/test4_00031.jpg",
+      "bytes": 70292,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test4/test4_00078.jpg",
+      "bytes": 70900,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test4/test4_00124.jpg",
+      "bytes": 61403,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test5/tes5_00029.jpg",
+      "bytes": 77151,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test5/tes5_00074.jpg",
+      "bytes": 66678,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test5/tes5_00118.jpg",
+      "bytes": 63252,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test6/test6_00029.jpg",
+      "bytes": 87160,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test6/test6_00074.jpg",
+      "bytes": 77965,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test6/test6_00118.jpg",
+      "bytes": 73616,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test7/test7_00053.jpg",
+      "bytes": 63850,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test7/test7_00133.jpg",
+      "bytes": 54464,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test7/test7_00213.jpg",
+      "bytes": 48730,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test8/test8_00049.jpg",
+      "bytes": 72925,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test8/test8_00123.jpg",
+      "bytes": 76233,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test8/test8_00197.jpg",
+      "bytes": 73895,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test9/test9_00045.jpg",
+      "bytes": 68976,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test9/test9_00112.jpg",
+      "bytes": 79640,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/video_baseline_data/reference/test9/test9_00180.jpg",
+      "bytes": 95032,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/tes5.mp4",
+      "bytes": 3204770,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test1.mp4",
+      "bytes": 2947357,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test10.mp4",
+      "bytes": 4830646,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test2.mp4",
+      "bytes": 3330720,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test3.mp4",
+      "bytes": 8442802,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test4.mp4",
+      "bytes": 3360684,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test6-1.mp4",
+      "bytes": 2867334,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test6.mp4",
+      "bytes": 3179514,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test7.mp4",
+      "bytes": 7282958,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test8.mp4",
+      "bytes": 7110071,
+      "reason": "dataset media"
+    },
+    {
+      "path": "dinov2-carrier-baseline/videos/test9.mp4",
+      "bytes": 6822063,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/392_47742_94809_170.jpg",
+      "bytes": 32519,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/392_47742_94809_179.jpg",
+      "bytes": 32519,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/399_50941_99935_18.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/399_50941_99935_56.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/399_50943_99938_46.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/404_53371_104063_49.jpg",
+      "bytes": 15027,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/405_54157_105553_106.jpg",
+      "bytes": 4059,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/432_61214_119991_6.jpg",
+      "bytes": 3507,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/432_61234_120287_106.jpg",
+      "bytes": 14179,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/432_61240_120326_10.jpg",
+      "bytes": 14531,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/432_61248_120430_10.jpg",
+      "bytes": 3179,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/434_61657_121066_138.jpg",
+      "bytes": 32251,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/436_62199_122773_98.jpg",
+      "bytes": 13699,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/438_62621_123795_189.jpg",
+      "bytes": 14179,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/438_62656_123924_10.jpg",
+      "bytes": 32787,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/442_63374_125295_47.jpg",
+      "bytes": 5711,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/442_63414_125373_118.jpg",
+      "bytes": 32251,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/442_63422_125381_100.jpg",
+      "bytes": 31779,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/444_63669_125640_198.jpg",
+      "bytes": 32251,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/444_63672_125643_198.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/444_63757_125878_37.jpg",
+      "bytes": 35627,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/457_64593_127216_70.jpg",
+      "bytes": 14355,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/470_66453_130670_127.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/472_66878_131653_56.jpg",
+      "bytes": 32519,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/492_70444_136302_38.jpg",
+      "bytes": 13699,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_10.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_100.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_106.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_107.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_108.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_109.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_110.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_116.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_117.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_118.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_119.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_120.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_126.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_127.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_128.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_129.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_130.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_136.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_137.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_138.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_139.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_140.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_146.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_147.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_148.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_149.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_150.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_156.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_157.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_158.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_159.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_16.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_160.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_166.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_167.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_168.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_169.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_17.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_170.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_176.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_177.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_178.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_179.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_18.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_180.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_186.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_187.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_188.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_189.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_19.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_190.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_196.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_197.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_198.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_199.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_20.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_200.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_26.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_27.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_28.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_29.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_30.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_36.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_37.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_38.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_39.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_40.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_46.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_47.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_48.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_49.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_50.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_56.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_57.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_58.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_59.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_6.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_60.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_66.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_67.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_68.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_69.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_7.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_70.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_76.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_77.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_78.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_79.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_8.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_80.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_86.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_87.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_88.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_89.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_9.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_90.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_96.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_97.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_98.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/495_71129_138259_99.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/498_71601_139332_187.jpg",
+      "bytes": 3735,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/501_72003_140065_200.jpg",
+      "bytes": 32519,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/50_2915_8473_28.jpg",
+      "bytes": 6027,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/523_75530_147551_176.jpg",
+      "bytes": 36127,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/534_77495_150207_166.jpg",
+      "bytes": 3387,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/540_79158_153301_48.jpg",
+      "bytes": 13699,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/540_79162_153319_106.jpg",
+      "bytes": 6543,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/555_79808_154997_60.jpg",
+      "bytes": 13871,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/563_81465_161798_28.jpg",
+      "bytes": 5055,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/571_83190_164326_160.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/573_83724_165726_40.jpg",
+      "bytes": 27907,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/575_84383_166657_37.jpg",
+      "bytes": 3179,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/575_84676_167418_96.jpg",
+      "bytes": 3267,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/579_85686_169285_158.jpg",
+      "bytes": 31779,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/579_85708_169371_106.jpg",
+      "bytes": 31779,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/581_86349_171493_90.jpg",
+      "bytes": 747,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/589_88217_174871_197.jpg",
+      "bytes": 42635,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/592_89351_179703_78.jpg",
+      "bytes": 16267,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/598_91679_181952_6.jpg",
+      "bytes": 31515,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/601_92690_184993_26.jpg",
+      "bytes": 5711,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/601_92900_186223_28.jpg",
+      "bytes": 6867,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/604_93893_187582_107.jpg",
+      "bytes": 32519,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/608_95838_192928_9.jpg",
+      "bytes": 14355,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/610_96647_193683_116.jpg",
+      "bytes": 5711,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/612_97525_195769_19.jpg",
+      "bytes": 3267,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/612_97721_196446_49.jpg",
+      "bytes": 14355,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/hidden_check/612_97743_196478_146.jpg",
+      "bytes": 33267,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/mask_contact_sheet.jpg",
+      "bytes": 62402,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/sample_contact_sheet.jpg",
+      "bytes": 238114,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/102_11951_20633_1.jpg",
+      "bytes": 53559,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/102_11951_20633_102.jpg",
+      "bytes": 58683,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/102_11951_20633_102_mask.png",
+      "bytes": 33996,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/102_11951_20633_202.jpg",
+      "bytes": 63138,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/339_35216_64044_1.jpg",
+      "bytes": 100328,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/339_35216_64044_164.jpg",
+      "bytes": 97851,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/339_35216_64044_83.jpg",
+      "bytes": 133873,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/339_35216_64044_83_mask.png",
+      "bytes": 47527,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/378_44300_88258_1.jpg",
+      "bytes": 143136,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/378_44300_88258_102.jpg",
+      "bytes": 109734,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/378_44300_88258_102_mask.png",
+      "bytes": 112136,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/378_44300_88258_202.jpg",
+      "bytes": 116699,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/395_49122_97113_1.jpg",
+      "bytes": 84065,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/395_49122_97113_102.jpg",
+      "bytes": 59282,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/395_49122_97113_102_mask.png",
+      "bytes": 43229,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/395_49122_97113_202.jpg",
+      "bytes": 59200,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/403_52992_103475_1.jpg",
+      "bytes": 39245,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/403_52992_103475_102.jpg",
+      "bytes": 41442,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/403_52992_103475_102_mask.png",
+      "bytes": 53797,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/403_52992_103475_202.jpg",
+      "bytes": 36278,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/414_56884_109954_1.jpg",
+      "bytes": 85847,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/414_56884_109954_101.jpg",
+      "bytes": 85349,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/414_56884_109954_101_mask.png",
+      "bytes": 35645,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/414_56884_109954_201.jpg",
+      "bytes": 64838,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/430_60744_119178_1.jpg",
+      "bytes": 36630,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/430_60744_119178_196.jpg",
+      "bytes": 33287,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/430_60744_119178_99.jpg",
+      "bytes": 34916,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/430_60744_119178_99_mask.png",
+      "bytes": 44353,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/472_66870_131642_1.jpg",
+      "bytes": 184825,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/472_66870_131642_102.jpg",
+      "bytes": 146021,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/472_66870_131642_102_mask.png",
+      "bytes": 69406,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/472_66870_131642_202.jpg",
+      "bytes": 203702,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/50_2914_8621_1.jpg",
+      "bytes": 236572,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/50_2914_8621_102.jpg",
+      "bytes": 132729,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/50_2914_8621_102_mask.png",
+      "bytes": 47188,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/50_2914_8621_202.jpg",
+      "bytes": 195641,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/523_75178_146260_1.jpg",
+      "bytes": 12347,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/523_75178_146260_102.jpg",
+      "bytes": 15625,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/523_75178_146260_102_mask.png",
+      "bytes": 12176,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/523_75178_146260_202.jpg",
+      "bytes": 12119,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/592_89351_179703_13.jpg",
+      "bytes": 65931,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/592_89351_179703_165.jpg",
+      "bytes": 59139,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/592_89351_179703_85.jpg",
+      "bytes": 64722,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/592_89351_179703_85_mask.png",
+      "bytes": 40784,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/95_10562_19264_1.jpg",
+      "bytes": 179188,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/95_10562_19264_102.jpg",
+      "bytes": 104858,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/95_10562_19264_102_mask.png",
+      "bytes": 76292,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/95_10562_19264_202.jpg",
+      "bytes": 153834,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/hidden_test_image.jpg",
+      "bytes": 30903,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/samples/hidden_test_mask.png",
+      "bytes": 1934,
+      "reason": "dataset media"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_000.zip",
+      "bytes": 26545940,
+      "reason": "raw metadata archive"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_000_singlesequence.zip",
+      "bytes": 120164,
+      "reason": "raw metadata archive"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_001.zip.directory.json",
+      "bytes": 9618984,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_001_singlesequence.zip.directory.json",
+      "bytes": 364801,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_002.zip.directory.json",
+      "bytes": 12866277,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_003.zip.directory.json",
+      "bytes": 14725272,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_004.zip.directory.json",
+      "bytes": 17417162,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_005.zip.directory.json",
+      "bytes": 12333486,
+      "reason": "full ZIP central-directory index"
+    },
+    {
+      "path": "CO3Dv2_Suitcase_Evidence.zip!/suitcase_006.zip.directory.json",
+      "bytes": 16843460,
+      "reason": "full ZIP central-directory index"
+    }
+  ],
+  "generated_directory_placeholders": [
+    "dinov2-carrier-baseline/crops/test1/.gitkeep",
+    "dinov2-carrier-baseline/frames/test1/.gitkeep",
+    "dinov2-carrier-baseline/reference/.gitkeep",
+    "dinov2-carrier-baseline/reference/test1/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test1/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test10/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test2/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test3/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test4/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test5/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test6/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test7/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test8/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/crops/test9/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test1/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test10/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test2/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test3/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test4/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test5/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test6/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test7/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test8/.gitkeep",
+    "dinov2-carrier-baseline/video_baseline_data/reference/test9/.gitkeep",
+    "dinov2-carrier-baseline/videos/.gitkeep"
+  ]
+}

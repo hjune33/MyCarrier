@@ -1,0 +1,117 @@
+{
+  "frames": 606,
+  "unique_image_paths": 606,
+  "sequence_annotations": 3,
+  "unique_sequence_annotations": 3,
+  "frame_sequences": 3,
+  "min": 202,
+  "max": 202,
+  "mean": 202.0,
+  "median": 202,
+  "resolution_counts": [
+    [
+      [
+        1383,
+        1383
+      ],
+      202
+    ],
+    [
+      [
+        1063,
+        1890
+      ],
+      202
+    ],
+    [
+      [
+        1908,
+        1072
+      ],
+      202
+    ]
+  ],
+  "missing_mask": 0,
+  "missing_viewpoint": 0,
+  "frame_sample": {
+    "sequence_name": "495_71129_138259",
+    "frame_number": 6,
+    "frame_timestamp": 0.5594527363184079,
+    "image": {
+      "path": "suitcase/495_71129_138259/images/frame000006.jpg",
+      "size": [
+        1383,
+        1383
+      ]
+    },
+    "depth": {
+      "path": "suitcase/495_71129_138259/depths/frame000006.jpg.geometric.png",
+      "scale_adjustment": 1.0,
+      "mask_path": "suitcase/495_71129_138259/depth_masks/frame000006.png"
+    },
+    "mask": {
+      "path": "suitcase/495_71129_138259/masks/frame000006.png",
+      "mass": 1000000
+    },
+    "viewpoint": {
+      "R": [
+        [
+          0.6255527138710022,
+          0.6468369960784912,
+          0.4362174868583679
+        ],
+        [
+          -0.670723021030426,
+          0.16027331352233887,
+          0.7241843938827515
+        ],
+        [
+          0.3985152542591095,
+          -0.7455966472625732,
+          0.5341078639030457
+        ]
+      ],
+      "T": [
+        0.2040683776140213,
+        0.6215999722480774,
+        8.89418888092041
+      ],
+      "focal_length": [
+        3.307051181793213,
+        3.307051181793213
+      ],
+      "principal_point": [
+        -0.0007230658084154129,
+        -0.0007230658084154129
+      ],
+      "intrinsics_format": "ndc_isotropic"
+    },
+    "meta": {
+      "frame_type": "test_unseen",
+      "frame_splits": [
+        "singlesequence_suitcase_test_0_unseen"
+      ],
+      "eval_batch_maps": []
+    },
+    "camera_name": null
+  },
+  "sequence_sample": {
+    "sequence_name": "410_55734_107452",
+    "category": "suitcase",
+    "video": null,
+    "point_cloud": {
+      "path": "suitcase/410_55734_107452/pointcloud.ply",
+      "quality_score": 0.565825110336553,
+      "n_points": 799365
+    },
+    "viewpoint_quality_score": 2.052360187953012
+  },
+  "sequence_keys": [
+    "category",
+    "point_cloud",
+    "sequence_name",
+    "video",
+    "viewpoint_quality_score"
+  ],
+  "zip_sha256": "d5827b42119e498694b70c158c8affc53146ab50be6c61bb5d07d26282170347"
+}
