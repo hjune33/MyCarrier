@@ -1,0 +1,37 @@
+{
+  "candidate_RGB": 6,
+  "candidate_masks": 6,
+  "compressed_member_payload_bytes": 588496,
+  "difficulty_contract": {
+    "easy_max_deg": 20,
+    "labels_are": "geometric proxies, not recognition difficulty or human view approval",
+    "medium_max_deg": 60,
+    "metric": "minimum 3D camera-centre direction angle to the three Gallery views",
+    "rationale": "20deg separates near poses; 60deg exceeds this session upper quartile (~46deg). Fixed exploratory bins; full public-pose quantiles are saved, not performance tuned."
+  },
+  "download_performed": false,
+  "execution_environment": "local_macos",
+  "existing_unique_frames": 13,
+  "extra_HTTP_local_headers_retries": "not included in compressed payload; actual transfer saved after run",
+  "free_bytes": 9316737024,
+  "new_images_semantically_verified": false,
+  "public_bin_counts": {
+    "Easy": 87,
+    "Hard": 38,
+    "Medium": 77
+  },
+  "public_frames": 202,
+  "public_nearest_gallery_quantiles_deg": [
+    0.0,
+    4.358779847298197,
+    13.262780367995623,
+    24.066117439520497,
+    46.36916236828938,
+    75.67754895766144,
+    94.81721628933619
+  ],
+  "required_reserve_bytes": 5368709120,
+  "storage_cap_bytes": 268435456,
+  "transfer_cap_bytes": 4194304,
+  "uncompressed_bytes": 597482
+}

@@ -1,0 +1,32 @@
+{
+  "CRC_SHA_decode": "passed",
+  "RGB": 6,
+  "cumulative_transfer": {
+    "bytes": 589750
+  },
+  "masks": 6,
+  "network_history": [
+    {
+      "downloaded": 9,
+      "requests": 28,
+      "retries": 0,
+      "reused": 3,
+      "transferred": 418937
+    },
+    {
+      "downloaded": 0,
+      "requests": 1,
+      "retries": 0,
+      "reused": 12,
+      "transferred": 0
+    }
+  ],
+  "network_last_run": {
+    "downloaded": 0,
+    "requests": 1,
+    "retries": 0,
+    "reused": 12,
+    "transferred": 0
+  },
+  "status": "passed"
+}

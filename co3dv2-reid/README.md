@@ -36,6 +36,22 @@ ROI는 RGB 원본 픽셀의 정수 `x0,y0,x1,y1`(오른쪽·아래쪽 제외)입
 
 모델/전처리 계약도 저장하되 이번 실행에서는 사용하지 않습니다. 기존 DINOv2 베이스라인의 짧은 변 256→중앙 224 Crop은 길쭉한 캐리어의 손잡이/바퀴를 다시 자를 수 있습니다. 새 계약은 **Phase 3에서 공통 적용할 종횡비 유지 224 letterbox 제안**이며 모델 어댑터는 미구현·미실행입니다. Phase 3 진입 전에 양쪽 경로에 같은 전처리를 구현·검증해야 합니다. 기존 베이스라인 파일은 보존했습니다.
 
+## 첫 캐리어 정밀 검증
+
+첫 캐리어 `188_20349_38443`만 검증하는 후속 도구와 결과는 [정밀 검증 보고서](reports/first-carrier/FIRST_CARRIER_REVIEW.md)에 있습니다. 다른 13개를 재생성하지 않고 기존 13장과 새 대체 6쌍을 별도 루트에서 다룹니다.
+
+```bash
+.venv/bin/python co3dv2-reid/first_carrier.py plan
+# metadata-plan.json·pre-download-budget.json 확인 후 필요한 후보만 수집
+.venv/bin/python co3dv2-reid/first_carrier.py download
+.venv/bin/python co3dv2-reid/first_carrier.py render
+.venv/bin/python co3dv2-reid/tests/verify_first_carrier.py
+```
+
+새 원본·Crop·Contact Sheet는 Git 제외 `datasets/co3dv2-first-carrier/`에 보존합니다. `reports/first-carrier/readiness.json`의 `review_page`에서 원본/ROI 전후/Query 대체/기하 난이도/3개 실물 비교를 볼 수 있습니다. `reports/first-carrier/user-frame-review.csv`(19행)와 `user-identity-review.csv`(3쌍)는 사람이 편집할 별도 사본이며, 반복 실행이 사용자 입력을 덮어쓰지 않습니다. 좌표 초기값은 AI 제안으로 **ROI pass가 아닙니다**. 기존 v2 사람 상태·수동 ROI가 있으면 보존하고, 소스 입력이 바뀌면 새 report/data-root 버전을 요구합니다.
+
+`plan`은 기존 원본을 검증하고 공개 메타데이터의 카메라·시간으로 최대 6개 후보만 결정합니다. `download`는 기존 Range worker·4MiB 전송/256MiB 저장·5GiB 여유 한도를 사용합니다. 실패/중단 시 기록과 체크포인트를 남기며 같은 명령으로 복원합니다. 실제 최초 3파일 중단 뒤 3파일 재사용/9파일 추가, 재실행 12파일 재사용/이미지 전송 0을 확인했습니다. `render`는 AI 제안·검수 자료만 생성하고 최종 Gallery/Query/split을 export하지 않습니다. Easy/Medium/Hard 각도는 카메라 proxy이며 모델 판정 threshold나 실제 인식 난이도가 아닙니다.
+
 ## 설치·실행
 
 Python **3.12 권장, 최소 3.11**, Node.js **22**가 필요합니다. Python 의존성은 Pillow·NumPy뿐입니다.

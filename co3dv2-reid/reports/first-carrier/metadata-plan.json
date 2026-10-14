@@ -1,0 +1,441 @@
+{
+  "existing_sources": {
+    "1": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000001.jpg",
+      "sha256": "742f68e729d16b0fc61e6d353c7a0aed7858b21c723a0ca3fc1c23b2ee66d42c"
+    },
+    "111": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+      "sha256": "9731152d1213b5de647f55b5b4c25f842f4a41486e188c99cd5aafd93ecec13c"
+    },
+    "122": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+      "sha256": "7af072f1fcb85fe13fc25ee73239ac2aa4c7ae3b12d0cc8adb737c4c95aef5da"
+    },
+    "13": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000013.jpg",
+      "sha256": "741be087e7665d9a53b0f46b621b5bf51aa3dd98b641081dd4e3bba0f120e16f"
+    },
+    "134": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+      "sha256": "b7b398b0f0ac93855c1f2429f931bbc0fefbbdaf1a201e7091ed4f6acfcd4a50"
+    },
+    "155": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000155.jpg",
+      "sha256": "4396cbc97ef925202c5e6351a56e401affa93ea54f827bd9c7f55d21c6abf065"
+    },
+    "173": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+      "sha256": "7432d007b006f0972fdb37b55e74125601d8fc4098b058971554914976735a59"
+    },
+    "185": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000185.jpg",
+      "sha256": "711664b9900a7735b0b5f0df57cf3b06d5b2ae88a0000c15a8fca958abce9641"
+    },
+    "24": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+      "sha256": "037be484d1814c7d1351ab263f5154f78a7289ee081dbc393d045e006ffadd43"
+    },
+    "43": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000043.jpg",
+      "sha256": "61bcb044463eac4f4378523d0f2c1eb9c14310622b7876f39364af862a36e622"
+    },
+    "54": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000054.jpg",
+      "sha256": "efe58858ff77c3dd845f6d25f75b8460c84cd10d2d059e95aa20501010208c6e"
+    },
+    "73": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+      "sha256": "b817d6d0595484742391baffbff1404e80afae64303d6cad49aa9d798a116983"
+    },
+    "94": {
+      "data_root": "co3dv2-approved-inspection",
+      "image": "suitcase/188_20349_38443/images/frame000094.jpg",
+      "sha256": "bb6f4652983ed3d75de7fa489f76c84887429f1d83c0d5a9ea95a0bd435a2296"
+    }
+  },
+  "gallery": [
+    24,
+    73,
+    122
+  ],
+  "metadata_sha256": "8e1a05d3849d0775f3543d1e2e2074d05e2476f96d697f67f6e70fcbb80fec2e",
+  "old_frame_review_sha256": "3efcee520f1992d30a7ea9d9903eabd437a70e05d3c47f0b765b303690508a0e",
+  "old_queries": [
+    1,
+    43,
+    94,
+    111,
+    134,
+    155,
+    173,
+    185
+  ],
+  "old_roi_proposals_sha256": "80b2e87c6c33e6defc66f2d41972d3b7f3d98ab721d54f660ffddfc3fea14577",
+  "previous_focus_advice_sha256": "e1c090b966a19181cb40bddf0616e08296364b0afaa479d78a687ebce06c88bb",
+  "selected": [
+    {
+      "frame_number": 103,
+      "frame_type": "train_known",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000103.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000103.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 26.785195096606106,
+      "novelty_to_downloaded_deg": 8.917161184882211,
+      "replacement_for": 111,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 27.9510447761194,
+      "viewpoint": {
+        "R": [
+          [
+            -0.9831976294517517,
+            0.08606407791376114,
+            0.1609824299812317
+          ],
+          [
+            -0.08851110190153122,
+            -0.9960424304008484,
+            -0.008078099228441715
+          ],
+          [
+            0.15965008735656738,
+            -0.02219109982252121,
+            0.9869242310523987
+          ]
+        ],
+        "T": [
+          -0.2713865637779236,
+          1.0442109107971191,
+          5.028295516967773
+        ],
+        "focal_length": [
+          2.8791677951812744,
+          2.8791677951812744
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          -0.0,
+          -0.0
+        ]
+      }
+    },
+    {
+      "frame_number": 162,
+      "frame_type": "train_known",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000162.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000162.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 89.14354381479907,
+      "novelty_to_downloaded_deg": 23.249368954614383,
+      "replacement_for": 173,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 44.118805970149246,
+      "viewpoint": {
+        "R": [
+          [
+            0.7988589406013489,
+            0.10185691714286804,
+            0.5928317904472351
+          ],
+          [
+            -0.5506718754768372,
+            -0.2727375030517578,
+            0.7889073491096497
+          ],
+          [
+            0.2420431226491928,
+            -0.956681489944458,
+            -0.16178905963897705
+          ]
+        ],
+        "T": [
+          0.17504781484603882,
+          1.3578827381134033,
+          4.429605007171631
+        ],
+        "focal_length": [
+          2.823312282562256,
+          2.823312282562256
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          -0.0,
+          0.0014347202377393842
+        ]
+      }
+    },
+    {
+      "frame_number": 193,
+      "frame_type": "train_known",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000193.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000193.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 51.295817993153165,
+      "novelty_to_downloaded_deg": 11.095708899760485,
+      "replacement_for": 185,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 52.613731343283575,
+      "viewpoint": {
+        "R": [
+          [
+            0.9314383864402771,
+            -0.2868835926055908,
+            -0.22387582063674927
+          ],
+          [
+            0.16882070899009705,
+            -0.2043415606021881,
+            0.9642323851585388
+          ],
+          [
+            -0.3223695755004883,
+            -0.9359179139137268,
+            -0.14189967513084412
+          ]
+        ],
+        "T": [
+          0.04254155978560448,
+          1.254299521446228,
+          5.316145420074463
+        ],
+        "focal_length": [
+          2.892773151397705,
+          2.892773151397705
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          0.0014347202377393842,
+          -0.0
+        ]
+      }
+    },
+    {
+      "frame_number": 49,
+      "frame_type": "train_unseen",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000049.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000049.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 27.899386261781423,
+      "novelty_to_downloaded_deg": 8.982797198118137,
+      "replacement_for": 43,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 13.153432835820894,
+      "viewpoint": {
+        "R": [
+          [
+            -0.5049219727516174,
+            -0.6112443208694458,
+            -0.6094540357589722
+          ],
+          [
+            0.7457053661346436,
+            -0.6644976139068604,
+            0.048645757138729095
+          ],
+          [
+            -0.4347151815891266,
+            -0.429910808801651,
+            0.7913275957107544
+          ]
+        ],
+        "T": [
+          -0.1641760766506195,
+          0.7791926264762878,
+          4.460694313049316
+        ],
+        "focal_length": [
+          2.901158332824707,
+          2.901158332824707
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          -0.0,
+          0.0014347202377393842
+        ]
+      }
+    },
+    {
+      "frame_number": 146,
+      "frame_type": "train_unseen",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000146.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000146.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 46.93540533661942,
+      "novelty_to_downloaded_deg": 21.8096838714458,
+      "replacement_for": 155,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 39.73432835820895,
+      "viewpoint": {
+        "R": [
+          [
+            0.18449313938617706,
+            0.4191358685493469,
+            0.8889811038970947
+          ],
+          [
+            -0.8081982135772705,
+            -0.4499972462654114,
+            0.3798922300338745
+          ],
+          [
+            0.5592654943466187,
+            -0.7885604500770569,
+            0.2557234466075897
+          ]
+        ],
+        "T": [
+          0.07187470048666,
+          0.7864748239517212,
+          5.153283596038818
+        ],
+        "focal_length": [
+          2.9571900367736816,
+          2.9571900367736816
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          -0.0014347202377393842,
+          -0.0
+        ]
+      }
+    },
+    {
+      "frame_number": 36,
+      "frame_type": "train_unseen",
+      "human_approved": false,
+      "image": "suitcase/188_20349_38443/images/frame000036.jpg",
+      "image_archive": "suitcase_002.zip",
+      "mask": "suitcase/188_20349_38443/masks/frame000036.png",
+      "mask_archive": "suitcase_002.zip",
+      "min_gallery_angle_deg": 19.169357107525386,
+      "novelty_to_downloaded_deg": 18.922174402044266,
+      "replacement_for": 1,
+      "role": "replacement_proposal",
+      "semantic_view": "unseen_pending",
+      "sequence_name": "188_20349_38443",
+      "size_hw": [
+        1241,
+        697
+      ],
+      "timestamp": 9.591044776119402,
+      "viewpoint": {
+        "R": [
+          [
+            0.015845326706767082,
+            -0.6231434345245361,
+            -0.7819470763206482
+          ],
+          [
+            0.7917744517326355,
+            -0.4697631597518921,
+            0.3904046416282654
+          ],
+          [
+            -0.6106079816818237,
+            -0.6253117918968201,
+            0.4859454929828644
+          ]
+        ],
+        "T": [
+          -0.24214595556259155,
+          0.8784655928611755,
+          5.037864685058594
+        ],
+        "focal_length": [
+          2.885693073272705,
+          2.885693073272705
+        ],
+        "intrinsics_format": "ndc_isotropic",
+        "principal_point": [
+          -0.0014347202377393842,
+          -0.0
+        ]
+      }
+    }
+  ],
+  "sequence_name": "188_20349_38443",
+  "windows": [
+    [
+      111,
+      95,
+      121
+    ],
+    [
+      173,
+      156,
+      179
+    ],
+    [
+      185,
+      186,
+      202
+    ],
+    [
+      43,
+      44,
+      72
+    ],
+    [
+      155,
+      135,
+      154
+    ],
+    [
+      1,
+      25,
+      42
+    ]
+  ]
+}

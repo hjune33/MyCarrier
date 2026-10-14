@@ -1,0 +1,1883 @@
+[
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        230,
+        697,
+        1172
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 43,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        273,
+        690,
+        1129
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/1-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 1,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000001.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000001.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3005441928,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "75da6b56c0ff7fa96c3fe09d0e9d4f8da763ff50e46c57a12baa1beaa866f6c3",
+      "size": 31484
+    },
+    "mask_derived": {
+      "bytes": 289601,
+      "sha256": "d9504ee35d97c5c194d9bac9f51fd31970112af4264b1df348ddc336caabefd9",
+      "size_wh": [
+        697,
+        942
+      ]
+    },
+    "mask_file": "frames/1-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 76.9248046875,
+      "dhash": "c0c4c4c4c6c24260",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 5.929631595617591,
+      "semantic_quality": "pending",
+      "sharpness": 375.0159623764308
+    },
+    "native_comparison": "frames/1-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        230,
+        697,
+        1172
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 43,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        273,
+        690,
+        1129
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/1-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "a469af7d7565c96b4c59aaa0b2b1d1aaef5d69f3a5ce299973f11c1af86373ba",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3634163813,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "742f68e729d16b0fc61e6d353c7a0aed7858b21c723a0ca3fc1c23b2ee66d42c",
+      "size": 58961
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "전면 이중 곡선 포켓·가로 배지·상단 고정 손잡이·지퍼 끝을 확인. 약한 흐림과 우측 상부 원본 경계 접촉은 사람 확인. 주변 물체 가림은 보이지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        191,
+        697,
+        1162
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 45,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        7,
+        236,
+        676,
+        1117
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/13-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 13,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000013.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000013.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 876522051,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "e73a0e818d30bef642a1fe5e64fa1cd0af2acb06bf0f6a9e60c78b2604bf26b6",
+      "size": 30879
+    },
+    "mask_derived": {
+      "bytes": 252707,
+      "sha256": "5fbb3777d2070110b2f647c23df5885299d452aec986e4cb87beef67954e999c",
+      "size_wh": [
+        697,
+        971
+      ]
+    },
+    "mask_file": "frames/13-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 76.4873046875,
+      "dhash": "7cfcd2d8f8e8e8f9",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 5.960512992890852,
+      "semantic_quality": "pending",
+      "sharpness": 386.80901648673256
+    },
+    "native_comparison": "frames/13-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        191,
+        697,
+        1162
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 45,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        7,
+        236,
+        676,
+        1117
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/13-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "fd18f6820a08452daee720b4cd204081b69d68d2e8e3844063ccce773ef241fa",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1748176186,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "741be087e7665d9a53b0f46b621b5bf51aa3dd98b641081dd4e3bba0f120e16f",
+      "size": 61646
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "1의 유사 전면 대체. 전면 포켓/배지가 보이지만 1과 함께 독립 Query 수로 늘리지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        191,
+        686,
+        1162
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 45,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        236,
+        641,
+        1117
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/24-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 24,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000024.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 616584529,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "645df4837c1e8ce6e140cb32d3f621c56b5e4d04d989faec10e4bbc8b5aa42ed",
+      "size": 35343
+    },
+    "mask_derived": {
+      "bytes": 268201,
+      "sha256": "0c36112eb39d79519de98517f52cbb91ec96f868c16eadd1bd2a4d5ddeb073c5",
+      "size_wh": [
+        686,
+        971
+      ]
+    },
+    "mask_file": "frames/24-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 90.4619140625,
+      "dhash": "b8f8ccc8d080c0c0",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.21101794134922,
+      "semantic_quality": "pending",
+      "sharpness": 497.2081399177289
+    },
+    "native_comparison": "frames/24-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        191,
+        686,
+        1162
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 45,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        236,
+        641,
+        1117
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/24-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "0f5ae26b38f1a512233e79e10f95b1dadc3e1bc7b95f988c152f225d7791566a",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 276965976,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "037be484d1814c7d1351ab263f5154f78a7289ee081dbc393d045e006ffadd43",
+      "size": 64149
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "본체와 전면 포켓·왼쪽 면·고정 손잡이·하단 지퍼 끝 보임. Gallery 앞사선 조건부 유지. 과도한 배경·강한 가림은 보이지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        162,
+        697,
+        1240
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 49,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        21,
+        211,
+        683,
+        1191
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/36-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 36,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000036.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000036.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2781338476,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "0321616444935a40f5a2b81132e64e31dedd860ae5cc0da8a5d84c08458f147c",
+      "size": 40626
+    },
+    "mask_derived": {
+      "bytes": 289299,
+      "sha256": "d83bdd1c289bf4183fa617029ea26d33b751c9cc1593443a914cb6c8957546b3",
+      "size_wh": [
+        697,
+        1078
+      ]
+    },
+    "mask_file": "frames/36-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 101.01953125,
+      "dhash": "70f0c480809080c1",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.26331126485272,
+      "semantic_quality": "pending",
+      "sharpness": 523.9543281737772
+    },
+    "native_comparison": "frames/36-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        162,
+        697,
+        1240
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 49,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        21,
+        211,
+        683,
+        1191
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/36-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "e2ea6597197e29d49284675000264769cfe3f009194fb305d64561a78a6ef169",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3593061451,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "9b42468baa44d6d7a59c89ac84c0bfa0f449d6a0f149c534096ea5a7a1454283",
+      "size": 59981
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "본체·포켓/배지·왼쪽 면·상단 고정 손잡이·하단 지퍼 끝 확인. 원본 본체가 비교적 잘 들어오며 심한 가림/노출 손상 없음. 약한 흔들림은 사람 확인."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        148,
+        685,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 51,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        199,
+        634,
+        1216
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/43-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 43,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000043.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000043.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 735586298,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "7ed5b1f4bc0e7c147e0988e26dcc04781abca3d1855e17286434e57347bf502b",
+      "size": 39761
+    },
+    "mask_derived": {
+      "bytes": 268605,
+      "sha256": "3ee36d33420507b3603763c82477bc9fac38899cd7666f9ebc9a21280653ed47",
+      "size_wh": [
+        685,
+        1093
+      ]
+    },
+    "mask_file": "frames/43-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 94.8564453125,
+      "dhash": "60e0c0c0c0c0e062",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.130783080947879,
+      "semantic_quality": "pending",
+      "sharpness": 458.79607728765615
+    },
+    "native_comparison": "frames/43-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        148,
+        685,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 51,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        199,
+        634,
+        1216
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/43-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "97c66a1a4d2f3b801cb43eaf39fa067c177352ecc380ca4180c8d99ff2b1380a",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 4049280513,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "61bcb044463eac4f4378523d0f2c1eb9c14310622b7876f39364af862a36e622",
+      "size": 53404
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "왼쪽 본체·지퍼 라인·상단 부품·하부가 보임. 약한 흐림, 49와 비교; 다른 면이라고 단정하지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        101,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 54,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        40,
+        155,
+        660,
+        1220
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/49-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 49,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000049.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000049.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 321680761,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "1bff98100f727e733e92a60c36b43f89a93b80579b2ffb0da6e7fe41b086a49d",
+      "size": 39114
+    },
+    "mask_derived": {
+      "bytes": 284493,
+      "sha256": "c5a11b6a4f3374044c82a4d07dbf128c3f5f133e75055bfdce05c6ffa9749d13",
+      "size_wh": [
+        697,
+        1140
+      ]
+    },
+    "mask_file": "frames/49-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 96.869140625,
+      "dhash": "e8c9c98084acf171",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.181270526065441,
+      "semantic_quality": "pending",
+      "sharpness": 482.6060002194979
+    },
+    "native_comparison": "frames/49-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        101,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 54,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        40,
+        155,
+        660,
+        1220
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/49-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "d60fe3107de55cf783b7838f3083197dff5dc6e747eb46c55d7f3004ea6c9a53",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 664763115,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "62a63e00c9675a05e8e8d55223c77c4556e5a64772a2d4565da6ecddc37f0412",
+      "size": 51854
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "왼쪽 측면·지퍼/표식·상단 손잡이·하부를 포함. 43보다 더 정면인 옆면이며 심한 잘림은 보이지 않음. 약간의 흐림은 있음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        9,
+        45,
+        697,
+        1221
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 54,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        63,
+        99,
+        690,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/54-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 54,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000054.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000054.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 962407057,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "d02575bd7a23d4b589c7c005788d8e9dc20485f804cfe7e9cb734fc7b678f8e4",
+      "size": 39374
+    },
+    "mask_derived": {
+      "bytes": 300816,
+      "sha256": "af9921f52ad64545f844f5a1c28b3aa05db34ccdb64aef51b03c0706d8171a64",
+      "size_wh": [
+        688,
+        1176
+      ]
+    },
+    "mask_file": "frames/54-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "pending",
+    "metrics": {
+      "brightness": 108.8046875,
+      "dhash": "f9c8d9810888f038",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.351322161051024,
+      "semantic_quality": "pending",
+      "sharpness": 572.2501371861993
+    },
+    "native_comparison": "frames/54-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        9,
+        45,
+        697,
+        1221
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 54,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        63,
+        99,
+        690,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/54-proposed-RGB.png",
+    "rgb_proposal": "pending",
+    "rgb_sha256": "f496b43c43bf822f37447322a3291869e4a02acc2187cee8b5df487d909526b5",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2820034560,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "efe58858ff77c3dd845f6d25f75b8460c84cd10d2d059e95aa20501010208c6e",
+      "size": 59735
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "우측 본체/지퍼가 원본 오른쪽 경계에 붙고 경계 일부가 잘려 보임. 43/49와 유사 면. ROI만으로 원본 밖 부분을 복원할 수 없어 보류."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        0,
+        697,
+        1223
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 56,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        50,
+        676,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/73-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 73,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000073.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 4145092887,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "80ab64eb7a469f311aea5e552422ac5075bd245ac2d568d64f22ac196ec059ed",
+      "size": 53664
+    },
+    "mask_derived": {
+      "bytes": 407380,
+      "sha256": "abba1a64277c934e4d88f3e173526a2099b28fd99b4362bf2ddfcf89ff77174d",
+      "size_wh": [
+        697,
+        1223
+      ]
+    },
+    "mask_file": "frames/73-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 132.365234375,
+      "dhash": "58f8f0d218d9795c",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.733220426664059,
+      "semantic_quality": "pending",
+      "sharpness": 838.847583084027
+    },
+    "native_comparison": "frames/73-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        0,
+        697,
+        1223
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 56,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        50,
+        676,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/73-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "89224c3da7af6bdb1f5cd457920a10358db6af87ccf0b1da1c97b4810e385be1",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 809333736,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "b817d6d0595484742391baffbff1404e80afae64303d6cad49aa9d798a116983",
+      "size": 69803
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "측면·고정 손잡이·상단 지퍼/짧은 빨간 표식·하단 바퀴/받침이 보임. 좌상부 원본 접촉과 약한 흔들림 확인 필요."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        26,
+        93,
+        697,
+        1049
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 44,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        70,
+        137,
+        690,
+        1005
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/94-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 94,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000094.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000094.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2068821440,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "23f10295d2c5e75b0e17cf166020cc694cb0f5a23fa22a5fa39ca80a18cf4ba1",
+      "size": 45504
+    },
+    "mask_derived": {
+      "bytes": 355460,
+      "sha256": "16a5fe81cdf273f03cff1b5008d2f9e5d84b93bdcbf0a023931b732c08407e89",
+      "size_wh": [
+        697,
+        968
+      ]
+    },
+    "mask_file": "frames/94-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 128.533203125,
+      "dhash": "c2c0988c4866f2fa",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 7.015832061515615,
+      "semantic_quality": "pending",
+      "sharpness": 1113.133288078824
+    },
+    "native_comparison": "frames/94-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        86,
+        697,
+        1054
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 44,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        130,
+        697,
+        1010
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/94-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "05f10b92f79b12d0de8de544cc994aba1953de09e492b40166f85e51d348fc1b",
+    "roi_evidence": "왼쪽 ROI 추가 절단 제거: 원본 x=0까지 확장. 5% 여백 규칙은 유지. y는 본체·하부 범위를 보존하도록 미세 확장. 원본 자체 경계는 별도 보류.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3077927874,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "bb6f4652983ed3d75de7fa489f76c84887429f1d83c0d5a9ea95a0bd435a2296",
+      "size": 70698
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "후면 레일/고정손잡이/양쪽 하부가 보이나 윗면 왼쪽 원본 경계에 접근. 기존 ROI가 왼쪽을 더 잘라내어 확장 제안. 조명은 대체로 식별 가능."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        129,
+        697,
+        1031
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 41,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        170,
+        697,
+        990
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/103-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 103,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000103.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000103.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 743998039,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "4dedd90c3c1ab49b35f6530aed6ee2164dd19cac29faa118e4cf4c602231f6e5",
+      "size": 41958
+    },
+    "mask_derived": {
+      "bytes": 273973,
+      "sha256": "36a11c087da3549f7f2f78be07a651095feab5f99f0c11d32eb4afc98ca2a2a0",
+      "size_wh": [
+        697,
+        902
+      ]
+    },
+    "mask_file": "frames/103-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "pending",
+    "metrics": {
+      "brightness": 96.6552734375,
+      "dhash": "c7c0888c10cef2f8",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.898473989389879,
+      "semantic_quality": "pending",
+      "sharpness": 989.7616486326093
+    },
+    "native_comparison": "frames/103-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        129,
+        697,
+        1031
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 41,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        170,
+        697,
+        990
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/103-proposed-RGB.png",
+    "rgb_proposal": "pending",
+    "rgb_sha256": "4010fbf7bdbdb032809f9f348d3ace801c8d18a502142015f4435f30fa6b55da",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2226565871,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "480ae4b860606cfc08afa44c307c16bcb9684e7d5494b298b1d51e81f95275b2",
+      "size": 60943
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "후면을 보이나 오른쪽 상부 본체가 원본 밖으로 잘리고 선명도가 낮음. 111보다 더 다양한 기하 각도라도 무조건 교체하지 않음; 원본 품질 재검수 전 미선정."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        45,
+        160,
+        697,
+        1007
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 39,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        84,
+        199,
+        690,
+        968
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/111-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 111,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000111.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3340732404,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "b4a5f9797335af8aa1074f8f496bdf623af6151aed9056533456df464814ab1d",
+      "size": 35452
+    },
+    "mask_derived": {
+      "bytes": 286012,
+      "sha256": "a791afeae2db151d4b70782f0fe976601596d109126025c044f51106caa7825d",
+      "size_wh": [
+        697,
+        870
+      ]
+    },
+    "mask_file": "frames/111-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 102.4560546875,
+      "dhash": "78c0ccc6928ee9fc",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 7.043738749187237,
+      "semantic_quality": "pending",
+      "sharpness": 1144.6629558646591
+    },
+    "native_comparison": "frames/111-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        155,
+        697,
+        1025
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 40,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        195,
+        697,
+        985
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/111-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "e3103bdd3e20b4628c599761feb8d47840ee9ca93d29df4a223686d0a96c6fa7",
+    "roi_evidence": "왼쪽 ROI 추가 절단 제거: 원본 x=0까지 확장. 5% 여백 규칙은 유지. y는 본체·하부 범위를 보존하도록 미세 확장. 원본 자체 경계는 별도 보류.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3738637396,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "9731152d1213b5de647f55b5b4c25f842f4a41486e188c99cd5aafd93ecec13c",
+      "size": 63648
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "후면·고정 손잡이·하부 양쪽이 보이며 122와 비슷한 후면. 근접 시점 Easy Query로 유지 가능. 왼쪽 원본/ROI 경계와 약한 흐림은 별도 확인."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        36,
+        96,
+        697,
+        984
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 41,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        77,
+        137,
+        669,
+        943
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/122-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 122,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000122.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1833644178,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "3a8b54b88b9aba620ef6c7695e5e1be8d2fdd03a5f8e21875e6a679f06e8621f",
+      "size": 31284
+    },
+    "mask_derived": {
+      "bytes": 300533,
+      "sha256": "be329f1bedd9d3663056a8f48cf7c3ea7d310872ff70ab67bb50028e4f48d8f3",
+      "size_wh": [
+        697,
+        914
+      ]
+    },
+    "mask_file": "frames/122-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 101.3857421875,
+      "dhash": "dcf8c486a60e68c7",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 7.174668639370538,
+      "semantic_quality": "pending",
+      "sharpness": 1304.9272963953565
+    },
+    "native_comparison": "frames/122-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        88,
+        697,
+        1002
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 42,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        130,
+        697,
+        960
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/122-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "b4d761b022bc08e2cee371bd31af3095f6bf44bc137a2407037cfe7055513fa2",
+    "roi_evidence": "왼쪽 ROI 추가 절단 제거: 원본 x=0까지 확장. 5% 여백 규칙은 유지. y는 본체·하부 범위를 보존하도록 미세 확장. 원본 자체 경계는 별도 보류.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3515565816,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "7af072f1fcb85fe13fc25ee73239ac2aa4c7ae3b12d0cc8adb737c4c95aef5da",
+      "size": 69960
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "후면·고정 손잡이/상단 지퍼·양쪽 바퀴가 보임. 기존 ROI가 왼쪽을 추가 절단, 원본 상부 오른쪽 경계도 촘촘함. 확장 후 Gallery 조건부 검수 필요."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        26,
+        697,
+        1066
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 48,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        14,
+        74,
+        690,
+        1018
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/134-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 134,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000134.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 861471650,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "502feda700f395af7724112b61dc3f89e12bba0defdf761ae9beed0ceb43a982",
+      "size": 41140
+    },
+    "mask_derived": {
+      "bytes": 277942,
+      "sha256": "d6a0e3b35c8adb587139830de89041b60ca3a59e2f420a35fea4abe2ef7b9886",
+      "size_wh": [
+        697,
+        1040
+      ]
+    },
+    "mask_file": "frames/134-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 110.5341796875,
+      "dhash": "b478e8ccde92a0c7",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.820526301931099,
+      "semantic_quality": "pending",
+      "sharpness": 915.4672216441206
+    },
+    "native_comparison": "frames/134-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        26,
+        697,
+        1066
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 48,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        14,
+        74,
+        690,
+        1018
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/134-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "81866c07c0751340af451816d5f3a1706ae39a672ba9f683a71ae1162ef227ff",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 498832719,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "b7b398b0f0ac93855c1f2429f931bbc0fefbbdaf1a201e7091ed4f6acfcd4a50",
+      "size": 63436
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "후면과 오른쪽 면/바퀴가 보임. 우측 위 원본 경계가 촘촘하며 약한 흐림. 73과 기하상 다른 사선이나 실제 재식별 난이도 미검증."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        149,
+        671,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 51,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        200,
+        620,
+        1220
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/146-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 146,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000146.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000146.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1911483068,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "d730a71f93362739d07cecd2f3ede8d9b920e62bca8275fbbbb7792c73661ae2",
+      "size": 44888
+    },
+    "mask_derived": {
+      "bytes": 258192,
+      "sha256": "87921e27accbe4327956ec1ae637205bdd6f99071dc48484345c702d7d5458a3",
+      "size_wh": [
+        671,
+        1092
+      ]
+    },
+    "mask_file": "frames/146-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 101.576171875,
+      "dhash": "70f8f8def2fee0e3",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.380901726442647,
+      "semantic_quality": "pending",
+      "sharpness": 589.4599009820499
+    },
+    "native_comparison": "frames/146-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        149,
+        671,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 51,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        200,
+        620,
+        1220
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/146-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "7a75acee2caa52774574b0c3b0bf2e9a6d06087f67d338f53db4481e5465f251",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3565483883,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "d696105a8aa4cdbcfcd0a81aea6373f25d7c71b18a3c2942de63580cf90dba96",
+      "size": 52117
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "반대쪽 옆면/고정손잡이·후면·하단이 보임. 왼쪽 본체가 원본 경계에 닿고 부분 가림은 뚜렷하지 않음. 이전155보다 명암은 양호하나 원본 경계 최종 검수 필요."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        96,
+        645,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 53,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        35,
+        149,
+        592,
+        1204
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/155-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 155,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000155.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000155.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2208221989,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "0fd999dae6dbfe3a802d0a0b3a7f83a7fe7a3bad3f4283c00ba78766553f2936",
+      "size": 39902
+    },
+    "mask_derived": {
+      "bytes": 272515,
+      "sha256": "702498afbb0f6cbd282c30403774e9609d24b6ea7e0147987c05fca91fa88c55",
+      "size_wh": [
+        645,
+        1145
+      ]
+    },
+    "mask_file": "frames/155-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 82.462890625,
+      "dhash": "c1d8fcfcf4cce0e1",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.176459654063269,
+      "semantic_quality": "pending",
+      "sharpness": 480.28502109618887
+    },
+    "native_comparison": "frames/155-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        96,
+        645,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 53,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        35,
+        149,
+        592,
+        1204
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/155-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "3ea535300feee8697cc4cd528d77072744dcdbdf2229e1a202c2d3afe6df2274",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3880965921,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "4396cbc97ef925202c5e6351a56e401affa93ea54f827bd9c7f55d21c6abf065",
+      "size": 50797
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "반대쪽 옆면/큰 고정 손잡이·지퍼·하단 보임. 어두움/낮은 국부 대비가 있으며 미세 식별 특징은 확대 검수 필요. 억지로 Hard Query에 넣지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        12,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 58,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        70,
+        697,
+        1215
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/162-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 162,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000162.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000162.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 13492509,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "132855f4e4b8c88d15f86a092763e883a68c4b8c889bbe43686a9843ad99c1de",
+      "size": 57726
+    },
+    "mask_derived": {
+      "bytes": 336130,
+      "sha256": "c8d4e52aa151eac01c4b27245f49db10c37e2ee7839a607a1b199f6de1286810",
+      "size_wh": [
+        697,
+        1229
+      ]
+    },
+    "mask_file": "frames/162-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "pending",
+    "metrics": {
+      "brightness": 93.6904296875,
+      "dhash": "f1d8f0f0d0b06080",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.686361459123862,
+      "semantic_quality": "pending",
+      "sharpness": 800.4010105033819
+    },
+    "native_comparison": "frames/162-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        12,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 58,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        70,
+        697,
+        1215
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/162-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "b8176f05797f26207f8f383238ab797d64e47cfd746e3949d6074c965d113aa3",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1727144823,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "e096dfd03fb86e66ee725f57880102950bf659606f4d0fd98934963bd5727cc0",
+      "size": 57896
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "오른쪽 측면 손잡이·앞 포켓 가장자리·지퍼·하부가 보임. 최근접 Gallery 약89도. 오른쪽 상부 원본 경계와 부드러운 세부는 조건부 검수 필요; 낮은 품질을 기하 각도만으로 승인하지 않음."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        108,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 53,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        21,
+        161,
+        669,
+        1204
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/173-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 173,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000173.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3352619848,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "938f2c075b63b48854cb18d17473ffed8160354be07e798d01e44004304a616a",
+      "size": 43547
+    },
+    "mask_derived": {
+      "bytes": 310597,
+      "sha256": "7eaad3bbcaffb9d2711647f9988790c57b6ab669e3dff8e20f59f4087518064e",
+      "size_wh": [
+        697,
+        1133
+      ]
+    },
+    "mask_file": "frames/173-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 94.8310546875,
+      "dhash": "e2e0e4e4e2c2d8b8",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.531687310210544,
+      "semantic_quality": "pending",
+      "sharpness": 685.5556671110822
+    },
+    "native_comparison": "frames/173-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        108,
+        697,
+        1241
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 53,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        21,
+        161,
+        669,
+        1204
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/173-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "6debea40e662f59f6569058ce04c99b5aa8ce575995851454ef627e7cfa8ff63",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 2555178371,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "7432d007b006f0972fdb37b55e74125601d8fc4098b058971554914976735a59",
+      "size": 55357
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "24와 같은 전면이 보이지만 반대쪽 측면의 큰 고정 손잡이가 함께 보임. 카메라 최근접 Gallery 약83도라 자동 중복 제외할 근거 부족. 약한 흐림/역광 및 우측 경계는 확인 필요."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        136,
+        697,
+        1217
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 50,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        186,
+        690,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/185-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 185,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000185.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000185.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1946611733,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "302e94bbea292f2b710f73e31db964939367000917c493d9ad89572ec763a890",
+      "size": 42632
+    },
+    "mask_derived": {
+      "bytes": 291888,
+      "sha256": "736dc17d90ebd48eae342c2701c2ae688c159e24a66733020bb79b6685bbb331",
+      "size_wh": [
+        697,
+        1081
+      ]
+    },
+    "mask_file": "frames/185-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "candidate",
+    "metrics": {
+      "brightness": 86.8623046875,
+      "dhash": "d8c0c0cccc868620",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.310983450725031,
+      "semantic_quality": "pending",
+      "sharpness": 549.5861569979189
+    },
+    "native_comparison": "frames/185-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        136,
+        697,
+        1217
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 50,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        28,
+        186,
+        690,
+        1167
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/185-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "58cd1a13dbb55e460dc4cfb2eb73319b519dc8382ff24660303caadc60cb0ad7",
+    "roi_evidence": "기존 RGB ROI 유지 제안; 원본 밖 특징은 복원하지 않음.",
+    "source_boundary_issue": true,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1370350153,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "711664b9900a7735b0b5f0df57cf3b06d5b2ae88a0000c15a8fca958abce9641",
+      "size": 58899
+    },
+    "source_root": "co3dv2-approved-inspection",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "전면과 오른쪽 면 일부가 보임. 24와 최근접 각 약62도, 자동 삭제하지 않음. 173과는 비슷한 전면이고 약간 부드러움; 새193과 선명도/난이도 교환 비교."
+  },
+  {
+    "before_params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        144,
+        697,
+        1146
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 46,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        190,
+        697,
+        1100
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "before_rgb_file": "frames/193-before.png",
+    "feature_points_containment": "passed_for_recorded_points_only",
+    "frame_number": 193,
+    "human_status": "pending",
+    "identity_status": "pending",
+    "image": "suitcase/188_20349_38443/images/frame000193.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000193.png",
+    "mask_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 3302044008,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "79b397a1d797aefae2d08a13f10c0c59a3e39deecf1792f30ca5f607aede67cb",
+      "size": 35184
+    },
+    "mask_derived": {
+      "bytes": 265835,
+      "sha256": "17d8eea2355bb13c36631bf39c225107d18e7c19fa63ca9bff46ba55d86419a9",
+      "size_wh": [
+        697,
+        1002
+      ]
+    },
+    "mask_file": "frames/193-proposed-Mask.png",
+    "mask_integrity": "passed",
+    "mask_proposal": "pending",
+    "metrics": {
+      "brightness": 94.419921875,
+      "dhash": "c0c0ccccce86a6f8",
+      "mask_dependent": false,
+      "proxy_only": true,
+      "ranking_score": 6.11981365388043,
+      "semantic_quality": "pending",
+      "sharpness": 453.7799401258455
+    },
+    "native_comparison": "frames/193-native-comparison.png",
+    "params": {
+      "mask_bbox_used": false,
+      "padded_xyxy": [
+        0,
+        144,
+        697,
+        1146
+      ],
+      "padding_fraction": 0.05,
+      "padding_pixels": 46,
+      "source_size_wh": [
+        697,
+        1241
+      ],
+      "source_xyxy": [
+        0,
+        190,
+        697,
+        1100
+      ],
+      "transform": "native crop; no resize or rotation",
+      "whole_source_roi": false
+    },
+    "rgb_file": "frames/193-proposed-RGB.png",
+    "rgb_proposal": "candidate",
+    "rgb_sha256": "a47ba2bb92c1da692a9d885e07db8a4e9b99c9e31046e2e504e4bc1d77a7998c",
+    "roi_evidence": "새 원본 RGB에서 독립 사각형을 제안, mask bbox 미사용. 본체·고정손잡이·하단을 보존하고 5% 여백; 사람 승인 필요.",
+    "source_boundary_issue": false,
+    "source_checks": {
+      "archive": "suitcase_002.zip",
+      "crc32": 1839127532,
+      "directorySha256": "d9e5c1bbe479ca0d3da3b4f5ab34d44836cc7b9b57a596b6eac87a819de21e6c",
+      "sha256": "382b75bd39bb01aabed7bc29e61b3e5a5af19efeab210b90edb369bc442f0806",
+      "size": 55195
+    },
+    "source_root": "co3dv2-first-carrier",
+    "user_ROI_exists": false,
+    "user_ROI_overwritten": false,
+    "visual_evidence": "전면 이중 포켓/배지·상단 고정 손잡이·지퍼 끝이 보이고 본체 외곽이 비교적 잘 들어옴. 185보다 전면 중심이고 기하상 약51도 Medium이므로 같은 Hard 대체가 아님. 배경 창 밝기는 남음."
+  }
+]

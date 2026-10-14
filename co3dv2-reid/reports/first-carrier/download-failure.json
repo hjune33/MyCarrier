@@ -1,0 +1,7 @@
+{
+  "error": "controlled interruption after checkpoint",
+  "recovered": true,
+  "recovery": "same download command reuses verified checkpoints; original roots untouched",
+  "recovery_result": "verified checkpoints reused; all selected files validated",
+  "status": "interrupted_or_failed"
+}

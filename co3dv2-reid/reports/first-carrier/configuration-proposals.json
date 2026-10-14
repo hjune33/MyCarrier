@@ -1,0 +1,158 @@
+{
+  "human_approved": false,
+  "identity_status": "pending",
+  "original_gallery": [
+    24,
+    73,
+    122
+  ],
+  "original_queries": [
+    1,
+    43,
+    94,
+    111,
+    134,
+    155,
+    173,
+    185
+  ],
+  "other_valid_subsets": [
+    {
+      "bins": {
+        "Easy": 2,
+        "Hard": 2,
+        "Medium": 4
+      },
+      "queries": [
+        36,
+        49,
+        111,
+        134,
+        146,
+        162,
+        173,
+        193
+      ],
+      "score_quality": 20
+    },
+    {
+      "bins": {
+        "Easy": 2,
+        "Hard": 2,
+        "Medium": 4
+      },
+      "queries": [
+        1,
+        36,
+        49,
+        111,
+        146,
+        162,
+        173,
+        193
+      ],
+      "score_quality": 20
+    },
+    {
+      "bins": {
+        "Easy": 2,
+        "Hard": 2,
+        "Medium": 4
+      },
+      "queries": [
+        36,
+        49,
+        94,
+        111,
+        146,
+        162,
+        173,
+        193
+      ],
+      "score_quality": 19
+    },
+    {
+      "bins": {
+        "Easy": 2,
+        "Hard": 2,
+        "Medium": 4
+      },
+      "queries": [
+        1,
+        36,
+        111,
+        134,
+        146,
+        162,
+        173,
+        193
+      ],
+      "score_quality": 19
+    },
+    {
+      "bins": {
+        "Easy": 2,
+        "Hard": 2,
+        "Medium": 4
+      },
+      "queries": [
+        1,
+        36,
+        49,
+        111,
+        134,
+        162,
+        173,
+        193
+      ],
+      "score_quality": 19
+    }
+  ],
+  "preferred": {
+    "RGB_proposal_frames": 11,
+    "difficulty_proposal_counts": {
+      "Easy": 2,
+      "Hard": 2,
+      "Medium": 4
+    },
+    "final_export_permitted": false,
+    "gallery_proposal": [
+      24,
+      73,
+      122
+    ],
+    "human_approved": false,
+    "identity_status": "pending",
+    "mask_subset_G3_Q8_count_possible": false,
+    "mask_subset_gallery_count": 3,
+    "mask_subset_query_count": 6,
+    "minimum_time_gap_seconds": 2.754,
+    "paired_mask_ids": [
+      24,
+      73,
+      122,
+      36,
+      49,
+      111,
+      134,
+      146,
+      173
+    ],
+    "paired_mask_proposal_frames": 9,
+    "physical_group": null,
+    "query_proposal": [
+      36,
+      49,
+      111,
+      134,
+      146,
+      162,
+      173,
+      193
+    ],
+    "split": null,
+    "status": "proposal_only",
+    "valid_8query_variants": 113
+  },
+  "split": null
+}

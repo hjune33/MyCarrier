@@ -1,0 +1,1877 @@
+{
+  "RGB_A_proposal": [
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+      "image_id": "188_20349_38443:24",
+      "mask_crop": "frames/24-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/24-proposed-RGB.png",
+      "rgb_sha256": "037be484d1814c7d1351ab263f5154f78a7289ee081dbc393d045e006ffadd43",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          191,
+          686,
+          1162
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 45,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          28,
+          236,
+          641,
+          1117
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Gallery",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+      "image_id": "188_20349_38443:73",
+      "mask_crop": "frames/73-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/73-proposed-RGB.png",
+      "rgb_sha256": "b817d6d0595484742391baffbff1404e80afae64303d6cad49aa9d798a116983",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          0,
+          697,
+          1223
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 56,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          50,
+          676,
+          1167
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Gallery",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+      "image_id": "188_20349_38443:122",
+      "mask_crop": "frames/122-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/122-proposed-RGB.png",
+      "rgb_sha256": "7af072f1fcb85fe13fc25ee73239ac2aa4c7ae3b12d0cc8adb737c4c95aef5da",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          88,
+          697,
+          1002
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 42,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          130,
+          697,
+          960
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Gallery",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000036.jpg",
+      "image_id": "188_20349_38443:36",
+      "mask_crop": "frames/36-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/36-proposed-RGB.png",
+      "rgb_sha256": "9b42468baa44d6d7a59c89ac84c0bfa0f449d6a0f149c534096ea5a7a1454283",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          162,
+          697,
+          1240
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 49,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          21,
+          211,
+          683,
+          1191
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000049.jpg",
+      "image_id": "188_20349_38443:49",
+      "mask_crop": "frames/49-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/49-proposed-RGB.png",
+      "rgb_sha256": "62a63e00c9675a05e8e8d55223c77c4556e5a64772a2d4565da6ecddc37f0412",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          101,
+          697,
+          1241
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 54,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          40,
+          155,
+          660,
+          1220
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+      "image_id": "188_20349_38443:111",
+      "mask_crop": "frames/111-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/111-proposed-RGB.png",
+      "rgb_sha256": "9731152d1213b5de647f55b5b4c25f842f4a41486e188c99cd5aafd93ecec13c",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          155,
+          697,
+          1025
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 40,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          195,
+          697,
+          985
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+      "image_id": "188_20349_38443:134",
+      "mask_crop": "frames/134-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/134-proposed-RGB.png",
+      "rgb_sha256": "b7b398b0f0ac93855c1f2429f931bbc0fefbbdaf1a201e7091ed4f6acfcd4a50",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          26,
+          697,
+          1066
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 48,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          14,
+          74,
+          690,
+          1018
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000146.jpg",
+      "image_id": "188_20349_38443:146",
+      "mask_crop": "frames/146-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/146-proposed-RGB.png",
+      "rgb_sha256": "d696105a8aa4cdbcfcd0a81aea6373f25d7c71b18a3c2942de63580cf90dba96",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          149,
+          671,
+          1241
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 51,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          200,
+          620,
+          1220
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000162.jpg",
+      "image_id": "188_20349_38443:162",
+      "mask_crop": "frames/162-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/162-proposed-RGB.png",
+      "rgb_sha256": "e096dfd03fb86e66ee725f57880102950bf659606f4d0fd98934963bd5727cc0",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          12,
+          697,
+          1241
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 58,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          70,
+          697,
+          1215
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+      "image_id": "188_20349_38443:173",
+      "mask_crop": "frames/173-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/173-proposed-RGB.png",
+      "rgb_sha256": "7432d007b006f0972fdb37b55e74125601d8fc4098b058971554914976735a59",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          108,
+          697,
+          1241
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 53,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          21,
+          161,
+          669,
+          1204
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    },
+    {
+      "crop_directory": "inspection/37624a07dde229288423",
+      "human_approved": false,
+      "identity_status": "pending",
+      "image": "suitcase/188_20349_38443/images/frame000193.jpg",
+      "image_id": "188_20349_38443:193",
+      "mask_crop": "frames/193-proposed-Mask.png",
+      "model": {
+        "frozen": true,
+        "id": "facebook/dinov2-base",
+        "inference_executed": false
+      },
+      "physical_group": null,
+      "preprocessing": {
+        "background_rgb": [
+          128,
+          128,
+          128
+        ],
+        "id": "phase3_proposed_letterbox224_v1",
+        "normalization_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "normalization_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "phase3_adapter_implemented": false,
+        "resize": "BICUBIC, preserve aspect, no center crop",
+        "size": 224
+      },
+      "rgb_crop": "frames/193-proposed-RGB.png",
+      "rgb_sha256": "382b75bd39bb01aabed7bc29e61b3e5a5af19efeab210b90edb369bc442f0806",
+      "roi": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          0,
+          144,
+          697,
+          1146
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 46,
+        "source_size_wh": [
+          697,
+          1241
+        ],
+        "source_xyxy": [
+          0,
+          190,
+          697,
+          1100
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "role": "Query",
+      "split": null,
+      "unknown": null
+    }
+  ],
+  "final_export_permitted": false,
+  "human_approved": false,
+  "inference_executed": false,
+  "matched_B_proposal": {
+    "full_RGB_A_is_separate": true,
+    "mask_subset": [
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+        "image_id": "188_20349_38443:24",
+        "input_file": "frames/24-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/24-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/24-proposed-RGB.png",
+        "rgb_sha256": "037be484d1814c7d1351ab263f5154f78a7289ee081dbc393d045e006ffadd43",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            191,
+            686,
+            1162
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 45,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            28,
+            236,
+            641,
+            1117
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+        "image_id": "188_20349_38443:73",
+        "input_file": "frames/73-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/73-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/73-proposed-RGB.png",
+        "rgb_sha256": "b817d6d0595484742391baffbff1404e80afae64303d6cad49aa9d798a116983",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            0,
+            697,
+            1223
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 56,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            50,
+            676,
+            1167
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+        "image_id": "188_20349_38443:122",
+        "input_file": "frames/122-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/122-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/122-proposed-RGB.png",
+        "rgb_sha256": "7af072f1fcb85fe13fc25ee73239ac2aa4c7ae3b12d0cc8adb737c4c95aef5da",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            88,
+            697,
+            1002
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 42,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            130,
+            697,
+            960
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000036.jpg",
+        "image_id": "188_20349_38443:36",
+        "input_file": "frames/36-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/36-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/36-proposed-RGB.png",
+        "rgb_sha256": "9b42468baa44d6d7a59c89ac84c0bfa0f449d6a0f149c534096ea5a7a1454283",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            162,
+            697,
+            1240
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 49,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            21,
+            211,
+            683,
+            1191
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000049.jpg",
+        "image_id": "188_20349_38443:49",
+        "input_file": "frames/49-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/49-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/49-proposed-RGB.png",
+        "rgb_sha256": "62a63e00c9675a05e8e8d55223c77c4556e5a64772a2d4565da6ecddc37f0412",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            101,
+            697,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 54,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            40,
+            155,
+            660,
+            1220
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+        "image_id": "188_20349_38443:111",
+        "input_file": "frames/111-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/111-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/111-proposed-RGB.png",
+        "rgb_sha256": "9731152d1213b5de647f55b5b4c25f842f4a41486e188c99cd5aafd93ecec13c",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            155,
+            697,
+            1025
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 40,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            195,
+            697,
+            985
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+        "image_id": "188_20349_38443:134",
+        "input_file": "frames/134-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/134-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/134-proposed-RGB.png",
+        "rgb_sha256": "b7b398b0f0ac93855c1f2429f931bbc0fefbbdaf1a201e7091ed4f6acfcd4a50",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            26,
+            697,
+            1066
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 48,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            14,
+            74,
+            690,
+            1018
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000146.jpg",
+        "image_id": "188_20349_38443:146",
+        "input_file": "frames/146-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/146-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/146-proposed-RGB.png",
+        "rgb_sha256": "d696105a8aa4cdbcfcd0a81aea6373f25d7c71b18a3c2942de63580cf90dba96",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            149,
+            671,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 51,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            200,
+            620,
+            1220
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+        "image_id": "188_20349_38443:173",
+        "input_file": "frames/173-proposed-Mask.png",
+        "input_kind": "Mask",
+        "mask_crop": "frames/173-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/173-proposed-RGB.png",
+        "rgb_sha256": "7432d007b006f0972fdb37b55e74125601d8fc4098b058971554914976735a59",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            108,
+            697,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 53,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            21,
+            161,
+            669,
+            1204
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      }
+    ],
+    "rgb_subset": [
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+        "image_id": "188_20349_38443:24",
+        "input_file": "frames/24-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/24-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/24-proposed-RGB.png",
+        "rgb_sha256": "037be484d1814c7d1351ab263f5154f78a7289ee081dbc393d045e006ffadd43",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            191,
+            686,
+            1162
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 45,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            28,
+            236,
+            641,
+            1117
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+        "image_id": "188_20349_38443:73",
+        "input_file": "frames/73-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/73-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/73-proposed-RGB.png",
+        "rgb_sha256": "b817d6d0595484742391baffbff1404e80afae64303d6cad49aa9d798a116983",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            0,
+            697,
+            1223
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 56,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            50,
+            676,
+            1167
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+        "image_id": "188_20349_38443:122",
+        "input_file": "frames/122-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/122-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/122-proposed-RGB.png",
+        "rgb_sha256": "7af072f1fcb85fe13fc25ee73239ac2aa4c7ae3b12d0cc8adb737c4c95aef5da",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            88,
+            697,
+            1002
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 42,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            130,
+            697,
+            960
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Gallery",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000036.jpg",
+        "image_id": "188_20349_38443:36",
+        "input_file": "frames/36-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/36-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/36-proposed-RGB.png",
+        "rgb_sha256": "9b42468baa44d6d7a59c89ac84c0bfa0f449d6a0f149c534096ea5a7a1454283",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            162,
+            697,
+            1240
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 49,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            21,
+            211,
+            683,
+            1191
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000049.jpg",
+        "image_id": "188_20349_38443:49",
+        "input_file": "frames/49-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/49-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/49-proposed-RGB.png",
+        "rgb_sha256": "62a63e00c9675a05e8e8d55223c77c4556e5a64772a2d4565da6ecddc37f0412",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            101,
+            697,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 54,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            40,
+            155,
+            660,
+            1220
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+        "image_id": "188_20349_38443:111",
+        "input_file": "frames/111-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/111-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/111-proposed-RGB.png",
+        "rgb_sha256": "9731152d1213b5de647f55b5b4c25f842f4a41486e188c99cd5aafd93ecec13c",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            155,
+            697,
+            1025
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 40,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            195,
+            697,
+            985
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+        "image_id": "188_20349_38443:134",
+        "input_file": "frames/134-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/134-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/134-proposed-RGB.png",
+        "rgb_sha256": "b7b398b0f0ac93855c1f2429f931bbc0fefbbdaf1a201e7091ed4f6acfcd4a50",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            26,
+            697,
+            1066
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 48,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            14,
+            74,
+            690,
+            1018
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000146.jpg",
+        "image_id": "188_20349_38443:146",
+        "input_file": "frames/146-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/146-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/146-proposed-RGB.png",
+        "rgb_sha256": "d696105a8aa4cdbcfcd0a81aea6373f25d7c71b18a3c2942de63580cf90dba96",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            149,
+            671,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 51,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            0,
+            200,
+            620,
+            1220
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      },
+      {
+        "crop_directory": "inspection/37624a07dde229288423",
+        "human_approved": false,
+        "identity_status": "pending",
+        "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+        "image_id": "188_20349_38443:173",
+        "input_file": "frames/173-proposed-RGB.png",
+        "input_kind": "RGB",
+        "mask_crop": "frames/173-proposed-Mask.png",
+        "model": {
+          "frozen": true,
+          "id": "facebook/dinov2-base",
+          "inference_executed": false
+        },
+        "physical_group": null,
+        "preprocessing": {
+          "background_rgb": [
+            128,
+            128,
+            128
+          ],
+          "id": "phase3_proposed_letterbox224_v1",
+          "normalization_mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "normalization_std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "phase3_adapter_implemented": false,
+          "resize": "BICUBIC, preserve aspect, no center crop",
+          "size": 224
+        },
+        "rgb_crop": "frames/173-proposed-RGB.png",
+        "rgb_sha256": "7432d007b006f0972fdb37b55e74125601d8fc4098b058971554914976735a59",
+        "roi": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            0,
+            108,
+            697,
+            1241
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 53,
+          "source_size_wh": [
+            697,
+            1241
+          ],
+          "source_xyxy": [
+            21,
+            161,
+            669,
+            1204
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "role": "Query",
+        "split": null,
+        "unknown": null
+      }
+    ]
+  }
+}

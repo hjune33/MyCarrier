@@ -1,0 +1,45 @@
+{
+  "active_derived": {
+    "bytes": 45532574,
+    "files": 92
+  },
+  "actual_final_Gallery_Query_split_created": false,
+  "actual_final_approved_groups": 0,
+  "browser_interaction_this_task": "not_run",
+  "cumulative_response_body_bytes": 589750,
+  "download_replay": {
+    "downloaded": 0,
+    "response_body_bytes": 0,
+    "reused": 12
+  },
+  "human_semantic_quality_review": "pending",
+  "local_HTML_links": {
+    "checked": 92,
+    "missing": 0
+  },
+  "model_execution": false,
+  "new_RGB": 6,
+  "new_masks": 6,
+  "node_tests": {
+    "failed": 0,
+    "passed": 9
+  },
+  "projects_history_prefix_preserved": true,
+  "protected": {
+    "changed_SHA256": 0,
+    "files": 4268
+  },
+  "python_tests": {
+    "failed": 0,
+    "new_tests": 15,
+    "passed": 62
+  },
+  "replay": {
+    "changed_SHA256": 0,
+    "files": 109
+  },
+  "resume": {
+    "remaining_downloaded": 9,
+    "verified_checkpoints_reused": 3
+  }
+}

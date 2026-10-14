@@ -1,0 +1,45 @@
+{
+  "actual_final_groups": 0,
+  "all_assertions": "passed",
+  "exact_image_SHA_crop_duplicates_selected": 0,
+  "human_identity_status": "pending",
+  "identity_boards_source_SHA": "passed",
+  "model_execution": false,
+  "new_frame_integrity_count": 6,
+  "paired_comparison_draft_frames": 9,
+  "preserved_SHA_changes": 0,
+  "preserved_file_count": 4268,
+  "real_RGB_before_after_recomputed": 19,
+  "real_mask_same_ROI_recomputed": 19,
+  "real_new_RGB_bad_mask_independence": "passed",
+  "recorded_RGB_feature_point_containment": "passed; AI points do not certify semantic quality",
+  "selected_near_camera_pairs_diagnostic_only": [
+    {
+      "RGB_dhash_distance": 12,
+      "a": 24,
+      "b": 36,
+      "camera_angle_deg": 19.169357107525386,
+      "camera_near20deg": true,
+      "human_duplicate_decision": "pending",
+      "near_view_is_not_automatic_reject": true,
+      "same_RGB_crop_sha256": false,
+      "same_RGB_sha256": false,
+      "same_image_path": false,
+      "time_gap_seconds": 3.2883582089552235
+    },
+    {
+      "RGB_dhash_distance": 19,
+      "a": 111,
+      "b": 122,
+      "camera_angle_deg": 17.193647211487537,
+      "camera_near20deg": true,
+      "human_duplicate_decision": "pending",
+      "near_view_is_not_automatic_reject": true,
+      "same_RGB_crop_sha256": false,
+      "same_RGB_sha256": false,
+      "same_image_path": false,
+      "time_gap_seconds": 3.014328358208953
+    }
+  ],
+  "selected_time_dhash_constraints": "passed"
+}

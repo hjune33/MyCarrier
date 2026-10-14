@@ -1,0 +1,61 @@
+{
+  "RGB_candidate_proposals": 16,
+  "RGB_mask_candidate_proposals": 14,
+  "ROI_changes_proposed": 3,
+  "contact_sheets": 10,
+  "existing_extra_checked": 2,
+  "existing_original11_checked": 11,
+  "final_Gallery_Query_split_created": false,
+  "human_final_approved_groups": 0,
+  "inference_executed": false,
+  "new_RGB_checked": 6,
+  "new_masks_checked": 6,
+  "proposed_configuration": {
+    "RGB_proposal_frames": 11,
+    "difficulty_proposal_counts": {
+      "Easy": 2,
+      "Hard": 2,
+      "Medium": 4
+    },
+    "final_export_permitted": false,
+    "gallery_proposal": [
+      24,
+      73,
+      122
+    ],
+    "human_approved": false,
+    "identity_status": "pending",
+    "mask_subset_G3_Q8_count_possible": false,
+    "mask_subset_gallery_count": 3,
+    "mask_subset_query_count": 6,
+    "minimum_time_gap_seconds": 2.754,
+    "paired_mask_ids": [
+      24,
+      73,
+      122,
+      36,
+      49,
+      111,
+      134,
+      146,
+      173
+    ],
+    "paired_mask_proposal_frames": 9,
+    "physical_group": null,
+    "query_proposal": [
+      36,
+      49,
+      111,
+      134,
+      146,
+      162,
+      173,
+      193
+    ],
+    "split": null,
+    "status": "proposal_only",
+    "valid_8query_variants": 113
+  },
+  "review_page": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/index.html",
+  "sequence_name": "188_20349_38443"
+}
