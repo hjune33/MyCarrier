@@ -57,12 +57,12 @@
       "identity_evidence": "시퀀스 간 동일 실물 여부 미확인; 실물 그룹 ID 미부여",
       "identity_status": "pending",
       "limitations": "현재 대표 6개 프레임만 검수. 최종 Gallery/Query 프레임 및 마스크 재검수 필요. 시퀀스 간 실물 중복과 Hard Negative 미확인.",
-      "mask_quality": "pending",
+      "mask_quality": "fail",
       "physical_group": "",
       "quality": "pending",
-      "reason": "사용자 보류: 비닐과 받침대 영향. 대체 프레임 검토 후 사람 재검수 필요.",
+      "reason": "사용자 보류: 비닐과 받침대 영향. 대체 프레임 검토 후 사람 재검수 필요. 2차 근거문서의 AI 검수 제안: 비닐·받침대 혼입 반복, mask_quality=fail 권고. pending 유지.",
       "reviewed_at": "2026-10-14",
-      "reviewer": "사용자",
+      "reviewer": "사용자; ChatGPT_assisted_visual_review(2차 제안)",
       "sequence_name": "400_51412_101057",
       "status": "pending",
       "travel_suitcase": "pending",
@@ -128,9 +128,9 @@
       "mask_quality": "fail",
       "physical_group": "",
       "quality": "fail",
-      "reason": "사용자 보류: 현재 대표 프레임의 가림·흐림과 마스크 품질 문제. 다른 프레임으로 개선 가능한지는 미확인.",
+      "reason": "사용자 보류: 현재 대표 프레임의 가림·흐림과 마스크 품질 문제. 다른 프레임으로 개선 가능한지는 미확인. 2차 AI 검수 제안: 일부 온전한 대체는 있으나 어두운 프레임·가림·mask 손상/주변 물체 혼입이 남음. pending 유지.",
       "reviewed_at": "2026-10-14",
-      "reviewer": "사용자",
+      "reviewer": "사용자; ChatGPT_assisted_visual_review(2차 제안)",
       "sequence_name": "428_60182_117245",
       "status": "pending",
       "travel_suitcase": "pending",
@@ -205,5 +205,25 @@
       "view_diversity": "pass"
     }
   ],
-  "source_sha256": "a8fc5f6986d0823e4a70149a9970ac9f502e757bb7e757860e68d23e5ced286a"
+  "source_sha256": "345d36bb9c2180e91d6429e784d263cf897c5e8a3d9c4854914840547f29b134",
+  "sources": [
+    {
+      "batch": "co3dv2-pilot",
+      "csv_sha256": "345d36bb9c2180e91d6429e784d263cf897c5e8a3d9c4854914840547f29b134",
+      "sequences": [
+        "31_1262_4177",
+        "31_1359_4114",
+        "387_46785_93116",
+        "400_51412_101057",
+        "402_52476_102859",
+        "404_53724_104759",
+        "422_58640_113583",
+        "428_60182_117245",
+        "430_60659_118436",
+        "48_2727_7938",
+        "50_2927_8635",
+        "50_2955_8874"
+      ]
+    }
+  ]
 }

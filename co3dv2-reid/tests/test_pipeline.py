@@ -12,7 +12,7 @@ import unittest
 import zlib
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 
 spec = importlib.util.spec_from_file_location("pipeline", Path(__file__).parents[1] / "cli.py")
 p = importlib.util.module_from_spec(spec)
@@ -107,6 +107,81 @@ class PipelineTests(unittest.TestCase):
             legacy = p.load_review(file, {f"s{i}" for i in range(12)})
             self.assertTrue(all(r["identity_status"] == "pending" for r in legacy))
             self.assertEqual(p.review_summary(legacy)["ready_physical_groups"], 0)
+
+    def test_bom_proposal_acceptance_with_unknown_views_and_candidate_guard(self):
+        from argparse import Namespace
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp); proposed = rows()
+            for r in proposed:
+                r.update(view_diversity="", quality="", identity_status="pending", physical_group="")
+            file = root / "proposal.csv"
+            with file.open("w", newline="", encoding="utf-8-sig") as f:
+                w = csv.DictWriter(f, fieldnames=p.REVIEW_FIELDS); w.writeheader(); w.writerows(proposed)
+            p.save_json(root / "candidate-summary.json", {"selected_sequences": [r["sequence_name"] for r in proposed]})
+            parsed = p.load_review(file, {r["sequence_name"] for r in proposed})
+            self.assertEqual(p.review_summary(parsed)["accept"], 12)
+            self.assertEqual(p.review_summary(parsed)["ready_physical_groups"], 0)
+            args = Namespace(command="review-import", data_root=root, config=p.HERE / "config.json",
+                             review_csv=file, include_batch=[], candidate_only=True)
+            p.command(args)
+            proposed[0]["hard_negative_with"] = "s1"
+            with file.open("w", newline="", encoding="utf-8-sig") as f:
+                w = csv.DictWriter(f, fieldnames=p.REVIEW_FIELDS); w.writeheader(); w.writerows(proposed)
+            with self.assertRaisesRegex(ValueError, "candidate-only"):
+                p.command(args)
+
+    def test_quality_proxy_and_ranking_are_proposals_only(self):
+        board = ((np.indices((128, 128)).sum(axis=0) // 6) % 2 * 100 + 70).astype('uint8')
+        sharp = Image.fromarray(np.repeat(board[..., None], 3, axis=2), 'RGB')
+        blurred = sharp.filter(ImageFilter.GaussianBlur(3))
+        mask = Image.new("L", sharp.size, 255)
+        a, b = p.quality_proxy(sharp, mask, []), p.quality_proxy(blurred, mask, [])
+        self.assertGreater(a["foreground_laplacian_variance"], b["foreground_laplacian_variance"])
+        self.assertFalse(a["identity_confirmed"])
+        self.assertEqual(a["manual_quality"], "pending")
+        with self.assertRaises(ValueError):
+            p.quality_proxy(sharp, Image.new('L', sharp.size, 0), [])
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp); records = []
+            for i, image in enumerate((sharp, blurred)):
+                f = frame(i); f["image"]["size"] = [128, 128]
+                record = p.frame_record(f, {f[k]["path"]: {"archive": "fixture.zip"} for k in ('image', 'mask')}, 'quality_search')
+                self.write_image(root, record["image"], image, 'PNG')
+                self.write_image(root, record["mask"], mask, 'PNG')
+                records.append(record)
+            best, ranking = p.rank_quality_frames(root, records, 1, {'s': 10}, .05)
+            self.assertEqual(best[0]['frame_number'], 0)
+            self.assertEqual((best, ranking), p.rank_quality_frames(root, records, 1, {'s': 10}, .05))
+            self.assertEqual(ranking['quality_decisions'], 'not_assigned')
+            self.assertEqual(ranking['identity_decisions'], 'not_assigned')
+
+    def test_quality_search_reuses_pool_and_preserves_review(self):
+        from argparse import Namespace
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            p.save_json(root / 'review.json', {'rows': [{'sequence_name': 's', 'status': 'pending'}]})
+            csv_file = root / 'review.csv'; csv_file.write_text('untouched review evidence\n')
+            original_csv = csv_file.read_bytes()
+            ff = [frame(i) for i in range(101)]
+            idx = {f[k]['path']: {'archive': 'fixture.zip'} for f in ff for k in ('image', 'mask')}
+            def fake_download(root, config, records):
+                for r in records:
+                    if not (root / r['image']).exists():
+                        self.write_image(root, r['image'], Image.new('RGB', (600, 400), (r['frame_number'] % 250, 90, 130)), 'PNG')
+                        mask = Image.new('L', (600, 400), 0); mask.paste(255, (80, 50, 520, 350))
+                        self.write_image(root, r['mask'], mask, 'PNG')
+            args = Namespace(command='quality-search', data_root=root, config=p.HERE / 'config.json', sequences=['s'], pool_frames=12)
+            with patch.object(p, 'indexes', return_value=idx), patch.object(p, 'metadata', return_value=ff), patch.object(p, 'candidates', return_value={'s': ff}), patch.object(p, 'download_records', side_effect=fake_download):
+                p.command(args)
+                first = (root / 'quality-search/selection.json').read_bytes()
+                pool = (root / 'quality-search/pool-selection.json').read_bytes()
+                p.command(args)
+            self.assertEqual(first, (root / 'quality-search/selection.json').read_bytes())
+            self.assertEqual(pool, (root / 'quality-search/pool-selection.json').read_bytes())
+            self.assertEqual(original_csv, csv_file.read_bytes())
+            chosen = p.read_json(root / 'quality-search/selection.json')
+            self.assertTrue(all(r['identity_status']=='pending' and not r['identity_confirmed'] and r['split'] is None for r in chosen))
+            self.assertFalse((root / 'manifest.jsonl').exists())
 
     def test_only_ready_candidates_enter_split(self):
         reviewed = rows(13)

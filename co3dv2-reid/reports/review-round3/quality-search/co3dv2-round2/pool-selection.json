@@ -1,0 +1,2306 @@
+[
+  {
+    "frame_number": 2,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000002.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000002.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 0.12587064676616916,
+    "viewpoint": {
+      "R": [
+        [
+          -0.994482159614563,
+          -0.02983437478542328,
+          -0.10057400166988373
+        ],
+        [
+          0.024593673646450043,
+          -0.9982942342758179,
+          0.05295120179653168
+        ],
+        [
+          -0.10198220610618591,
+          0.050185542553663254,
+          0.9935195446014404
+        ]
+      ],
+      "T": [
+        0.3639627695083618,
+        1.5908050537109375,
+        6.047811031341553
+      ],
+      "focal_length": [
+        3.375971794128418,
+        3.375971794128418
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0014184396713972092,
+        -0.0014184396713972092
+      ]
+    }
+  },
+  {
+    "frame_number": 95,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000106.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000106.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 13.216417910447761,
+    "viewpoint": {
+      "R": [
+        [
+          0.9942257404327393,
+          0.013688058592379093,
+          0.10643207281827927
+        ],
+        [
+          -0.06612943112850189,
+          -0.7029596567153931,
+          0.708148717880249
+        ],
+        [
+          0.08451063930988312,
+          -0.7110979557037354,
+          -0.6979954242706299
+        ]
+      ],
+      "T": [
+        -0.07695498317480087,
+        1.2598321437835693,
+        6.125545501708984
+      ],
+      "focal_length": [
+        3.4872679710388184,
+        3.4872679710388184
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 60,
+    "frame_type": "train_unseen",
+    "image": "suitcase/253_27196_53613/images/frame000060.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000060.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 7.426368159203981,
+    "viewpoint": {
+      "R": [
+        [
+          -0.12364549189805984,
+          0.29883888363838196,
+          0.9462595582008362
+        ],
+        [
+          -0.40865305066108704,
+          -0.88429856300354,
+          0.22587323188781738
+        ],
+        [
+          0.90427565574646,
+          -0.3587636351585388,
+          0.23146095871925354
+        ]
+      ],
+      "T": [
+        -0.018860729411244392,
+        1.1969012022018433,
+        6.955111026763916
+      ],
+      "focal_length": [
+        3.364039182662964,
+        3.364039182662964
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0014184396713972092,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 134,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000145.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000145.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 18.12537313432836,
+    "viewpoint": {
+      "R": [
+        [
+          0.07033070176839828,
+          -0.3729894459247589,
+          -0.9251661896705627
+        ],
+        [
+          0.3797317445278168,
+          -0.8476225137710571,
+          0.37059399485588074
+        ],
+        [
+          -0.9224193096160889,
+          -0.3773791193962097,
+          0.0820220410823822
+        ]
+      ],
+      "T": [
+        0.4190247654914856,
+        1.865134596824646,
+        8.12170124053955
+      ],
+      "focal_length": [
+        3.3726956844329834,
+        3.3726956844329834
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        0.0014184396713972092
+      ]
+    }
+  },
+  {
+    "frame_number": 39,
+    "frame_type": "train_unseen",
+    "image": "suitcase/253_27196_53613/images/frame000039.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000039.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 4.783084577114428,
+    "viewpoint": {
+      "R": [
+        [
+          -0.7775907516479492,
+          0.20720577239990234,
+          0.5936484336853027
+        ],
+        [
+          -0.25136083364486694,
+          -0.9678554534912109,
+          0.008573061786592007
+        ],
+        [
+          0.5763422250747681,
+          -0.14255362749099731,
+          0.8046788573265076
+        ]
+      ],
+      "T": [
+        0.14372697472572327,
+        1.2297286987304688,
+        6.782708168029785
+      ],
+      "focal_length": [
+        3.365985155105591,
+        3.365985155105591
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 116,
+    "frame_type": "train_unseen",
+    "image": "suitcase/253_27196_53613/images/frame000127.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000127.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 15.859701492537313,
+    "viewpoint": {
+      "R": [
+        [
+          0.7593799829483032,
+          -0.25367623567581177,
+          -0.5991581082344055
+        ],
+        [
+          0.21654637157917023,
+          -0.7698306441307068,
+          0.6003902554512024
+        ],
+        [
+          -0.6135550141334534,
+          -0.5856698751449585,
+          -0.5296612977981567
+        ]
+      ],
+      "T": [
+        0.13471092283725739,
+        1.4336436986923218,
+        7.58477258682251
+      ],
+      "focal_length": [
+        3.3897953033447266,
+        3.3897953033447266
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 152,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000163.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000163.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 20.391044776119404,
+    "viewpoint": {
+      "R": [
+        [
+          -0.6566972732543945,
+          -0.2971215844154358,
+          -0.6931575536727905
+        ],
+        [
+          0.31040942668914795,
+          -0.9441441297531128,
+          0.11062499135732651
+        ],
+        [
+          -0.6873096823692322,
+          -0.14251552522182465,
+          0.7122462391853333
+        ]
+      ],
+      "T": [
+        0.583453893661499,
+        1.4890031814575195,
+        7.505969524383545
+      ],
+      "focal_length": [
+        3.3374741077423096,
+        3.3374741077423096
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 72,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000083.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000083.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 10.32139303482587,
+    "viewpoint": {
+      "R": [
+        [
+          0.6701071858406067,
+          0.2640340030193329,
+          0.6937163472175598
+        ],
+        [
+          -0.3154717981815338,
+          -0.7446745038032532,
+          0.5881644487380981
+        ],
+        [
+          0.6718882918357849,
+          -0.6129812002182007,
+          -0.4157164692878723
+        ]
+      ],
+      "T": [
+        -0.1641075313091278,
+        1.1714277267456055,
+        6.201345443725586
+      ],
+      "focal_length": [
+        3.5238192081451416,
+        3.5238192081451416
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0014184396713972092
+      ]
+    }
+  },
+  {
+    "frame_number": 71,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000071.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000071.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 8.810945273631841,
+    "viewpoint": {
+      "R": [
+        [
+          0.28931984305381775,
+          0.29699093103408813,
+          0.9099947214126587
+        ],
+        [
+          -0.4036442041397095,
+          -0.8241474628448486,
+          0.39730626344680786
+        ],
+        [
+          0.8679662346839905,
+          -0.4822627007961273,
+          -0.11856354773044586
+        ]
+      ],
+      "T": [
+        0.007824400439858437,
+        1.1111599206924438,
+        6.278866767883301
+      ],
+      "focal_length": [
+        3.4110655784606934,
+        3.4110655784606934
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0014184396713972092
+      ]
+    }
+  },
+  {
+    "frame_number": 24,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000024.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000024.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 2.895024875621891,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9638948440551758,
+          0.03900721296668053,
+          0.2634105980396271
+        ],
+        [
+          -0.040936101227998734,
+          -0.9991600513458252,
+          -0.0018360961694270372
+        ],
+        [
+          0.2631177306175232,
+          -0.012552807107567787,
+          0.9646820425987244
+        ]
+      ],
+      "T": [
+        0.07244420796632767,
+        1.3423160314559937,
+        6.384815216064453
+      ],
+      "focal_length": [
+        3.364715576171875,
+        3.364715576171875
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 84,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000095.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000095.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 11.8318407960199,
+    "viewpoint": {
+      "R": [
+        [
+          0.9130123853683472,
+          0.11512243747711182,
+          0.39135050773620605
+        ],
+        [
+          -0.19514022767543793,
+          -0.7192102670669556,
+          0.6668260097503662
+        ],
+        [
+          0.35822993516921997,
+          -0.6851886510848999,
+          -0.6341828107833862
+        ]
+      ],
+      "T": [
+        0.14651794731616974,
+        1.1838780641555786,
+        6.248753547668457
+      ],
+      "focal_length": [
+        3.447495460510254,
+        3.447495460510254
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 163,
+    "frame_type": "train_known",
+    "image": "suitcase/253_27196_53613/images/frame000174.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/253_27196_53613/masks/frame000174.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "253_27196_53613",
+    "size_hw": [
+      1254,
+      705
+    ],
+    "timestamp": 21.775621890547264,
+    "viewpoint": {
+      "R": [
+        [
+          -0.8743668794631958,
+          -0.1419307440519333,
+          -0.4640454649925232
+        ],
+        [
+          0.15480683743953705,
+          -0.9878894090652466,
+          0.010459990240633488
+        ],
+        [
+          -0.45991018414497375,
+          -0.06269153952598572,
+          0.8857496380805969
+        ]
+      ],
+      "T": [
+        -0.28490981459617615,
+        0.9773451089859009,
+        6.866749286651611
+      ],
+      "focal_length": [
+        3.380446672439575,
+        3.380446672439575
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        0.0014184396713972092
+      ]
+    }
+  },
+  {
+    "frame_number": 2,
+    "frame_type": "train_known",
+    "image": "suitcase/399_50983_100007/images/frame000002.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000002.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 0.03711442786069652,
+    "viewpoint": {
+      "R": [
+        [
+          0.9922273755073547,
+          0.1135302260518074,
+          0.05094869062304497
+        ],
+        [
+          -0.12309783697128296,
+          0.8355661630630493,
+          0.5354214310646057
+        ],
+        [
+          0.018215518444776535,
+          -0.5375314950942993,
+          0.8430469036102295
+        ]
+      ],
+      "T": [
+        -0.3614743649959564,
+        2.554243803024292,
+        9.272683143615723
+      ],
+      "focal_length": [
+        3.6771156787872314,
+        3.6771156787872314
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0022675737272948027
+      ]
+    }
+  },
+  {
+    "frame_number": 95,
+    "frame_type": "train_known",
+    "image": "suitcase/399_50983_100007/images/frame000095.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000095.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 3.488756218905473,
+    "viewpoint": {
+      "R": [
+        [
+          -0.531265139579773,
+          -0.8251544237136841,
+          -0.19203528761863708
+        ],
+        [
+          0.8242897391319275,
+          -0.5558041930198669,
+          0.1078338474035263
+        ],
+        [
+          -0.1957135945558548,
+          -0.10100435465574265,
+          0.9754456877708435
+        ]
+      ],
+      "T": [
+        -0.1041831225156784,
+        0.36938199400901794,
+        7.329549789428711
+      ],
+      "focal_length": [
+        3.632453680038452,
+        3.632453680038452
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0022675737272948027,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 157,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000157.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000157.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 5.789850746268657,
+    "viewpoint": {
+      "R": [
+        [
+          0.03371302783489227,
+          0.9399656653404236,
+          0.3395996689796448
+        ],
+        [
+          -0.9856488704681396,
+          -0.024966442957520485,
+          0.16695187985897064
+        ],
+        [
+          0.16540764272212982,
+          -0.3403545022010803,
+          0.9256344437599182
+        ]
+      ],
+      "T": [
+        -1.181969165802002,
+        -0.39897096157073975,
+        7.275323867797852
+      ],
+      "focal_length": [
+        3.5530757904052734,
+        3.5530757904052734
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.0022675737272948027,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 50,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000050.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000050.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 1.8186069651741295,
+    "viewpoint": {
+      "R": [
+        [
+          0.8275407552719116,
+          -0.5581369400024414,
+          -0.060493405908346176
+        ],
+        [
+          0.5337349772453308,
+          0.7487602233886719,
+          0.3930458724498749
+        ],
+        [
+          -0.17407836019992828,
+          -0.35754892230033875,
+          0.9175268411636353
+        ]
+      ],
+      "T": [
+        -0.12733827531337738,
+        0.6363769173622131,
+        7.167933940887451
+      ],
+      "focal_length": [
+        3.6443896293640137,
+        3.6443896293640137
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 117,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000117.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000117.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 4.305273631840796,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9989279508590698,
+          -0.0198258887976408,
+          -0.04183158650994301
+        ],
+        [
+          0.020243937149643898,
+          -0.9997490644454956,
+          -0.009593740105628967
+        ],
+        [
+          -0.04163088649511337,
+          -0.010430291295051575,
+          0.999078631401062
+        ]
+      ],
+      "T": [
+        -0.9206380248069763,
+        -0.6604927778244019,
+        6.92674446105957
+      ],
+      "focal_length": [
+        3.6350841522216797,
+        3.6350841522216797
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 175,
+    "frame_type": "train_known",
+    "image": "suitcase/399_50983_100007/images/frame000175.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000175.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 6.457910447761194,
+    "viewpoint": {
+      "R": [
+        [
+          0.6643226146697998,
+          0.6753397583961487,
+          0.3202994167804718
+        ],
+        [
+          -0.7404788136482239,
+          0.5362668633460999,
+          0.4051036834716797
+        ],
+        [
+          0.10181666165590286,
+          -0.5062944889068604,
+          0.8563289642333984
+        ]
+      ],
+      "T": [
+        -1.4991645812988281,
+        0.9758691787719727,
+        8.251110076904297
+      ],
+      "focal_length": [
+        3.5824239253997803,
+        3.5824239253997803
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 24,
+    "frame_type": "train_known",
+    "image": "suitcase/399_50983_100007/images/frame000024.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000024.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 0.85363184079602,
+    "viewpoint": {
+      "R": [
+        [
+          0.9974623918533325,
+          -0.07119113951921463,
+          0.0007376892026513815
+        ],
+        [
+          0.06141970679163933,
+          0.8657020926475525,
+          0.49677714705467224
+        ],
+        [
+          -0.036004748195409775,
+          -0.4954712390899658,
+          0.8678778409957886
+        ]
+      ],
+      "T": [
+        -0.6198805570602417,
+        1.3196567296981812,
+        8.132612228393555
+      ],
+      "focal_length": [
+        3.646791458129883,
+        3.646791458129883
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 69,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000069.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000069.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 2.5237810945273633,
+    "viewpoint": {
+      "R": [
+        [
+          0.46407008171081543,
+          -0.8790717124938965,
+          -0.10895802080631256
+        ],
+        [
+          0.8485410809516907,
+          0.40587595105171204,
+          0.33947426080703735
+        ],
+        [
+          -0.2541987895965576,
+          -0.24999520182609558,
+          0.9342833161354065
+        ]
+      ],
+      "T": [
+        -0.7326354384422302,
+        0.5317737460136414,
+        6.950839996337891
+      ],
+      "focal_length": [
+        3.6046297550201416,
+        3.6046297550201416
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 80,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000080.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000080.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 2.932039800995025,
+    "viewpoint": {
+      "R": [
+        [
+          -0.004088236019015312,
+          -0.97891765832901,
+          -0.20421436429023743
+        ],
+        [
+          0.9709866046905518,
+          -0.052714232355356216,
+          0.23325131833553314
+        ],
+        [
+          -0.23909883201122284,
+          -0.1973358392715454,
+          0.9507314562797546
+        ]
+      ],
+      "T": [
+        -0.44040647149086,
+        1.1649904251098633,
+        6.929838180541992
+      ],
+      "focal_length": [
+        3.26851487159729,
+        3.26851487159729
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 135,
+    "frame_type": "train_known",
+    "image": "suitcase/399_50983_100007/images/frame000135.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000135.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 4.973333333333334,
+    "viewpoint": {
+      "R": [
+        [
+          -0.6902267336845398,
+          0.7072635889053345,
+          0.15285703539848328
+        ],
+        [
+          -0.7129874229431152,
+          -0.7007973790168762,
+          0.02306399866938591
+        ],
+        [
+          0.12343413382768631,
+          -0.09306575357913971,
+          0.9879791140556335
+        ]
+      ],
+      "T": [
+        -1.1583799123764038,
+        -0.3496006727218628,
+        6.965561389923096
+      ],
+      "focal_length": [
+        3.5794403553009033,
+        3.5794403553009033
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0022675737272948027,
+        0.0022675737272948027
+      ]
+    }
+  },
+  {
+    "frame_number": 106,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000106.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000106.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 3.8970149253731345,
+    "viewpoint": {
+      "R": [
+        [
+          -0.8878037333488464,
+          -0.44803130626678467,
+          -0.10522586852312088
+        ],
+        [
+          0.44879448413848877,
+          -0.893460750579834,
+          0.017647486180067062
+        ],
+        [
+          -0.10192180424928665,
+          -0.03155728802084923,
+          0.9942917227745056
+        ]
+      ],
+      "T": [
+        -0.024545572698116302,
+        -0.38914623856544495,
+        7.201515197753906
+      ],
+      "focal_length": [
+        3.634794235229492,
+        3.634794235229492
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0022675737272948027
+      ]
+    }
+  },
+  {
+    "frame_number": 188,
+    "frame_type": "train_unseen",
+    "image": "suitcase/399_50983_100007/images/frame000188.jpg",
+    "image_archive": "suitcase_004.zip",
+    "mask": "suitcase/399_50983_100007/masks/frame000188.png",
+    "mask_archive": "suitcase_004.zip",
+    "role": "quality_search",
+    "sequence_name": "399_50983_100007",
+    "size_hw": [
+      780,
+      441
+    ],
+    "timestamp": 6.940398009950249,
+    "viewpoint": {
+      "R": [
+        [
+          0.8895537257194519,
+          0.40782949328422546,
+          0.2058378905057907
+        ],
+        [
+          -0.4525185823440552,
+          0.7248803377151489,
+          0.519399106502533
+        ],
+        [
+          0.0626184269785881,
+          -0.5551788806915283,
+          0.8293704390525818
+        ]
+      ],
+      "T": [
+        -1.1074477434158325,
+        1.7945711612701416,
+        9.374058723449707
+      ],
+      "focal_length": [
+        3.638424873352051,
+        3.638424873352051
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.0022675737272948027,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 2,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000002.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000002.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 0.06417910447761194,
+    "viewpoint": {
+      "R": [
+        [
+          -0.699244499206543,
+          -0.5616848468780518,
+          -0.44222983717918396
+        ],
+        [
+          0.5594236850738525,
+          -0.8150696158409119,
+          0.150687113404274
+        ],
+        [
+          -0.4450867772102356,
+          -0.14202670753002167,
+          0.8841527700424194
+        ]
+      ],
+      "T": [
+        0.29059898853302,
+        0.8240176439285278,
+        5.461034774780273
+      ],
+      "focal_length": [
+        3.4838054180145264,
+        3.4838054180145264
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.000936329597607255,
+        0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 100,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000100.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000100.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 6.353731343283582,
+    "viewpoint": {
+      "R": [
+        [
+          0.293157160282135,
+          0.8294113278388977,
+          0.47553732991218567
+        ],
+        [
+          -0.7946863770484924,
+          -0.06513778120279312,
+          0.6035152077674866
+        ],
+        [
+          0.5315377712249756,
+          -0.5548278093338013,
+          0.6400262713432312
+        ]
+      ],
+      "T": [
+        -0.8134543895721436,
+        0.4722752869129181,
+        4.536051273345947
+      ],
+      "focal_length": [
+        3.4699935913085938,
+        3.4699935913085938
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.000936329597607255,
+        0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 155,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000155.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000155.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 9.883582089552238,
+    "viewpoint": {
+      "R": [
+        [
+          0.9532220363616943,
+          -0.2460910677909851,
+          -0.1755189597606659
+        ],
+        [
+          0.2583816945552826,
+          0.3620343506336212,
+          0.8956394791603088
+        ],
+        [
+          -0.1568649709224701,
+          -0.8990941643714905,
+          0.40868455171585083
+        ]
+      ],
+      "T": [
+        -1.0915729999542236,
+        1.1014223098754883,
+        4.568963050842285
+      ],
+      "focal_length": [
+        3.3928287029266357,
+        3.3928287029266357
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 64,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000064.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000064.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 4.043283582089552,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9906126856803894,
+          0.12886415421962738,
+          0.04561317339539528
+        ],
+        [
+          -0.12773795425891876,
+          -0.9914454817771912,
+          0.026811152696609497
+        ],
+        [
+          0.048677973449230194,
+          0.020732933655381203,
+          0.9985992908477783
+        ]
+      ],
+      "T": [
+        -1.0432102680206299,
+        0.054304782301187515,
+        4.414165019989014
+      ],
+      "focal_length": [
+        3.4798922538757324,
+        3.4798922538757324
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 180,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000180.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000180.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 11.488059701492537,
+    "viewpoint": {
+      "R": [
+        [
+          0.29006826877593994,
+          -0.8219455480575562,
+          -0.49016931653022766
+        ],
+        [
+          0.756150484085083,
+          -0.11710362136363983,
+          0.6438347697257996
+        ],
+        [
+          -0.5865976810455322,
+          -0.5573977828025818,
+          0.5875464677810669
+        ]
+      ],
+      "T": [
+        -0.6420273184776306,
+        1.118149757385254,
+        4.211040496826172
+      ],
+      "focal_length": [
+        3.4664204120635986,
+        3.4664204120635986
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 123,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000123.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000123.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 7.829850746268656,
+    "viewpoint": {
+      "R": [
+        [
+          0.7100310921669006,
+          0.6348084211349487,
+          0.30475249886512756
+        ],
+        [
+          -0.5391728281974792,
+          0.21173667907714844,
+          0.8151443004608154
+        ],
+        [
+          0.4529331922531128,
+          -0.7430920600891113,
+          0.4926111102104187
+        ]
+      ],
+      "T": [
+        -1.3674229383468628,
+        -0.026743268594145775,
+        4.079665660858154
+      ],
+      "focal_length": [
+        3.408487319946289,
+        3.408487319946289
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 77,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000077.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000077.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 4.877611940298507,
+    "viewpoint": {
+      "R": [
+        [
+          -0.6671395301818848,
+          0.6486076712608337,
+          0.36637812852859497
+        ],
+        [
+          -0.6260693073272705,
+          -0.7547132968902588,
+          0.19607406854629517
+        ],
+        [
+          0.403685599565506,
+          -0.09856932610273361,
+          0.909572422504425
+        ]
+      ],
+      "T": [
+        -1.3220300674438477,
+        0.1727289855480194,
+        4.391323566436768
+      ],
+      "focal_length": [
+        3.4431276321411133,
+        3.4431276321411133
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.000936329597607255,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 29,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000029.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000029.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 1.7970149253731342,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9607589244842529,
+          -0.21335053443908691,
+          -0.1772676706314087
+        ],
+        [
+          0.2060559242963791,
+          -0.9767715334892273,
+          0.05880745127797127
+        ],
+        [
+          -0.18569661676883698,
+          0.019972730427980423,
+          0.9824041128158569
+        ]
+      ],
+      "T": [
+        -0.2834966480731964,
+        0.30190423130989075,
+        5.036686897277832
+      ],
+      "focal_length": [
+        3.455740451812744,
+        3.455740451812744
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 167,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000167.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000167.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 10.653731343283582,
+    "viewpoint": {
+      "R": [
+        [
+          0.8181651830673218,
+          -0.44575947523117065,
+          -0.363186240196228
+        ],
+        [
+          0.5001882314682007,
+          0.240252286195755,
+          0.8319198489189148
+        ],
+        [
+          -0.28357982635498047,
+          -0.8623092770576477,
+          0.4195297062397003
+        ]
+      ],
+      "T": [
+        -1.202157974243164,
+        0.6442471742630005,
+        4.505157947540283
+      ],
+      "focal_length": [
+        3.4548277854919434,
+        3.4548277854919434
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.000936329597607255,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 44,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000044.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000044.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 2.7597014925373133,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9965224862098694,
+          -0.07058984041213989,
+          -0.04427221044898033
+        ],
+        [
+          0.06901632249355316,
+          -0.9969614744186401,
+          0.03611833229660988
+        ],
+        [
+          -0.046687278896570206,
+          0.032937224954366684,
+          0.9983663558959961
+        ]
+      ],
+      "T": [
+        -0.744945764541626,
+        0.7160974144935608,
+        4.944582939147949
+      ],
+      "focal_length": [
+        3.490751028060913,
+        3.490751028060913
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.000936329597607255
+      ]
+    }
+  },
+  {
+    "frame_number": 88,
+    "frame_type": "train_unseen",
+    "image": "suitcase/50_2977_9019/images/frame000088.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000088.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 5.583582089552238,
+    "viewpoint": {
+      "R": [
+        [
+          -0.14707711338996887,
+          0.8682209253311157,
+          0.4738783538341522
+        ],
+        [
+          -0.841253936290741,
+          -0.36178556084632874,
+          0.4017499089241028
+        ],
+        [
+          0.5202500224113464,
+          -0.3395638167858124,
+          0.7836046814918518
+        ]
+      ],
+      "T": [
+        -0.9777743220329285,
+        0.4943859279155731,
+        4.499543190002441
+      ],
+      "focal_length": [
+        3.462071180343628,
+        3.462071180343628
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.000936329597607255,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 134,
+    "frame_type": "train_known",
+    "image": "suitcase/50_2977_9019/images/frame000134.jpg",
+    "image_archive": "suitcase_002.zip",
+    "mask": "suitcase/50_2977_9019/masks/frame000134.png",
+    "mask_archive": "suitcase_002.zip",
+    "role": "quality_search",
+    "sequence_name": "50_2977_9019",
+    "size_hw": [
+      1901,
+      1068
+    ],
+    "timestamp": 8.535820895522388,
+    "viewpoint": {
+      "R": [
+        [
+          0.9123759269714355,
+          0.35775110125541687,
+          0.19895808398723602
+        ],
+        [
+          -0.33851921558380127,
+          0.3861134648323059,
+          0.8580915927886963
+        ],
+        [
+          0.23016279935836792,
+          -0.8502532243728638,
+          0.4733862578868866
+        ]
+      ],
+      "T": [
+        -2.0098319053649902,
+        0.355368047952652,
+        3.7490785121917725
+      ],
+      "focal_length": [
+        3.3488802909851074,
+        3.3488802909851074
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.000936329597607255,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 2,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000002.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000002.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 0.19084577114427861,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9773468971252441,
+          -0.12355023622512817,
+          -0.17183828353881836
+        ],
+        [
+          0.13279511034488678,
+          -0.9901953339576721,
+          -0.043343186378479004
+        ],
+        [
+          -0.16479840874671936,
+          -0.06518061459064484,
+          0.9841712117195129
+        ]
+      ],
+      "T": [
+        -0.16349738836288452,
+        1.0030763149261475,
+        4.530119895935059
+      ],
+      "focal_length": [
+        3.484478235244751,
+        3.484478235244751
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 94,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000094.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000094.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 17.748656716417912,
+    "viewpoint": {
+      "R": [
+        [
+          0.904922604560852,
+          0.3053869605064392,
+          0.29640161991119385
+        ],
+        [
+          -0.2877282202243805,
+          -0.07414724677801132,
+          0.9548375010490417
+        ],
+        [
+          0.3135722875595093,
+          -0.9493371248245239,
+          0.020770933479070663
+        ]
+      ],
+      "T": [
+        -0.2620943486690521,
+        1.1938897371292114,
+        4.103712558746338
+      ],
+      "focal_length": [
+        3.563751459121704,
+        3.563751459121704
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 156,
+    "frame_type": "train_unseen",
+    "image": "suitcase/575_84524_166982/images/frame000158.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000158.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 29.96278606965174,
+    "viewpoint": {
+      "R": [
+        [
+          -0.4288424849510193,
+          -0.6589003205299377,
+          -0.6180166006088257
+        ],
+        [
+          0.6272984147071838,
+          -0.7094845771789551,
+          0.3211360275745392
+        ],
+        [
+          -0.6500698924064636,
+          -0.24996405839920044,
+          0.7175842523574829
+        ]
+      ],
+      "T": [
+        2.054030179977417,
+        0.15250220894813538,
+        3.4101216793060303
+      ],
+      "focal_length": [
+        3.50289249420166,
+        3.50289249420166
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 51,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000051.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000051.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 9.542288557213931,
+    "viewpoint": {
+      "R": [
+        [
+          -0.39733555912971497,
+          0.6838597059249878,
+          0.6119316816329956
+        ],
+        [
+          -0.6214638352394104,
+          -0.6911650896072388,
+          0.3688814640045166
+        ],
+        [
+          0.6752089858055115,
+          -0.23372365534305573,
+          0.6996185183525085
+        ]
+      ],
+      "T": [
+        -0.45019736886024475,
+        1.3821882009506226,
+        3.9235165119171143
+      ],
+      "focal_length": [
+        3.463003158569336,
+        3.463003158569336
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 115,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000115.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000115.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 21.756417910447762,
+    "viewpoint": {
+      "R": [
+        [
+          0.934392511844635,
+          -0.26708436012268066,
+          -0.23574690520763397
+        ],
+        [
+          0.2532568871974945,
+          0.03260994330048561,
+          0.9668492674827576
+        ],
+        [
+          -0.25054264068603516,
+          -0.963121235370636,
+          0.09811144322156906
+        ]
+      ],
+      "T": [
+        -0.31453052163124084,
+        1.0247594118118286,
+        3.558595895767212
+      ],
+      "focal_length": [
+        3.5544750690460205,
+        3.5544750690460205
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 74,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000074.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000074.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 13.931741293532339,
+    "viewpoint": {
+      "R": [
+        [
+          0.3465052843093872,
+          0.6491430997848511,
+          0.6771612167358398
+        ],
+        [
+          -0.6523987054824829,
+          -0.3519339859485626,
+          0.6712066531181335
+        ],
+        [
+          0.6740252375602722,
+          -0.6743557453155518,
+          0.3015531599521637
+        ]
+      ],
+      "T": [
+        -0.3460220992565155,
+        0.9199355840682983,
+        4.133072853088379
+      ],
+      "focal_length": [
+        3.4665558338165283,
+        3.4665558338165283
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.002923976629972458,
+        0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 34,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000034.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000034.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 6.297910447761194,
+    "viewpoint": {
+      "R": [
+        [
+          -0.8553922772407532,
+          0.3634801506996155,
+          0.3690342307090759
+        ],
+        [
+          -0.35557666420936584,
+          -0.9301161766052246,
+          0.09191897511482239
+        ],
+        [
+          0.3766554296016693,
+          -0.0525931753218174,
+          0.9248592853546143
+        ]
+      ],
+      "T": [
+        0.03805439546704292,
+        0.9652963876724243,
+        4.396605014801025
+      ],
+      "focal_length": [
+        3.428525686264038,
+        3.428525686264038
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 175,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000177.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000177.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 33.58885572139304,
+    "viewpoint": {
+      "R": [
+        [
+          -0.7949663400650024,
+          -0.5386734008789062,
+          -0.2790331542491913
+        ],
+        [
+          0.47402289509773254,
+          -0.8386002779006958,
+          0.26842477917671204
+        ],
+        [
+          -0.37859055399894714,
+          0.081120565533638,
+          0.9220024943351746
+        ]
+      ],
+      "T": [
+        1.1584539413452148,
+        0.9314838647842407,
+        2.8163485527038574
+      ],
+      "focal_length": [
+        3.499253273010254,
+        3.499253273010254
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        0.002923976629972458,
+        -0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 141,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000143.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000143.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 27.100099502487563,
+    "viewpoint": {
+      "R": [
+        [
+          0.37746188044548035,
+          -0.846575915813446,
+          -0.37527552247047424
+        ],
+        [
+          0.6461968421936035,
+          -0.049472518265247345,
+          0.7615655660629272
+        ],
+        [
+          -0.6632888913154602,
+          -0.5299638509750366,
+          0.5283807516098022
+        ]
+      ],
+      "T": [
+        0.5637302398681641,
+        0.3041079342365265,
+        2.8150851726531982
+      ],
+      "focal_length": [
+        3.119209051132202,
+        3.119209051132202
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  {
+    "frame_number": 125,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000127.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000127.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 24.046567164179105,
+    "viewpoint": {
+      "R": [
+        [
+          0.7779982089996338,
+          -0.5313102602958679,
+          -0.33530306816101074
+        ],
+        [
+          0.41152921319007874,
+          0.027697697281837463,
+          0.9109755754470825
+        ],
+        [
+          -0.47472357749938965,
+          -0.8467243909835815,
+          0.24019844830036163
+        ]
+      ],
+      "T": [
+        -0.7164117097854614,
+        1.2501978874206543,
+        3.558234214782715
+      ],
+      "focal_length": [
+        3.6612319946289062,
+        3.6612319946289062
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 23,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000023.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000023.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 4.19860696517413,
+    "viewpoint": {
+      "R": [
+        [
+          -0.9793238639831543,
+          0.1587606966495514,
+          0.1253788322210312
+        ],
+        [
+          -0.15639682114124298,
+          -0.987281858921051,
+          0.028540827333927155
+        ],
+        [
+          0.12831540405750275,
+          0.008341861888766289,
+          0.9916983246803284
+        ]
+      ],
+      "T": [
+        0.4129517078399658,
+        1.1095930337905884,
+        4.351035118103027
+      ],
+      "focal_length": [
+        3.4485960006713867,
+        3.4485960006713867
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        0.002923976629972458
+      ]
+    }
+  },
+  {
+    "frame_number": 63,
+    "frame_type": "train_known",
+    "image": "suitcase/575_84524_166982/images/frame000063.jpg",
+    "image_archive": "suitcase_006.zip",
+    "mask": "suitcase/575_84524_166982/masks/frame000063.png",
+    "mask_archive": "suitcase_006.zip",
+    "role": "quality_search",
+    "sequence_name": "575_84524_166982",
+    "size_hw": [
+      624,
+      342
+    ],
+    "timestamp": 11.832437810945274,
+    "viewpoint": {
+      "R": [
+        [
+          -0.09803766012191772,
+          0.660135805606842,
+          0.744720995426178
+        ],
+        [
+          -0.6754072904586792,
+          -0.5937336683273315,
+          0.43738463521003723
+        ],
+        [
+          0.7308992147445679,
+          -0.46010980010032654,
+          0.5040687918663025
+        ]
+      ],
+      "T": [
+        -0.1525593250989914,
+        0.5995204448699951,
+        3.8265748023986816
+      ],
+      "focal_length": [
+        3.49687123298645,
+        3.49687123298645
+      ],
+      "intrinsics_format": "ndc_isotropic",
+      "principal_point": [
+        -0.002923976629972458,
+        -0.0
+      ]
+    }
+  }
+]

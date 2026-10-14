@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-14",
+  "expected_merged_candidate_decisions": {
+    "accept": 14,
+    "pending": 6,
+    "ready_physical_groups": 0,
+    "reject": 10
+  },
+  "files": {
+    "MyCarrier_Phase2A_round2_review_notes.md": {
+      "original_sha256": "759a73a555e6bf011d114addbd4dfb1c586529079c55f3f9d2f722d46ec26253"
+    },
+    "MyCarrier_Phase2A_round2_review_proposal.csv": {
+      "normalized_sha256": "96600d8b77c080b1a20f14e2f3827a9cb51b8281012feb418dc7231673d7be2a",
+      "original_sha256": "8bf93122ba933024c82c21733c1bede13701bc09fe7ca6991a115cb5d6d5e599"
+    }
+  },
+  "human_identity_verified": false,
+  "local_pilot_csv_reconciliation": "local CSV was legacy pending-only while Git CSV and imported JSON retained prior 5 approvals; backed up local CSV and restored the versioned decisions",
+  "new_candidate_decisions": {
+    "accept": 9,
+    "pending": 4,
+    "reject": 5
+  },
+  "origin": "ChatGPT_assisted_visual_review proposal adopted by user for candidate decisions only"
+}

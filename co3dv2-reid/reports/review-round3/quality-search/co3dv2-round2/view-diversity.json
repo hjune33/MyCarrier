@@ -1,0 +1,26 @@
+{
+  "253_27196_53613": {
+    "frames": 6,
+    "max_pair_angle_deg": 157.86249039971779,
+    "min_pair_angle_deg": 17.20375347859301,
+    "visual_review": "pending"
+  },
+  "399_50983_100007": {
+    "frames": 6,
+    "max_pair_angle_deg": 46.28923318029489,
+    "min_pair_angle_deg": 9.685457580170583,
+    "visual_review": "pending"
+  },
+  "50_2977_9019": {
+    "frames": 6,
+    "max_pair_angle_deg": 82.36484374196726,
+    "min_pair_angle_deg": 13.412584943899546,
+    "visual_review": "pending"
+  },
+  "575_84524_166982": {
+    "frames": 6,
+    "max_pair_angle_deg": 113.62427697109655,
+    "min_pair_angle_deg": 13.38940120450736,
+    "visual_review": "pending"
+  }
+}

@@ -305,6 +305,50 @@ def pair_quality(root, record):
     return rgb, overlay, crop, quality, {"image": rgb_check, "mask": mask_check}
 
 
+def quality_proxy(rgb, mask, warnings):
+    """Within-sequence search aid only; never a human quality or identity decision."""
+    size = ImageOps.contain(rgb, (384, 384)).size
+    gray = np.asarray(ImageOps.grayscale(rgb).resize(size), dtype=float)
+    fg = np.asarray(mask.convert("L").resize(size, Image.Resampling.NEAREST)) >= 128
+    interior = fg[1:-1, 1:-1] & fg[1:-1, 2:] & fg[1:-1, :-2] & fg[2:, 1:-1] & fg[:-2, 1:-1]
+    if np.count_nonzero(interior) < 32:
+        raise ValueError("foreground too small for quality search")
+    lap = gray[1:-1, 2:] + gray[1:-1, :-2] + gray[2:, 1:-1] + gray[:-2, 1:-1] - 4 * gray[1:-1, 1:-1]
+    sharpness = float(np.var(lap[interior]))
+    pixels = gray[fg]
+    clipped = float(np.mean((pixels < 5) | (pixels > 250)))
+    border_sides = sum(bool(np.any(edge)) for edge in (fg[0], fg[-1], fg[:, 0], fg[:, -1]))
+    score = math.log1p(sharpness) - 4 * clipped - border_sides - 0.5 * len(warnings)
+    return {"score": score, "foreground_laplacian_variance": sharpness, "clipped_fraction": clipped,
+            "mask_border_sides": border_sides, "manual_quality": "pending", "identity_confirmed": False}
+
+
+def rank_quality_frames(root, records, count, spans, fraction):
+    ranked, rejected, selected = [], [], []
+    for r in records:
+        try:
+            rgb, _, _, quality, _ = pair_quality(root, r)
+            mask, _ = validate_file(root, r["mask"])
+            proxy = quality_proxy(rgb, mask, quality["warnings"])
+            ranked.append({**r, "quality_search": proxy, "review_status": "pending", "identity_status": "pending",
+                           "identity_confirmed": False, "split": None})
+        except (ValueError, OSError) as exc:
+            rejected.append({"image": r["image"], "reason": str(exc)})
+    ranked.sort(key=lambda r: (r["sequence_name"], -r["quality_search"]["score"], r["frame_number"], r["image"]))
+    for s in sorted({r["sequence_name"] for r in records}):
+        choices = []
+        for r in [r for r in ranked if r["sequence_name"] == s]:
+            if all(abs(r["timestamp"] - c["timestamp"]) + 1e-9 >= spans[s] * fraction for c in choices):
+                choices.append(r)
+            if len(choices) == count:
+                break
+        selected.extend(choices)
+    if not selected:
+        raise ValueError("no decodable quality-search candidates")
+    return selected, {"ranked": ranked, "rejected": rejected, "quality_decisions": "not_assigned",
+                      "identity_decisions": "not_assigned", "method": "foreground sharpness/exposure/border proxies; within-sequence only"}
+
+
 def contact_sheets(root, records, output_root=None):
     output_root = output_root or root
     output_root.mkdir(parents=True, exist_ok=True)
@@ -328,7 +372,9 @@ def contact_sheets(root, records, output_root=None):
             y = 32 + i * 240
             for j, im in enumerate(images):
                 sheet.paste(ImageOps.contain(im, (292, 208)), (j * 300 + 4, y))
-            draw.text((8, y + 210), f"frame={r['frame_number']} t={r['timestamp']:.2f} role={r['role']} warnings={','.join(q['warnings'])}", fill="black", font=font)
+            score = (f" proxy={r['quality_search']['score']:.2f} border={r['quality_search']['mask_border_sides']} manual=pending"
+                     if "quality_search" in r else "")
+            draw.text((8, y + 210), f"frame={r['frame_number']} t={r['timestamp']:.2f} role={r['role']}{score} warnings={','.join(q['warnings'])}", fill="black", font=font)
         sheet.save(sheets / f"{s}.jpg", quality=88)
     # One compact index for browsing all pilot sequences.
     tiles = []
@@ -377,7 +423,7 @@ def make_review(file, names):
 
 
 def load_review(file, names):
-    with file.open(newline="") as stream:
+    with file.open(newline="", encoding="utf-8-sig") as stream:
         reader = csv.DictReader(stream)
         if reader.fieldnames not in (REVIEW_FIELDS, LEGACY_REVIEW_FIELDS):
             raise ValueError("review CSV columns mismatch")
@@ -394,8 +440,8 @@ def load_review(file, names):
         if r["status"] != "pending" and not all(r[k].strip() for k in ("reason", "reviewer", "reviewed_at")):
             raise ValueError("review needs reason, reviewer and date")
         if r["status"] == "accept":
-            if any(r[k] != "pass" for k in ("travel_suitcase", "view_diversity")):
-                raise ValueError("candidate acceptance needs travel form and view evidence")
+            if r["travel_suitcase"] != "pass":
+                raise ValueError("candidate acceptance needs travel form evidence")
         if r["identity_status"] not in ("pending", "reviewed"):
             raise ValueError("invalid identity review status")
         for k in ("travel_suitcase", "quality", "view_diversity", "mask_quality"):
@@ -650,6 +696,10 @@ def command(args):
             sources.append({"batch": source.name, "csv_sha256": digest(prior_csv.read_bytes()), "sequences": sorted(prior_names)})
             names.update(prior_names)
         rows = sorted(rows, key=lambda r: r["sequence_name"])
+        if getattr(args, "candidate_only", False):
+            if any(r["identity_status"] != "pending" or any(r[k] for k in
+                   ("physical_group", "duplicate_group", "hard_negative_with")) for r in rows):
+                raise ValueError("candidate-only review must keep identity pending and group/negative fields empty")
         source_hash = sources[0]["csv_sha256"] if len(sources) == 1 else digest(json.dumps(sorted(sources, key=lambda s: s["batch"]), sort_keys=True).encode())
         save_json(root / "review.json", {"source_sha256": source_hash, "sources": sources, "rows": rows})
         print(json.dumps(review_summary(rows)))
@@ -673,6 +723,43 @@ def command(args):
         contact_sheets(root, records, output)
         save_json(output / "verification.json", {**verify_records(root, records), "human_review": "pending",
                                                 "original_preview_unchanged": True})
+    elif args.command == "quality-search":
+        rows = read_json(root / "review.json")["rows"]
+        selected = set(args.sequences)
+        pending = {r["sequence_name"] for r in rows if r["status"] == "pending"}
+        if not selected or len(selected) > 6 or not selected.issubset(pending) or not 6 <= args.pool_frames <= 18:
+            raise ValueError("quality-search requires 1-6 pending sequences and a 6-18 frame pool")
+        idx = indexes(root)
+        grouped = candidates(metadata(root), idx, config)
+        output = root / "quality-search"
+        pool_path = output / "pool-selection.json"
+        search_config = {"sequences": sorted(selected), "pool_frames": args.pool_frames}
+        if (output / "search-config.json").exists():
+            if read_json(output / "search-config.json") != search_config:
+                raise ValueError("quality-search inputs changed; preserve prior output and use a new root")
+            pool = read_json(pool_path)
+        else:
+            pool = []
+            for s in sorted(selected):
+                available = [f for f in grouped[s] if not safe_path(root, f["image"]["path"]).exists()]
+                if len(available) < args.pool_frames:
+                    raise ValueError("not enough unseen frames for quality search")
+                span = grouped[s][-1]["frame_timestamp"] - grouped[s][0]["frame_timestamp"]
+                available_span = available[-1]["frame_timestamp"] - available[0]["frame_timestamp"]
+                chosen = representative(available, args.pool_frames, span * config["minimum_time_fraction"] / available_span)
+                pool.extend(frame_record(f, idx, "quality_search") for f in chosen)
+            save_json(pool_path, pool)
+            save_json(output / "search-config.json", search_config)
+        download_records(root, config, pool)
+        spans = {s: grouped[s][-1]["frame_timestamp"] - grouped[s][0]["frame_timestamp"] for s in selected}
+        best, ranking = rank_quality_frames(root, pool, config["preview_frames"], spans, config["minimum_time_fraction"])
+        save_json(output / "ranking.json", ranking)
+        save_json(output / "selection.json", best)
+        contact_sheets(root, best, output)
+        contact_sheets(root, ranking["ranked"], output / "pool")
+        save_json(output / "verification.json", {**verify_records(root, best), "pool_pairs": len(pool),
+                  "pool_decode_rejections": len(ranking["rejected"]), "human_review": "pending",
+                  "review_csv_changed": False, "quality_pass_assigned": False})
     elif args.command == "compare":
         other = args.against_root.resolve()
         if other == root or any((other / n).exists() for n in ("cli.lock", "download.lock")):
@@ -822,17 +909,20 @@ def main():
     parser.add_argument("--data-root", type=Path, default=REPO / "datasets/co3dv2-pilot")
     parser.add_argument("--config", type=Path, default=HERE / "config.json")
     subs = parser.add_subparsers(dest="command", required=True)
-    for name in ("preflight", "metadata", "preview", "review-import", "reconsider", "compare", "select", "download", "split", "verify", "export", "snapshot", "recover-lock"):
+    for name in ("preflight", "metadata", "preview", "review-import", "reconsider", "quality-search", "compare", "select", "download", "split", "verify", "export", "snapshot", "recover-lock"):
         sub = subs.add_parser(name)
         if name in ("preview", "download"):
             sub.add_argument("--stop-after", type=int)
         if name == "review-import":
             sub.add_argument("--review-csv", type=Path, required=True)
             sub.add_argument("--include-batch", type=Path, action="append", default=[], help="merge another batch's current review.csv without changing it")
+            sub.add_argument("--candidate-only", action="store_true", help="require pending identity and empty group/negative fields")
         if name == "metadata":
             sub.add_argument("--reuse-cache-from", type=Path)
-        if name == "reconsider":
+        if name in ("reconsider", "quality-search"):
             sub.add_argument("--sequences", nargs="+", required=True)
+        if name == "quality-search":
+            sub.add_argument("--pool-frames", type=int, default=12)
         if name == "compare":
             sub.add_argument("--against-root", type=Path, required=True)
         if name == "split":

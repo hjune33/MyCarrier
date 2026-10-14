@@ -51,9 +51,11 @@ python3.12 -m venv .venv
 | `identity_status` | 미확인 `pending`, 사람이 실물 그룹·동일성 근거를 검수한 경우만 `reviewed` |
 | `limitations` | 확인한 프레임 범위·미확인 품질·실물 중복·추가 검수 항목 |
 
-후보 `accept`에는 여행용 형태·시점의 `pass`와 검수자·날짜·사유가 필요합니다. 품질·마스크·실물 동일성이 아직 불확실해도 부분 승인을 보존할 수 있습니다. **최종 선정 가능 그룹**은 4개 품질 항목 모두 `pass`, `identity_status=reviewed`, 실물 그룹 ID와 동일성 근거가 필요합니다. 서로 비슷하다는 이유만으로 같은 실물로 병합하거나 Hard Negative로 확정하지 마세요. 동일 실물 의심 관계가 서로 다른 실물 그룹에 남아 있으면 최종 split을 차단합니다. 미검수/부분 승인 후보는 최종 선정에서 제외합니다. 빈 duplicate/Hard Negative 필드는 중복이 없다는 확인을 뜻하지 않습니다.
+후보 `accept`에는 여행용 형태의 `pass`와 검수자·날짜·사유가 필요합니다. 시점·품질·마스크·실물 동일성이 아직 불확실해도 부분 승인을 보존할 수 있습니다. 빈 시점 항목을 임의로 pass로 채우지 않습니다. **최종 선정 가능 그룹**은 4개 품질 항목 모두 `pass`, `identity_status=reviewed`, 실물 그룹 ID와 동일성 근거가 필요합니다. 서로 비슷하다는 이유만으로 같은 실물로 병합하거나 Hard Negative로 확정하지 마세요. 동일 실물 의심 관계가 서로 다른 실물 그룹에 남아 있으면 최종 split을 차단합니다. 미검수/부분 승인 후보는 최종 선정에서 제외합니다. 빈 duplicate/Hard Negative 필드는 중복이 없다는 확인을 뜻하지 않습니다.
 
 기존 13열 CSV도 읽을 수 있지만 새 `identity_status`를 `pending`으로 정규화합니다. 과거 `accept`·그룹 ID가 있다는 이유로 실물 동일성 확인을 자동 승격하지 않습니다.
+
+UTF-8 BOM CSV도 읽을 수 있습니다. `reviewer=ChatGPT_assisted_visual_review` 등의 제안은 출처·limitations를 보존하며 사람의 최종 실물 검증으로 간주하지 않습니다. 후보 제안만 import할 때는 `--candidate-only`를 추가하세요. 모든 identity가 pending이고 physical/duplicate/Hard Negative 필드가 비어 있어야 성공합니다.
 
 검수 파일은 원본 데이터 루트의 CSV 또는 Git 관리용 `reports/pilot/review.csv` 중 **한 파일을 정해 편집**하고 해당 경로를 import하세요. snapshot은 기존 검수 CSV를 덮어쓰지 않습니다.
 
@@ -88,6 +90,15 @@ pending 후보의 대체 프레임은 이전 preview와 시간 범위의 5% 이�
 ```bash
 .venv/bin/python co3dv2-reid/cli.py reconsider --sequences 400_51412_101057 428_60182_117245
 ```
+
+더 많은 프레임의 품질 비교는 `quality-search`를 사용합니다. 아직 다운로드하지 않은 12쌍씩을 기본 pool로 고정하고 CRC/SHA/디코딩 후 같은 시퀀스 내 선명도·노출·mask의 이미지 경계 접촉 proxy로 순위를 제공합니다. 후보 pool과 상위 선택 파일은 고정해 재실행 때 재사용합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py quality-search --sequences 400_51412_101057 428_60182_117245
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json quality-search --sequences 253_27196_53613 399_50983_100007 50_2977_9019 575_84524_166982
+```
+
+출력은 `quality-search/contact-sheets/`의 상위 6장과 `quality-search/pool/contact-sheets/`의 전체 12장입니다. 높은 점수가 온전한 캐리어·좋은 mask·다중 시점을 보장하지 않습니다. texture/noise·mask 파편이 높은 점수를 얻을 수 있으므로 전체 pool도 사람이 검수해야 합니다. CSV 판정·identity·실물 그룹·Hard Negative·Gallery/Query·split은 변경하지 않습니다. 실제 2차 제안 병합 및 추가 검수 항목은 [반영 기록](reports/review-round3/REVIEW_ADOPTION.md)을 참고하세요.
 
 여러 배치의 검수를 합산하려면 다음처럼 import합니다. 다른 배치의 현재 CSV를 읽어 출처 해시를 기록하며 원본을 덮어쓰지 않습니다. 배치 사이 같은 시퀀스 ID는 오류 처리합니다. 검수 CSV를 고친 뒤 반드시 재import하세요.
 

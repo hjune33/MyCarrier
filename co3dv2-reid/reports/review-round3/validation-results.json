@@ -1,0 +1,61 @@
+{
+  "additional_body_transfer_bytes": 9784034,
+  "additional_downloaded_masks": 72,
+  "additional_downloaded_pairs": 72,
+  "additional_downloaded_rgb": 72,
+  "candidate_decisions": {
+    "merged": {
+      "accept": 14,
+      "pending": 6,
+      "reject": 10
+    },
+    "new": {
+      "accept": 9,
+      "pending": 4,
+      "reject": 5
+    }
+  },
+  "ci": "see_current_pr_checks",
+  "date": "2026-10-14",
+  "decode_rejections": 0,
+  "gallery_query_split": "not_generated; actual select blocked by incomplete identity review",
+  "hard_negative_assignments": 0,
+  "identity_pending_sequences": 30,
+  "local_tests": {
+    "node_passed": 9,
+    "python_passed": 21
+  },
+  "physical_group_assignments": 0,
+  "preserved_files_changed": 0,
+  "preserved_files_checked": 697,
+  "quality_search": [
+    {
+      "batch": "co3dv2-pilot",
+      "crc_sha_decode": "passed",
+      "human_review": "pending",
+      "masks": 12,
+      "pairs": 12,
+      "pool_decode_rejections": 0,
+      "pool_pairs": 24,
+      "quality_pass_assigned": false,
+      "review_csv_changed": false,
+      "rgb": 12,
+      "split_leakage": "not_run_pending_human_review"
+    },
+    {
+      "batch": "co3dv2-round2",
+      "crc_sha_decode": "passed",
+      "human_review": "pending",
+      "masks": 24,
+      "pairs": 24,
+      "pool_decode_rejections": 0,
+      "pool_pairs": 48,
+      "quality_pass_assigned": false,
+      "review_csv_changed": false,
+      "rgb": 24,
+      "split_leakage": "not_run_pending_human_review"
+    }
+  ],
+  "ready_physical_groups": 0,
+  "review_origin": "AI-assisted proposal adopted for candidates; human physical identity pending"
+}

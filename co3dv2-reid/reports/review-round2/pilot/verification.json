@@ -1,10 +1,10 @@
 {
   "candidate_review": {
-    "accept": 5,
-    "pending": 20,
+    "accept": 14,
+    "pending": 6,
     "ready_physical_groups": 0,
     "ready_sequences": 0,
-    "reject": 5
+    "reject": 10
   },
   "crc_sha_decode": "passed",
   "human_review": "partial_pending_quality_identity",

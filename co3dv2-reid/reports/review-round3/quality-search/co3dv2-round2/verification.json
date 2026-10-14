@@ -1,0 +1,12 @@
+{
+  "crc_sha_decode": "passed",
+  "human_review": "pending",
+  "masks": 24,
+  "pairs": 24,
+  "pool_decode_rejections": 0,
+  "pool_pairs": 48,
+  "quality_pass_assigned": false,
+  "review_csv_changed": false,
+  "rgb": 24,
+  "split_leakage": "not_run_pending_human_review"
+}

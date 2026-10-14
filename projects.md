@@ -206,3 +206,27 @@
 - 원본 신규 배치: Git 제외 `datasets/co3dv2-round2/`
 - 보류 대체 sheet: Git 제외 `datasets/co3dv2-pilot/reconsideration/`
 - GitHub Draft PR #1과 작업 브랜치를 유지한다. DINOv2 추론·파인튜닝·자동 병합은 실행하지 않는다.
+
+## 2026-10-14 Phase 2-A — 2차 검수 제안 병합·보류 품질 탐색
+
+**상태: 신규 후보 승인 9·제외 5·보류 4 병합. 전체 후보 승인 14·제외 10·보류 6, 실물 동일성은 전부 pending. Gallery/Query·split 미생성.**
+
+- 사용자 Downloads의 검수 제안 CSV와 근거 문서를 확인했다. 원문은 ChatGPT의 잠정 이미지 판정으로 명시되어 있어 해당 출처·근거·한계를 보존했고 사람의 최종 실물 검증으로 처리하지 않았다.
+- 신규 18개 판정과 제안 pass/fail·빈 품질/시점 항목을 그대로 반영했다. CSV BOM을 지원하고 시점이 미확인인 후보 승인도 기록할 수 있도록 후보 accept와 최종 readiness를 분리했다. 기존 완료 기준을 낮추지는 않았다.
+- 기존 400·428은 pending이다. 400에는 제안 문서의 mask fail 권고와 받침대/비닐 근거를 추가하고, 428의 기존 quality/mask fail은 유지했다. 전체 30개 identity_status는 pending이고 physical/duplicate group·Hard Negative는 전부 빈칸이다.
+- legacy pending-only 운영 CSV와 Git/JSON의 기존 5개 승인 기록 차이를 발견했다. 운영 사본을 history에 보존한 뒤 기존 Git 판정을 기준으로 동기화해 이전 승인을 잃지 않았다.
+- `review-import --candidate-only`로 그룹 임의 지정 금지를 검사해 병합했다. 실제 select가 불완전 검수 오류로 종료됐고 최종 selected/manifest/splits 파일은 생성하지 않았다.
+- 보류 6개에서 아직 받지 않은 12쌍씩, RGB 72장·mask 72장을 추가 확보했다. 전부 CRC32·SHA-256·디코딩을 통과했다. 추가 수신 본문은 9,784,034 bytes였고 전체 이미지 ZIP은 받지 않았다.
+- 전경 선명도·노출·이미지 경계 접촉의 보조 점수로 시퀀스별 상위 6장과 전체 12장 sheet를 생성했다. 점수로 quality/mask/identity pass를 지정하지 않았고 모든 대체 후보는 사람 재검수 대상이다.
+- Python 21/21·Node 9/9 자동 테스트를 통과했다. 검색 재실행은 기존 48개/96개 파일 재사용·이미지 전송 0이었다. 기존 원본·파생·sheet·cache·manifest·Phase 1/베이스라인 등 697개 보호 파일의 해시를 보존했다.
+
+### 필요한 추가 검수
+
+1. 제안 판정의 여행용 적합성, 개별 프레임의 잘림·흐림·가림·노출과 실제 시점 범위를 사람이 확인한다.
+2. 원본 mask의 본체·바퀴·손잡이·태그 보존과 받침대/주변 물체 혼입을 검사한다. 부족한 프레임은 보류/제외하며 자동 점수로 합격시키지 않는다.
+3. 시퀀스 내·사이 실물 동일성 및 중복 근거를 확인한다. 이 검증 전에는 실물 그룹·Hard Negative를 지정하지 않는다.
+4. 실제 완전 검수 그룹이 10개 이상 준비되면 등록 3장·Query 8~12장을 선정해 다시 검수한 뒤 분할·누출 검증을 진행한다. 현재 준비 그룹은 0개다.
+
+- 원문·근거·검색 sheet·개별 검수 양식: `co3dv2-reid/reports/review-round3/REVIEW_ADOPTION.md`
+- 원본 입력 사본·이미지는 Git 제외 `datasets/`에 보존한다.
+- 기존 Draft PR #1과 작업 브랜치를 유지하며 자동 Merge·DINOv2 실행은 하지 않는다.
