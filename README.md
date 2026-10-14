@@ -6,6 +6,8 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 - [DINOv2 베이스라인 코드·사용 방법](dinov2-carrier-baseline/README.md)
 - [기존 회전 영상 예비 실험 보고서](dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md)
 - [CO3Dv2 Suitcase Phase 1 보고서](CO3Dv2_Suitcase_Report.md)
+- [Phase 2-A 데이터 준비 CLI·검수·복원 방법](co3dv2-reid/README.md)
+- [Phase 2-A 실제 파일럿 검증 상태](co3dv2-reid/reports/PHASE2A_PILOT.md)
 - [업로드 파일·원본 해시·제외 목록](IMPORT_INVENTORY.json)
 
 베이스라인의 소스·의존성·실험 CSV와 히스토그램을 보존했습니다. 회전 영상 예비 실험은 촬영 조건이 공유된 소규모 실험이며, 실제 공항 환경의 일반화 성능을 입증하지 않습니다. Phase 2 데이터셋 구축과 새로운 모델 실행은 이번 업로드에서 수행하지 않았습니다.
@@ -23,3 +25,7 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 가져오기 전 iCloud 원본과 베이스라인 폴더에는 `.git`이 없었고, 대상 GitHub 저장소에도 커밋·브랜치가 없었습니다. 이 업로드를 최초 `main` 커밋으로 기록합니다. 기존 연구 날짜와 실험 기록은 원래 문서에 유지했습니다.
 
 CO3D 공식 자료의 출처와 CC BY-NC 4.0 라이선스는 [증빙 설명](CO3Dv2_Suitcase_Evidence/EVIDENCE_README.md)과 [원본 LICENSE](CO3Dv2_Suitcase_Evidence/LICENSE)에 보존했습니다. ABO 문서의 출처와 라이선스는 해당 문서와 증빙 설명을 따릅니다. 이 저장소는 별도의 데이터 이용 권한을 부여하지 않습니다.
+
+## Phase 2-A 진행 상태 — 2026-10-14
+
+최초 업로드 이후 별도 작업 브랜치에서 데이터 준비 파이프라인을 구현했습니다. 로컬 자동 테스트 20개와 공식 서버의 12개 시퀀스 RGB 72장·mask 72장 선택 다운로드, 무결성·중단 복구·동일 manifest 재생성·로컬 복원을 확인했습니다. **사람 검수는 대기 중이며 실제 최종 Gallery/Query·split은 아직 생성하지 않았습니다.** Phase 2-A 전체 완료 또는 최종 평가 데이터셋 구축 완료를 의미하지 않습니다. 기존 Evidence·베이스라인 결과는 보존했고 DINOv2는 실행하지 않았습니다.

@@ -1,0 +1,19 @@
+{
+  "frames": 136667,
+  "mask_paths": 136667,
+  "metadata_archive": {
+    "cdOffset": 26543927,
+    "cdSize": 1991,
+    "directorySha256": "300c60a0c0b5f460d9e371bdf4c7b94b39141d61a8b75c5f9053a3b4fca208a1",
+    "etag": "\"f98e45f301d12e395822460dd0520221-4\"",
+    "lastModified": "Sun, 12 Feb 2023 17:15:57 GMT",
+    "size": 26545940,
+    "url": "https://dl.fbaipublicfiles.com/co3dv2_231130/suitcase_000.zip"
+  },
+  "metadata_zip_sha256": "3e4d31bf46ff1458600a8a598855b959dbdc29dc91ccc5879996ced6973c330c",
+  "non_hidden": 136515,
+  "phase1_expected_zip_sha256": "3e4d31bf46ff1458600a8a598855b959dbdc29dc91ccc5879996ced6973c330c",
+  "release": "co3dv2_231130",
+  "rgb_path_difference": 0,
+  "sequences": 742
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-14",
+  "environment": "local_macos_arm64",
+  "node": {"command": "node --test co3dv2-reid/tests/remote_zip.test.mjs", "passed": 9, "failed": 0, "exit_code": 0},
+  "python": {"command": "python -m unittest discover -s co3dv2-reid/tests -v", "passed": 11, "failed": 0, "exit_code": 0},
+  "gallery_query_split_test_data": "synthetic_fixtures_only",
+  "real_data": {"sequences": 12, "rgb": 72, "masks": 72, "crc_sha_decode": "passed", "human_review": "pending", "final_split": "not_generated"},
+  "preservation": {"phase1_and_baseline_files_checked": 62, "changed": 0},
+  "github_actions": "see_pr_checks_not_inferred_from_local_tests"
+}

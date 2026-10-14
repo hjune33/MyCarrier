@@ -46,3 +46,7 @@ secrets/
 *.npz
 *.pkl
 *.pickle
+
+# Phase 2 raw data, derived previews, indexes, locks and download checkpoints
+/datasets/
+*.part

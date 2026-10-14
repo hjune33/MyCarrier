@@ -154,3 +154,29 @@
 보고서: `CO3Dv2_Suitcase_Report.md`  
 증빙: `CO3Dv2_Suitcase_Evidence.zip` — 원본 메타데이터, 시퀀스별 CSV, 직접 집계 JSON, ZIP 목록, 샘플 및 재현 스크립트.  
 주요 공식 출처: https://github.com/facebookresearch/co3d/blob/main/co3d/links.json
+
+## 2026-10-14 Phase 2-A — 구축 파이프라인 구현·파일럿 검증
+
+**상태: 파이프라인 구현·자동 테스트·소규모 다운로드/복원 검증 완료, 사람 검수 대기. Phase 2-A 전체 및 Phase 2 데이터셋 구축 완료는 아님.**
+
+- `phase2/co3dv2-reid-dataset` 브랜치에 재현 가능한 CLI, 안전한 HTTP Range/ZIP64 추출, CRC32·SHA-256·이미지 디코딩, 제한된 재시도·중단 복구, 후보·대표 시점 선정, mask crop·Contact Sheet, 검수 CSV, manifest·개체 split·미등록·누출 검증, 보존·복원 기능과 자동 테스트를 구현했다.
+- 실제 실행 환경은 로컬 macOS arm64였다. Codex 클라우드의 서버 접근·디스크·지속성은 검증하지 않았다. preflight 당시 로컬 가용 공간은 약 9.8GiB였다.
+- 공식 metadata ZIP 26,545,940 bytes를 복원하고 Phase 1 SHA-256과 일치함을 확인했다. 136,667 프레임·742 시퀀스·비공개 제외 136,515 기록, RGB 경로 차이 0개와 mask 경로 대응을 재확인했다.
+- 설정 조건을 만족한 680개 후보에서 seed 42로 12개 시퀀스를 선정했다. 실제 다운로드는 RGB 72장·mask 72장이며 전부 CRC32·SHA-256·디코딩을 통과했다. 전체 이미지 ZIP은 받지 않았다.
+- 8개 파일 뒤 의도적으로 중단하고 재실행해 8개 재사용·136개 추가 다운로드를 확인했다. 후속 재실행은 144개 재사용·이미지 전송 0 bytes였고 preview manifest가 동일했다.
+- 시퀀스별 Contact Sheet 12개·overview 1개와 검수 CSV를 생성했다. pending 12개를 실제 import했고 최종 split 생성 차단을 확인했다. **실물 동일성·여행용 여부·시각 품질은 아직 사람이 승인하지 않았다.**
+- 로컬 Node 9/9·Python 11/11 자동 테스트를 통과했다. Gallery/Query·개체 분할·미등록·누출 차단·manifest 재현은 합성 fixture로 검증했으며 실제 후보의 최종 구성은 검수 후에 진행한다.
+- 별도 로컬 폴더로 401개 파일·207,874,403 bytes를 복사해 해시를 대조했고 새 프로세스에서 72쌍을 재검증했다. 다음 세션 지속성·외부 백업·클라우드 저장은 미확인이다.
+- 기존 Phase 1 Evidence·DINOv2 베이스라인 62개 파일의 SHA-256이 유지됐다. 모델 추론·학습·파인튜닝은 실행하지 않았다.
+
+### 남은 작업과 다음 단계
+
+1. 사용자가 Contact Sheet·검수 CSV로 여행용 여부, 품질, 시점, mask, 실물 동일성·중복 의심과 Hard Negative를 검수한다.
+2. 승인된 그룹에서 등록 3장·Query 8~12장을 추가 선정하고 다시 검수한 뒤 실제 split·누출 검증을 완료한다. 합격 그룹이 10개 미만이면 후보를 보충한다.
+3. 다음 실행에서 데이터 보존·복원을 확인한다. 불명확한 저장 환경에서는 파일럿까지만 진행한다.
+4. Phase 2-B에서 초기 목표 50개 검수 그룹을 확보한다. 50개를 충분한 평가 표본으로 가정하지 않고 Validation/Test 미등록·Hard Negative 규모와 독립 촬영 조건을 Phase 3 전에 재검토한다.
+
+- 사용 방법: `co3dv2-reid/README.md`
+- 실제 검증·한계: `co3dv2-reid/reports/PHASE2A_PILOT.md`
+- 소용량 증빙: `co3dv2-reid/reports/pilot/`
+- 원본·파생 데이터: Git 제외 `datasets/co3dv2-pilot/`, 복원 시험 사본 `datasets/co3dv2-pilot-restored/`.

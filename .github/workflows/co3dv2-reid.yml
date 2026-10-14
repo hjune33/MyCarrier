@@ -1,0 +1,22 @@
+name: CO3Dv2 preparation tests
+on:
+  push:
+    paths: ['co3dv2-reid/**', '.github/workflows/co3dv2-reid.yml']
+  pull_request:
+    paths: ['co3dv2-reid/**', '.github/workflows/co3dv2-reid.yml']
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r co3dv2-reid/requirements.txt
+      - run: node --test co3dv2-reid/tests/remote_zip.test.mjs
+      - run: python -m unittest discover -s co3dv2-reid/tests -v

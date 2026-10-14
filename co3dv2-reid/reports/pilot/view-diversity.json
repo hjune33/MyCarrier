@@ -1,0 +1,74 @@
+{
+  "31_1262_4177": {
+    "frames": 6,
+    "max_pair_angle_deg": 81.50214119636199,
+    "min_pair_angle_deg": 31.27723937507077,
+    "visual_review": "pending"
+  },
+  "31_1359_4114": {
+    "frames": 6,
+    "max_pair_angle_deg": 105.55488473115885,
+    "min_pair_angle_deg": 34.289436271064694,
+    "visual_review": "pending"
+  },
+  "387_46785_93116": {
+    "frames": 6,
+    "max_pair_angle_deg": 117.7701876124836,
+    "min_pair_angle_deg": 37.26496561868108,
+    "visual_review": "pending"
+  },
+  "400_51412_101057": {
+    "frames": 6,
+    "max_pair_angle_deg": 122.57871929518774,
+    "min_pair_angle_deg": 38.1314016669384,
+    "visual_review": "pending"
+  },
+  "402_52476_102859": {
+    "frames": 6,
+    "max_pair_angle_deg": 52.07347571912676,
+    "min_pair_angle_deg": 16.958918845302698,
+    "visual_review": "pending"
+  },
+  "404_53724_104759": {
+    "frames": 6,
+    "max_pair_angle_deg": 119.95694769600432,
+    "min_pair_angle_deg": 38.04461386056502,
+    "visual_review": "pending"
+  },
+  "422_58640_113583": {
+    "frames": 6,
+    "max_pair_angle_deg": 102.56550935555916,
+    "min_pair_angle_deg": 33.36124707841292,
+    "visual_review": "pending"
+  },
+  "428_60182_117245": {
+    "frames": 6,
+    "max_pair_angle_deg": 98.38705118008716,
+    "min_pair_angle_deg": 13.284010101470734,
+    "visual_review": "pending"
+  },
+  "430_60659_118436": {
+    "frames": 6,
+    "max_pair_angle_deg": 66.09385887725186,
+    "min_pair_angle_deg": 23.12034662780682,
+    "visual_review": "pending"
+  },
+  "48_2727_7938": {
+    "frames": 6,
+    "max_pair_angle_deg": 55.96187521708935,
+    "min_pair_angle_deg": 20.499499699083295,
+    "visual_review": "pending"
+  },
+  "50_2927_8635": {
+    "frames": 6,
+    "max_pair_angle_deg": 58.77248764112075,
+    "min_pair_angle_deg": 21.3378530783542,
+    "visual_review": "pending"
+  },
+  "50_2955_8874": {
+    "frames": 6,
+    "max_pair_angle_deg": 89.0150405554418,
+    "min_pair_angle_deg": 31.618646650496764,
+    "visual_review": "pending"
+  }
+}

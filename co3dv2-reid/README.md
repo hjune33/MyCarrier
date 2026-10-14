@@ -1,0 +1,118 @@
+# CO3Dv2 Re-ID Phase 2-A
+
+CO3Dv2 suitcase의 **데이터 준비** 도구입니다. DINOv2·PyTorch·모델 다운로드는 실행하지 않습니다. Phase 1 Evidence는 그대로 보존하고 `remote_zip.mjs`의 Range·ZIP64 추출 로직을 이 폴더에서 확장했습니다.
+
+Phase 2-A는 10~20개 시퀀스의 파이프라인 파일럿입니다. 최종 50개 검수 그룹 확보는 Phase 2-B이며, 50개도 충분한 성능 평가 표본이라고 가정하지 않습니다. 현재 실제 실행 결과는 [파일럿 보고서](reports/PHASE2A_PILOT.md)를 참고하세요.
+
+## 설치·실행
+
+Python **3.12 권장, 최소 3.11**, Node.js **22**가 필요합니다. Python 의존성은 Pillow·NumPy뿐입니다.
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r co3dv2-reid/requirements.txt
+.venv/bin/python co3dv2-reid/cli.py preflight
+.venv/bin/python co3dv2-reid/cli.py metadata
+.venv/bin/python co3dv2-reid/cli.py preview
+.venv/bin/python co3dv2-reid/cli.py verify
+```
+
+기본 데이터 위치는 저장소의 `datasets/co3dv2-pilot/`입니다. 모든 명령에서 `--data-root`·`--config`는 하위 명령 **앞**에 지정합니다. 설정이 달라지면 새 데이터 루트를 사용합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py --data-root /persistent/path/pilot --config co3dv2-reid/config.json preview
+```
+
+공식 메타데이터 ZIP은 약 26.5MB이며 Phase 1 SHA-256과 대조합니다. 공식 배포 링크는 보존된 `CO3Dv2_Suitcase_Evidence/links.json`을 사용해 release를 고정합니다. 서버의 동일 URL 내용이 바뀌면 중단합니다. 대용량 이미지 ZIP은 중앙 목록과 선택 멤버만 받습니다. multipart ETag는 MD5로 해석하지 않습니다. CRC32·자체 SHA-256은 공개 배포 checksum과 구분합니다.
+
+선정은 비공개 `test_unseen` 제외, RGB·mask 경로 대응, 공개 유효 프레임 20장·짧은 변 256px 이상이 기본입니다. seed 42로 후보 순서를 고정하고 카메라 중심 `-T @ R.T`의 방향 간 거리를 사용합니다. 시간 간격은 유효 시간 범위의 5% 이상입니다. 카메라 원점 기준 상대 방향은 정면·측면의 정답이 아니므로 사람이 확인해야 합니다. 충분한 프레임을 선택할 수 없으면 오류를 반환하며 조건을 자동 완화하지 않습니다.
+
+최초 preview는 12개 시퀀스 × 6개 RGB·mask 쌍입니다. 아직 검수되지 않은 후보이며 실물 ID·split은 부여하지 않습니다. 필요하면 **새 설정·새 데이터 루트**로 다른 seed 또는 최대 20개 후보를 추가 검토합니다.
+
+## 사람 검수
+
+`contact-sheets/overview.jpg`에서 후보 목록을 확인한 뒤 `<sequence_name>.jpg`의 6행을 검수합니다. 각 행은 원본 RGB, 전경 mask overlay, 회색 배경 전경 crop입니다. 원본 RGB·soft mask는 그대로 보존됩니다. crop은 mask 임계값 128·bbox 여백 5%·배경 RGB 128로 생성합니다.
+
+`review.csv`의 열과 허용 값:
+
+| 열 | 입력 |
+|---|---|
+| `sequence_name` | 생성된 ID 그대로 유지 |
+| `status` | `pending`, `accept`, `reject` |
+| `travel_suitcase` | 여행용 캐리어이면 `pass`, 아니면 `fail` |
+| `quality`, `view_diversity`, `mask_quality` | 통과 `pass`, 실패 `fail` |
+| `physical_group` | 사람이 검토한 실물 그룹 ID. 영문·숫자·`_`·`-` |
+| `duplicate_group` | 동일 실물 의심 관계 ID, 없으면 빈칸 |
+| `hard_negative_with` | 다른 실물로 검토된 유사 후보의 sequence ID. 여러 개는 `;`로 구분 |
+| `identity_evidence` | 같은 시퀀스 내 일관성·태그·손상·손잡이 등 판단 근거와 한계 |
+| `reason`, `reviewer`, `reviewed_at` | 판정 이유, 실제 검수자, 날짜 |
+
+승인 시 4개 품질 항목 모두 `pass`, 실물 그룹과 판단 근거가 필요합니다. 서로 비슷하다는 이유만으로 같은 실물로 병합하거나 Hard Negative로 확정하지 마세요. 구분 근거가 없으면 `pending` 또는 `reject`로 유지합니다. 동일 실물 의심 관계가 서로 다른 실물 그룹에 남아 있으면 최종 split을 차단합니다.
+
+검수 파일은 원본 데이터 루트의 CSV 또는 Git 관리용 `reports/pilot/review.csv` 중 **한 파일을 정해 편집**하고 해당 경로를 import하세요. snapshot은 기존 검수 CSV를 덮어쓰지 않습니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py review-import --review-csv datasets/co3dv2-pilot/review.csv
+.venv/bin/python co3dv2-reid/cli.py select
+.venv/bin/python co3dv2-reid/cli.py download
+# 추가 선정된 프레임 Contact Sheet를 사람이 다시 검수한 뒤에만 실행
+.venv/bin/python co3dv2-reid/cli.py split --frames-reviewed
+.venv/bin/python co3dv2-reid/cli.py verify
+```
+
+`--frames-reviewed`는 사람이 추가 프레임의 품질·시점·유사 중복을 확인했다는 선언입니다. 자동화에서 실제 데이터에 임의로 켜지 마세요. 등록 3장·Query 10장이 기본이며, 다른 Query 수는 8~12 사이로 설정할 수 있습니다. 선택 프레임에 문제를 발견하면 승인 상태를 바꾸고 새 데이터셋 버전으로 재선정하세요. 현재 CLI는 개별 프레임의 수동 대체 편집을 제공하지 않습니다.
+
+최종 split은 최소 10개 검수 그룹과 모든 후보의 `accept/reject` 판정이 있어야 생성합니다. Train/Validation/Test 40/30/30을 최대 나머지 방식으로 배정합니다. Validation·Test 각각 약 20%, 최소 1개는 미등록 Query 전용입니다. 확인된 같은 실물의 여러 시퀀스는 같은 그룹으로 묶고, 파일럿에서는 정렬상 첫 번째 시퀀스의 프레임을 사용합니다. 서로 다른 촬영 세션을 활용하는 평가는 Phase 2-B/3에서 별도로 설계해야 합니다.
+
+Hard Negative 쌍은 검수 입력에서만 가져옵니다. v1 분할은 결정적 그룹 배정이며 Hard Negative를 강제로 같은 split에 모으지 않습니다. split 내부에서 남은 쌍을 기록하므로 부족할 수 있습니다. Validation·Test 각각 3쌍 목표의 미달 여부를 후속 평가 전에 확인하세요. RGB difference hash는 유사 프레임·개체 비교를 위한 제안이며 실물 동일성의 증명이 아닙니다.
+
+## 안전·복구
+
+전송 상한 1GiB, 데이터 루트 상한 2GiB, 디스크 여유 5GiB를 유지합니다. 재시도 전송도 누적 `transfer.json` 예산에 포함됩니다. 현재 다운로드는 **직렬 1 worker**로 실행하며 설정의 concurrency 4는 상한입니다. 상태·예산 기록의 동시 쓰기 충돌을 피합니다. 대용량 전체 이미지 ZIP 다운로드 fallback은 없습니다.
+
+Range 상태·범위·길이·ETag, ZIP64 경계·압축 방식·경로, 출력 크기·CRC32를 검사합니다. 다운로드 후 SHA-256 sidecar를 저장하고 Python에서 전체 이미지 디코딩·RGB/mask 크기·빈 mask·검은 placeholder를 검사합니다. 완료 파일은 크기·CRC·SHA로 재검증해 재사용하고 손상 파일은 다시 받습니다. `.part`는 완료 파일로 인정하지 않습니다. timeout·429·5xx·짧은 응답 및 멤버 무결성 오류는 제한된 횟수로 재시도합니다. 잘못된 Range·원본 변경·예산 부족은 즉시 중단합니다.
+
+실제 중단 복원 시험:
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py preview --stop-after 8
+# 제어된 중단: 의도적으로 exit 1. 다음 실행은 검증된 8개를 재사용
+.venv/bin/python co3dv2-reid/cli.py preview
+```
+
+같은 데이터 루트의 동시 CLI·다운로드는 lock으로 차단합니다. OS 강제 종료 후 lock이 남으면 해당 PID가 종료됐는지 확인하고 복구합니다. 살아 있거나 다른 프로세스가 PID를 재사용한 경우 자동 삭제하지 않습니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py recover-lock --lock-file cli.lock --confirm-stale
+.venv/bin/python co3dv2-reid/cli.py recover-lock --lock-file download.lock --confirm-stale
+```
+
+## 보존·다음 실행에서 복원
+
+클라우드 실행 여부·인터넷·디스크·mount·작업 후 파일 보존 정책은 실제 환경에서 먼저 확인해야 합니다. `preflight`는 macOS이면 로컬로 표시하고, 그 밖의 플랫폼은 클라우드라고 추정하지 않고 `unconfirmed`로 기록합니다. 지속성 자동 보장은 없습니다. 불명확하면 파일럿까지만 진행합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py export --destination datasets/co3dv2-pilot-restored
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-pilot-restored verify
+```
+
+export는 cache·원본·파생 이미지·manifest·검수 상태를 새 폴더로 복사하고 파일별 SHA-256을 대조합니다. 같은 물리 디스크로의 복사는 복원 기능 시험이며, 디스크 장애 대비 백업이 아닙니다. 실제 지속 mount·외부 디스크·사용자 다운로드 위치에 인계 후 해당 위치에서 다시 검증하세요. 클라우드 세션 종료 전 외부에 인계하지 못했다면 다음 실행에서 보존된다고 주장하지 않습니다.
+
+같은 로컬 경로가 남아 있으면 다음 실행에서 `verify`하고 `preview`를 재실행해 완료 파일을 재사용할 수 있습니다. 데이터가 사라진 경우 동일 config로 `metadata → preview`를 재실행하고 Git의 preview manifest와 해시를 대조합니다. 사람 검수 CSV도 다시 import해야 합니다. 서버 내용 변경 시 이전 offset을 사용하지 않고 중단합니다.
+
+Git에는 원본 이미지·mask·crop·Contact Sheet·metadata ZIP·전체 중앙 목록·cache·lock을 올리지 않습니다. 소용량 증빙만 명시적으로 snapshot합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py snapshot --destination co3dv2-reid/reports/pilot
+```
+
+snapshot의 preview manifest는 `identity_confirmed=false`, `split=null`입니다. 최종 manifest는 검수 완료 후에만 생깁니다. 추출물·Contact Sheet는 CO3D 출처·CC BY-NC 4.0·변환 규칙을 함께 보존해 비상업 연구용으로 관리합니다. 원본 LICENSE는 데이터 루트의 `suitcase/LICENSE`와 Phase 1 Evidence에 있습니다.
+
+## 테스트
+
+```bash
+node --test co3dv2-reid/tests/remote_zip.test.mjs
+.venv/bin/python -m unittest discover -s co3dv2-reid/tests -v
+```
+
+자동 테스트의 identity·승인·Gallery/Query는 **합성 fixture**입니다. 실제 사용자 검수가 완료됐다는 근거로 사용하지 않습니다. CI는 공식 서버 대량 다운로드·모델 실행 없이 로컬 HTTP 서버로 테스트합니다. 실제 Linux CI 통과 여부는 GitHub Actions 결과를 따로 확인합니다.

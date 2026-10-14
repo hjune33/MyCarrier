@@ -1,0 +1,7 @@
+{
+  "bytes": 207874403,
+  "cross_session_persistence": "not_verified",
+  "destination": "datasets/co3dv2-pilot-restored",
+  "files": 401,
+  "sha256_copy_check": "passed"
+}
