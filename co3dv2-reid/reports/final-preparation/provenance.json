@@ -1,0 +1,25 @@
+{
+  "chatgpt_prioritized_count": 82,
+  "chatgpt_priority_native_reviewed": 82,
+  "contact_sheet_pages": 10,
+  "final_approved_groups": 0,
+  "final_manifest_generated": false,
+  "final_split_generated": false,
+  "inputs_sha256": {
+    "co3dv2-reid/reports/approved-inspection/frame-review.ai-proposal.csv": "bab043569fd5acff7aca434e50b8c1ba99359642e682ddb553058769f3029d32",
+    "co3dv2-reid/reports/approved-inspection/frame-review.csv": "df9436a6c9cb920d48c17676c60aa25e7c5ed02637172b233cf13e99fd38e74b",
+    "co3dv2-reid/reports/approved-inspection/identity-review.ai-proposal.csv": "8c9784067b31f5c420f5a0e19e2b7afe7c9b464d47a028f131239066921687ce",
+    "co3dv2-reid/reports/approved-inspection/identity-review.csv": "1caf8a323c11e5d9eb435d5c5f664c70354f0e3d0b18398535bb66b51a516639",
+    "co3dv2-reid/reports/final-preparation/native-observations.json": "181a921617dadf77206ebf680feab3e62661c227ae904063be9cb24bf0be0cd4",
+    "co3dv2-reid/reports/final-preparation/sources/MyCarrier_Phase2A_14_frame_visual_proposals.csv": "4fe29a3fa6b2fcff757f841fd5a7524b148644737e9f3e4da00a27e74f6d0ae8",
+    "co3dv2-reid/reports/final-preparation/sources/MyCarrier_Phase2A_91_identity_visual_proposals.csv": "77bfc10a5df2f092c2bb8de6390fb0e662004ea9b66b7fb3795506b6fec43bb3",
+    "co3dv2-reid/reports/final-preparation/sources/MyCarrier_Phase2A_inspection_visual_review.md": "6f37db59b5623171cb9ccd79b88f7a3e17a4d9f73364afacbfa82146e000a5d5",
+    "datasets/co3dv2-approved-inspection/inspection/proposed-frames.json": "a70d1f0b46471e015a50503ab684b85720b5ddfdd296246ee2e8cec3c4bf636f"
+  },
+  "native_observation_count": 113,
+  "network_transfer_bytes": 0,
+  "planned_compressed_payload_bytes": 1388849,
+  "planned_pairs": 16,
+  "planned_uncompressed_storage_bytes": 1420898,
+  "source_frame_count": 182
+}

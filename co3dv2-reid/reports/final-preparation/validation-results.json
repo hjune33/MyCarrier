@@ -1,0 +1,37 @@
+{
+  "python_tests": {
+    "passed": 34,
+    "total": 34,
+    "synthetic_approval_only": true
+  },
+  "node_tests": {
+    "passed": 9,
+    "total": 9,
+    "initial_sandbox_loopback_failure": "EPERM, retried with authorized loopback server"
+  },
+  "real_pairs": 182,
+  "real_rgb": 182,
+  "real_mask": 182,
+  "official_id_path_mapping": "passed",
+  "crc32_sha256_decode_dimensions": "passed",
+  "native_ai_reviewed_frames": 113,
+  "chatgpt_priority_native_reviewed": 82,
+  "preserved_existing_file_count": 2472,
+  "preserved_sha256_changes": 0,
+  "replay_file_count": 159,
+  "replay_sha256_changes": 0,
+  "actual_sequence_review": {
+    "accept": 14,
+    "reject": 10,
+    "pending": 6,
+    "ready_groups": 0
+  },
+  "actual_split_gate": "blocked: minimum 10 fully reviewed groups",
+  "actual_manifest_gate": "blocked: unreviewed final identity",
+  "human_frame_approvals": 0,
+  "human_pair_relations_pending": 91,
+  "data_network_transfer_bytes": 0,
+  "additional_pairs_downloaded": 0,
+  "final_dataset_generated": false,
+  "models_executed": false
+}

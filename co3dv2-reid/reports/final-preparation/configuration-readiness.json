@@ -1,0 +1,733 @@
+{
+  "188_20330_37693": {
+    "rgb": {
+      "available_candidate_frames": 10,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        51,
+        85,
+        153
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 1,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        1,
+        27,
+        39,
+        62,
+        97,
+        109,
+        120
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6906865671641791,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 5,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        153,
+        85,
+        120
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 6,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        97,
+        109
+      ],
+      "semantic_views": [
+        "back",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6906865671641791,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "188_20349_38443": {
+    "rgb": {
+      "available_candidate_frames": 11,
+      "checked_frames": 13,
+      "combined_count_view_proposal": true,
+      "final_ready": false,
+      "gallery": [
+        134,
+        73,
+        24
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 0,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        1,
+        43,
+        94,
+        111,
+        122,
+        155,
+        173,
+        185
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 2.5210746268656714,
+      "three_plus_eight_count_possible": true,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 11,
+      "checked_frames": 13,
+      "combined_count_view_proposal": true,
+      "final_ready": false,
+      "gallery": [
+        134,
+        73,
+        24
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 0,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        1,
+        43,
+        94,
+        111,
+        122,
+        155,
+        173,
+        185
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 2.5210746268656714,
+      "three_plus_eight_count_possible": true,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "247_26504_52260": {
+    "rgb": {
+      "available_candidate_frames": 10,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1,
+        59,
+        185
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 1,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        47,
+        71,
+        92,
+        104,
+        152,
+        164,
+        197
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6562587064676618,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 5,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        185,
+        59,
+        164
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 6,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        71,
+        152
+      ],
+      "semantic_views": [
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6562587064676618,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "31_1262_4177": {
+    "rgb": {
+      "available_candidate_frames": 3,
+      "checked_frames": 5,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        94,
+        1,
+        70
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 8,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "top"
+      ],
+      "temporal_gap_seconds": 1.0239850746268657,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 2,
+      "checked_frames": 5,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        94,
+        1
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 9,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "top"
+      ],
+      "temporal_gap_seconds": 1.0239850746268657,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "402_52476_102859": {
+    "rgb": {
+      "available_candidate_frames": 2,
+      "checked_frames": 5,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        105,
+        53
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 9,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "top"
+      ],
+      "temporal_gap_seconds": 0.7268805970149255,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 5,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        105
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "top"
+      ],
+      "temporal_gap_seconds": 0.7268805970149255,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "403_52904_103279": {
+    "rgb": {
+      "available_candidate_frames": 5,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1,
+        119,
+        37
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 6,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        94,
+        107
+      ],
+      "semantic_views": [
+        "back",
+        "front"
+      ],
+      "temporal_gap_seconds": 0.5726417910447761,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        37
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.5726417910447761,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "407_54893_105739": {
+    "rgb": {
+      "available_candidate_frames": 3,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        202,
+        68,
+        114
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 8,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.47950000000000004,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        202
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.47950000000000004,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "420_58281_112667": {
+    "rgb": {
+      "available_candidate_frames": 1,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.25683582089552237,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 0,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 11,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [],
+      "temporal_gap_seconds": 0.25683582089552237,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "422_58640_113583": {
+    "rgb": {
+      "available_candidate_frames": 9,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        70,
+        82,
+        141
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 2,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        1,
+        27,
+        51,
+        122,
+        159,
+        196
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 1.3911940298507464,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 0,
+      "checked_frames": 13,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 11,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [],
+      "temporal_gap_seconds": 1.3911940298507464,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "428_60218_117493": {
+    "rgb": {
+      "available_candidate_frames": 1,
+      "checked_frames": 8,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 1.2096716417910447,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 8,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 1.2096716417910447,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "480_68481_133013": {
+    "rgb": {
+      "available_candidate_frames": 1,
+      "checked_frames": 6,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        131
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6642686567164179,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 6,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        131
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "side"
+      ],
+      "temporal_gap_seconds": 0.6642686567164179,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "48_2727_7938": {
+    "rgb": {
+      "available_candidate_frames": 2,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        202,
+        69
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 9,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.35850000000000004,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 1,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        69
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "front"
+      ],
+      "temporal_gap_seconds": 0.35850000000000004,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "501_72095_140314": {
+    "rgb": {
+      "available_candidate_frames": 1,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 10,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [
+        "top"
+      ],
+      "temporal_gap_seconds": 0.8238507462686567,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 0,
+      "checked_frames": 4,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 11,
+      "multi_view_evidence": false,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [],
+      "semantic_views": [],
+      "temporal_gap_seconds": 0.8238507462686567,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  },
+  "50_2955_8874": {
+    "rgb": {
+      "available_candidate_frames": 5,
+      "checked_frames": 8,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1,
+        92,
+        139
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 6,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        46,
+        74
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.5678407960199005,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    },
+    "rgb_mask": {
+      "available_candidate_frames": 4,
+      "checked_frames": 8,
+      "combined_count_view_proposal": false,
+      "final_ready": false,
+      "gallery": [
+        1,
+        92,
+        139
+      ],
+      "human_quality_approved": false,
+      "identity_status": "pending",
+      "minimum_additional_frames_by_count": 7,
+      "multi_view_evidence": true,
+      "near_duplicate_dhash_threshold": 6,
+      "query": [
+        74
+      ],
+      "semantic_views": [
+        "back",
+        "front",
+        "side"
+      ],
+      "temporal_gap_seconds": 0.5678407960199005,
+      "three_plus_eight_count_possible": false,
+      "total_frames": 13,
+      "view_independence_human": "pending"
+    }
+  }
+}

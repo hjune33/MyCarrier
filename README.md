@@ -11,6 +11,7 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 - [Phase 2-A 사용자 검수 반영·신규 18개 후보](co3dv2-reid/reports/review-round2/REVIEW_ROUND2.md)
 - [2차 검수 제안 병합·보류 품질 탐색·추가 완료 조건](co3dv2-reid/reports/review-round3/REVIEW_ADOPTION.md)
 - [승인 후보 14개 정밀 분석·등록/Query 제안·사용자 검수 안내](co3dv2-reid/reports/approved-inspection/APPROVED_CANDIDATES.md)
+- [최종 준비: 원본 113프레임 검토·두 AI 제안 통합·남은 검수](co3dv2-reid/reports/final-preparation/FINAL_PREPARATION.md)
 - [업로드 파일·원본 해시·제외 목록](IMPORT_INVENTORY.json)
 
 베이스라인의 소스·의존성·실험 CSV와 히스토그램을 보존했습니다. 회전 영상 예비 실험은 촬영 조건이 공유된 소규모 실험이며, 실제 공항 환경의 일반화 성능을 입증하지 않습니다. Phase 2 데이터셋 구축과 새로운 모델 실행은 이번 업로드에서 수행하지 않았습니다.

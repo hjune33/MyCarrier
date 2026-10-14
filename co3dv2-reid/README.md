@@ -185,3 +185,18 @@ node --test co3dv2-reid/tests/remote_zip.test.mjs
 ```
 
 자동 테스트의 identity·승인·Gallery/Query는 **합성 fixture**입니다. 실제 사용자 검수가 완료됐다는 근거로 사용하지 않습니다. CI는 공식 서버 대량 다운로드·모델 실행 없이 로컬 HTTP 서버로 테스트합니다. 실제 Linux CI 통과 여부는 GitHub Actions 결과를 따로 확인합니다.
+
+## 원본 검토와 평가 준비 · 최종 승인 대기
+
+[최종 준비 보고서](reports/final-preparation/FINAL_PREPARATION.md)는 기존 14개/182쌍을 재검증하고 Codex·ChatGPT·원본 사용자 판정을 별도 출처로 통합합니다. `prepare_evaluation.py`는 네트워크 다운로드·모델 실행·실제 split 생성 없이 작동합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/prepare_evaluation.py \
+  --observations co3dv2-reid/reports/final-preparation/native-observations.json
+```
+
+공식 메타데이터/중앙 디렉터리/원본 이미지·마스크가 복원된 데이터 루트가 필요합니다. Git 보존 `reports/final-preparation/sources/`는 ChatGPT 입력의 기본값이며 원본 운영 CSV는 덮어쓰지 않습니다. CSV 경로·annotation ID를 확인하고, CLI lock 중 실행을 막습니다.
+
+로컬 검수 화면은 `datasets/co3dv2-approved-inspection/final-preparation/index.html`입니다. 우선 5개 재선정 Contact Sheet 10페이지와 원본/1:1 확대, 구조 비교 3쌍을 제공합니다. 첫 검수는 188_20349의 11장과 실제 시점·mask 품질로 좁힙니다. 통합 AI CSV를 사람 판정으로 import하지 마세요. 기존 Git 관리 `approved-inspection/frame-review.csv`와 `identity-review.csv`에 실제 사용자 판정을 기록합니다.
+
+113프레임 원본 AI 관찰 중 ChatGPT 우선 82장을 모두 포함했습니다. 제안 수량만으로 3+8이 가능한 우선 후보는 한 개이며 모든 실물 관계는 pending, 완전 검수 그룹 0입니다. 대체 16쌍은 metadata-only 계획으로 다운로드하지 않았습니다. Final Gallery/Query/split/manifest와 Phase 2-B/모델 평가는 아직 미완료입니다.

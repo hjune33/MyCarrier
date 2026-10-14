@@ -1,0 +1,4522 @@
+[
+  {
+    "file": "native-details/188_20330_37693/1.png",
+    "frame_number": 1,
+    "image": "suitcase/188_20330_37693/images/frame000001.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          234,
+          184,
+          746,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          234,
+          552,
+          746,
+          872
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          234,
+          852,
+          746,
+          1172
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "93e635ce92176eb4fd3bfe25758d4bd58529f26b73de4030cf31ac445786f4c1"
+  },
+  {
+    "file": "native-details/188_20330_37693/27.png",
+    "frame_number": 27,
+    "image": "suitcase/188_20330_37693/images/frame000027.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000027.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          369,
+          184,
+          881,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          369,
+          715,
+          881,
+          1035
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          369,
+          1071,
+          881,
+          1391
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "729698345dee79c84d3e43744121bbc6345beb7c371b82fe9f629bc09c6d8ce9"
+  },
+  {
+    "file": "native-details/188_20330_37693/39.png",
+    "frame_number": 39,
+    "image": "suitcase/188_20330_37693/images/frame000039.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000039.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          291,
+          184,
+          803,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          291,
+          759,
+          803,
+          1079
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          291,
+          1150,
+          803,
+          1470
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "6f37acbf92aeef1bde2696aad32803ca44fa5219f1dcdabe11f23c2822d0a536"
+  },
+  {
+    "file": "native-details/188_20330_37693/51.png",
+    "frame_number": 51,
+    "image": "suitcase/188_20330_37693/images/frame000051.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000051.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          323,
+          184,
+          835,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          323,
+          791,
+          835,
+          1111
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          323,
+          1208,
+          835,
+          1528
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "9a4be0e7135308e5865f1d4c2ed47735874f68b0fbafed4db580161c6c9540bb"
+  },
+  {
+    "file": "native-details/188_20330_37693/62.png",
+    "frame_number": 62,
+    "image": "suitcase/188_20330_37693/images/frame000062.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000062.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          316,
+          184,
+          828,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          316,
+          790,
+          828,
+          1110
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          316,
+          1201,
+          828,
+          1521
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "89b308fc2640ecab5f8208c0254d9cfb3aa638c3ca10f7885aeac6476d4e57f0"
+  },
+  {
+    "file": "native-details/188_20330_37693/85.png",
+    "frame_number": 85,
+    "image": "suitcase/188_20330_37693/images/frame000085.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000085.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          359,
+          184,
+          871,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          359,
+          805,
+          871,
+          1125
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          359,
+          1192,
+          871,
+          1512
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "f4e03bdba786dc9b67c7d7bf9f0ae5d9bc4f5e14b8eb15ac83c1e40473b72afe"
+  },
+  {
+    "file": "native-details/188_20330_37693/97.png",
+    "frame_number": 97,
+    "image": "suitcase/188_20330_37693/images/frame000097.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000097.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          263,
+          184,
+          775,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          263,
+          778,
+          775,
+          1098
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          263,
+          1127,
+          775,
+          1447
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "b2079d2417138783cb856f83c099aeae103422ac8b24f21882a48023dcadae53"
+  },
+  {
+    "file": "native-details/188_20330_37693/109.png",
+    "frame_number": 109,
+    "image": "suitcase/188_20330_37693/images/frame000109.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000109.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          317,
+          184,
+          829,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          317,
+          705,
+          829,
+          1025
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          317,
+          972,
+          829,
+          1292
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "55964ae771c911c6768e383df38787228229a9c60fe1d556cbb66df9bc3f1cf1"
+  },
+  {
+    "file": "native-details/188_20330_37693/120.png",
+    "frame_number": 120,
+    "image": "suitcase/188_20330_37693/images/frame000120.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000120.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          226,
+          184,
+          738,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          226,
+          717,
+          738,
+          1037
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          226,
+          1002,
+          738,
+          1322
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "5962e64c3b1080b634213e6d0bd7e8ca932071c2a07ea2ef19633ce83df96c22"
+  },
+  {
+    "file": "native-details/188_20330_37693/132.png",
+    "frame_number": 132,
+    "image": "suitcase/188_20330_37693/images/frame000132.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000132.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          448,
+          184,
+          960,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          448,
+          777,
+          960,
+          1097
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          448,
+          1117,
+          960,
+          1437
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "82b97c974d7ba2844d2193520c459ed2a680d71e0c981130d4c92e1d138e098f"
+  },
+  {
+    "file": "native-details/188_20330_37693/153.png",
+    "frame_number": 153,
+    "image": "suitcase/188_20330_37693/images/frame000153.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000153.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          286,
+          184,
+          798,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          286,
+          738,
+          798,
+          1058
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          286,
+          1094,
+          798,
+          1414
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "892c56ca3dfc88be0ecc1747a75d62825c08ba708ebcffae9b9e0a99d484ec06"
+  },
+  {
+    "file": "native-details/188_20330_37693/173.png",
+    "frame_number": 173,
+    "image": "suitcase/188_20330_37693/images/frame000173.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000173.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          266,
+          184,
+          778,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          266,
+          847,
+          778,
+          1167
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          266,
+          1215,
+          778,
+          1535
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "f734d21bba253c972a746b80e4751f9dc111cf68e6c94ff49bee7036eb8c8ea7"
+  },
+  {
+    "file": "native-details/188_20330_37693/185.png",
+    "frame_number": 185,
+    "image": "suitcase/188_20330_37693/images/frame000185.jpg",
+    "mask": "suitcase/188_20330_37693/masks/frame000185.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          417,
+          184,
+          929,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          417,
+          650,
+          929,
+          970
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          417,
+          972,
+          929,
+          1292
+        ]
+      }
+    ],
+    "sequence_name": "188_20330_37693",
+    "sha256": "13267be6d6cc304f6c305d2008c121e95e6e6ebd0e030ac5c611b5996ae84f92"
+  },
+  {
+    "file": "native-details/188_20349_38443/1.png",
+    "frame_number": 1,
+    "image": "suitcase/188_20349_38443/images/frame000001.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          110,
+          124,
+          622,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          110,
+          533,
+          622,
+          853
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          110,
+          782,
+          622,
+          1102
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "c352a24035126ba38abd0aa4c3c6d45ac795e00dae4a6d7d9582025883dd72d4"
+  },
+  {
+    "file": "native-details/188_20349_38443/13.png",
+    "frame_number": 13,
+    "image": "suitcase/188_20349_38443/images/frame000013.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000013.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          72,
+          124,
+          584,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          72,
+          496,
+          584,
+          816
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          72,
+          731,
+          584,
+          1051
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "54d2aa8c935cd82308433d3bba9431537e985189f164bebd20c9137351988d05"
+  },
+  {
+    "file": "native-details/188_20349_38443/24.png",
+    "frame_number": 24,
+    "image": "suitcase/188_20349_38443/images/frame000024.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000024.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          64,
+          124,
+          576,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          64,
+          509,
+          576,
+          829
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          64,
+          761,
+          576,
+          1081
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "0cce667adea1d2c2ecf559240ce0f9c57414e55a529f439613f5bf33265e7114"
+  },
+  {
+    "file": "native-details/188_20349_38443/43.png",
+    "frame_number": 43,
+    "image": "suitcase/188_20349_38443/images/frame000043.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000043.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          72,
+          124,
+          584,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          72,
+          559,
+          584,
+          879
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          72,
+          886,
+          584,
+          1206
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "8e87876d84627714ba958ea15ca5ac914ef86e59c0fc35d18708ce2775101373"
+  },
+  {
+    "file": "native-details/188_20349_38443/54.png",
+    "frame_number": 54,
+    "image": "suitcase/188_20349_38443/images/frame000054.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000054.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          165,
+          124,
+          677,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          165,
+          476,
+          677,
+          796
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          165,
+          826,
+          677,
+          1146
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "0e9968103cda1360723214336a38d9e1c1a76b5f1807d51121a7fea58511748a"
+  },
+  {
+    "file": "native-details/188_20349_38443/73.png",
+    "frame_number": 73,
+    "image": "suitcase/188_20349_38443/images/frame000073.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000073.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          96,
+          93,
+          608,
+          413
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          96,
+          440,
+          608,
+          760
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          96,
+          788,
+          608,
+          1108
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "151fcca0bd9c531029ebb22b2d31e4d134c25d9768dd70e18af794c2e44c141e"
+  },
+  {
+    "file": "native-details/188_20349_38443/94.png",
+    "frame_number": 94,
+    "image": "suitcase/188_20349_38443/images/frame000094.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000094.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          92,
+          124,
+          604,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          92,
+          401,
+          604,
+          721
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          92,
+          666,
+          604,
+          986
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "d506444970a2d504f1d6340405cc8d708e8965c657cef72bffa354b1e713105e"
+  },
+  {
+    "file": "native-details/188_20349_38443/111.png",
+    "frame_number": 111,
+    "image": "suitcase/188_20349_38443/images/frame000111.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000111.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          91,
+          124,
+          603,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          91,
+          401,
+          603,
+          721
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          91,
+          595,
+          603,
+          915
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "fe6e35d1ad8b6fd6ac28dedc20b3fe52f18a6993b7bb3a211dfad6c3d83b2350"
+  },
+  {
+    "file": "native-details/188_20349_38443/122.png",
+    "frame_number": 122,
+    "image": "suitcase/188_20349_38443/images/frame000122.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000122.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          102,
+          124,
+          614,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          102,
+          349,
+          614,
+          669
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          102,
+          549,
+          614,
+          869
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "8f20fe0c8e1d310f976e9ddf99ce4d3073b43134d2391df7c49b6de4189d9e37"
+  },
+  {
+    "file": "native-details/188_20349_38443/134.png",
+    "frame_number": 134,
+    "image": "suitcase/188_20349_38443/images/frame000134.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000134.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          100,
+          109,
+          612,
+          429
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          100,
+          360,
+          612,
+          680
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          100,
+          611,
+          612,
+          931
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "9e86f8b0d3b8564d7ed3f9b5fd9e34bd6991438e525dbe255a696283b6b0529a"
+  },
+  {
+    "file": "native-details/188_20349_38443/155.png",
+    "frame_number": 155,
+    "image": "suitcase/188_20349_38443/images/frame000155.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000155.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          52,
+          124,
+          564,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          52,
+          517,
+          564,
+          837
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          52,
+          878,
+          564,
+          1198
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "bffb605487053b3343b605b879593096234d03ba40cf5be2264334832d159d61"
+  },
+  {
+    "file": "native-details/188_20349_38443/173.png",
+    "frame_number": 173,
+    "image": "suitcase/188_20349_38443/images/frame000173.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000173.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          95,
+          124,
+          607,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          95,
+          495,
+          607,
+          815
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          95,
+          800,
+          607,
+          1120
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "a62203c37079c0da75a22d2b7191c85242d87fdd1b381c7b6189e455520950b2"
+  },
+  {
+    "file": "native-details/188_20349_38443/185.png",
+    "frame_number": 185,
+    "image": "suitcase/188_20349_38443/images/frame000185.jpg",
+    "mask": "suitcase/188_20349_38443/masks/frame000185.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          98,
+          124,
+          610,
+          444
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          98,
+          441,
+          610,
+          761
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          98,
+          707,
+          610,
+          1027
+        ]
+      }
+    ],
+    "sequence_name": "188_20349_38443",
+    "sha256": "eab205dff6e5508849ca4a383c4f21507eb9ff317ea61936d6eff8e776c518d1"
+  },
+  {
+    "file": "native-details/247_26504_52260/1.png",
+    "frame_number": 1,
+    "image": "suitcase/247_26504_52260/images/frame000001.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          122,
+          345,
+          442
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          89,
+          345,
+          409
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "6631a4fb90e11ba2be7432c2751b334684856d8fd9ec2b01443b62c0181c70bb"
+  },
+  {
+    "file": "native-details/247_26504_52260/47.png",
+    "frame_number": 47,
+    "image": "suitcase/247_26504_52260/images/frame000047.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000047.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          136,
+          345,
+          456
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          142,
+          345,
+          462
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "8478ff54325f536ce5f7b481bb8918c3450a54758ec85f9e27ffef961c5b10ee"
+  },
+  {
+    "file": "native-details/247_26504_52260/59.png",
+    "frame_number": 59,
+    "image": "suitcase/247_26504_52260/images/frame000059.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000059.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          156,
+          345,
+          476
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          172,
+          345,
+          492
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "d0ba788b36bc80c953d6e197344153c290d51be1a93abbef50afc6eeb42501af"
+  },
+  {
+    "file": "native-details/247_26504_52260/71.png",
+    "frame_number": 71,
+    "image": "suitcase/247_26504_52260/images/frame000071.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000071.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          181,
+          345,
+          501
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          195,
+          345,
+          515
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "3d5944bdd9e546200ae1e87f6de5760529dc5e0b315fc270cf1974fdd94c293f"
+  },
+  {
+    "file": "native-details/247_26504_52260/92.png",
+    "frame_number": 92,
+    "image": "suitcase/247_26504_52260/images/frame000092.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000092.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          195,
+          345,
+          515
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          202,
+          345,
+          522
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "c89d4540a20163562b602984bf1740cb09de4d2e288d89b05e968cc65d3ca643"
+  },
+  {
+    "file": "native-details/247_26504_52260/104.png",
+    "frame_number": 104,
+    "image": "suitcase/247_26504_52260/images/frame000104.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000104.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          185,
+          345,
+          505
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          179,
+          345,
+          499
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "188319d212594b8a32e26877c18c6b30c56d64117ad55e0ac99aef43f6195ccd"
+  },
+  {
+    "file": "native-details/247_26504_52260/116.png",
+    "frame_number": 116,
+    "image": "suitcase/247_26504_52260/images/frame000116.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000116.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          193,
+          345,
+          513
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          178,
+          345,
+          498
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "74094c34edaacda29ad6d16f08fe491546f3b2e5f0d6050183f1c17d87d4a0bd"
+  },
+  {
+    "file": "native-details/247_26504_52260/128.png",
+    "frame_number": 128,
+    "image": "suitcase/247_26504_52260/images/frame000128.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000128.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          203,
+          345,
+          523
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          213,
+          345,
+          533
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "ac7172819f864ecf835f746f795849034b5deb19e000bb3b9a92c2527c6f3034"
+  },
+  {
+    "file": "native-details/247_26504_52260/139.png",
+    "frame_number": 139,
+    "image": "suitcase/247_26504_52260/images/frame000139.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000139.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          185,
+          345,
+          505
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          190,
+          345,
+          510
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "2d183c99032ffa486df7dc386edee724a4a4d88c1ecda07265065d0476c15ec5"
+  },
+  {
+    "file": "native-details/247_26504_52260/152.png",
+    "frame_number": 152,
+    "image": "suitcase/247_26504_52260/images/frame000152.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000152.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          176,
+          345,
+          496
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          173,
+          345,
+          493
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "e2f7a07b16d019bf0ca5e289c29a0c2c07912e89410f56d12919e1026228595b"
+  },
+  {
+    "file": "native-details/247_26504_52260/164.png",
+    "frame_number": 164,
+    "image": "suitcase/247_26504_52260/images/frame000164.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000164.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          197,
+          345,
+          517
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          194,
+          345,
+          514
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "1d7b6f4143b4a2d5000c171ecd39b75b173533d6e4ac89e4dfc284467155d0b6"
+  },
+  {
+    "file": "native-details/247_26504_52260/185.png",
+    "frame_number": 185,
+    "image": "suitcase/247_26504_52260/images/frame000185.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000185.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          205,
+          345,
+          525
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          202,
+          345,
+          522
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "09140355258344298dd3db130cddafd932cc4aea405366b318c5df289f0c79fb"
+  },
+  {
+    "file": "native-details/247_26504_52260/197.png",
+    "frame_number": 197,
+    "image": "suitcase/247_26504_52260/images/frame000197.jpg",
+    "mask": "suitcase/247_26504_52260/masks/frame000197.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          345,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          206,
+          345,
+          526
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          188,
+          345,
+          508
+        ]
+      }
+    ],
+    "sequence_name": "247_26504_52260",
+    "sha256": "eb361814f71e09c5e38d6a7f2909a576b72d8adbe0b36a878d257716309aa205"
+  },
+  {
+    "file": "native-details/31_1262_4177/1.png",
+    "frame_number": 1,
+    "image": "suitcase/31_1262_4177/images/frame000001.jpg",
+    "mask": "suitcase/31_1262_4177/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          94,
+          512,
+          414
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          296,
+          512,
+          616
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          415,
+          512,
+          735
+        ]
+      }
+    ],
+    "sequence_name": "31_1262_4177",
+    "sha256": "5029ba09c9140b55a80c2dd920575d159b73012923ed267220117ffd2bf354f2"
+  },
+  {
+    "file": "native-details/31_1262_4177/70.png",
+    "frame_number": 70,
+    "image": "suitcase/31_1262_4177/images/frame000070.jpg",
+    "mask": "suitcase/31_1262_4177/masks/frame000070.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          20,
+          94,
+          532,
+          414
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          20,
+          343,
+          532,
+          663
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          20,
+          430,
+          532,
+          750
+        ]
+      }
+    ],
+    "sequence_name": "31_1262_4177",
+    "sha256": "c85dd206da30790a44c8bde1d324ae3f7172ef1bc142b2eddf61c123fa127781"
+  },
+  {
+    "file": "native-details/31_1262_4177/94.png",
+    "frame_number": 94,
+    "image": "suitcase/31_1262_4177/images/frame000094.jpg",
+    "mask": "suitcase/31_1262_4177/masks/frame000094.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          20,
+          94,
+          532,
+          414
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          20,
+          281,
+          532,
+          601
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          20,
+          394,
+          532,
+          714
+        ]
+      }
+    ],
+    "sequence_name": "31_1262_4177",
+    "sha256": "bf52a9884a082e30006a83cdf458214aade54feacf6e4d1cbf8b6887289c2ec1"
+  },
+  {
+    "file": "native-details/31_1262_4177/129.png",
+    "frame_number": 129,
+    "image": "suitcase/31_1262_4177/images/frame000129.jpg",
+    "mask": "suitcase/31_1262_4177/masks/frame000129.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          20,
+          94,
+          532,
+          414
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          20,
+          316,
+          532,
+          636
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          20,
+          385,
+          532,
+          705
+        ]
+      }
+    ],
+    "sequence_name": "31_1262_4177",
+    "sha256": "3a6975fd3883c5d7f13d575c546bd578e47abc80bc153f54a3ad58d8a78fc424"
+  },
+  {
+    "file": "native-details/31_1262_4177/190.png",
+    "frame_number": 190,
+    "image": "suitcase/31_1262_4177/images/frame000190.jpg",
+    "mask": "suitcase/31_1262_4177/masks/frame000190.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          14,
+          94,
+          526,
+          414
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          14,
+          283,
+          526,
+          603
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          14,
+          414,
+          526,
+          734
+        ]
+      }
+    ],
+    "sequence_name": "31_1262_4177",
+    "sha256": "498e98aae13177530a80463746c1b7ca6523555138108f9308f30c15775f32ad"
+  },
+  {
+    "file": "native-details/402_52476_102859/1.png",
+    "frame_number": 1,
+    "image": "suitcase/402_52476_102859/images/frame000001.jpg",
+    "mask": "suitcase/402_52476_102859/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          470,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          190,
+          470,
+          510
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          380,
+          470,
+          700
+        ]
+      }
+    ],
+    "sequence_name": "402_52476_102859",
+    "sha256": "4453ec16d57762e27940a5414bcc1036dd9c0634d407f9696e455a187e82ce28"
+  },
+  {
+    "file": "native-details/402_52476_102859/53.png",
+    "frame_number": 53,
+    "image": "suitcase/402_52476_102859/images/frame000053.jpg",
+    "mask": "suitcase/402_52476_102859/masks/frame000053.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          83,
+          470,
+          403
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          241,
+          470,
+          561
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          313,
+          470,
+          633
+        ]
+      }
+    ],
+    "sequence_name": "402_52476_102859",
+    "sha256": "6f501aa59c659d35f9f0d4118504c134f0fd2e21ec7842a067923048ed098612"
+  },
+  {
+    "file": "native-details/402_52476_102859/105.png",
+    "frame_number": 105,
+    "image": "suitcase/402_52476_102859/images/frame000107.jpg",
+    "mask": "suitcase/402_52476_102859/masks/frame000107.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          83,
+          470,
+          403
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          162,
+          470,
+          482
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          206,
+          470,
+          526
+        ]
+      }
+    ],
+    "sequence_name": "402_52476_102859",
+    "sha256": "0b272cd98203fb45e3477c17d9d0522744bafb9a483247766be2095c72ed4f31"
+  },
+  {
+    "file": "native-details/402_52476_102859/173.png",
+    "frame_number": 173,
+    "image": "suitcase/402_52476_102859/images/frame000175.jpg",
+    "mask": "suitcase/402_52476_102859/masks/frame000175.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          83,
+          470,
+          403
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          216,
+          470,
+          536
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          289,
+          470,
+          609
+        ]
+      }
+    ],
+    "sequence_name": "402_52476_102859",
+    "sha256": "ab18a2ec82a5953c8e22240e3661ac5f07bf264364d5a4dd50bb290d8a89db0d"
+  },
+  {
+    "file": "native-details/402_52476_102859/185.png",
+    "frame_number": 185,
+    "image": "suitcase/402_52476_102859/images/frame000187.jpg",
+    "mask": "suitcase/402_52476_102859/masks/frame000187.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          61,
+          470,
+          381
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          158,
+          470,
+          478
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          256,
+          470,
+          576
+        ]
+      }
+    ],
+    "sequence_name": "402_52476_102859",
+    "sha256": "81e6e1e39b3a03f731e2423a4d96fbefd44aa3b6fd64a814c2faf5eae7eda0fc"
+  },
+  {
+    "file": "native-details/403_52904_103279/1.png",
+    "frame_number": 1,
+    "image": "suitcase/403_52904_103279/images/frame000001.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          30,
+          467,
+          350
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          60,
+          467,
+          380
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          91,
+          467,
+          411
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "22ea57d55ac41535683e8a817698e49284fa1cdd8ae7857cd73c0b104611fcfe"
+  },
+  {
+    "file": "native-details/403_52904_103279/37.png",
+    "frame_number": 37,
+    "image": "suitcase/403_52904_103279/images/frame000037.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000037.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          57,
+          467,
+          377
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          80,
+          467,
+          400
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          103,
+          467,
+          423
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "523dfd24ec4d3fde60b2070bdfa55da41e33a3314814f60921c2fcb1b1c8a578"
+  },
+  {
+    "file": "native-details/403_52904_103279/56.png",
+    "frame_number": 56,
+    "image": "suitcase/403_52904_103279/images/frame000056.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000056.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          2,
+          467,
+          322
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          67,
+          467,
+          387
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          133,
+          467,
+          453
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "466720907f2eab08810eb2099c05395fe35f1828f39b85e283afafe8a4895715"
+  },
+  {
+    "file": "native-details/403_52904_103279/67.png",
+    "frame_number": 67,
+    "image": "suitcase/403_52904_103279/images/frame000067.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000067.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          467,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          64,
+          467,
+          384
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          128,
+          467,
+          448
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "713079cd0a1ccdd2cd056ab3afff4926209e8d2668f2da0cdd4e6ed83557b3f2"
+  },
+  {
+    "file": "native-details/403_52904_103279/83.png",
+    "frame_number": 83,
+    "image": "suitcase/403_52904_103279/images/frame000083.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000083.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          467,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          84,
+          467,
+          404
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          168,
+          467,
+          488
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "be409e93fb36936c5532e02d572d42d96e00f62bb35bab4504eaac09a1def286"
+  },
+  {
+    "file": "native-details/403_52904_103279/94.png",
+    "frame_number": 94,
+    "image": "suitcase/403_52904_103279/images/frame000094.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000094.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          3,
+          467,
+          323
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          73,
+          467,
+          393
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          143,
+          467,
+          463
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "785a6ff7f22e304104a2f952b7defcecafb9c7d7440c91e1a1ce314b7d792837"
+  },
+  {
+    "file": "native-details/403_52904_103279/107.png",
+    "frame_number": 107,
+    "image": "suitcase/403_52904_103279/images/frame000107.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000107.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          7,
+          467,
+          327
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          77,
+          467,
+          397
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          147,
+          467,
+          467
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "25a069b4a54d70e86f7c6f418f710748c6755bcbaf9fcc057c41daae1b618732"
+  },
+  {
+    "file": "native-details/403_52904_103279/119.png",
+    "frame_number": 119,
+    "image": "suitcase/403_52904_103279/images/frame000119.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000119.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          24,
+          467,
+          344
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          73,
+          467,
+          393
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          122,
+          467,
+          442
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "666915c72f3dc05c27f46c15ec2946dbf92e44266e54544bea2be81f13862148"
+  },
+  {
+    "file": "native-details/403_52904_103279/131.png",
+    "frame_number": 131,
+    "image": "suitcase/403_52904_103279/images/frame000131.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000131.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          467,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          55,
+          467,
+          375
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          110,
+          467,
+          430
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "1a6b4ea8d0e997207220360eb02aa74afee16c02ede1bfa450ddac8605753e61"
+  },
+  {
+    "file": "native-details/403_52904_103279/142.png",
+    "frame_number": 142,
+    "image": "suitcase/403_52904_103279/images/frame000142.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000142.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          467,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          77,
+          467,
+          397
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          155,
+          467,
+          475
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "1103024c385472bf83d14695aaa71d3f853112cc1486e9ff2c9767a534aaa277"
+  },
+  {
+    "file": "native-details/403_52904_103279/154.png",
+    "frame_number": 154,
+    "image": "suitcase/403_52904_103279/images/frame000154.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000154.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          19,
+          467,
+          339
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          118,
+          467,
+          438
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          217,
+          467,
+          537
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "08620f257fd2349100e72b2f41d4199eb439b00f0bdcd4ac156b395a5b972775"
+  },
+  {
+    "file": "native-details/403_52904_103279/171.png",
+    "frame_number": 171,
+    "image": "suitcase/403_52904_103279/images/frame000171.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000171.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          5,
+          467,
+          325
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          104,
+          467,
+          424
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          203,
+          467,
+          523
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "f6ac525e49b773d5e1398cf6526cfe92ab48284355a077e5a29d649b04873abb"
+  },
+  {
+    "file": "native-details/403_52904_103279/190.png",
+    "frame_number": 190,
+    "image": "suitcase/403_52904_103279/images/frame000190.jpg",
+    "mask": "suitcase/403_52904_103279/masks/frame000190.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          44,
+          467,
+          364
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          88,
+          467,
+          408
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          133,
+          467,
+          453
+        ]
+      }
+    ],
+    "sequence_name": "403_52904_103279",
+    "sha256": "30c7bcb9b0e7b04c45077b9e68feee30674600d0a883048d0cd695c43962992d"
+  },
+  {
+    "file": "native-details/407_54893_105739/68.png",
+    "frame_number": 68,
+    "image": "suitcase/407_54893_105739/images/frame000068.jpg",
+    "mask": "suitcase/407_54893_105739/masks/frame000068.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          78,
+          10,
+          590,
+          330
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          78,
+          9,
+          590,
+          329
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          78,
+          8,
+          590,
+          328
+        ]
+      }
+    ],
+    "sequence_name": "407_54893_105739",
+    "sha256": "ec10b0d130dbd18b1226d02543ae406dbb7026a2ffc0bc5ebc307985db89808b"
+  },
+  {
+    "file": "native-details/407_54893_105739/93.png",
+    "frame_number": 93,
+    "image": "suitcase/407_54893_105739/images/frame000093.jpg",
+    "mask": "suitcase/407_54893_105739/masks/frame000093.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          60,
+          0,
+          572,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          60,
+          4,
+          572,
+          324
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          60,
+          9,
+          572,
+          329
+        ]
+      }
+    ],
+    "sequence_name": "407_54893_105739",
+    "sha256": "d55524ce98b18a2797dad2a398a52b790022cb3fb8cd9ddc52445f3a3bca3e06"
+  },
+  {
+    "file": "native-details/407_54893_105739/114.png",
+    "frame_number": 114,
+    "image": "suitcase/407_54893_105739/images/frame000114.jpg",
+    "mask": "suitcase/407_54893_105739/masks/frame000114.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          81,
+          10,
+          593,
+          330
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          81,
+          0,
+          593,
+          320
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          81,
+          0,
+          593,
+          320
+        ]
+      }
+    ],
+    "sequence_name": "407_54893_105739",
+    "sha256": "fd435a1e22fdac9704e7ec2b3ed8080ba84be96523015e455a2212e4ff753ac9"
+  },
+  {
+    "file": "native-details/407_54893_105739/202.png",
+    "frame_number": 202,
+    "image": "suitcase/407_54893_105739/images/frame000202.jpg",
+    "mask": "suitcase/407_54893_105739/masks/frame000202.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          74,
+          10,
+          586,
+          330
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          74,
+          0,
+          586,
+          320
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          74,
+          0,
+          586,
+          320
+        ]
+      }
+    ],
+    "sequence_name": "407_54893_105739",
+    "sha256": "b006c62f261c68eea21d3ee4c7308acf748fb7b69789287d56b95c23f05f3221"
+  },
+  {
+    "file": "native-details/420_58281_112667/1.png",
+    "frame_number": 1,
+    "image": "suitcase/420_58281_112667/images/frame000001.jpg",
+    "mask": "suitcase/420_58281_112667/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          300,
+          111,
+          812,
+          431
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          300,
+          415,
+          812,
+          735
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          300,
+          720,
+          812,
+          1040
+        ]
+      }
+    ],
+    "sequence_name": "420_58281_112667",
+    "sha256": "67409629745716db424ada09d3f02c869dc79a619ef41ed25f01c27aa4b6f68c"
+  },
+  {
+    "file": "native-details/420_58281_112667/51.png",
+    "frame_number": 51,
+    "image": "suitcase/420_58281_112667/images/frame000051.jpg",
+    "mask": "suitcase/420_58281_112667/masks/frame000051.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          390,
+          184,
+          902,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          390,
+          654,
+          902,
+          974
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          390,
+          1100,
+          902,
+          1420
+        ]
+      }
+    ],
+    "sequence_name": "420_58281_112667",
+    "sha256": "1ace51b5380d74e7c328e51a3976e7ad143e4426ac21dc79fe37a044604c293d"
+  },
+  {
+    "file": "native-details/420_58281_112667/64.png",
+    "frame_number": 64,
+    "image": "suitcase/420_58281_112667/images/frame000064.jpg",
+    "mask": "suitcase/420_58281_112667/masks/frame000064.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          451,
+          184,
+          963,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          451,
+          812,
+          963,
+          1132
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          451,
+          1269,
+          963,
+          1589
+        ]
+      }
+    ],
+    "sequence_name": "420_58281_112667",
+    "sha256": "fce54c3c9e8b28e097d8f00b528770c92fc50438f266912d0c19d869f0cc9fb9"
+  },
+  {
+    "file": "native-details/420_58281_112667/71.png",
+    "frame_number": 71,
+    "image": "suitcase/420_58281_112667/images/frame000073.jpg",
+    "mask": "suitcase/420_58281_112667/masks/frame000073.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          353,
+          184,
+          865,
+          504
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          353,
+          915,
+          865,
+          1235
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          353,
+          1396,
+          865,
+          1716
+        ]
+      }
+    ],
+    "sequence_name": "420_58281_112667",
+    "sha256": "7271c6bd523ce4b080344fbcd51031386ade56151cdc092baa58ec68e4ac8b78"
+  },
+  {
+    "file": "native-details/422_58640_113583/1.png",
+    "frame_number": 1,
+    "image": "suitcase/422_58640_113583/images/frame000001.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          122,
+          127,
+          634,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          122,
+          444,
+          634,
+          764
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          122,
+          711,
+          634,
+          1031
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "f6f7cf3851c2d841a31ec9e3bf5838563851f37149e337aab9881740474e3251"
+  },
+  {
+    "file": "native-details/422_58640_113583/16.png",
+    "frame_number": 16,
+    "image": "suitcase/422_58640_113583/images/frame000016.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000016.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          128,
+          127,
+          640,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          128,
+          450,
+          640,
+          770
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          128,
+          712,
+          640,
+          1032
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "ed420dd97596bdfa00569f6136a0cef89f2cb62def599729953e3a4c6d82325c"
+  },
+  {
+    "file": "native-details/422_58640_113583/27.png",
+    "frame_number": 27,
+    "image": "suitcase/422_58640_113583/images/frame000027.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000027.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          107,
+          104,
+          619,
+          424
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          107,
+          402,
+          619,
+          722
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          107,
+          701,
+          619,
+          1021
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "aee2da8628dfd9b016746e107fda41fd912885f47e898cbc108263ddd6743f00"
+  },
+  {
+    "file": "native-details/422_58640_113583/51.png",
+    "frame_number": 51,
+    "image": "suitcase/422_58640_113583/images/frame000051.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000051.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          114,
+          127,
+          626,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          114,
+          445,
+          626,
+          765
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          114,
+          727,
+          626,
+          1047
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "eb13c98927f3dbcd708d91ac6c7176d9355f23b1ba585f373bb7fc492005e8e7"
+  },
+  {
+    "file": "native-details/422_58640_113583/70.png",
+    "frame_number": 70,
+    "image": "suitcase/422_58640_113583/images/frame000070.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000070.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          124,
+          127,
+          636,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          124,
+          588,
+          636,
+          908
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          124,
+          760,
+          636,
+          1080
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "37f1a227e85b3ac3d8a2f3bdcdd7c519abfece7461579f8c9622fbff46dd473b"
+  },
+  {
+    "file": "native-details/422_58640_113583/82.png",
+    "frame_number": 82,
+    "image": "suitcase/422_58640_113583/images/frame000082.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000082.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          101,
+          127,
+          613,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          101,
+          601,
+          613,
+          921
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          101,
+          789,
+          613,
+          1109
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "7fe7f34425faeebab5abb51c41138a31cc9cf1676c8754571907cec7eb555225"
+  },
+  {
+    "file": "native-details/422_58640_113583/103.png",
+    "frame_number": 103,
+    "image": "suitcase/422_58640_113583/images/frame000103.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000103.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          119,
+          127,
+          631,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          119,
+          542,
+          631,
+          862
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          119,
+          752,
+          631,
+          1072
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "a7afbbdacb28c1b8e2982c1cbd8d40e039af8184bbefbd20bb4e1ee16717db86"
+  },
+  {
+    "file": "native-details/422_58640_113583/122.png",
+    "frame_number": 122,
+    "image": "suitcase/422_58640_113583/images/frame000122.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000122.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          133,
+          127,
+          645,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          133,
+          472,
+          645,
+          792
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          133,
+          717,
+          645,
+          1037
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "3055887106707b791dd7dc040ab2c21d363f689dc5d6fb31570fdcd561e2ddca"
+  },
+  {
+    "file": "native-details/422_58640_113583/141.png",
+    "frame_number": 141,
+    "image": "suitcase/422_58640_113583/images/frame000141.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000141.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          82,
+          127,
+          594,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          82,
+          534,
+          594,
+          854
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          82,
+          813,
+          594,
+          1133
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "04f551015e3b1dfbed683670c9a4fd75fc0dff3ba5d44f6d07064f4335896e50"
+  },
+  {
+    "file": "native-details/422_58640_113583/159.png",
+    "frame_number": 159,
+    "image": "suitcase/422_58640_113583/images/frame000159.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000159.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          127,
+          127,
+          639,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          127,
+          590,
+          639,
+          910
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          127,
+          822,
+          639,
+          1142
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "31272bf2ca50267d7e316aee1168445aeb2bc7b718ef9ccfe0eacb26e5a15644"
+  },
+  {
+    "file": "native-details/422_58640_113583/170.png",
+    "frame_number": 170,
+    "image": "suitcase/422_58640_113583/images/frame000170.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000170.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          113,
+          127,
+          625,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          113,
+          568,
+          625,
+          888
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          113,
+          754,
+          625,
+          1074
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "03334008030e441b6f4bf0ed6f9d4c3aaed0e229f62ab375d07b4d0ca02699ee"
+  },
+  {
+    "file": "native-details/422_58640_113583/185.png",
+    "frame_number": 185,
+    "image": "suitcase/422_58640_113583/images/frame000185.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000185.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          74,
+          127,
+          586,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          74,
+          419,
+          586,
+          739
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          74,
+          710,
+          586,
+          1030
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "d594156e3c35fc0f53c94f62ce7420013f1dfd4c65a23d306303a8f3f1760745"
+  },
+  {
+    "file": "native-details/422_58640_113583/196.png",
+    "frame_number": 196,
+    "image": "suitcase/422_58640_113583/images/frame000196.jpg",
+    "mask": "suitcase/422_58640_113583/masks/frame000196.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          141,
+          127,
+          653,
+          447
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          141,
+          509,
+          653,
+          829
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          141,
+          781,
+          653,
+          1101
+        ]
+      }
+    ],
+    "sequence_name": "422_58640_113583",
+    "sha256": "025715df2a667cd838893078e825f465af20bf9b052b01ab7bac8f200da088ce"
+  },
+  {
+    "file": "native-details/428_60218_117493/1.png",
+    "frame_number": 1,
+    "image": "suitcase/428_60218_117493/images/frame000001.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          270,
+          173,
+          782,
+          493
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          270,
+          521,
+          782,
+          841
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          270,
+          869,
+          782,
+          1189
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "b37f847057aed524f4332f62bb06d81923e37bd6472ab8123f9bc572a35ae3e8"
+  },
+  {
+    "file": "native-details/428_60218_117493/51.png",
+    "frame_number": 51,
+    "image": "suitcase/428_60218_117493/images/frame000051.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000051.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          213,
+          112,
+          725,
+          432
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          213,
+          660,
+          725,
+          980
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          213,
+          1208,
+          725,
+          1528
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "db2fcc26eb3c8492c703eb7619917079b0bc7709fb22fc83c359a4a62706e76a"
+  },
+  {
+    "file": "native-details/428_60218_117493/69.png",
+    "frame_number": 69,
+    "image": "suitcase/428_60218_117493/images/frame000102.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000102.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          136,
+          185,
+          648,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          136,
+          716,
+          648,
+          1036
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          136,
+          1148,
+          648,
+          1468
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "a09c2a44150cace7dfee6619d4163f0680ce9ee86461404afa1a85f57490e602"
+  },
+  {
+    "file": "native-details/428_60218_117493/81.png",
+    "frame_number": 81,
+    "image": "suitcase/428_60218_117493/images/frame000114.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000114.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          74,
+          185,
+          586,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          74,
+          637,
+          586,
+          957
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          74,
+          1026,
+          586,
+          1346
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "5b387fa27eedceb841b0df0bc6fb3fa6f5f30112383a031ebbaca9cb336321f6"
+  },
+  {
+    "file": "native-details/428_60218_117493/92.png",
+    "frame_number": 92,
+    "image": "suitcase/428_60218_117493/images/frame000125.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000125.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          69,
+          185,
+          581,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          69,
+          744,
+          581,
+          1064
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          69,
+          1126,
+          581,
+          1446
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "82e4d1f61a7a2fa5c8255772eef18c62c60edbd9487e05bd4f5ae033d8c7b3d0"
+  },
+  {
+    "file": "native-details/428_60218_117493/103.png",
+    "frame_number": 103,
+    "image": "suitcase/428_60218_117493/images/frame000136.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000136.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          202,
+          185,
+          714,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          202,
+          857,
+          714,
+          1177
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          202,
+          1282,
+          714,
+          1602
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "e75e3096d7ff5d1fed4e89bd2dc2fbeb56a51cdcd034629acad65d056b00be48"
+  },
+  {
+    "file": "native-details/428_60218_117493/129.png",
+    "frame_number": 129,
+    "image": "suitcase/428_60218_117493/images/frame000163.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000163.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          44,
+          185,
+          556,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          44,
+          773,
+          556,
+          1093
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          44,
+          1090,
+          556,
+          1410
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "a2502ac27d1cab4378a66ca5eb054f647e38abff313806ee4b3c360e471a9d35"
+  },
+  {
+    "file": "native-details/428_60218_117493/143.png",
+    "frame_number": 143,
+    "image": "suitcase/428_60218_117493/images/frame000177.jpg",
+    "mask": "suitcase/428_60218_117493/masks/frame000177.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          166,
+          185,
+          678,
+          505
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          166,
+          741,
+          678,
+          1061
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          166,
+          1007,
+          678,
+          1327
+        ]
+      }
+    ],
+    "sequence_name": "428_60218_117493",
+    "sha256": "8bbe7c50c39ac82a288f052706153444c02ef6e597f88e65a0bc89f4512af257"
+  },
+  {
+    "file": "native-details/480_68481_133013/18.png",
+    "frame_number": 18,
+    "image": "suitcase/480_68481_133013/images/frame000018.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000018.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          243,
+          186,
+          755,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          243,
+          765,
+          755,
+          1085
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          243,
+          1246,
+          755,
+          1566
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "57098ff5c35896c8e703810a5c1d4b53726555464250aa95d43273d95fac29e7"
+  },
+  {
+    "file": "native-details/480_68481_133013/66.png",
+    "frame_number": 66,
+    "image": "suitcase/480_68481_133013/images/frame000066.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000066.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          249,
+          186,
+          761,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          249,
+          948,
+          761,
+          1268
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          249,
+          1479,
+          761,
+          1799
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "b2b1bee5b7a93e0f2eefc9fc2d3b770c045d93b47e2278aada66959453951768"
+  },
+  {
+    "file": "native-details/480_68481_133013/81.png",
+    "frame_number": 81,
+    "image": "suitcase/480_68481_133013/images/frame000081.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000081.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          311,
+          186,
+          823,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          311,
+          902,
+          823,
+          1222
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          311,
+          1342,
+          823,
+          1662
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "ac0a9d258a155a1d761496b912b5950dc92e6fd113987ecd3c5df984c7551b9a"
+  },
+  {
+    "file": "native-details/480_68481_133013/107.png",
+    "frame_number": 107,
+    "image": "suitcase/480_68481_133013/images/frame000107.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000107.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          318,
+          186,
+          830,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          318,
+          991,
+          830,
+          1311
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          318,
+          1502,
+          830,
+          1822
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "a9f2ee0daf1dbe9a7e45c2d8ee0884ff535c3addd33e300cbbdaa3558d31de4f"
+  },
+  {
+    "file": "native-details/480_68481_133013/131.png",
+    "frame_number": 131,
+    "image": "suitcase/480_68481_133013/images/frame000131.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000131.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          342,
+          186,
+          854,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          342,
+          977,
+          854,
+          1297
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          342,
+          1433,
+          854,
+          1753
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "02e0b583f1665395875036e667eefb2ab984d94a27b591431443e1b955a5c599"
+  },
+  {
+    "file": "native-details/480_68481_133013/175.png",
+    "frame_number": 175,
+    "image": "suitcase/480_68481_133013/images/frame000175.jpg",
+    "mask": "suitcase/480_68481_133013/masks/frame000175.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          351,
+          186,
+          863,
+          506
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          351,
+          903,
+          863,
+          1223
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          351,
+          1239,
+          863,
+          1559
+        ]
+      }
+    ],
+    "sequence_name": "480_68481_133013",
+    "sha256": "e3baffc2675b46108c0aec3babe64e80d533bbe463495367901fe03883236818"
+  },
+  {
+    "file": "native-details/48_2727_7938/69.png",
+    "frame_number": 69,
+    "image": "suitcase/48_2727_7938/images/frame000069.jpg",
+    "mask": "suitcase/48_2727_7938/masks/frame000069.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          292,
+          190,
+          804,
+          510
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          292,
+          966,
+          804,
+          1286
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          292,
+          1331,
+          804,
+          1651
+        ]
+      }
+    ],
+    "sequence_name": "48_2727_7938",
+    "sha256": "1d3329b6de09bb3c6a20b4b417cbf941a31412f3f5abe96bb76e4c34db684f57"
+  },
+  {
+    "file": "native-details/48_2727_7938/98.png",
+    "frame_number": 98,
+    "image": "suitcase/48_2727_7938/images/frame000098.jpg",
+    "mask": "suitcase/48_2727_7938/masks/frame000098.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          373,
+          190,
+          885,
+          510
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          373,
+          994,
+          885,
+          1314
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          373,
+          1367,
+          885,
+          1687
+        ]
+      }
+    ],
+    "sequence_name": "48_2727_7938",
+    "sha256": "372268394572907a3575ed40e16bf78ffe4de1bed1e0309a7a5bc4dfdb898e44"
+  },
+  {
+    "file": "native-details/48_2727_7938/128.png",
+    "frame_number": 128,
+    "image": "suitcase/48_2727_7938/images/frame000128.jpg",
+    "mask": "suitcase/48_2727_7938/masks/frame000128.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          194,
+          190,
+          706,
+          510
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          194,
+          807,
+          706,
+          1127
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          194,
+          1047,
+          706,
+          1367
+        ]
+      }
+    ],
+    "sequence_name": "48_2727_7938",
+    "sha256": "436cda2522e1b339a49ebfe9dccc587773204d660aa8cb448e183920ec2897cd"
+  },
+  {
+    "file": "native-details/48_2727_7938/202.png",
+    "frame_number": 202,
+    "image": "suitcase/48_2727_7938/images/frame000202.jpg",
+    "mask": "suitcase/48_2727_7938/masks/frame000202.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          322,
+          190,
+          834,
+          510
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          322,
+          886,
+          834,
+          1206
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          322,
+          1213,
+          834,
+          1533
+        ]
+      }
+    ],
+    "sequence_name": "48_2727_7938",
+    "sha256": "62ec3fbdf99f64b3b0ee9a9fb81b213b753c85b59a430a5ede0aeacc9b6e8b86"
+  },
+  {
+    "file": "native-details/501_72095_140314/1.png",
+    "frame_number": 1,
+    "image": "suitcase/501_72095_140314/images/frame000001.jpg",
+    "mask": "suitcase/501_72095_140314/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          22,
+          343,
+          342
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          65,
+          343,
+          385
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          108,
+          343,
+          428
+        ]
+      }
+    ],
+    "sequence_name": "501_72095_140314",
+    "sha256": "20557651b768d354c5227653ef63360c13abee92b052207db992ab2ab606222f"
+  },
+  {
+    "file": "native-details/501_72095_140314/29.png",
+    "frame_number": 29,
+    "image": "suitcase/501_72095_140314/images/frame000029.jpg",
+    "mask": "suitcase/501_72095_140314/masks/frame000029.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          343,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          102,
+          343,
+          422
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          135,
+          343,
+          455
+        ]
+      }
+    ],
+    "sequence_name": "501_72095_140314",
+    "sha256": "9d489930161d7e590888966bae2a958f0bcbb08a266b2aeec29e35895a031de6"
+  },
+  {
+    "file": "native-details/501_72095_140314/94.png",
+    "frame_number": 94,
+    "image": "suitcase/501_72095_140314/images/frame000094.jpg",
+    "mask": "suitcase/501_72095_140314/masks/frame000094.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          0,
+          343,
+          320
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          57,
+          343,
+          377
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          115,
+          343,
+          435
+        ]
+      }
+    ],
+    "sequence_name": "501_72095_140314",
+    "sha256": "ccd5276702a1f2448c34b10178140d7d06e7386bc434820b62a33595274b0b65"
+  },
+  {
+    "file": "native-details/501_72095_140314/153.png",
+    "frame_number": 153,
+    "image": "suitcase/501_72095_140314/images/frame000153.jpg",
+    "mask": "suitcase/501_72095_140314/masks/frame000153.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          0,
+          62,
+          343,
+          382
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          0,
+          150,
+          343,
+          470
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          0,
+          188,
+          343,
+          508
+        ]
+      }
+    ],
+    "sequence_name": "501_72095_140314",
+    "sha256": "e0bfa2d17eef8ac1645d2f670e30b8cda7a1ff1dfb06dda0575e44059992b76d"
+  },
+  {
+    "file": "native-details/50_2955_8874/1.png",
+    "frame_number": 1,
+    "image": "suitcase/50_2955_8874/images/frame000001.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000001.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          251,
+          188,
+          763,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          251,
+          643,
+          763,
+          963
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          251,
+          940,
+          763,
+          1260
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "b12d7484a8c1d66b4000101bda1a2a89ddaab75bc6d8a3d91e2dff45de2fc0f6"
+  },
+  {
+    "file": "native-details/50_2955_8874/46.png",
+    "frame_number": 46,
+    "image": "suitcase/50_2955_8874/images/frame000046.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000046.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          305,
+          188,
+          817,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          305,
+          835,
+          817,
+          1155
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          305,
+          1262,
+          817,
+          1582
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "9a522549d5581ba67e22bac742c83c28ab508c9cde0efc81b1830207d40f1073"
+  },
+  {
+    "file": "native-details/50_2955_8874/57.png",
+    "frame_number": 57,
+    "image": "suitcase/50_2955_8874/images/frame000057.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000057.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          294,
+          188,
+          806,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          294,
+          1057,
+          806,
+          1377
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          294,
+          1497,
+          806,
+          1817
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "058902f49a184edcf0d3c2cdd9bcfa0d8a40813126403b04e61f98c44443fec5"
+  },
+  {
+    "file": "native-details/50_2955_8874/74.png",
+    "frame_number": 74,
+    "image": "suitcase/50_2955_8874/images/frame000074.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000074.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          305,
+          188,
+          817,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          305,
+          1036,
+          817,
+          1356
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          305,
+          1488,
+          817,
+          1808
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "912313cfe2c3d9467bbdf063200a0756cba81fa8c29c28f51ed954c3ecd1f478"
+  },
+  {
+    "file": "native-details/50_2955_8874/92.png",
+    "frame_number": 92,
+    "image": "suitcase/50_2955_8874/images/frame000092.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000092.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          279,
+          188,
+          791,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          279,
+          975,
+          791,
+          1295
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          279,
+          1364,
+          791,
+          1684
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "57f39264dec86d94eeb5cf0bc881cca8133a8e9ac59c34698965b9aaa096d00f"
+  },
+  {
+    "file": "native-details/50_2955_8874/139.png",
+    "frame_number": 139,
+    "image": "suitcase/50_2955_8874/images/frame000139.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000139.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          354,
+          188,
+          866,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          354,
+          839,
+          866,
+          1159
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          354,
+          1273,
+          866,
+          1593
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "de30d3f19274456cc4a8753d8d72d4b1c527f9dcad311d49d08f25424ba5d205"
+  },
+  {
+    "file": "native-details/50_2955_8874/152.png",
+    "frame_number": 152,
+    "image": "suitcase/50_2955_8874/images/frame000152.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000152.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          430,
+          188,
+          942,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          430,
+          976,
+          942,
+          1296
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          430,
+          1401,
+          942,
+          1721
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "8b2ccd3d439601b1e545a4f307033d3b57303ce105f5ce9c4405df25d865d6bc"
+  },
+  {
+    "file": "native-details/50_2955_8874/163.png",
+    "frame_number": 163,
+    "image": "suitcase/50_2955_8874/images/frame000163.jpg",
+    "mask": "suitcase/50_2955_8874/masks/frame000163.png",
+    "rois": [
+      {
+        "label": "top-handle",
+        "scale": 1,
+        "xyxy": [
+          304,
+          188,
+          816,
+          508
+        ]
+      },
+      {
+        "label": "body",
+        "scale": 1,
+        "xyxy": [
+          304,
+          936,
+          816,
+          1256
+        ]
+      },
+      {
+        "label": "bottom-wheels",
+        "scale": 1,
+        "xyxy": [
+          304,
+          1350,
+          816,
+          1670
+        ]
+      }
+    ],
+    "sequence_name": "50_2955_8874",
+    "sha256": "b6415840e3fec73d3f7d15e7122c84d3818ebaa83a78756fac990d3e533b1205"
+  }
+]
