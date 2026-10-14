@@ -1,0 +1,44 @@
+{
+  "actual_final_gallery_query_split": "blocked_pending_quality_identity_review",
+  "alternatives": {
+    "crc_sha_decode": "passed",
+    "human_review": "pending",
+    "masks": 12,
+    "rgb": 12,
+    "sequences": 2
+  },
+  "date": "2026-10-14",
+  "environment": "local_macos_arm64",
+  "github_actions": "see_pr_checks_for_current_commit",
+  "new_batch": {
+    "crc_sha_decode": "passed",
+    "human_review": "pending",
+    "masks": 108,
+    "preview_sha256": "84939815c7c4208faf05c1789b7dc793ff60f9623c960567156971628d9161d6",
+    "replay_image_transfer_bytes": 0,
+    "reused_on_replay": 216,
+    "rgb": 108,
+    "sequences": 18
+  },
+  "node": {
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 9
+  },
+  "old_candidate_decisions": {
+    "accept": 5,
+    "pending": 2,
+    "ready_physical_groups": 0,
+    "reject": 5
+  },
+  "preservation": {
+    "changed": 0,
+    "original_phase1_baseline_files": 62,
+    "original_pilot_files": 240
+  },
+  "python": {
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 18
+  }
+}

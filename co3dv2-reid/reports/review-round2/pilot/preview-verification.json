@@ -1,0 +1,7 @@
+{
+  "crc_sha_decode": "passed",
+  "masks": 108,
+  "pairs": 108,
+  "rgb": 108,
+  "split_leakage": "not_run_pending_human_review"
+}

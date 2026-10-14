@@ -1,0 +1,15 @@
+{
+  "copy_verified": true,
+  "files_sha256": {
+    "suitcase_000.zip": "3e4d31bf46ff1458600a8a598855b959dbdc29dc91ccc5879996ced6973c330c",
+    "suitcase_000.zip.directory.json": "0cf456343a0a56c0494896a5e1e6550d1d96f5409ae43b725fdf94548bf72a49",
+    "suitcase_001.zip.directory.json": "1f5d1b177fcef3430d069d8c3d90fc06147f108a890db0289a8304c3e0320ac9",
+    "suitcase_002.zip.directory.json": "82ac48c8e73705c71139bc3828d69c7e21bebcd8b65ed9afb1a6b2420dcf1dd0",
+    "suitcase_003.zip.directory.json": "1a378537f1cd619cd502e56b5a6d753a00c53ccf70f55ce152a1033a3b4c3fdc",
+    "suitcase_004.zip.directory.json": "9f7443720bb6881e4d49cb902b9628c6fe9428cf83ab5b2640e126cb86eccb3a",
+    "suitcase_005.zip.directory.json": "0214d56cca7cdf310a752c4e28e8c89287e05f21bc620f9da2430ca48ab4ef2f",
+    "suitcase_006.zip.directory.json": "18c310d05558f98ad182d56c4496a7a66d5baf273a0cc6f216e7c1c658260b0c"
+  },
+  "server_identity_recheck": "passed",
+  "source": "co3dv2-pilot"
+}

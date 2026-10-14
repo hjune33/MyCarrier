@@ -180,3 +180,29 @@
 - 실제 검증·한계: `co3dv2-reid/reports/PHASE2A_PILOT.md`
 - 소용량 증빙: `co3dv2-reid/reports/pilot/`
 - 원본·파생 데이터: Git 제외 `datasets/co3dv2-pilot/`, 복원 시험 사본 `datasets/co3dv2-pilot-restored/`.
+
+## 2026-10-14 Phase 2-A — 사용자 검수 반영·신규 후보 18개 확보
+
+**상태: 기존 후보 승인 5·제외 5·보류 2 반영, 신규 18개와 보류 대체 이미지 검수 대기. 최종 Gallery/Query·split은 미생성.**
+
+- 사용자 검수의 승인 후보 `31_1262_4177`, `48_2727_7938`, `50_2955_8874`, `402_52476_102859`, `422_58640_113583`에는 여행용 형태·다중 시점만 pass로 기록했다. 현재 확인한 대표 6장에 대한 후보 승인이고, 품질·마스크·실물 동일성은 임의로 pass 처리하지 않았다.
+- 제외 권고 5개는 reject, `400_51412_101057`·`428_60182_117245`는 pending으로 반영했다. 428의 현재 대표 프레임 quality/mask는 사용자 지적에 따라 fail로 기록했다. 세부 근거와 미확인 항목을 검수 CSV의 reason/limitations에 보존했다.
+- CSV에 `identity_status`·`limitations`를 추가하고 후보 승인과 최종 선정 가능 상태를 분리했다. legacy CSV의 누락된 동일성 상태는 pending이며 자동 승격하지 않는다. 여러 배치의 CSV를 합산할 수 있고 완전 검수된 실물 그룹이 10개 이상일 때만 선정한다.
+- 기존 12개 시퀀스 ID를 모두 제외한 신규 18개에서 RGB 108장·mask 108장을 선택 다운로드했다. 모두 CRC32·SHA-256·디코딩·크기 대응을 통과했고 시퀀스별 Contact Sheet 18개와 overview를 생성했다. 새 시퀀스가 서로 다른 실물이라는 보장은 없으며 전부 검수 대기다.
+- 이전 승인 5개와 새 후보를 나란히 비교하는 sheet를 생성했다. 기존 12개와 시퀀스 ID 교집합 및 동일 RGB SHA-256은 0개였지만, 이는 실물 중복 없음의 증명이 아니다.
+- 보류 400·428에서 기존 preview와 시간 범위 5% 이상 떨어진 대체 후보를 각각 6쌍 확보했다. 추가 RGB 12장·mask 12장은 무결성·디코딩을 통과했다. 비닐·받침대, 가림·흐림·mask의 개선 여부는 사람 재검수 전까지 pending이다.
+- 새 데이터 루트에 기존 metadata·ZIP 목록을 해시 대조로 재사용하고 공식 서버의 7개 archive 식별자를 재확인했다. 신규 배치 수신 본문은 10,419,989 bytes, 보류 대체 다운로드는 2,494,353 bytes였다. 전체 이미지 ZIP은 받지 않았다.
+- 신규 preview 재실행은 216개 파일 재사용·이미지 전송 0 bytes였고 manifest가 바이트 단위로 일치했다. 기존 데이터·derived·sheet·cache·preview manifest 240개와 Phase 1/베이스라인 62개 파일의 해시를 보존했다.
+- 로컬 Python 18/18·Node 9/9 자동 테스트를 통과했다. 부분 승인·legacy 동일성 차단, 신규 ID 제외·대체 프레임 재현, cache 재사용, 여러 배치 검수 합산, 중복 제안과 기존 sheet 보존을 추가 검증했다. 최종 Gallery/Query 테스트는 합성 fixture이며 실제 데이터 구성으로 보고하지 않는다.
+- 현재 합산 후보 accept 5·reject 5·pending 20, 완전 검수 실물 그룹 0개다. 승인 후보 5개의 형태 판정을 취소한 것이 아니라 mask/동일성 검수를 기다리는 상태다.
+
+### 다음 작업
+
+1. 사용자가 신규 18개, 보류 대체 프레임, 기존 승인 후보의 품질·mask·실물 중복을 검수한다.
+2. 실제 완전 검수 그룹 10개 이상이 확보되면 등록 3장·Query 8~12장을 선정하고 추가 프레임을 다시 검수한다.
+3. 검수 후 개체 split·미등록·누출 검증을 진행한다. 미등록·Hard Negative 표본과 최종 평가 규모는 Phase 2-B/3에서 다시 판단한다.
+
+- 안내·실제 상태: `co3dv2-reid/reports/review-round2/REVIEW_ROUND2.md`
+- 원본 신규 배치: Git 제외 `datasets/co3dv2-round2/`
+- 보류 대체 sheet: Git 제외 `datasets/co3dv2-pilot/reconsideration/`
+- GitHub Draft PR #1과 작업 브랜치를 유지한다. DINOv2 추론·파인튜닝·자동 병합은 실행하지 않는다.

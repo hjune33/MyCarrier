@@ -1,0 +1,11 @@
+{
+  "cross_session_persistence": "not_verified",
+  "data_root": "datasets/co3dv2-round2",
+  "execution_environment": "local_macos",
+  "free_bytes": 10067705856,
+  "machine": "arm64",
+  "node": "v22.22.3",
+  "python": "3.12.14",
+  "range_access": "passed",
+  "system": "Darwin"
+}

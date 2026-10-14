@@ -24,9 +24,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
-REVIEW_FIELDS = ["sequence_name", "status", "travel_suitcase", "quality", "view_diversity",
+LEGACY_REVIEW_FIELDS = ["sequence_name", "status", "travel_suitcase", "quality", "view_diversity",
                  "mask_quality", "physical_group", "duplicate_group", "hard_negative_with",
                  "identity_evidence", "reason", "reviewer", "reviewed_at"]
+REVIEW_FIELDS = LEGACY_REVIEW_FIELDS + ["identity_status", "limitations"]
 
 
 def digest(data):
@@ -65,6 +66,12 @@ def validate_config(config):
         raise ValueError("Phase 2-A pilot budget exceeds 1GiB transfer/2GiB storage")
     if config["attempts"] > 5 or config["concurrency"] > 4:
         raise ValueError("retry/concurrency upper bound exceeded")
+    excluded = config.get("excluded_sequences", [])
+    if not isinstance(excluded, list) or any(not isinstance(s, str) or not s or
+        any(c not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-" for c in s) for s in excluded):
+        raise ValueError("invalid excluded sequence IDs")
+    if len(excluded) != len(set(excluded)):
+        raise ValueError("duplicate excluded sequence IDs")
 
 
 def safe_path(root, relative):
@@ -132,6 +139,71 @@ def candidates(frames, index, config):
         grouped[f["sequence_name"]].append(f)
     return {s: sorted(v, key=frame_key) for s, v in sorted(grouped.items())
             if len(v) >= config["minimum_frames"]}
+
+
+def choose_preview(grouped, index, config):
+    excluded = set(config.get("excluded_sequences", []))
+    ordered = sorted(set(grouped) - excluded, key=lambda s: (digest(f"{config['seed']}:{s}".encode()), s))
+    records, rejected = [], []
+    for s in ordered:
+        try:
+            chosen = representative(grouped[s], config["preview_frames"], config["minimum_time_fraction"])
+        except ValueError as exc:
+            rejected.append({"sequence": s, "reason": str(exc)}); continue
+        records.extend(frame_record(f, index) for f in chosen)
+        if len({r["sequence_name"] for r in records}) == config["pilot_sequences"]:
+            break
+    if len({r["sequence_name"] for r in records}) != config["pilot_sequences"]:
+        raise ValueError("insufficient pilot candidates after exclusions")
+    return records, {"eligible": len(grouped), "available_after_exclusions": len(set(grouped) - excluded),
+                     "excluded_sequences": sorted(excluded),
+                     "selected_sequences": sorted({r["sequence_name"] for r in records}), "rejected": rejected}
+
+
+def alternative_frames(frames, existing, count, fraction):
+    span = frames[-1]["frame_timestamp"] - frames[0]["frame_timestamp"]
+    gap = span * fraction
+    available = [f for f in frames if all(abs(f["frame_timestamp"] - r["timestamp"]) + 1e-9 >= gap for r in existing)]
+    if len(available) < count:
+        raise ValueError("not enough alternative frames separated from previous preview")
+    remaining_span = available[-1]["frame_timestamp"] - available[0]["frame_timestamp"]
+    if remaining_span <= 0:
+        raise ValueError("no alternative time diversity")
+    return representative(available, count, gap / remaining_span)
+
+
+def reuse_cache(root, source, config):
+    source = source.resolve()
+    if source == root or source.is_relative_to(root) or root.is_relative_to(source):
+        raise ValueError("cache source and destination must be separate data roots")
+    if any((source / n).exists() for n in ("cli.lock", "download.lock")):
+        raise ValueError("cache source is active or locked")
+    if read_json(source / "run-config.json")["release"] != config["release"]:
+        raise ValueError("cache release mismatch")
+    files = sorted((source / "cache").glob("*.directory.json")) + [source / "cache/suitcase_000.zip"]
+    if len(files) != 8 or not all(f.is_file() and not f.is_symlink() for f in files):
+        raise ValueError("incomplete cache source")
+    if digest(files[-1].read_bytes()) != config["metadata_sha256"]:
+        raise ValueError("source metadata ZIP hash mismatch")
+    needed = sum(f.stat().st_size for f in files)
+    used = sum(p.stat().st_size for p in root.rglob("*") if p.is_file())
+    if shutil.disk_usage(root).free - needed < config["reserve_bytes"] or used + needed > config["storage_limit_bytes"]:
+        raise ValueError("cache copy disk/storage budget insufficient")
+    copied = {}
+    (root / "cache").mkdir(exist_ok=True)
+    for f in files:
+        target = root / "cache" / f.name
+        expected = digest(f.read_bytes())
+        if target.exists():
+            if digest(target.read_bytes()) != expected:
+                raise ValueError("existing destination cache differs")
+        else:
+            shutil.copy2(f, target)
+        if digest(target.read_bytes()) != expected:
+            raise ValueError("cache copy hash mismatch")
+        copied[f.name] = expected
+    save_json(root / "cache-reuse.json", {"source": source.name, "files_sha256": copied,
+                                         "copy_verified": True, "server_identity_recheck": "required"})
 
 
 def camera_direction(f):
@@ -233,7 +305,9 @@ def pair_quality(root, record):
     return rgb, overlay, crop, quality, {"image": rgb_check, "mask": mask_check}
 
 
-def contact_sheets(root, records):
+def contact_sheets(root, records, output_root=None):
+    output_root = output_root or root
+    output_root.mkdir(parents=True, exist_ok=True)
     grouped = defaultdict(list)
     enriched = []
     font = ImageFont.load_default()
@@ -241,10 +315,10 @@ def contact_sheets(root, records):
         rgb, overlay, crop, quality, checks = pair_quality(root, r)
         enriched.append({**r, "quality_metrics": quality, "files": checks})
         grouped[r["sequence_name"]].append((r, rgb, overlay, crop, quality))
-        target = root / "derived" / r["sequence_name"] / (Path(r["image"]).stem + ".png")
+        target = output_root / "derived" / r["sequence_name"] / (Path(r["image"]).stem + ".png")
         target.parent.mkdir(parents=True, exist_ok=True)
         crop.save(target)
-    sheets = root / "contact-sheets"
+    sheets = output_root / "contact-sheets"
     sheets.mkdir(exist_ok=True)
     for s, entries in sorted(grouped.items()):
         sheet = Image.new("RGB", (900, 32 + len(entries) * 240), "white")
@@ -268,7 +342,7 @@ def contact_sheets(root, records):
     for i, tile in enumerate(tiles):
         overview.paste(tile, ((i % 4) * 300, (i // 4) * 224))
     overview.save(sheets / "overview.jpg", quality=88)
-    save_json(root / "quality.json", enriched)
+    save_json(output_root / "quality.json", enriched)
     pairs = []
     for i, a in enumerate(enriched):
         for b in enriched[i + 1:]:
@@ -277,7 +351,7 @@ def contact_sheets(root, records):
             if distance <= 6 or exact:
                 pairs.append({"a": a["image"], "b": b["image"], "dhash_distance": distance,
                               "exact_rgb_duplicate": exact, "identity_confirmed": False})
-    save_json(root / "duplicate-proposals.json", pairs)
+    save_json(output_root / "duplicate-proposals.json", pairs)
     # Camera geometry is diagnostic; visual labels remain a human decision.
     diversity = {}
     for s, entries in grouped.items():
@@ -288,7 +362,7 @@ def contact_sheets(root, records):
         diversity[s] = {"frames": len(entries), "min_pair_angle_deg": min(angles) if angles else None,
                         "max_pair_angle_deg": max(angles) if angles else None,
                         "visual_review": "pending"}
-    save_json(root / "view-diversity.json", diversity)
+    save_json(output_root / "view-diversity.json", diversity)
     return enriched
 
 
@@ -299,15 +373,19 @@ def make_review(file, names):
         writer = csv.DictWriter(stream, fieldnames=REVIEW_FIELDS, lineterminator="\n")
         writer.writeheader()
         for name in sorted(names):
-            writer.writerow({"sequence_name": name, "status": "pending"})
+            writer.writerow({"sequence_name": name, "status": "pending", "identity_status": "pending"})
 
 
 def load_review(file, names):
     with file.open(newline="") as stream:
         reader = csv.DictReader(stream)
-        if reader.fieldnames != REVIEW_FIELDS:
+        if reader.fieldnames not in (REVIEW_FIELDS, LEGACY_REVIEW_FIELDS):
             raise ValueError("review CSV columns mismatch")
         rows = list(reader)
+    # Legacy CSV remains readable, but missing identity confirmation never becomes pass.
+    for r in rows:
+        r.setdefault("identity_status", "pending")
+        r.setdefault("limitations", "")
     if len(rows) != len(names) or {r["sequence_name"] for r in rows} != set(names):
         raise ValueError("review IDs missing, duplicated or unknown")
     for r in rows:
@@ -316,10 +394,16 @@ def load_review(file, names):
         if r["status"] != "pending" and not all(r[k].strip() for k in ("reason", "reviewer", "reviewed_at")):
             raise ValueError("review needs reason, reviewer and date")
         if r["status"] == "accept":
-            if any(r[k] != "pass" for k in ("travel_suitcase", "quality", "view_diversity", "mask_quality")):
-                raise ValueError("accepted candidate needs all quality checks")
-            if not r["physical_group"].strip() or not r["identity_evidence"].strip():
-                raise ValueError("accepted candidate needs reviewed identity evidence")
+            if any(r[k] != "pass" for k in ("travel_suitcase", "view_diversity")):
+                raise ValueError("candidate acceptance needs travel form and view evidence")
+        if r["identity_status"] not in ("pending", "reviewed"):
+            raise ValueError("invalid identity review status")
+        for k in ("travel_suitcase", "quality", "view_diversity", "mask_quality"):
+            if r[k] not in ("", "pending", "pass", "fail"):
+                raise ValueError(f"invalid quality decision: {k}")
+        if r["identity_status"] == "reviewed" and not all(r[k].strip() for k in
+            ("physical_group", "identity_evidence", "reviewer", "reviewed_at")):
+            raise ValueError("reviewed identity needs physical group and identity evidence")
         for k in ("physical_group", "duplicate_group"):
             if r[k] and any(c not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-" for c in r[k]):
                 raise ValueError("group ID must use letters, digits, underscores or hyphens")
@@ -327,6 +411,19 @@ def load_review(file, names):
         if any(p not in names or p == r["sequence_name"] for p in peers):
             raise ValueError("invalid hard negative peer")
     return sorted(rows, key=lambda r: r["sequence_name"])
+
+
+def review_ready(row):
+    return (row["status"] == "accept" and row.get("identity_status") == "reviewed"
+            and all(row[k] == "pass" for k in ("travel_suitcase", "quality", "view_diversity", "mask_quality"))
+            and all(row[k].strip() for k in ("physical_group", "identity_evidence", "reviewer", "reviewed_at")))
+
+
+def review_summary(rows):
+    result = {s: sum(r["status"] == s for r in rows) for s in ("pending", "accept", "reject")}
+    result["ready_sequences"] = sum(review_ready(r) for r in rows)
+    result["ready_physical_groups"] = len({r["physical_group"] for r in rows if review_ready(r)})
+    return result
 
 
 def allocate(n, ratios):
@@ -338,23 +435,23 @@ def allocate(n, ratios):
 
 
 def build_splits(rows, config):
-    if any(r["status"] == "pending" for r in rows):
-        raise ValueError("human review pending; final split blocked")
-    accepted = [r for r in rows if r["status"] == "accept"]
+    accepted = [r for r in rows if review_ready(r)]
     groups = defaultdict(list)
     for r in accepted:
         groups[r["physical_group"]].append(r)
     if len(groups) < 10:
-        raise ValueError("pilot needs at least 10 reviewed physical groups; replenish candidates")
+        raise ValueError("human review pending: pilot needs at least 10 fully reviewed physical groups; candidate acceptance alone is insufficient")
     # Union confirmed identity groups linked by duplicate suspicion, never relabel them.
-    parent = {g: g for g in groups}
+    # Suspicion can connect ready groups through a pending/rejected row. Keep those
+    # relations for leakage checks without counting those rows as ready identities.
+    parent = {g: g for g in set(groups) | {r["physical_group"] for r in rows if r["physical_group"]}}
     def find(g):
         while parent[g] != g:
             g = parent[g]
         return g
     duplicate = defaultdict(list)
-    for r in accepted:
-        if r["duplicate_group"]:
+    for r in rows:
+        if r["duplicate_group"] and r["physical_group"]:
             duplicate[r["duplicate_group"]].append(r["physical_group"])
     for values in duplicate.values():
         for g in values[1:]:
@@ -404,7 +501,7 @@ def verify_records(root, records, splits=None):
             if (root / "review.json").exists() and r.get("review_sha256") is not None:
                 if r["review_sha256"] != read_json(root / "review.json")["source_sha256"]:
                     raise ValueError("review changed since manifest was frozen")
-            if r.get("review_status") != "accept" or r.get("identity_confirmed") is not True:
+            if r.get("review_status") != "accept" or r.get("identity_confirmed") is not True or r.get("identity_status") != "reviewed":
                 raise ValueError("unreviewed final identity")
             g = r["physical_group"]
             if g not in splits or r["split"] != splits[g]["split"] or r["sequence_name"] not in splits[g]["sequences"]:
@@ -480,8 +577,14 @@ def command(args):
                   "node": subprocess.check_output(["node", "--version"], text=True).strip()})
         print(json.dumps(read_json(root / "environment.json"), sort_keys=True))
     elif args.command == "metadata":
+        if getattr(args, "reuse_cache_from", None):
+            reuse_cache(root, args.reuse_cache_from, config)
         urls = read_json(REPO / "CO3Dv2_Suitcase_Evidence/links.json")["full"]["suitcase"]
         worker(root, config, "index", urls=urls)
+        if (root / "cache-reuse.json").exists():
+            reuse = read_json(root / "cache-reuse.json")
+            reuse["server_identity_recheck"] = "passed"
+            save_json(root / "cache-reuse.json", reuse)
         idx = indexes(root)
         names = ["suitcase/frame_annotations.jgz", "suitcase/sequence_annotations.jgz", "suitcase/LICENSE"]
         worker(root, config, "metadata-zip", url=urls[0])
@@ -514,21 +617,13 @@ def command(args):
                   "metadata_archive": {k: v for k, v in metadata_archive.items() if k != "entries"}})
     elif args.command == "preview":
         idx = indexes(root)
-        grouped = candidates(metadata(root), idx, config)
-        ordered = sorted(grouped, key=lambda s: (digest(f"{config['seed']}:{s}".encode()), s))
-        records, rejected = [], []
-        for s in ordered:
-            try:
-                chosen = representative(grouped[s], config["preview_frames"], config["minimum_time_fraction"])
-            except ValueError as e:
-                rejected.append({"sequence": s, "reason": str(e)}); continue
-            records.extend(frame_record(f, idx) for f in chosen)
-            if len({r["sequence_name"] for r in records}) == config["pilot_sequences"]:
-                break
-        if len({r["sequence_name"] for r in records}) != config["pilot_sequences"]:
-            raise ValueError("insufficient pilot candidates")
+        frames = metadata(root)
+        if set(config.get("excluded_sequences", [])) - {f["sequence_name"] for f in frames}:
+            raise ValueError("excluded sequence ID not present in metadata")
+        grouped = candidates(frames, idx, config)
+        records, summary = choose_preview(grouped, idx, config)
         save_json(root / "preview-selection.json", records)
-        save_json(root / "candidate-summary.json", {"eligible": len(grouped), "selected_sequences": sorted({r["sequence_name"] for r in records}), "rejected": rejected})
+        save_json(root / "candidate-summary.json", summary)
         download_records(root, config, records, args.stop_after)
         enriched = contact_sheets(root, records)
         with (root / "preview-manifest.jsonl").open("w") as stream:
@@ -540,8 +635,81 @@ def command(args):
     elif args.command == "review-import":
         names = set(read_json(root / "candidate-summary.json")["selected_sequences"])
         rows = load_review(args.review_csv, names)
-        save_json(root / "review.json", {"source_sha256": digest(args.review_csv.read_bytes()), "rows": rows})
-        print(json.dumps({s: sum(r["status"] == s for r in rows) for s in ("pending", "accept", "reject")}))
+        sources = [{"batch": root.name, "csv_sha256": digest(args.review_csv.read_bytes()), "sequences": sorted(names)}]
+        for source in getattr(args, "include_batch", []) or []:
+            source = source.resolve()
+            if source == root or any((source / n).exists() for n in ("cli.lock", "download.lock")):
+                raise ValueError("included batch must be different and unlocked")
+            if read_json(source / "run-config.json")["release"] != config["release"]:
+                raise ValueError("included review release mismatch")
+            prior_names = set(read_json(source / "candidate-summary.json")["selected_sequences"])
+            if names & prior_names:
+                raise ValueError("duplicate sequence IDs in review batches")
+            prior_csv = source / "review.csv"
+            rows.extend(load_review(prior_csv, prior_names))
+            sources.append({"batch": source.name, "csv_sha256": digest(prior_csv.read_bytes()), "sequences": sorted(prior_names)})
+            names.update(prior_names)
+        rows = sorted(rows, key=lambda r: r["sequence_name"])
+        source_hash = sources[0]["csv_sha256"] if len(sources) == 1 else digest(json.dumps(sorted(sources, key=lambda s: s["batch"]), sort_keys=True).encode())
+        save_json(root / "review.json", {"source_sha256": source_hash, "sources": sources, "rows": rows})
+        print(json.dumps(review_summary(rows)))
+    elif args.command == "reconsider":
+        current = read_json(root / "review.json")["rows"]
+        selected = set(args.sequences)
+        pending = {r["sequence_name"] for r in current if r["status"] == "pending"}
+        if not selected or not selected.issubset(pending):
+            raise ValueError("reconsider requires pending candidates from current review")
+        idx = indexes(root)
+        grouped = candidates(metadata(root), idx, config)
+        old = read_json(root / "preview-selection.json")
+        records = []
+        for s in sorted(selected):
+            previous = [r for r in old if r["sequence_name"] == s]
+            alternatives = alternative_frames(grouped[s], previous, config["preview_frames"], config["minimum_time_fraction"])
+            records.extend(frame_record(f, idx, "reconsideration") for f in alternatives)
+        output = root / "reconsideration"
+        save_json(output / "selection.json", records)
+        download_records(root, config, records)
+        contact_sheets(root, records, output)
+        save_json(output / "verification.json", {**verify_records(root, records), "human_review": "pending",
+                                                "original_preview_unchanged": True})
+    elif args.command == "compare":
+        other = args.against_root.resolve()
+        if other == root or any((other / n).exists() for n in ("cli.lock", "download.lock")):
+            raise ValueError("comparison source must be a different unlocked data root")
+        incoming, previous = read_json(root / "quality.json"), read_json(other / "quality.json")
+        verify_records(root, incoming)
+        verify_records(other, previous)
+        accepted = {r["sequence_name"] for r in read_json(other / "review.json")["rows"] if r["status"] == "accept"}
+        proposals = []
+        for a in incoming:
+            for b in previous:
+                distance = bin(int(a["quality_metrics"]["dhash"], 16) ^ int(b["quality_metrics"]["dhash"], 16)).count("1")
+                exact = a["files"]["image"]["sha256"] == b["files"]["image"]["sha256"]
+                if exact or distance <= 6:
+                    proposals.append({"new_image": a["image"], "previous_image": b["image"], "dhash_distance": distance,
+                                      "exact_rgb_duplicate": exact, "previous_candidate_accepted": b["sequence_name"] in accepted,
+                                      "identity_confirmed": False})
+        names = {r["sequence_name"] for r in incoming}
+        prior_names = {r["sequence_name"] for r in previous}
+        save_json(root / "cross-batch-comparison.json", {"against_batch": other.name, "shared_sequence_ids": sorted(names & prior_names),
+                  "exact_duplicate_pairs": sum(p["exact_rgb_duplicate"] for p in proposals),
+                  "proposals": proposals, "physical_duplicates": "unconfirmed_requires_human_review"})
+        # Put accepted previous candidates next to all new candidates for global manual comparison.
+        tiles = []
+        for label, source, entries in (("previous candidate", other, [r for r in previous if r["sequence_name"] in accepted]),
+                                       ("new pending", root, incoming)):
+            for s in sorted({r["sequence_name"] for r in entries}):
+                r = next(r for r in entries if r["sequence_name"] == s)
+                rgb, _ = validate_file(source, r["image"])
+                tile = Image.new("RGB", (300, 240), "white")
+                tile.paste(ImageOps.contain(rgb.convert("RGB"), (292, 195)), (4, 4))
+                ImageDraw.Draw(tile).text((4, 201), f"{label}\n{s}", fill="black", font=ImageFont.load_default())
+                tiles.append(tile)
+        sheet = Image.new("RGB", (1200, math.ceil(len(tiles) / 4) * 240), "white")
+        for i, tile in enumerate(tiles):
+            sheet.paste(tile, ((i % 4) * 300, (i // 4) * 240))
+        sheet.save(root / "contact-sheets/cross-batch-overview.jpg", quality=88)
     elif args.command in ("select", "download", "split"):
         rows = read_json(root / "review.json")["rows"]
         splits = build_splits(rows, config)
@@ -557,7 +725,8 @@ def command(args):
                 for i, f in enumerate(chosen):
                     records.append(frame_record(f, idx, "gallery" if not info["unknown"] and i < 3 else "query",
                                    physical_group=g, duplicate_group=review["duplicate_group"], split=info["split"],
-                                   unknown=info["unknown"], review_status="accept", identity_confirmed=True))
+                                   unknown=info["unknown"], review_status="accept", identity_confirmed=True,
+                                   identity_status="reviewed"))
             save_json(root / "selected.json", records)
             save_json(root / "proposed-splits.json", splits)
         elif args.command == "download":
@@ -595,6 +764,11 @@ def command(args):
         records = [json.loads(line) for line in (root / "manifest.jsonl").read_text().splitlines()] if final else read_json(root / "preview-selection.json")
         result = verify_records(root, records, read_json(root / "splits.json") if final else None)
         result["human_review"] = "completed" if final else "pending"
+        if (root / "review.json").exists():
+            summary = review_summary(read_json(root / "review.json")["rows"])
+            result["candidate_review"] = summary
+            if not final and summary["accept"] + summary["reject"]:
+                result["human_review"] = "partial_pending_quality_identity"
         save_json(root / "verification.json", result)
         print(json.dumps(result, sort_keys=True))
     elif args.command == "export":
@@ -626,7 +800,7 @@ def command(args):
         allowed = ["environment.json", "metadata-audit.json", "candidate-summary.json", "view-diversity.json",
                    "preview-verification.json", "verification.json", "export.json", "transfer.json",
                    "preview-manifest.jsonl", "manifest.jsonl", "splits.json", "hard-negatives.json",
-                   "review.json", "duplicate-proposals.json", "run-config.json"]
+                   "review.json", "duplicate-proposals.json", "run-config.json", "cache-reuse.json", "cross-batch-comparison.json"]
         for name in allowed:
             if (root / name).exists():
                 if name in ("environment.json", "export.json"):
@@ -648,12 +822,19 @@ def main():
     parser.add_argument("--data-root", type=Path, default=REPO / "datasets/co3dv2-pilot")
     parser.add_argument("--config", type=Path, default=HERE / "config.json")
     subs = parser.add_subparsers(dest="command", required=True)
-    for name in ("preflight", "metadata", "preview", "review-import", "select", "download", "split", "verify", "export", "snapshot", "recover-lock"):
+    for name in ("preflight", "metadata", "preview", "review-import", "reconsider", "compare", "select", "download", "split", "verify", "export", "snapshot", "recover-lock"):
         sub = subs.add_parser(name)
         if name in ("preview", "download"):
             sub.add_argument("--stop-after", type=int)
         if name == "review-import":
             sub.add_argument("--review-csv", type=Path, required=True)
+            sub.add_argument("--include-batch", type=Path, action="append", default=[], help="merge another batch's current review.csv without changing it")
+        if name == "metadata":
+            sub.add_argument("--reuse-cache-from", type=Path)
+        if name == "reconsider":
+            sub.add_argument("--sequences", nargs="+", required=True)
+        if name == "compare":
+            sub.add_argument("--against-root", type=Path, required=True)
         if name == "split":
             sub.add_argument("--frames-reviewed", action="store_true", help="human confirms final frame sheets")
         if name in ("export", "snapshot"):

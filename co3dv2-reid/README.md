@@ -27,7 +27,9 @@ python3.12 -m venv .venv
 
 선정은 비공개 `test_unseen` 제외, RGB·mask 경로 대응, 공개 유효 프레임 20장·짧은 변 256px 이상이 기본입니다. seed 42로 후보 순서를 고정하고 카메라 중심 `-T @ R.T`의 방향 간 거리를 사용합니다. 시간 간격은 유효 시간 범위의 5% 이상입니다. 카메라 원점 기준 상대 방향은 정면·측면의 정답이 아니므로 사람이 확인해야 합니다. 충분한 프레임을 선택할 수 없으면 오류를 반환하며 조건을 자동 완화하지 않습니다.
 
-최초 preview는 12개 시퀀스 × 6개 RGB·mask 쌍입니다. 아직 검수되지 않은 후보이며 실물 ID·split은 부여하지 않습니다. 필요하면 **새 설정·새 데이터 루트**로 다른 seed 또는 최대 20개 후보를 추가 검토합니다.
+최초 preview는 12개 시퀀스 × 6개 RGB·mask 쌍입니다. 실물 ID·split은 사람 검수 없이 부여하지 않습니다. 후속 배치는 **새 설정·새 데이터 루트**에서 `excluded_sequences`로 이전 시퀀스 ID를 제외합니다. 배치당 최대 20개이며 새 시퀀스 ID가 서로 다른 실물을 보장하지는 않습니다.
+
+후속 18개 후보의 실제 검증·검수 링크는 [후속 검수 기록](reports/review-round2/REVIEW_ROUND2.md)에 있습니다.
 
 ## 사람 검수
 
@@ -38,16 +40,20 @@ python3.12 -m venv .venv
 | 열 | 입력 |
 |---|---|
 | `sequence_name` | 생성된 ID 그대로 유지 |
-| `status` | `pending`, `accept`, `reject` |
+| `status` | 후보 판정 `pending`, `accept`, `reject`. `accept`는 최종 실물·품질 확인과 별개 |
 | `travel_suitcase` | 여행용 캐리어이면 `pass`, 아니면 `fail` |
-| `quality`, `view_diversity`, `mask_quality` | 통과 `pass`, 실패 `fail` |
+| `quality`, `view_diversity`, `mask_quality` | 통과 `pass`, 실패 `fail`, 미확인 `pending` 또는 빈칸 |
 | `physical_group` | 사람이 검토한 실물 그룹 ID. 영문·숫자·`_`·`-` |
 | `duplicate_group` | 동일 실물 의심 관계 ID, 없으면 빈칸 |
 | `hard_negative_with` | 다른 실물로 검토된 유사 후보의 sequence ID. 여러 개는 `;`로 구분 |
 | `identity_evidence` | 같은 시퀀스 내 일관성·태그·손상·손잡이 등 판단 근거와 한계 |
 | `reason`, `reviewer`, `reviewed_at` | 판정 이유, 실제 검수자, 날짜 |
+| `identity_status` | 미확인 `pending`, 사람이 실물 그룹·동일성 근거를 검수한 경우만 `reviewed` |
+| `limitations` | 확인한 프레임 범위·미확인 품질·실물 중복·추가 검수 항목 |
 
-승인 시 4개 품질 항목 모두 `pass`, 실물 그룹과 판단 근거가 필요합니다. 서로 비슷하다는 이유만으로 같은 실물로 병합하거나 Hard Negative로 확정하지 마세요. 구분 근거가 없으면 `pending` 또는 `reject`로 유지합니다. 동일 실물 의심 관계가 서로 다른 실물 그룹에 남아 있으면 최종 split을 차단합니다.
+후보 `accept`에는 여행용 형태·시점의 `pass`와 검수자·날짜·사유가 필요합니다. 품질·마스크·실물 동일성이 아직 불확실해도 부분 승인을 보존할 수 있습니다. **최종 선정 가능 그룹**은 4개 품질 항목 모두 `pass`, `identity_status=reviewed`, 실물 그룹 ID와 동일성 근거가 필요합니다. 서로 비슷하다는 이유만으로 같은 실물로 병합하거나 Hard Negative로 확정하지 마세요. 동일 실물 의심 관계가 서로 다른 실물 그룹에 남아 있으면 최종 split을 차단합니다. 미검수/부분 승인 후보는 최종 선정에서 제외합니다. 빈 duplicate/Hard Negative 필드는 중복이 없다는 확인을 뜻하지 않습니다.
+
+기존 13열 CSV도 읽을 수 있지만 새 `identity_status`를 `pending`으로 정규화합니다. 과거 `accept`·그룹 ID가 있다는 이유로 실물 동일성 확인을 자동 승격하지 않습니다.
 
 검수 파일은 원본 데이터 루트의 CSV 또는 Git 관리용 `reports/pilot/review.csv` 중 **한 파일을 정해 편집**하고 해당 경로를 import하세요. snapshot은 기존 검수 CSV를 덮어쓰지 않습니다.
 
@@ -62,7 +68,36 @@ python3.12 -m venv .venv
 
 `--frames-reviewed`는 사람이 추가 프레임의 품질·시점·유사 중복을 확인했다는 선언입니다. 자동화에서 실제 데이터에 임의로 켜지 마세요. 등록 3장·Query 10장이 기본이며, 다른 Query 수는 8~12 사이로 설정할 수 있습니다. 선택 프레임에 문제를 발견하면 승인 상태를 바꾸고 새 데이터셋 버전으로 재선정하세요. 현재 CLI는 개별 프레임의 수동 대체 편집을 제공하지 않습니다.
 
-최종 split은 최소 10개 검수 그룹과 모든 후보의 `accept/reject` 판정이 있어야 생성합니다. Train/Validation/Test 40/30/30을 최대 나머지 방식으로 배정합니다. Validation·Test 각각 약 20%, 최소 1개는 미등록 Query 전용입니다. 확인된 같은 실물의 여러 시퀀스는 같은 그룹으로 묶고, 파일럿에서는 정렬상 첫 번째 시퀀스의 프레임을 사용합니다. 서로 다른 촬영 세션을 활용하는 평가는 Phase 2-B/3에서 별도로 설계해야 합니다.
+최종 split은 최소 10개 **완전 검수된 실물 그룹**이 있어야 생성합니다. 다른 후보가 pending이어도 준비된 그룹만 선정하며, 일부 후보의 형태 승인만으로 10개를 채우지 않습니다. Train/Validation/Test 40/30/30을 최대 나머지 방식으로 배정합니다. Validation·Test 각각 약 20%, 최소 1개는 미등록 Query 전용입니다. 확인된 같은 실물의 여러 시퀀스는 같은 그룹으로 묶고, 파일럿에서는 정렬상 첫 번째 시퀀스의 프레임을 사용합니다. 서로 다른 촬영 세션을 활용하는 평가는 Phase 2-B/3에서 별도로 설계해야 합니다.
+
+## 후속 배치와 보류 후보 재검토
+
+기존 cache는 파일별 SHA-256을 대조해 새 루트에 복사하고, 공식 서버의 archive 크기·ETag·Last-Modified를 재확인합니다. 메타데이터 ZIP 해시·경로 대응도 다시 검증합니다. 원본 루트는 변경하지 않고 cache·metadata의 네트워크 재다운로드를 줄입니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json preflight
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json metadata --reuse-cache-from datasets/co3dv2-pilot
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json preview
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json compare --against-root datasets/co3dv2-pilot
+```
+
+compare는 시퀀스 ID·RGB SHA-256·crop difference hash를 비교하고 이전 승인 후보와 새 후보를 나란히 표시합니다. 제안 0건도 실물 중복이 없다는 증명이 아닙니다. 사람이 태그·손상·손잡이 등 식별 근거를 비교해야 합니다.
+
+pending 후보의 대체 프레임은 이전 preview와 시간 범위의 5% 이상 떨어진 다른 프레임에서 선정합니다. 원본 sheet·manifest는 보존하고 `reconsideration/` 아래 별도 sheet를 생성합니다. 해당 프레임이 더 낫다는 판단이나 승격은 사람이 합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py reconsider --sequences 400_51412_101057 428_60182_117245
+```
+
+여러 배치의 검수를 합산하려면 다음처럼 import합니다. 다른 배치의 현재 CSV를 읽어 출처 해시를 기록하며 원본을 덮어쓰지 않습니다. 배치 사이 같은 시퀀스 ID는 오류 처리합니다. 검수 CSV를 고친 뒤 반드시 재import하세요.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json review-import --review-csv datasets/co3dv2-round2/review.csv --include-batch datasets/co3dv2-pilot
+# 완전 검수 그룹 10개 이상일 때만 성공
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-round2 --config co3dv2-reid/config-round2.json select
+```
+
+그 뒤 download·추가 프레임 검수·split·verify를 같은 새 루트/config로 실행합니다. 재검토와 후속 배치를 합친 원본 파일도 Git에서 제외됩니다.
 
 Hard Negative 쌍은 검수 입력에서만 가져옵니다. v1 분할은 결정적 그룹 배정이며 Hard Negative를 강제로 같은 split에 모으지 않습니다. split 내부에서 남은 쌍을 기록하므로 부족할 수 있습니다. Validation·Test 각각 3쌍 목표의 미달 여부를 후속 평가 전에 확인하세요. RGB difference hash는 유사 프레임·개체 비교를 위한 제안이며 실물 동일성의 증명이 아닙니다.
 

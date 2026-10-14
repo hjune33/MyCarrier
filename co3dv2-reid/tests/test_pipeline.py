@@ -33,7 +33,7 @@ def rows(n=12):
     return [{**dict.fromkeys(p.REVIEW_FIELDS, ""), "sequence_name": f"s{i}", "status": "accept",
              "travel_suitcase": "pass", "quality": "pass", "view_diversity": "pass", "mask_quality": "pass",
              "physical_group": f"g{i}", "identity_evidence": "synthetic fixture", "reason": "fixture",
-             "reviewer": "test fixture, not real data", "reviewed_at": "2026-10-14"} for i in range(n)]
+             "reviewer": "test fixture, not real data", "reviewed_at": "2026-10-14", "identity_status": "reviewed"} for i in range(n)]
 
 
 class PipelineTests(unittest.TestCase):
@@ -44,6 +44,9 @@ class PipelineTests(unittest.TestCase):
                         {"query_frames": 7}, {"attempts": 99}):
             with self.assertRaises(ValueError):
                 p.validate_config({**CONFIG, **changes})
+        for excluded in (["s", "s"], ["../s"], "s"):
+            with self.assertRaises(ValueError):
+                p.validate_config({**CONFIG, "excluded_sequences": excluded})
 
     def test_candidate_filter_and_unknown_metadata(self):
         ff = [frame(i) for i in range(30)] + [frame(100, True)]
@@ -85,6 +88,109 @@ class PipelineTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "identity evidence"):
                 p.load_review(file, {f"s{i}" for i in range(12)})
 
+    def test_partial_acceptance_and_legacy_csv_do_not_confirm_identity(self):
+        with tempfile.TemporaryDirectory() as temp:
+            file = Path(temp) / "review.csv"
+            partial = rows()
+            for r in partial:
+                r.update(mask_quality="pending", quality="pending", identity_status="pending", physical_group="")
+            with file.open("w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=p.REVIEW_FIELDS); w.writeheader(); w.writerows(partial)
+            got = p.load_review(file, {f"s{i}" for i in range(12)})
+            self.assertEqual(p.review_summary(got)["accept"], 12)
+            self.assertEqual(p.review_summary(got)["ready_physical_groups"], 0)
+            with self.assertRaisesRegex(ValueError, "acceptance alone"):
+                p.build_splits(got, CONFIG)
+            with file.open("w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=p.LEGACY_REVIEW_FIELDS); w.writeheader()
+                w.writerows([{k: r[k] for k in p.LEGACY_REVIEW_FIELDS} for r in rows()])
+            legacy = p.load_review(file, {f"s{i}" for i in range(12)})
+            self.assertTrue(all(r["identity_status"] == "pending" for r in legacy))
+            self.assertEqual(p.review_summary(legacy)["ready_physical_groups"], 0)
+
+    def test_only_ready_candidates_enter_split(self):
+        reviewed = rows(13)
+        reviewed[-1].update(mask_quality="pending", identity_status="pending", physical_group="")
+        splits = p.build_splits(reviewed, CONFIG)
+        self.assertEqual(len(splits), 12)
+        self.assertNotIn("s12", [s for v in splits.values() for s in v["sequences"]])
+        reviewed[-1]["status"] = "pending"
+        self.assertEqual(len(p.build_splits(reviewed, CONFIG)), 12)
+
+    def test_pending_identity_cannot_hide_duplicate_connections(self):
+        reviewed = rows(14)
+        reviewed[0]["duplicate_group"] = "suspicion_a"
+        reviewed[1]["duplicate_group"] = "suspicion_b"
+        for r, link in zip(reviewed[12:], ("suspicion_a", "suspicion_b")):
+            r.update(status="pending", identity_status="pending", physical_group="uncertain_link", duplicate_group=link)
+        with self.assertRaisesRegex(ValueError, "unresolved"):
+            p.build_splits(reviewed, CONFIG)
+
+    def test_multibatch_review_import_combines_ready_groups(self):
+        from argparse import Namespace
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp); root, previous = base / "new", base / "previous"
+            rr = rows()
+            for target, review_rows in ((root, rr[6:]), (previous, rr[:6])):
+                target.mkdir()
+                p.save_json(target / "run-config.json", CONFIG)
+                p.save_json(target / "candidate-summary.json", {"selected_sequences": [r["sequence_name"] for r in review_rows]})
+                with (target / "review.csv").open("w", newline="") as f:
+                    w = csv.DictWriter(f, fieldnames=p.REVIEW_FIELDS); w.writeheader(); w.writerows(review_rows)
+            args = Namespace(command="review-import", data_root=root, config=p.HERE / "config.json",
+                             review_csv=root / "review.csv", include_batch=[previous])
+            p.command(args)
+            merged = p.read_json(root / "review.json")
+            self.assertEqual(p.review_summary(merged["rows"])["ready_physical_groups"], 12)
+            self.assertEqual(len(p.build_splits(merged["rows"], CONFIG)), 12)
+            first = (root / "review.json").read_bytes(); p.command(args)
+            self.assertEqual(first, (root / "review.json").read_bytes())
+            p.save_json(previous / "candidate-summary.json", {"selected_sequences": [rr[6]["sequence_name"]]})
+            with self.assertRaisesRegex(ValueError, "duplicate sequence"):
+                p.command(args)
+
+    def test_excluded_sequences_and_alternative_frames_are_reproducible(self):
+        ff = [frame(i) for i in range(101)]
+        grouped = {f"s{i}": ff for i in range(13)}
+        for seq, frames in list(grouped.items()):
+            grouped[seq] = [{**f, "sequence_name": seq,
+                             "image": {**f["image"], "path": f["image"]["path"].replace('/s/', f'/{seq}/')},
+                             "mask": {**f["mask"], "path": f["mask"]["path"].replace('/s/', f'/{seq}/')}} for f in frames]
+        idx = {f[k]["path"]: {"archive": "fixture.zip"} for frames in grouped.values() for f in frames for k in ("image", "mask")}
+        config = {**CONFIG, "pilot_sequences": 10, "excluded_sequences": ["s0", "s1", "s2"]}
+        result, summary = p.choose_preview(grouped, idx, config)
+        self.assertEqual(len(result), 60)
+        self.assertFalse(set(summary["selected_sequences"]) & {"s0", "s1", "s2"})
+        self.assertEqual((result, summary), p.choose_preview(dict(reversed(list(grouped.items()))), idx, config))
+        first = [{"timestamp": f["frame_timestamp"]} for f in p.representative(ff, 6, 0.05)]
+        alternatives = p.alternative_frames(ff, first, 6, 0.05)
+        self.assertEqual(alternatives, p.alternative_frames(ff, first, 6, 0.05))
+        for f in alternatives:
+            self.assertTrue(all(abs(f["frame_timestamp"] - r["timestamp"]) >= 2.5 for r in first))
+        with self.assertRaises(ValueError):
+            p.alternative_frames(ff, [{"timestamp": f["frame_timestamp"]} for f in ff], 6, 0.05)
+
+    def test_cache_reuse_hash_and_lock_checks(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp); src, dst = base / "source", base / "target"
+            (src / "cache").mkdir(parents=True); dst.mkdir()
+            p.save_json(src / "run-config.json", CONFIG)
+            for i in range(7):
+                p.save_json(src / "cache" / f"suitcase_{i:03}.zip.directory.json", {"test": i})
+            data = b"synthetic cache fixture"
+            (src / "cache/suitcase_000.zip").write_bytes(data)
+            config = {**CONFIG, "metadata_sha256": p.digest(data)}
+            p.reuse_cache(dst, src, config)
+            self.assertEqual((dst / "cache/suitcase_000.zip").read_bytes(), data)
+            p.reuse_cache(dst, src, config)
+            (src / "cli.lock").write_text("active")
+            with self.assertRaisesRegex(ValueError, "active"):
+                p.reuse_cache(dst, src, config)
+            (src / "cli.lock").unlink()
+            (src / "cache/suitcase_000.zip").write_bytes(b"corrupt")
+            with self.assertRaisesRegex(ValueError, "hash mismatch"):
+                p.reuse_cache(dst, src, config)
+
     def test_split_counts_unknown_and_duplicate_gate(self):
         splits = p.build_splits(rows(), CONFIG)
         self.assertEqual([sum(v["split"] == s for v in splits.values()) for s in ("train", "validation", "test")], [5, 4, 3])
@@ -108,6 +214,10 @@ class PipelineTests(unittest.TestCase):
             mask = Image.new("L", (600, 400), 0); mask.paste(255, (50, 50, 550, 350))
             self.write_image(root, record["image"], rgb, "JPEG"); self.write_image(root, record["mask"], mask, "PNG")
             p.contact_sheets(root, [record]); self.assertTrue((root / "contact-sheets/overview.jpg").exists())
+            original = (root / "quality.json").read_bytes()
+            p.contact_sheets(root, [record], root / "alternatives")
+            self.assertEqual(original, (root / "quality.json").read_bytes())
+            self.assertTrue((root / "alternatives/contact-sheets/overview.jpg").exists())
             self.assertEqual(p.verify_records(root, [record])["pairs"], 1)
             with self.assertRaisesRegex(ValueError, "duplicate frame"):
                 p.verify_records(root, [record, record])
@@ -129,6 +239,28 @@ class PipelineTests(unittest.TestCase):
             p.save_json(str(file) + ".verified.json", {"size": 12, "crc32": zlib.crc32(b"not an image"), "sha256": p.digest(b"not an image")})
             with self.assertRaises(OSError):
                 p.validate_file(root, record["image"])
+
+    def test_cross_batch_comparison_marks_only_proposals(self):
+        from argparse import Namespace
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp); root, previous = base / "new", base / "previous"
+            for target, seq in ((root, "new_seq"), (previous, "previous_seq")):
+                target.mkdir()
+                p.save_json(target / "run-config.json", CONFIG)
+                f = frame(1); f["sequence_name"] = seq
+                for k in ("image", "mask"):
+                    f[k]["path"] = f[k]["path"].replace('/s/', f'/{seq}/')
+                record = p.frame_record(f, {f[k]["path"]: {"archive": "fixture.zip"} for k in ("image", "mask")})
+                self.write_image(target, record["image"], Image.new("RGB", (600, 400), "blue"), "JPEG")
+                self.write_image(target, record["mask"], Image.new("L", (600, 400), 255), "PNG")
+                p.contact_sheets(target, [record])
+            p.save_json(previous / "review.json", {"rows": [{"status": "accept", "sequence_name": "previous_seq"}]})
+            p.command(Namespace(command="compare", data_root=root, config=p.HERE / "config.json", against_root=previous))
+            result = p.read_json(root / "cross-batch-comparison.json")
+            self.assertEqual(result["shared_sequence_ids"], [])
+            self.assertEqual(result["exact_duplicate_pairs"], 1)
+            self.assertFalse(result["proposals"][0]["identity_confirmed"])
+            self.assertTrue((root / "contact-sheets/cross-batch-overview.jpg").exists())
 
     def test_safe_paths(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -191,7 +323,7 @@ class PipelineTests(unittest.TestCase):
                                     "frame_type": "train_known", "physical_group": group,
                                     "split": splits[group]["split"], "unknown": group == "unknown",
                                     "role": "gallery" if group == "known" and i < 3 else "query",
-                                    "review_status": "accept", "identity_confirmed": True})
+                                    "review_status": "accept", "identity_confirmed": True, "identity_status": "reviewed"})
             self.assertEqual(p.verify_records(root, records, splits)["split_leakage"], "passed")
             bad = [dict(r) for r in records]; bad[0]["split"] = "test"
             with self.assertRaisesRegex(ValueError, "leakage"):

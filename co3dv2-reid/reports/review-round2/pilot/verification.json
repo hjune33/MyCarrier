@@ -1,0 +1,15 @@
+{
+  "candidate_review": {
+    "accept": 5,
+    "pending": 20,
+    "ready_physical_groups": 0,
+    "ready_sequences": 0,
+    "reject": 5
+  },
+  "crc_sha_decode": "passed",
+  "human_review": "partial_pending_quality_identity",
+  "masks": 108,
+  "pairs": 108,
+  "rgb": 108,
+  "split_leakage": "not_run_pending_human_review"
+}

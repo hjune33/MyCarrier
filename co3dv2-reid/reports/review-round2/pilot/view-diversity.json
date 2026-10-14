@@ -1,0 +1,110 @@
+{
+  "188_20330_37693": {
+    "frames": 6,
+    "max_pair_angle_deg": 120.17844751481562,
+    "min_pair_angle_deg": 37.772059670262756,
+    "visual_review": "pending"
+  },
+  "188_20349_38443": {
+    "frames": 6,
+    "max_pair_angle_deg": 144.33787076773777,
+    "min_pair_angle_deg": 42.12560243566176,
+    "visual_review": "pending"
+  },
+  "247_26504_52260": {
+    "frames": 6,
+    "max_pair_angle_deg": 107.62474090594975,
+    "min_pair_angle_deg": 34.927090747180706,
+    "visual_review": "pending"
+  },
+  "253_27196_53613": {
+    "frames": 6,
+    "max_pair_angle_deg": 163.35378999200645,
+    "min_pair_angle_deg": 43.67844037213953,
+    "visual_review": "pending"
+  },
+  "378_44315_88276": {
+    "frames": 6,
+    "max_pair_angle_deg": 122.39483616906638,
+    "min_pair_angle_deg": 38.78177035432309,
+    "visual_review": "pending"
+  },
+  "399_50983_100007": {
+    "frames": 6,
+    "max_pair_angle_deg": 46.47260389484235,
+    "min_pair_angle_deg": 17.316070167948293,
+    "visual_review": "pending"
+  },
+  "403_52904_103279": {
+    "frames": 6,
+    "max_pair_angle_deg": 144.0811053191571,
+    "min_pair_angle_deg": 42.542161052191915,
+    "visual_review": "pending"
+  },
+  "404_53665_104661": {
+    "frames": 6,
+    "max_pair_angle_deg": 96.24760068828093,
+    "min_pair_angle_deg": 32.5076808136035,
+    "visual_review": "pending"
+  },
+  "407_54888_105736": {
+    "frames": 6,
+    "max_pair_angle_deg": 95.41936464244343,
+    "min_pair_angle_deg": 37.89827527784915,
+    "visual_review": "pending"
+  },
+  "407_54893_105739": {
+    "frames": 6,
+    "max_pair_angle_deg": 69.07079823688248,
+    "min_pair_angle_deg": 24.268980460245437,
+    "visual_review": "pending"
+  },
+  "420_58281_112667": {
+    "frames": 6,
+    "max_pair_angle_deg": 81.70921805205,
+    "min_pair_angle_deg": 11.171644565396624,
+    "visual_review": "pending"
+  },
+  "422_58736_114285": {
+    "frames": 6,
+    "max_pair_angle_deg": 137.39795257921617,
+    "min_pair_angle_deg": 46.16516666477004,
+    "visual_review": "pending"
+  },
+  "428_60218_117493": {
+    "frames": 6,
+    "max_pair_angle_deg": 140.4274878038399,
+    "min_pair_angle_deg": 38.514154325307004,
+    "visual_review": "pending"
+  },
+  "480_68481_133013": {
+    "frames": 6,
+    "max_pair_angle_deg": 108.66295565011352,
+    "min_pair_angle_deg": 38.96298020659874,
+    "visual_review": "pending"
+  },
+  "482_68946_133920": {
+    "frames": 6,
+    "max_pair_angle_deg": 110.4452490025386,
+    "min_pair_angle_deg": 39.08489616369568,
+    "visual_review": "pending"
+  },
+  "501_72095_140314": {
+    "frames": 6,
+    "max_pair_angle_deg": 77.21270550151934,
+    "min_pair_angle_deg": 25.98526268156469,
+    "visual_review": "pending"
+  },
+  "50_2977_9019": {
+    "frames": 6,
+    "max_pair_angle_deg": 81.69363646886848,
+    "min_pair_angle_deg": 29.710800711076494,
+    "visual_review": "pending"
+  },
+  "575_84524_166982": {
+    "frames": 6,
+    "max_pair_angle_deg": 123.20000559747906,
+    "min_pair_angle_deg": 36.59524423534317,
+    "visual_review": "pending"
+  }
+}
