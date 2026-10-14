@@ -1,0 +1,41 @@
+{
+  "active_derivatives": {
+    "bytes": 196243894,
+    "files": 590
+  },
+  "actual_final_groups": 0,
+  "actual_final_manifest_generated": false,
+  "additional_downloads": 0,
+  "browser_smoke": {
+    "CSV_export_rows": 182,
+    "CSV_schema_and_pending_identity_reimport": "passed",
+    "ROI_coordinate_edit": "passed",
+    "console_errors": 0,
+    "frame_navigation_preserves_inputs": "passed",
+    "mobile": "not_run",
+    "operational_review_changed": false,
+    "pointer_drag": "not_run",
+    "progress_JSON_save_reload_restore": "passed"
+  },
+  "model_execution": false,
+  "node_tests": {
+    "failed": 0,
+    "passed": 9
+  },
+  "preservation": {
+    "changed_sha256": 0,
+    "files": 3054
+  },
+  "projects_history_prefix_preserved": true,
+  "python_tests": {
+    "failed": 0,
+    "log": "local run; see command in README",
+    "new_tests": 13,
+    "passed": 47
+  },
+  "real_data_validation_file": "real-data-validation.v2.json",
+  "replay": {
+    "changed_sha256": 0,
+    "files": 612
+  }
+}

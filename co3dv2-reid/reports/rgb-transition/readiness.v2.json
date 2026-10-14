@@ -1,0 +1,22 @@
+{
+  "RGB_A_selected_proposals": 64,
+  "additional_count_needed_sequences": 13,
+  "additional_downloads": 0,
+  "count_view_possible_sequences": 1,
+  "crop_directory": "rgb-protocol/74dc41389c3d598ed979",
+  "final_approved_groups": 0,
+  "final_manifest_generated": false,
+  "final_ready_frames": 0,
+  "human_accepted_mask": 0,
+  "human_accepted_rgb": 0,
+  "inference_executed": false,
+  "mask_integrity_passed": 182,
+  "matched_RGB_Mask_proposals": 33,
+  "multi_view_proposal_sequences": 5,
+  "review_page": "datasets/co3dv2-approved-inspection/rgb-protocol/74dc41389c3d598ed979/index.html",
+  "review_source_sha256": "3efcee520f1992d30a7ea9d9903eabd437a70e05d3c47f0b765b303690508a0e",
+  "rgb_ai_candidates_carried_forward": 64,
+  "rgb_crop_proposals_generated": 182,
+  "source_rgb_verified": 182,
+  "source_sequences": 14
+}

@@ -4,6 +4,38 @@ CO3Dv2 suitcase의 **데이터 준비** 도구입니다. DINOv2·PyTorch·모델
 
 Phase 2-A는 10~20개 시퀀스의 파이프라인 파일럿입니다. 최종 50개 검수 그룹 확보는 Phase 2-B이며, 50개도 충분한 성능 평가 표본이라고 가정하지 않습니다. 현재 실제 실행 결과는 [파일럿 보고서](reports/PHASE2A_PILOT.md)를 참고하세요.
 
+## RGB 기본 평가로 전환 (2026-10-15)
+
+**현재 기본 경로는 Evaluation A: RGB Crop입니다.** 마스크 품질은 A의 필수 조건이 아닙니다. Evaluation B는 A 중 마스크가 좋은 **동일 이미지/역할/실물/분할/ROI 부분집합**에서 RGB와 Mask를 짝지어 비교하도록 준비합니다. 전체 RGB A 결과와 작은 Mask B 결과를 직접 비교하지 않습니다. 모델 실행·성능 측정은 아직 없습니다.
+
+아래 기존 `cli.py select/split` 설명은 이전 RGB+mask 필수 프로토콜입니다. 호환성을 위해 그 기준은 보존했습니다. 새 RGB 프로토콜은 `crop_evaluation.py`로 명시적으로 실행합니다. 현재 182장의 사람 ROI/품질·실물 검수가 모두 pending이므로 **최종 데이터셋은 미완료**입니다. [전환 결과·마이그레이션·검수 순서](reports/rgb-transition/RGB_TRANSITION.md)를 먼저 읽으세요.
+
+```bash
+.venv/bin/python co3dv2-reid/crop_evaluation.py \
+  --roi-proposals co3dv2-reid/reports/rgb-transition/roi-proposals.v2.csv
+.venv/bin/python co3dv2-reid/tests/verify_rgb_data.py
+.venv/bin/python -m unittest discover -s co3dv2-reid/tests -v
+node --test co3dv2-reid/tests/remote_zip.test.mjs
+```
+
+기존 공식 metadata/cache와 14×13 원본 쌍이 있는 `datasets/co3dv2-approved-inspection`에서 **다운로드 없이** 실행합니다. 로컬 검수 페이지는 `reports/rgb-transition/readiness.v2.json`의 `review_page` 경로에 생성됩니다. 페이지를 브라우저에서 열어 원본 RGB에 ROI를 그리거나 좌표를 편집하세요. 검수 진행 JSON을 저장·불러올 수 있고 결과는 별도 `frame-review.v2.reviewed.csv`로 내려받습니다. 입력을 바꾸면 해시로 구분한 새 파생 폴더가 생겨 이전 Crop 버전이 보존됩니다.
+
+새 `frame-review.v2.csv`는 원본 운영 CSV와 별개입니다. `rgb_status`/`mask_status`는 `pending/accept/reject`, `travel/roi/view/duplicate_status`는 `pending/pass/fail`, `identity_status`는 `pending/reviewed`입니다. 확정 판정에는 각 `*_source=human`, `*_evidence`, 검수자·날짜가 필요합니다. `identity_status=reviewed`에는 실제 검수된 `physical_group`도 필요합니다. 각 프레임의 실물·역할은 자동 지정하지 않습니다. 기존 통합 판정은 `legacy_review_json`에 그대로 보존하며 자동 분해하지 않습니다.
+
+ROI는 RGB 원본 픽셀의 정수 `x0,y0,x1,y1`(오른쪽·아래쪽 제외)입니다. `RGB_manual` 방식만 지원하며 마스크 bbox는 사용하지 않습니다. 긴 변의 5%를 올림한 여백을 사방에 더하고 이미지 경계에서 제한합니다. 종횡비를 유지한 원본 해상도 PNG와 좌표·변환·원본/파생 해시를 저장합니다. AI 제안 ROI·전체 이미지 미검수 preview는 최종 입력으로 승인되지 않습니다. 본체·손잡이·바퀴·태그, 잘림, 과도한 배경을 사람이 확인하세요. Mask B는 같은 ROI에서 임계값 128·회색 128 배경 제거만 추가합니다.
+
+검수 CSV 반영은 원본을 덮어쓰지 않고 다음처럼 별도 파일로 검증합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/crop_evaluation.py \
+  --roi-proposals co3dv2-reid/reports/rgb-transition/roi-proposals.v2.csv \
+  --review-csv /absolute/path/frame-review.v2.reviewed.csv
+```
+
+최종 export에는 추가로 `--sequence-review <14개 시퀀스 CSV> --pair-review <관계 CSV> --final-output <Git 제외 새 JSON 경로>`가 필요합니다. `sequence-review.v2.csv`와 기존 `approved-inspection/identity-review.csv`를 **사람 검수 후 별도 사본**으로 사용하세요. 최소 10개 완전 검수 실물 그룹, 선택 시퀀스 간 모든 실물 관계 검증, 사람 지정 G3/Q8–12·ROI·시점·중복·split 검사를 통과해야 생성됩니다. 현재 자료로 실행하면 차단됩니다. 승인된 실물 그룹에 속한 미등록 대상은 Gallery를 보류하고 Query만 포함하며 역할을 자동 바꾸지 않습니다.
+
+모델/전처리 계약도 저장하되 이번 실행에서는 사용하지 않습니다. 기존 DINOv2 베이스라인의 짧은 변 256→중앙 224 Crop은 길쭉한 캐리어의 손잡이/바퀴를 다시 자를 수 있습니다. 새 계약은 **Phase 3에서 공통 적용할 종횡비 유지 224 letterbox 제안**이며 모델 어댑터는 미구현·미실행입니다. Phase 3 진입 전에 양쪽 경로에 같은 전처리를 구현·검증해야 합니다. 기존 베이스라인 파일은 보존했습니다.
+
 ## 설치·실행
 
 Python **3.12 권장, 최소 3.11**, Node.js **22**가 필요합니다. Python 의존성은 Pillow·NumPy뿐입니다.

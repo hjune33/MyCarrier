@@ -8,6 +8,7 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 - [CO3Dv2 Suitcase Phase 1 보고서](CO3Dv2_Suitcase_Report.md)
 - [Phase 2-A 데이터 준비 CLI·검수·복원 방법](co3dv2-reid/README.md)
 - [Phase 2-A 실제 파일럿 검증 상태](co3dv2-reid/reports/PHASE2A_PILOT.md)
+- [RGB 기본 평가·동일 이미지 Mask 비교 전환 및 현재 검수 상태](co3dv2-reid/reports/rgb-transition/RGB_TRANSITION.md)
 - [Phase 2-A 사용자 검수 반영·신규 18개 후보](co3dv2-reid/reports/review-round2/REVIEW_ROUND2.md)
 - [2차 검수 제안 병합·보류 품질 탐색·추가 완료 조건](co3dv2-reid/reports/review-round3/REVIEW_ADOPTION.md)
 - [승인 후보 14개 정밀 분석·등록/Query 제안·사용자 검수 안내](co3dv2-reid/reports/approved-inspection/APPROVED_CANDIDATES.md)

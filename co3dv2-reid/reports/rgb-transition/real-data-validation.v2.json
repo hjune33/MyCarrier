@@ -1,0 +1,14 @@
+{
+  "all_assertions": "passed",
+  "human_identity_confirmed_groups": 0,
+  "model_execution": false,
+  "paired_draft_frames": 33,
+  "paired_image_id_roi_role_split_correspondence": "passed",
+  "pending_final_export_blocked": "human RGB/ROI/view/duplicate/identity review pending; no final dataset",
+  "preserved_files_checked": 3054,
+  "real_RGB_independent_of_missing_and_corrupt_mask": "passed",
+  "real_RGB_recomputed": 182,
+  "real_mask_recomputed": 182,
+  "source_downloads": 0,
+  "source_pixels_preserved": true
+}

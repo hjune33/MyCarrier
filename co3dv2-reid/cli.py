@@ -480,8 +480,10 @@ def allocate(n, ratios):
     return counts
 
 
-def build_splits(rows, config):
-    accepted = [r for r in rows if review_ready(r)]
+def build_splits(rows, config, ready=review_ready):
+    # Alternate protocols supply their own explicit readiness predicate. The
+    # legacy RGB+mask CLI keeps its original, stricter default unchanged.
+    accepted = [r for r in rows if ready(r)]
     groups = defaultdict(list)
     for r in accepted:
         groups[r["physical_group"]].append(r)
