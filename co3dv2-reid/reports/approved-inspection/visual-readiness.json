@@ -1,0 +1,136 @@
+{
+  "ai_exclude_total": 69,
+  "ai_pending_total": 113,
+  "human_approved_frames": 0,
+  "identity_confirmed_groups": 0,
+  "notes_sha256": "a2330ee94212b31fbccd01a90c6ead59f77e919335a313c33fe680636585afea",
+  "sequences": {
+    "188_20330_37693": {
+      "ai_exclude_frames": 0,
+      "ai_remaining_pending": 13,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "정면·측면·후면 사선이 보인다. 손잡이 mask 파편과 어두운 뒷면 세부를 원본에서 재검수한다.",
+      "minimum_11_pairs_possible_by_count_only": true,
+      "profile": "남색 소프트형, 둥근 앞 포켓 2단, 작은 직사각형 로고, 펼친 검정 인출 손잡이, 뒤쪽 바퀴"
+    },
+    "188_20349_38443": {
+      "ai_exclude_frames": 4,
+      "ai_remaining_pending": 9,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면은 있으나 근접 프레임의 본체/상부 잘림이 반복된다. 188_20330·247과 포켓/배지/손잡이를 비교한다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "남색 소프트형, 직사각형 작은 배지, 둥근 앞 포켓 2단, 뒤쪽 은색 매립 손잡이, 접힌 인출 손잡이"
+    },
+    "247_26504_52260": {
+      "ai_exclude_frames": 2,
+      "ai_remaining_pending": 11,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면이 보이지만 역광 후면이 어둡고 mask 하단 결손이 있다. 현재 이진 임계값 128 전경의 의미 품질 확인이 필요하다.",
+      "minimum_11_pairs_possible_by_count_only": true,
+      "profile": "검정 소프트형, 크림색 타원 배지, 둥근 2단 앞 포켓, 후면 은색 매립 손잡이"
+    },
+    "31_1262_4177": {
+      "ai_exclude_frames": 2,
+      "ai_remaining_pending": 11,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "윗면 사선 중심이며 낮은 정면/후면·바퀴 증거를 확인해야 한다. 노란 장식의 mask 포함 규칙과 잘림을 검수한다.",
+      "minimum_11_pairs_possible_by_count_only": true,
+      "profile": "검정 각진 소프트형, 노란 리본/비닐 태그, 앞 가로 포켓과 직사각 배지, 후면 매립 손잡이"
+    },
+    "402_52476_102859": {
+      "ai_exclude_frames": 6,
+      "ai_remaining_pending": 7,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "13장 모두 윗면 중심이라 실제 앞/뒤 시점이 부족하다. 손잡이 안쪽 바닥이 전경에 남는 문제가 여러 시점에서 반복된다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "자주색 소프트형, 펼친 검정 인출 손잡이, 상부 양쪽 원형 밝은 고정부, 작은 상부 포켓"
+    },
+    "403_52904_103279": {
+      "ai_exclude_frames": 5,
+      "ai_remaining_pending": 8,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "정면·측면·후면은 있으나 상부 잘림과 태그/손잡이 mask 파편이 있다. 의자 위 촬영의 본체-의자 경계를 검수한다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "붉은 소프트형, 검정 곡선 포켓/테두리, 노란 직사각형 태그와 흰 끈, 후면 바퀴 2개"
+    },
+    "407_54893_105739": {
+      "ai_exclude_frames": 2,
+      "ai_remaining_pending": 11,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "회전은 많으나 모두 누운 앞면 중심이다. 후면/바퀴·측면 식별 증거가 충분한지 별도로 확인해야 한다.",
+      "minimum_11_pairs_possible_by_count_only": true,
+      "profile": "붉은 소프트형, 노란 접힌 장식, 큰 앞 포켓과 회색 U자 테두리, 바닥에 눕힌 촬영"
+    },
+    "420_58281_112667": {
+      "ai_exclude_frames": 12,
+      "ai_remaining_pending": 1,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "공개 유효 71프레임 범위의 약 5초 구간에서 앞면→측면만 보인다. 후면이 없고 오른쪽 잘림이 반복돼 현재 pool로 3+8 구성하기 어렵다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "연보라 소프트형, 진한 곡선 테두리, 앞 포켓 2단, 검정 손잡이와 전면 바퀴"
+    },
+    "422_58640_113583": {
+      "ai_exclude_frames": 3,
+      "ai_remaining_pending": 10,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면은 확보됐지만 인출 손잡이 사이 배경 혼입/손잡이 소실이 반복된다. 역광 노출도 원본에서 재검수해야 한다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "진보라 소프트형, 밝은 포켓 테두리, 펼친 밝은 금속 인출 손잡이, 앞 포켓 2단, 녹색 끈"
+    },
+    "428_60218_117493": {
+      "ai_exclude_frames": 8,
+      "ai_remaining_pending": 5,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면은 있으나 흔들림·저조도·부분 컷이 반복된다. 새 428이며 기존 보류 428_60182와 다른 시퀀스다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "남색 소프트형, 밝은 지퍼/가장자리, 앞 작은 타원 배지와 가로 포켓, 밝은 손잡이"
+    },
+    "480_68481_133013": {
+      "ai_exclude_frames": 7,
+      "ai_remaining_pending": 6,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면 구조는 보이지만 근접 본체 잘림이 많다. 소프트형 빨간 후보들과 구조 차이가 뚜렷하나 실물 비중복 승인은 별도다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "분홍 하드셸, 가로 굴곡 패턴, 검정 지퍼/손잡이, 독립 회전 바퀴"
+    },
+    "48_2727_7938": {
+      "ai_exclude_frames": 6,
+      "ai_remaining_pending": 7,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "누운 앞면 주변 회전이 중심이라 후면 증거가 없다. 화면 경계 잘림과 바퀴/태그 mask 경계를 재검수한다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "붉은 소프트형, 앞 포켓 2단/검정 테두리, 밝은 직사각 배지, 네 방향 회전 바퀴, 크림색 외부 태그"
+    },
+    "501_72095_140314": {
+      "ai_exclude_frames": 7,
+      "ai_remaining_pending": 6,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "윗면과 부분 측면 중심이며 실제 정면/후면 포켓·바퀴 다양성 부족. 손잡이/프레임 경계 잘림과 mask 바닥 혼입이 반복된다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "적갈색 소프트형, 검정 고정 손잡이의 밝은 양쪽 고정부, 검정 인출 손잡이, 작은 금속 배지"
+    },
+    "50_2955_8874": {
+      "ai_exclude_frames": 5,
+      "ai_remaining_pending": 8,
+      "final_approved_groups": 0,
+      "identity_status": "pending",
+      "issues": "앞·뒤·옆면이 보이나 근접 가장자리 잘림이 많다. 501과 고정 손잡이 고정부·앞 포켓/배지 구조를 비교해야 한다.",
+      "minimum_11_pairs_possible_by_count_only": false,
+      "profile": "빨간 소프트형, 접힌 검정 인출 손잡이, 빨간 고정 손잡이/밝은 리벳, 앞 가로 포켓, 측면 검정 받침"
+    }
+  },
+  "source_scope": "182 RGB/overlay/foreground rows on 42 locally generated sheets; four original RGB/mask files enlarged. AI advice only; no human approval or physical identity confirmation."
+}

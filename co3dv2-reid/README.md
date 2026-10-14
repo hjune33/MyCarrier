@@ -112,6 +112,29 @@ pending 후보의 대체 프레임은 이전 preview와 시간 범위의 5% 이�
 
 Hard Negative 쌍은 검수 입력에서만 가져옵니다. v1 분할은 결정적 그룹 배정이며 Hard Negative를 강제로 같은 split에 모으지 않습니다. split 내부에서 남은 쌍을 기록하므로 부족할 수 있습니다. Validation·Test 각각 3쌍 목표의 미달 여부를 후속 평가 전에 확인하세요. RGB difference hash는 유사 프레임·개체 비교를 위한 제안이며 실물 동일성의 증명이 아닙니다.
 
+## 승인 후보 정밀 검수
+
+운영 review가 아직 불완전해도 **후보 이미지 목록**을 준비할 수 있습니다. 최종 `select`·`split`과 별도인 `inspect_candidates.py`는 source CSV의 accept 후보만 읽고, 모든 출력 identity와 인간 판정을 pending으로 유지합니다. 기존 raw/CSV/Contact Sheet는 보존하고 새 루트에 13쌍씩 준비합니다. 기존 preview 6쌍은 검증 후 복사해 재사용합니다.
+
+```bash
+.venv/bin/python co3dv2-reid/cli.py --data-root datasets/co3dv2-approved-inspection --config co3dv2-reid/config-inspection.json metadata --reuse-cache-from datasets/co3dv2-pilot
+.venv/bin/python co3dv2-reid/inspect_candidates.py \
+  --source-root datasets/co3dv2-pilot --source-root datasets/co3dv2-round2 \
+  --report-dir co3dv2-reid/reports/approved-inspection \
+  --held-proposal co3dv2-reid/reports/review-round3/frame-review.ai-proposal.csv \
+  --visual-notes co3dv2-reid/reports/approved-inspection/visual-notes.json
+```
+
+첫 실행에 `--stop-after 8`을 추가하면 중단 복원을 시험할 수 있습니다. 같은 명령에서 이 옵션을 빼고 재개하세요.
+
+`inspection/index.html`은 우선순위에 따라 정렬한 로컬 검수 화면입니다. 14개 Overview, 시퀀스별 최대 5행 페이지, 색 계열별 비교 자료를 열 수 있습니다. 원래 자동 제안과 별도 AI 제안을 구분하고 frame_number·실제 파일명·촬영 시각을 표시합니다. annotation ID와 파일명 숫자가 다른 경우도 있으므로 원본 메타데이터 대응을 유지합니다.
+
+사람의 입력은 `reports/approved-inspection/frame-review.csv`와 `identity-review.csv`를 사용합니다. 생성 데이터에도 초기 사본이 있으므로 양쪽을 동시에 편집하지 마세요. 재실행은 사람 CSV를 덮어쓰지 않으며 ID·원본 RGB/mask·시각 대응의 변경을 거절합니다. AI CSV는 별도 파일이며 이 도구는 최종 accept 변환·실물 그룹·Hard Negative·최종 Gallery/Query·split을 생성하지 않습니다.
+
+동일 config·CSV·소프트웨어 환경에서 pool/제안/페이지를 재현할 수 있습니다. source CSV 해시가 바뀌면 이전 증빙을 보존하고 새 데이터 루트를 사용합니다. `visual-notes.json`은 실제로 본 이미지에 대한 AI 잠정 관찰입니다. 다른 ID에는 재사용할 수 없습니다. 보류 AI CSV의 미인용 쉼표는 schema와 끝의 출처를 확인한 경우에만 별도 사본에서 정규화하며 원본·운영 판정은 변경하지 않습니다.
+
+실제 검토·미확인 항목·사람의 입력 방법은 [14개 후보 검토 기록](reports/approved-inspection/APPROVED_CANDIDATES.md)에 있습니다.
+
 ## 안전·복구
 
 전송 상한 1GiB, 데이터 루트 상한 2GiB, 디스크 여유 5GiB를 유지합니다. 재시도 전송도 누적 `transfer.json` 예산에 포함됩니다. 현재 다운로드는 **직렬 1 worker**로 실행하며 설정의 concurrency 4는 상한입니다. 상태·예산 기록의 동시 쓰기 충돌을 피합니다. 대용량 전체 이미지 ZIP 다운로드 fallback은 없습니다.

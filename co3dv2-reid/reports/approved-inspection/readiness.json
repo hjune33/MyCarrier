@@ -1,0 +1,152 @@
+{
+  "candidate_sequences": 14,
+  "final_approved_groups": 0,
+  "final_gallery_query_split_generated": false,
+  "identity_status": "pending",
+  "missing_fully_reviewed_groups": 10,
+  "near_frame_proposals": 2,
+  "pair_review_pending": 91,
+  "per_sequence": {
+    "188_20330_37693": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 117.11758349824002,
+      "gallery_query_min_angle_deg": 17.765763386348077,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920401,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "188_20349_38443": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 130.83554036987672,
+      "gallery_query_min_angle_deg": 21.54954107256731,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920394,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "247_26504_52260": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 104.31037104613691,
+      "gallery_query_min_angle_deg": 17.3938191565934,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920398,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "31_1262_4177": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 87.56071355170597,
+      "gallery_query_min_angle_deg": 10.77131629186937,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920391,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "402_52476_102859": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 47.588360301919494,
+      "gallery_query_min_angle_deg": 8.169123647897164,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920395,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "403_52904_103279": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 139.82142355423122,
+      "gallery_query_min_angle_deg": 19.60374441266509,
+      "mask": "pending",
+      "minimum_time_fraction": 0.054726368159203925,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "407_54893_105739": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 69.07079823688248,
+      "gallery_query_min_angle_deg": 11.788611333290243,
+      "mask": "pending",
+      "minimum_time_fraction": 0.054726368159203974,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "420_58281_112667": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 80.1677801654881,
+      "gallery_query_min_angle_deg": 3.4054421182573145,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05555555555555554,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "422_58640_113583": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 101.78831141063057,
+      "gallery_query_min_angle_deg": 6.741400310277264,
+      "mask": "pending",
+      "minimum_time_fraction": 0.054726368159203925,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "428_60218_117493": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 137.06276880606083,
+      "gallery_query_min_angle_deg": 20.077895055521715,
+      "mask": "pending",
+      "minimum_time_fraction": 0.054726368159203974,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "480_68481_133013": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 112.82164608314244,
+      "gallery_query_min_angle_deg": 17.37276233712999,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920399,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "48_2727_7938": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 59.89212377370055,
+      "gallery_query_min_angle_deg": 9.252771845182595,
+      "mask": "pending",
+      "minimum_time_fraction": 0.0646766169154229,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "501_72095_140314": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 69.82769783498205,
+      "gallery_query_min_angle_deg": 11.608395970821885,
+      "mask": "pending",
+      "minimum_time_fraction": 0.054726368159203974,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    },
+    "50_2955_8874": {
+      "gallery_proposals": 3,
+      "gallery_query_max_angle_deg": 89.0150405554418,
+      "gallery_query_min_angle_deg": 14.690657030295501,
+      "mask": "pending",
+      "minimum_time_fraction": 0.05472636815920396,
+      "quality": "pending",
+      "query_proposals": 10,
+      "semantic_views": "pending"
+    }
+  },
+  "target_groups": 10
+}

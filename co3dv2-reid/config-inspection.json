@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "release": "co3dv2_231130",
+  "seed": 42,
+  "pilot_sequences": 14,
+  "preview_frames": 6,
+  "minimum_frames": 20,
+  "minimum_short_side": 256,
+  "minimum_time_fraction": 0.05,
+  "query_frames": 10,
+  "split_ratios": [0.4, 0.3, 0.3],
+  "unknown_fraction": 0.2,
+  "transfer_limit_bytes": 1073741824,
+  "storage_limit_bytes": 2147483648,
+  "reserve_bytes": 5368709120,
+  "timeout_ms": 30000,
+  "attempts": 5,
+  "concurrency": 4,
+  "metadata_sha256": "3e4d31bf46ff1458600a8a598855b959dbdc29dc91ccc5879996ced6973c330c"
+}

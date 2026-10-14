@@ -1,0 +1,85 @@
+{
+  "ai_recommendations_imported": false,
+  "ai_source_sha256": "ca9a8620f0d8d14bd6a7d04ef96b8a53e8b6b3da4aca6595c0b8664465797e65",
+  "operational_csv_changed": false,
+  "pairs_verified": 72,
+  "repaired_reason_comma_lines": [
+    16,
+    17,
+    19,
+    20,
+    21,
+    35,
+    38,
+    39,
+    40,
+    41,
+    45,
+    46,
+    49,
+    50,
+    55
+  ],
+  "sequences": {
+    "253_27196_53613": {
+      "additional_downloads": 0,
+      "ai_pending": 6,
+      "ai_reject": 6,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-round2/quality-search/pool/contact-sheets/253_27196_53613.jpg"
+    },
+    "399_50983_100007": {
+      "additional_downloads": 0,
+      "ai_pending": 8,
+      "ai_reject": 4,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-round2/quality-search/pool/contact-sheets/399_50983_100007.jpg"
+    },
+    "400_51412_101057": {
+      "additional_downloads": 0,
+      "ai_pending": 2,
+      "ai_reject": 10,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-pilot/quality-search/pool/contact-sheets/400_51412_101057.jpg"
+    },
+    "428_60182_117245": {
+      "additional_downloads": 0,
+      "ai_pending": 7,
+      "ai_reject": 5,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-pilot/quality-search/pool/contact-sheets/428_60182_117245.jpg"
+    },
+    "50_2977_9019": {
+      "additional_downloads": 0,
+      "ai_pending": 4,
+      "ai_reject": 8,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-round2/quality-search/pool/contact-sheets/50_2977_9019.jpg"
+    },
+    "575_84524_166982": {
+      "additional_downloads": 0,
+      "ai_pending": 5,
+      "ai_reject": 7,
+      "final_approved_frames": 0,
+      "minimum_required_pairs": 11,
+      "operational_status": "pending",
+      "possible_if_recommendations_confirmed": false,
+      "source_sheet": "datasets/co3dv2-round2/quality-search/pool/contact-sheets/575_84524_166982.jpg"
+    }
+  }
+}

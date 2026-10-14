@@ -1,0 +1,18 @@
+{
+  "crc_sha_decode": "passed",
+  "final_evaluation": "not_generated",
+  "human_review": "pending",
+  "masks": 182,
+  "network": {
+    "downloaded": 0,
+    "requests": 5,
+    "retries": 0,
+    "reused": 364,
+    "transferred": 0
+  },
+  "pairs": 182,
+  "rgb": 182,
+  "sheet_pages": 42,
+  "source_pairs_reused": 84,
+  "split_leakage": "not_run_pending_human_review"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "dhash_distance": 6,
+    "frame_a": 1,
+    "frame_b": 20,
+    "human_review": "pending",
+    "roles": [
+      "Gallery",
+      "Query"
+    ],
+    "sequence_name": "420_58281_112667"
+  },
+  {
+    "dhash_distance": 6,
+    "frame_a": 1,
+    "frame_b": 16,
+    "human_review": "pending",
+    "roles": [
+      "Query",
+      "Gallery"
+    ],
+    "sequence_name": "422_58640_113583"
+  }
+]
