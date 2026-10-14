@@ -369,3 +369,22 @@
 - 동일 render 재실행 **109파일 SHA 변경 0**, 기존 보호 대상 **4,268파일 SHA 변경 0**, 검수 HTML 로컬 링크 **92개 누락 0**을 확인했다. 이번 실제 브라우저 조작은 재실행하지 않았다. 활성 파생 자료 92파일/45,532,574 bytes와 원본/cache는 Git 제외 로컬 `datasets/co3dv2-first-carrier/`에 보존한다. 기존 백업/해시 기반 복원 절차를 유지하며 이번 새 전체 백업 복사는 하지 않았다.
 - 상세 결과/경로: `co3dv2-reid/reports/first-carrier/FIRST_CARRIER_REVIEW.md`. 사람 양식은 같은 폴더의 `user-frame-review.csv` 19행과 `user-identity-review.csv` 3쌍이다. ROI3건→Query 비교3행→채택할11장→실물3쌍을 우선 검수하고 예비는 pending 유지할 수 있다. 최소10개 완전 검수 그룹과 미확인 관계의 누출 통제 후 최종 분할을 검증한다.
 - Phase 1·기존 DINOv2 베이스라인·이전 진행 기록을 보존했다. 모델 추론/학습·Phase 2-B 확대는 실행하지 않았다. 같은 작업 브랜치·Draft PR #1에 반영하며 main 수정·자동 Merge는 하지 않는다. Phase 2-B 50개 및 Validation/Test 미등록·Hard Negative 충분성은 별도 판단 사항이다.
+
+## 2026-10-15 Phase 2-A — 첫 캐리어 12개 첨부 이미지 검수
+
+**상태: 188_20349_38443 Gallery/Query 11장(조건부) 및 실물 3쌍의 육안 검수 제안 완료. ROI 최종 승인·실물 동일성·최종 G/Q·split 대기.**
+
+- 사용자가 첨부한 ZIP 실제 내용은 JPG 9개(선정 프레임 `preferred-1~3`, Query 대체 비교 3장, 검정 캐리어 관계 비교 3장)와 PNG 3개(`94-proposed-RGB`, `111-proposed-Mask`, `122-before`)였다. ROI 94/111/122 변경 전후 각각의 완전한 짝 이미지 세트는 아니므로 ROI 개선 효과를 전체 확인했다고 기록하지 않는다.
+- 현재 Gallery 후보 24(전면 사선)·73(측면/상부)·122(후면), Query 후보 36·49·111·134·146·162·173·193에 대해 이미지에서 보이는 특징·중복 위험을 검토했다. Gallery/Query 11장 모두 별도 AI 권고로 남기고 사용자 승인으로 변경하지 않았다.
+- 122와 111은 유사한 후면이지만 Easy Query의 의도된 유사 시점으로 유지할 수 있다. 173은 24와 전면이 겹치지만 반대쪽 큰 측면 손잡이가 드러나 단순 복제 시점으로 단정하지 않는다. 193은 전면 중복 정도를 추가 확인해야 한다.
+- 94-proposed RGB에서는 본체·바퀴가 대체로 보존됐고, 111-proposed Mask에서는 손잡이·바퀴가 대체로 보존돼 보이지만 픽셀 수준 마스크 의미 품질은 미확인이다. 122-before에서는 캐리어의 왼쪽 경계가 Crop 가장자리에 닿았다. 새 122 Crop 비교 이미지가 없어 보완 성공 여부는 미검증이다.
+- 검정색 캐리어 3쌍에서 포켓 곡선·배지·지퍼·후면 부품 형태 차이를 관찰했으나 실제 독립된 물리적 개체로 최종 승인하지 않았다. identity_status/physical_group/Hard Negative는 계속 pending·미지정.
+- 대화 결과물: `MyCarrier_first_carrier_visual_review_proposal_20261015.csv`(11행), `MyCarrier_first_carrier_identity_comparison_proposal_20261015.csv`(3행), `MyCarrier_first_carrier_visual_review_20261015.md`. 이는 사용자 대화 첨부 결과물이며 GitHub 운영용 검수 CSV 자체는 수정하지 않았다.
+- 이번 작업에서 원본 RGB/mask 추가 다운로드·DINOv2 실행·코드 변경·자동 테스트를 새로 수행하지 않았다. 기존 62/9 통과 보고와 구분한다. Phase 2-A 최종 검수 그룹 수 0개이며 평가 데이터셋은 미완료다.
+
+### 다음 권장 작업
+
+1. 122 변경 후 ROI, 111 변경 후 RGB Crop의 경계 등 신규 ROI 결과를 실제 원본 크기로 확인한다.
+2. 위 11장에 대해 사용자가 이미지·시점·Crop 품질을 최종 검수한 후에만 운영 CSV에 승인 값을 반영한다.
+3. 3쌍의 독립 실물 여부가 불명확하면 pending 유지 및 분할 누출 방지 조치를 계속 적용한다.
+4. 최소 10개의 독립 검수 그룹이 준비되기 전까지 최종 Gallery/Query/split·모델 평가를 실행하지 않는다.
