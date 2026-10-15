@@ -4,7 +4,7 @@
 
 - 시작점: [index.html](index.html). 최종 결과 [PRESENTATION_RESULTS.md](PRESENTATION_RESULTS.md), [발표 원고](PRESENTATION_SCRIPT.md), [7장 PPTX](MyCarrier_midterm_20261016.pptx).
 - 작업 브랜치: `experiment/finetuning-necessity-study`. 시작 base `4e6c42b3c1847239ab68f064c76bfe113777483c`를 원격과 대조 후 기존 깨끗한 managed worktree에서 이어갔다. 다른 synthetic checkout의 미커밋 파일은 그대로 보존했다.
-- GitHub 결과물 커밋: 최종 커밋 영수증 단계에서 아래에 기록한다.
+- GitHub 결과물 커밋: [046f0f456952e1663cdd9a7453a01e2dc1940a59](https://github.com/wnsdn822/MyCarrier/commit/046f0f456952e1663cdd9a7453a01e2dc1940a59). 코드·그래프·PPTX·보고서를 포함하는 결과물 커밋이며, 이 요약에 커밋 링크를 기록한 후속 문서 커밋도 같은 브랜치에 포함한다.
 - main `bd3a8756ee5cbdceb27c7e308cd1a0cf34c6f3b6`, Draft PR #1 `phase2/co3dv2-reid-dataset` / `4fd0292fbbd5a3f3b962b1a42ecebfeeb11dc45c`는 수정하지 않는다.
 
 ## 기존 실측 재사용과 이번 작업의 차이
