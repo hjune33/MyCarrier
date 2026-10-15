@@ -1,0 +1,2 @@
+# Preserve standard CSV CRLF on checkout: review byte hashes depend on it.
+*.csv text eol=crlf whitespace=cr-at-eol

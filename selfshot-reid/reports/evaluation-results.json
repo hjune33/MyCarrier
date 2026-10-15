@@ -1,0 +1,331 @@
+{
+  "14_15": {
+    "cross_folder_pairs": 9,
+    "diagnostic_correct": 6,
+    "diagnostic_queries": 6,
+    "maximum_cosine": 0.7603632274992094,
+    "minimum_cosine": 0.48724525660404167,
+    "quality_scope": "partial-object diagnostics; excluded from primary retrieval and independent-session claims",
+    "true_ID_retrieval_rank": "separate partial-object cross-folder diagnostic only"
+  },
+  "all_RGB_negative_image_pairs": 45,
+  "all_RGB_negative_physical_pairs": 6,
+  "basic": {
+    "confusion": [
+      {
+        "n": 3,
+        "predicted": "MC_005_GRAY_SMALL",
+        "truth": "MC_005_NAVY_LARGE"
+      },
+      {
+        "n": 3,
+        "predicted": "MC_005_GRAY_SMALL",
+        "truth": "MC_005_NAVY_SMALL"
+      },
+      {
+        "n": 1,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_SMALL"
+      }
+    ],
+    "gallery_physical_ids": 4,
+    "independent_confidence_interval": "not reported; physical IDs/sessions few and queries correlated",
+    "per_identity": {
+      "MC_005_NAVY_LARGE": {
+        "accuracy": 0.0,
+        "n": 3
+      },
+      "MC_005_NAVY_SMALL": {
+        "accuracy": 0.0,
+        "n": 4
+      }
+    },
+    "per_view": {
+      "상단": {
+        "accuracy": 0.0,
+        "n": 5
+      },
+      "측면": {
+        "accuracy": 0.0,
+        "n": 2
+      }
+    },
+    "queries": 7,
+    "query_physical_ids": 2,
+    "recall_at_k": {
+      "1": {
+        "effective_k": 1,
+        "value": 0.0
+      },
+      "3": {
+        "effective_k": 3,
+        "value": 0.7142857142857143
+      },
+      "5": {
+        "effective_k": 4,
+        "value": 1.0
+      }
+    },
+    "status": "same-session exploratory, confirmed subset; not airport/independent-session performance",
+    "top1": 0.0,
+    "top3": 0.7142857142857143
+  },
+  "final_dataset_complete": false,
+  "fine_tuning_performed": false,
+  "hard_negative_top10_available": 10,
+  "hard_positive_top10_available": 10,
+  "model_executed": true,
+  "paired_G1_max": {
+    "confusion": [
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_LARGE"
+      },
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_SMALL"
+      },
+      {
+        "n": 1,
+        "predicted": "MC_005_NAVY_SMALL",
+        "truth": "MC_005_NAVY_SMALL"
+      }
+    ],
+    "gallery_physical_ids": 2,
+    "independent_confidence_interval": "not reported; physical IDs/sessions few and queries correlated",
+    "per_identity": {
+      "MC_005_NAVY_LARGE": {
+        "accuracy": 1.0,
+        "n": 2
+      },
+      "MC_005_NAVY_SMALL": {
+        "accuracy": 0.3333333333333333,
+        "n": 3
+      }
+    },
+    "per_view": {
+      "상단": {
+        "accuracy": 0.6,
+        "n": 5
+      }
+    },
+    "queries": 5,
+    "query_physical_ids": 2,
+    "recall_at_k": {
+      "1": {
+        "effective_k": 1,
+        "value": 0.6
+      },
+      "3": {
+        "effective_k": 2,
+        "value": 1.0
+      },
+      "5": {
+        "effective_k": 2,
+        "value": 1.0
+      }
+    },
+    "status": "same-session exploratory, confirmed subset; not airport/independent-session performance",
+    "top1": 0.6,
+    "top3": 1.0
+  },
+  "paired_G1_mean": {
+    "confusion": [
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_LARGE"
+      },
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_SMALL"
+      },
+      {
+        "n": 1,
+        "predicted": "MC_005_NAVY_SMALL",
+        "truth": "MC_005_NAVY_SMALL"
+      }
+    ],
+    "gallery_physical_ids": 2,
+    "independent_confidence_interval": "not reported; physical IDs/sessions few and queries correlated",
+    "per_identity": {
+      "MC_005_NAVY_LARGE": {
+        "accuracy": 1.0,
+        "n": 2
+      },
+      "MC_005_NAVY_SMALL": {
+        "accuracy": 0.3333333333333333,
+        "n": 3
+      }
+    },
+    "per_view": {
+      "상단": {
+        "accuracy": 0.6,
+        "n": 5
+      }
+    },
+    "queries": 5,
+    "query_physical_ids": 2,
+    "recall_at_k": {
+      "1": {
+        "effective_k": 1,
+        "value": 0.6
+      },
+      "3": {
+        "effective_k": 2,
+        "value": 1.0
+      },
+      "5": {
+        "effective_k": 2,
+        "value": 1.0
+      }
+    },
+    "status": "same-session exploratory, confirmed subset; not airport/independent-session performance",
+    "top1": 0.6,
+    "top3": 1.0
+  },
+  "paired_G2_max": {
+    "confusion": [
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_LARGE"
+      },
+      {
+        "n": 3,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_SMALL"
+      }
+    ],
+    "gallery_physical_ids": 2,
+    "independent_confidence_interval": "not reported; physical IDs/sessions few and queries correlated",
+    "per_identity": {
+      "MC_005_NAVY_LARGE": {
+        "accuracy": 1.0,
+        "n": 2
+      },
+      "MC_005_NAVY_SMALL": {
+        "accuracy": 0.0,
+        "n": 3
+      }
+    },
+    "per_view": {
+      "상단": {
+        "accuracy": 0.4,
+        "n": 5
+      }
+    },
+    "queries": 5,
+    "query_physical_ids": 2,
+    "recall_at_k": {
+      "1": {
+        "effective_k": 1,
+        "value": 0.4
+      },
+      "3": {
+        "effective_k": 2,
+        "value": 1.0
+      },
+      "5": {
+        "effective_k": 2,
+        "value": 1.0
+      }
+    },
+    "status": "same-session exploratory, confirmed subset; not airport/independent-session performance",
+    "top1": 0.4,
+    "top3": 1.0
+  },
+  "paired_G2_mean": {
+    "confusion": [
+      {
+        "n": 2,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_LARGE"
+      },
+      {
+        "n": 3,
+        "predicted": "MC_005_NAVY_LARGE",
+        "truth": "MC_005_NAVY_SMALL"
+      }
+    ],
+    "gallery_physical_ids": 2,
+    "independent_confidence_interval": "not reported; physical IDs/sessions few and queries correlated",
+    "per_identity": {
+      "MC_005_NAVY_LARGE": {
+        "accuracy": 1.0,
+        "n": 2
+      },
+      "MC_005_NAVY_SMALL": {
+        "accuracy": 0.0,
+        "n": 3
+      }
+    },
+    "per_view": {
+      "상단": {
+        "accuracy": 0.4,
+        "n": 5
+      }
+    },
+    "queries": 5,
+    "query_physical_ids": 2,
+    "recall_at_k": {
+      "1": {
+        "effective_k": 1,
+        "value": 0.4
+      },
+      "3": {
+        "effective_k": 2,
+        "value": 1.0
+      },
+      "5": {
+        "effective_k": 2,
+        "value": 1.0
+      }
+    },
+    "status": "same-session exploratory, confirmed subset; not airport/independent-session performance",
+    "top1": 0.4,
+    "top3": 1.0
+  },
+  "paired_deltas": {
+    "max": {
+      "G2_minus_G1_top1": -0.19999999999999996,
+      "became_correct": 0,
+      "became_wrong": 1,
+      "queries": 5,
+      "same_query_ids": true
+    },
+    "mean": {
+      "G2_minus_G1_top1": -0.19999999999999996,
+      "became_correct": 0,
+      "became_wrong": 1,
+      "queries": 5,
+      "same_query_ids": true
+    }
+  },
+  "pending_identity_excluded": 17,
+  "primary_RGB_instances": 12,
+  "primary_gallery_only_ids": [
+    "MC_005_GRAY_LARGE",
+    "MC_005_GRAY_SMALL"
+  ],
+  "retrieval_nearest_impostor_queries": 7,
+  "unknown": {
+    "F1": null,
+    "FAR_FPR_definition": "unknown accepted / all unknown queries",
+    "FN": null,
+    "FNIR_definition": "known queries rejected OR assigned wrong ID / all known queries",
+    "FP": null,
+    "confirmed_identities": 5,
+    "old_threshold_0_79_used": false,
+    "precision": null,
+    "reason": "no approved identity-disjoint Validation/Test known+unknown split; current confirmed/usable identity counts are insufficient for a useful independent evaluation",
+    "recall": null,
+    "status": "not_run",
+    "threshold": null,
+    "unknown_rejection_rate": null,
+    "usable_Gallery_identities": 4
+  }
+}

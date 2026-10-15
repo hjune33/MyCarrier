@@ -1,0 +1,7 @@
+# Isolated from the preserved baseline. Exact direct versions used in this run.
+torch==2.8.0
+transformers==4.57.1
+matplotlib==3.10.7
+Pillow==12.3.0
+numpy==2.3.5
+pandas==2.2.3

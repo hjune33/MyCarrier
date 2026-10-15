@@ -1,0 +1,19 @@
+name: Self-shot preparation and evaluation tests
+on:
+  push:
+    paths: ['selfshot-reid/**', '.github/workflows/selfshot-reid.yml']
+  pull_request:
+    paths: ['selfshot-reid/**', '.github/workflows/selfshot-reid.yml']
+permissions:
+  contents: read
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # Offline logic tests need no torch, model weights, originals or credentials.
+      - run: pip install -r co3dv2-reid/requirements.txt
+      - run: python -m unittest discover -s selfshot-reid/tests -v

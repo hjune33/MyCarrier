@@ -1,0 +1,34 @@
+[
+  {
+    "file": "all-RGB-hard-negative-1.jpg",
+    "sha256": "ecc101f6798a4f62b55dc74dbbb7b6f959f3856fa3e2ccc442dd9400bc60daef"
+  },
+  {
+    "file": "all-RGB-hard-negative-2.jpg",
+    "sha256": "9386f7108b3b44dffad664f20363a23116a6304a71109288ccbbb36841503c37"
+  },
+  {
+    "file": "hard-negative-1.jpg",
+    "sha256": "0810a30af071ec7389bac80f1a3e7503d658eee35583b9b7c4fce64842db2daa"
+  },
+  {
+    "file": "hard-negative-2.jpg",
+    "sha256": "7e969ed1e985f84abcd152380b5d709e61898666f49f2e6af17ab8416bed5b1c"
+  },
+  {
+    "file": "hard-positive-1.jpg",
+    "sha256": "8dd14928250d6ff7bc6abf60cc3094bface61370f508715bab762118dee05881"
+  },
+  {
+    "file": "hard-positive-2.jpg",
+    "sha256": "a0a3349df1c5615001b5e56988dd1c4d8994c77653e799bcd60372b2e4d20c64"
+  },
+  {
+    "file": "14-15-1.jpg",
+    "sha256": "63f0f691e7103a452775c337d8212a2aefd3dd6fe37a618573f6d1df44d446d5"
+  },
+  {
+    "file": "14-15-2.jpg",
+    "sha256": "fc9d125775899e44e5e9f50cbe0b79167e8b2e9e97f2dacbc55c05b36d4a8214"
+  }
+]

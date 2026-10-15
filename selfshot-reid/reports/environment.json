@@ -1,0 +1,52 @@
+{
+  "MPS_available": true,
+  "all_parameters_frozen": true,
+  "attention": "eager",
+  "baseline_code_sha256": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b",
+  "device": "mps",
+  "embedding_count": 18,
+  "embedding_dimension": 768,
+  "eval_mode": true,
+  "fine_tuning": false,
+  "gradients_enabled_during_extraction": false,
+  "matplotlib": "3.10.7",
+  "model": "facebook/dinov2-base",
+  "numpy": "2.3.5",
+  "optimizer_steps": 0,
+  "pandas": "2.2.3",
+  "parameters": 86580480,
+  "pillow": "12.3.0",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "preprocessing": {
+    "background_rgb": [
+      128,
+      128,
+      128
+    ],
+    "id": "selfshot_letterbox224_v1",
+    "interpolation": "BICUBIC",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "preserve_aspect": true,
+    "size": 224
+  },
+  "python": "3.12.14",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "seed": 42,
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "weights": [
+    {
+      "filename": "model.safetensors",
+      "sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    }
+  ]
+}

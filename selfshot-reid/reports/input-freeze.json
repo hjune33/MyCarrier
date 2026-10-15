@@ -1,0 +1,65 @@
+{
+  "identity_review_sha256": "e7b5fc37dde31c06397aa15b532de7396d8d61bfdca6ca839d783f4da7f506ed",
+  "inventory_sha256": "981e00e83fc94e9ba5963b4a443d868c2f74d9c2b5cf63d2f0418472dadf18a7",
+  "observations_sha256": "8d32fc121556d38cdd8362484454adcd9ce6662e6f679bf0969aa85b211dccc7",
+  "protocol": {
+    "baseline_comparison": "resize short side256/center224 is a different experiment; do not mix scores",
+    "dataset": "selfshot_drive",
+    "execution_evidence": "environment.json and evaluation-results.json; this file is a protocol contract",
+    "feature": "L2 normalized last_hidden_state[:,0,:] CLS; cosine similarity",
+    "fine_tuning": false,
+    "frozen": true,
+    "gallery_order": [
+      "registration_photo before photo_original before video_crop",
+      "exact front before composite front before side before back before top",
+      "single-target before multi-target at equal view rank",
+      "source filename then image_id"
+    ],
+    "gallery_selection_before_embedding": true,
+    "hard_negative": "confirmed different physical IDs; margin=best true-ID gallery cosine minus highest other-ID gallery cosine",
+    "hard_positive": "confirmed same physical ID with low cosine or poor true-ID rank; include14/15 if quality allows",
+    "identity_pending_is_not_ground_truth": true,
+    "mining_bias": "post-hoc analysis only; never generalize mined subset accuracy to the full population",
+    "model": "facebook/dinov2-base",
+    "paired_gallery_counts": [
+      1,
+      2
+    ],
+    "paired_matching": [
+      "normalized mean embedding",
+      "max similarity"
+    ],
+    "paired_query_rule": "use the same eligible physical IDs and queries after removing BOTH gallery images in both arms",
+    "primary_preprocessing": {
+      "background_rgb": [
+        128,
+        128,
+        128
+      ],
+      "id": "selfshot_letterbox224_v1",
+      "interpolation": "BICUBIC",
+      "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "preserve_aspect": true,
+      "size": 224
+    },
+    "same_source_multiple_object_rois": "may compare two IDs but never put that source SHA on both Gallery and Query sides",
+    "schema": 1,
+    "source_SHA_must_be_disjoint_between_gallery_and_query": true,
+    "source_video_labels": "filename-derived provisional group, not verified independent video/session",
+    "threshold": {
+      "fit": "validation only",
+      "test": "fixed; no optimization on test",
+      "value": null
+    }
+  },
+  "rgb_review_sha256": "268fe1ae78c2cf29d6b5a3996cd48a61926957dcca750cf64733469dbce078b5"
+}

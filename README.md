@@ -4,6 +4,7 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 
 - [프로젝트 정의와 진행 기록](projects.md)
 - [DINOv2 베이스라인 코드·사용 방법](dinov2-carrier-baseline/README.md)
+- [자체 촬영 RGB · 확인된 실물 부분집합의 Frozen DINOv2 실험](selfshot-reid/README.md)
 - [기존 회전 영상 예비 실험 보고서](dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md)
 - [CO3Dv2 Suitcase Phase 1 보고서](CO3Dv2_Suitcase_Report.md)
 - [Phase 2-A 데이터 준비 CLI·검수·복원 방법](co3dv2-reid/README.md)

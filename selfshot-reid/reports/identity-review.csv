@@ -1,0 +1,23 @@
+candidate_physical_id,physical_id,status,source_folders,evidence,reviewer,reviewed_at
+MC_001,,pending,캐리어01_퍼플_사선패턴,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_002,,pending,캐리어02_실버_트렁크형,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_003,,pending,캐리어03_네이비_사선패턴,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_004,,pending,캐리어04_블랙_사선패턴,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_005_GRAY_LARGE,MC_005_GRAY_LARGE,confirmed,캐리어05_그레이_브라운지퍼,User reply2026-10-15: all four gray photographs show the same small/large physical pair; large differs from small and navy.,user_explicit_request,2026-10-15
+MC_005_GRAY_SMALL,MC_005_GRAY_SMALL,confirmed,캐리어05_그레이_브라운지퍼,User reply2026-10-15: all four gray photographs show the same small/large physical pair; gray differs from navy.,user_explicit_request,2026-10-15
+MC_005_NAVY_LARGE,MC_005_NAVY_LARGE,confirmed,캐리어05_네이비_브라운지퍼,User confirmed the large navy suitcase is a different physical object from the small navy suitcase.,user_explicit_request,2026-10-15
+MC_005_NAVY_SMALL,MC_005_NAVY_SMALL,confirmed,캐리어05_네이비_브라운지퍼,User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.,user_explicit_request,2026-10-15
+MC_006,,pending,캐리어06_다크그레이_사선포인트,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_007,,pending,캐리어07_네이비_화이트손잡이,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_008,,pending,캐리어08_그레이_지그재그패턴,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_009,,pending,캐리어09_네이비_유광,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_010,,pending,캐리어10_라벤더_다이아로고,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_011,,pending,캐리어11_민트_다이아로고,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_012,,pending,캐리어12_다크그레이_도트패턴,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_013,,pending,캐리어13_그레이_세로줄_스티커,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_014_015_BLACK_SOFT,MC_014_015_BLACK_SOFT,confirmed,캐리어14_블랙_소프트_test4;캐리어15_블랙_소프트_test5,"User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",user_explicit_request,2026-10-15
+MC_016,,pending,캐리어16_라벤더_세로줄,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_017,,pending,캐리어17_화이트_프레임형,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_018,,pending,캐리어18_다크그레이_프레임형,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_019,,pending,캐리어19_네이비_스티커,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,
+MC_020,,pending,캐리어20_화이트_미니케이스,Folder is a provisional candidate only; physical uniqueness not yet confirmed.,,

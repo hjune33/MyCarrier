@@ -1,0 +1,42 @@
+{
+  "AI_quality_proposals": {
+    "candidate": 40,
+    "pending": 44
+  },
+  "MOV_downloaded": 0,
+  "RGB_human_approved": 0,
+  "candidate_identities": 22,
+  "confirmed_identity_AI_RGB_ready": 12,
+  "contact_sheets": [
+    "RGB-01.jpg",
+    "RGB-02.jpg",
+    "RGB-03.jpg",
+    "RGB-04.jpg",
+    "RGB-05.jpg",
+    "RGB-06.jpg",
+    "RGB-07.jpg",
+    "RGB-08.jpg",
+    "RGB-09.jpg",
+    "RGB-10.jpg",
+    "RGB-11.jpg",
+    "RGB-12.jpg",
+    "RGB-13.jpg",
+    "RGB-14.jpg"
+  ],
+  "final_Gallery_Query_split_created": false,
+  "identity_pending": 17,
+  "model_executed": false,
+  "object_count_definition": "target annotations per source; incidental/background carriers are NOT counted as labeled identities",
+  "review_page": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/index.html",
+  "source_JPG": 75,
+  "source_SHA_duplicate_groups": [],
+  "source_bytes": 142487047,
+  "source_types": {
+    "photo_original": 51,
+    "registration_photo": 3,
+    "video_crop": 30
+  },
+  "status": "awaiting_identity_and_RGB_review",
+  "target_object_ROIs": 84,
+  "user_confirmed_identities": 5
+}

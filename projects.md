@@ -530,3 +530,24 @@
 1. 자체 촬영 manifest에서 05 네이비·그레이의 실제 등장 개체별 ROI/고유 ID를 분리하고 네이비 단독 작은 실물 매핑을 적용한다.
 2. 물리적 ID가 확인된 동일 모델·다른 크기·다른 색상 쌍을 별도 hard-negative 후보군으로 기록한다.
 3. 동결 DINOv2의 임베딩 유사도를 계산하고 검증된 실제 다른 실물 중에서 어려운 순서를 정한다. 추가 사용자 질문은 불확실한 개체 관계가 나타난 경우에만 한다.
+
+## 2026-10-15 — 자체 촬영 RGB 부분집합 구축·Frozen DINOv2 실제 평가
+
+**상태: 자체 촬영 전용 준비/평가 코드와 확인된 ID 부분집합의 실제 모델 실행 완료. 전체 실물·ROI 검수 및 독립 Validation/Test·unknown 평가 미완료. 파인튜닝 미실행. CO3Dv2 Phase 2-A 자료와 기존 베이스라인은 변경하지 않음.**
+
+- 최신 원격 `d3c8be4`를 fast-forward로 반영하고 기존 진행 기록·CO3D/베이스라인 코드를 확인했다. 작업은 같은 `phase2/co3dv2-reid-dataset`·Draft PR #1에서 진행하며 main 수정/자동 Merge는 하지 않는다.
+- 공식 인증 Drive 커넥터로21폴더/JPG75장/142,487,047bytes 및 MOV4개를 재확인했다. 로컬 iCloud 사본은 dataless 읽기 지연으로 즉시 검증 재사용하지 못해 JPG75장만 확보했다. 크기·자체SHA-256·디코딩 통과, 원본 읽기 전용 취급·MOV 다운로드0. 원본사진42/등록사진3/영상크롭30을 구분했다.
+- `selfshot-reid/prepare.py`, `evaluate.py`, 테스트/CI/전용 README·소형 보고서/CSV를 추가했다. 기존 CO3D bbox/PNG와 baseline의 device/CLS extraction을 읽기만 하여 재사용하고 기존 소스·결과는 유지했다. 다중 객체를 별도 ROI로 분리한 manifest84행과 원본/ROI/letterbox 검수14페이지를 생성했다. 원본75장과 객체84개를 혼동하지 않는다.
+- 사용자 확인 관계는14/15 동일 실물, 네이비 단독=작은 실물·작은/큰 구분, 네이비/그레이 구분을 적용했다. **이번 사용자 답변으로 그레이4장도 동일 small/large 두 실물임을 추가 확인**했다. 확정 physical_id5개, 나머지17개는 일부 관계 미확인이라는 답변에 구체적 폴더 지정이 없어 전부 pending 유지. 후보22개를 확정 실물22개로 집계하지 않았다.
+- RGB AI 제안40/pending44 중 확인된 ID+명확한 ROI12개만 기본 실험에 사용했다. 사람 RGB/ROI 승인0개다. 네이비S6장/L4장, 그레이S/L각1장. 확인된05의 불확실 ROI9개는 별도 우선 검수 CSV로 보류했다. 14/15의6개 부분 관찰은 기본 지표에서 제외하고 별도 진단에만 사용했다. 미확정17개/57행은 모델 입력에서 제외했다.
+- 최초 모델 점수 전에 회색128·BICUBIC·종횡비 유지 letterbox224·ImageNet 정규화와 Gallery 규칙을 고정했다. EXIF만 적용하며 사진 속 가로 방향 물체를 자동 세로 정렬하지 않았다. 원본/ROI/원본SHA/실물/역할을 동결했고, 동일 원본의 다른 실물 ROI도 Gallery와 Query 양쪽에 걸치지 않도록 원본SHA 단위로 제외했다.
+- **Frozen facebook/dinov2-base** revision `f9e44c814b77203eaa57a6bdbbd535f21ede1415`, PyTorch2.8.0/Transformers4.57.1, 로컬 Apple Silicon MPS에서18개 Crop의768차원 L2 CLS embedding을 실제 추출했다. eval/전 파라미터 동결/inference_mode/optimizer0회. 기존 resize256/center224와의 별도 비교나 CPU 추론은 미실행이다.
+- 기본 실험은 Gallery4개 ID(네이비S/L 정면·그레이S/L 측면), Query7장(네이비S4/L3, 상단5/측면2). **Top1 0/7=0%, Top3 5/7=71.43%**. 네이비S→그레이S3/네이비L1, 네이비L→그레이S3 혼동. true-best-negative margin은 약-0.214~-0.032. 그레이는 각1장이라 Gallery distractor만 있고 그레이 Query 정확도는 미측정이다. 이 소수/공유 촬영 조건 수치를 공항 성능으로 일반화하지 않는다.
+- 전체 기본 RGB12개의 서로 다른 실물 이미지 쌍45개/실물 관계6개에서 Hard Negative Top10 이미지를 채굴했다. 네이비S↔L 최고cosine0.864211, 그레이S↔L0.809305(같은 사진1쌍). 기본 Query7개의 nearest-impostor/margin은 별도 CSV로 저장했다. 같은 원본에서 두 실제 물체를 비교한 쌍은 표시하며 독립 관측으로 계산하지 않는다. 채굴 subset을 전체 모델 성능으로 대표하지 않는다.
+- 동일 실물36쌍의 낮은 cosine Top10과14/15 교차9쌍을 기록했다. 14/15 교차cosine0.487245~0.760363, 폴더별 고정1장 등록→다른 폴더3장 Query 양방향 부분 관찰 진단은 **6/6 정답1위**였다. 비교 대상은05의4개 Gallery뿐이며 낮은cosine 자체를 검색 실패/항상Hard Positive라고 단정하지 않았다. 14/15를 음성/unknown으로 나누지 않았다.
+- 등록1장 vs2장은 동일 네이비2개 ID·같은 Query5장으로 Mean/Max 각각 **3/5=60%→2/5=40%(-20%p, 개선0/악화1)**였다. 기본4개-ID/7-Query와 모집단이 달라 직접 개선 비교하지 않는다. 작은 실물의 등록2장은 둘 다 정면이어서 서로 다른 두 시점 등록 효과를 분리하지 못했다. 결과에 맞춰 재선정하지 않았다.
+- 현재 기본4개/확정5개와 승인된 identity-disjoint Validation/Test split 부재로 **unknown threshold/FP/FN/Precision/Recall/F1/rejection 미실행(null)**. 이전0.79 사용0회·Test 최적화0회. 실제 Train/Validation/Test 학습 분할은 만들지 않았고 검증했다고 주장하지 않는다.
+- 신규 self-shot Python **18/18**, 기존 CO3D Python **62/62**, Node **9/9** 통과. 실제75원본/84ROI·letterbox/SHA/18개 unit embedding·ranking/45개 음성 재계산, G/Q 원본SHA누출0, paired4arm Query5개 일치를 확인했다. 미승인 수동 ROI 편집이 이전 AI readiness를 그대로 물려받지 않도록 차단·회귀 테스트했다. 합성 fixture와 실제 모델 지표는 별개다.
+- 동일 MPS 두 실행에서18개 embedding 최대 절대차0, ranking CSV6개 bytes 동일. 동일 prepare의190개 파일 SHA변경0, 기존 보호 대상4,447개 SHA변경0. 원본75장 임시 복원/디코딩·SHA 및 두 번째 import75개 재사용을 검증했다. 정적 검수 링크266개 누락0이며 브라우저 조작/외부 백업·클라우드 영속성은 미검증이다.
+- 원본·Crop·임베딩·가중치/cache·초기 실행 기록은 Git 제외 `datasets/selfshot-reid/`(약1.3GiB), 별도 환경약693MiB, 종료 전 여유약6.9GiB다. 인증 URL/토큰/이미지/영상/가중치는 Git에 넣지 않는다. source metadata/75행 SHA inventory와 import-local 복원 방법을 기록했다. Git만으로 원본은 복원되지 않는다.
+- 자세한 실제 수치·Top10 표·출처·한계·검수 경로는 `selfshot-reid/reports/SELFSHOT_REPORT.md`, 실행/복원은 `selfshot-reid/README.md`. 파인튜닝 필요성은 미확정이다. 우선 실물17개 중 확인 가능한 관계·ROI9개, 회전/시점 및 서로 다른 두 등록 사진을 사전 고정한 별도 실험으로 혼동 요인을 분리하고 독립 Validation/Test·미등록 개체를 확보한다. 현재 채굴 Test를 학습/모델 선택에 사용한 뒤 독립 성능으로 재사용하지 않는다.

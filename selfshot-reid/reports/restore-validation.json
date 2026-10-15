@@ -1,0 +1,10 @@
+{
+  "MOV_copied": 0,
+  "cloud_or_external_backup_tested": false,
+  "model_cache_included": false,
+  "original_JPG_restored": 75,
+  "original_sources_unchanged": true,
+  "restored_SHA_decode": "passed",
+  "scope": "all75 originals restored into isolated temporary root from read-only local source aliases, then revalidated",
+  "second_import_reused": 75
+}

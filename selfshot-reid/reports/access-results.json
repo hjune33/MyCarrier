@@ -1,0 +1,13 @@
+{
+  "Drive_folders": 21,
+  "JPG": 75,
+  "JPG_bytes": 142487047,
+  "MOV_count_not_downloaded": 4,
+  "confirmed_identity_relations": "user request and subsequent gray-pair confirmation",
+  "cross_session_cloud_persistence": "not_tested; local_macOS",
+  "downloaded_original_JPG": 75,
+  "local_iCloud_reused": 0,
+  "other17": "some relations unconfirmed; no specific subset supplied, so all17 remain pending",
+  "probe_then_batch_reused": 1,
+  "reason": "iCloud dataless originals could not be read; brctl request did not hydrate during bounded check"
+}
