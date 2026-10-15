@@ -616,3 +616,19 @@
 - 로컬 Mac M1 Max/32GiB, 시작 여유 약6.58GiB, 새 연구 데이터 약19MiB다. 원본·Crop·특징·모델은 Git 제외다. 로컬 재실행은 검증했지만 외부 백업·새 호스트 복원은 미검증이다. README에 복구·실행 절차와 절대 경로 한계를 기록했다.
 - **최종 판단 C**: 확정5실물은 이미 본 개발 자료이고 독립 다중뷰train0/untouched final Test0/CO3D human physical0, 공식 FP/FN 목표 미정이다. 남는 그레이large1장도 calibration 원본과 겹친다. 따라서 조건부 파인튜닝 gate를 통과하지 못했다. 새 실물·독립 촬영·유사 미등록 개체·사람 ROI 검수를 확보하고 운영 기준을 합의한 뒤 baseline→전처리/등록→조건부 학습을 독립 자료에서 비교한다. 초기50개도 충분한 표본수라고 가정하지 않는다.
 - 산출물: `DATASET_AUDIT.md`, `EVALUATION_PROTOCOL.md`, `BASELINE_RESULTS.md`, `HARD_NEGATIVE_ANALYSIS.md`, `ERROR_ANALYSIS.md`, `FINETUNING_ASSESSMENT.md`, `FINAL_DECISION.md`, CLI/설정/테스트/CSV/수치SVG4개. `finetuning-study/README.md`에서 연결한다. 기존 Draft PR #1은 유지하고 자동 merge하지 않는다.
+
+## 2026-10-15 — 발표 대비 pairwise 유사도 분리도 분석 및 데이터 소스 재검토
+
+**상태: 기존 실제 측정 점수의 사후 기술 통계 완료, 외부 공개 데이터셋 종류·권한 조사 완료. 새 모델 추론/파인튜닝/독립 Test는 미실행.**
+
+- 기존 연구 `positive-pairs.csv`와 `real-hard-negatives.csv`에서 **05 제품군 4개 사용자 확인 물리 ID**, 기본 RGB 12개의 `partial_diagnostic=False` Positive **21 이미지쌍** 및 Negative **45 이미지쌍/6물리 관계** 점수를 재계산했다. 기준 `padded__letterbox224` Positive cosine 중앙값0.585297, Negative 중앙값0.617636, 경험적 pairwise ROC-AUC **0.480423**이다. 같은 원본 사진의 다른 개체를 비교한 Negative 4쌍 제외 AUC **0.512195**. 이는 동일 계열·상관 프레임·개발 데이터의 **사후 기술 통계**이고 일반화·파인튜닝 필수성·개선 효과의 통계적 증거가 아니다.
+- 동일 멤버십에서 `padded__center224` AUC0.486772, `tight__letterbox224` AUC0.518519, `padded__C4_mean` AUC0.493122도 점검했다. 자세한 공식/출처/제약은 `finetuning-study/PAIRWISE_SEPARABILITY_POSTHOC_20261015.md`에 기록했다.
+- 이전 사용자 제공 Roboflow URL은 `https://universe.roboflow.com/search?q=suitcase`. 2026-10-15 공개 검색에서 Roboflow Suitcase 9,050장(26개 혼합탐지 클래스), 1,204장 Airport Luggage(탐지) 등이 있음을 확인했다. **대부분 범주·bbox 라벨이고 cross-image 물리적 Re-ID identity 제공이 확인되지 않았다.** 따라서 외부 미등록 음성 이미지/탐지 경로로는 가능하나 Hard Positive+Hard Negative instance pair 정답으로 그대로 사용할 수는 없다. 각 데이터셋 자체 라이선스/출처·중복을 확인해야 한다.
+- 공식 Amazon Berkeley Objects(ABO)는 CC BY 4.0, 상품 메타데이터·`item_id`와 카탈로그 여러 이미지/360도 시점 및 제품 단위 멀티뷰 retrieval 자산을 제공한다. **상품 ID와 공항의 개별 물리적 캐리어 ID는 다르다.** 적은 시간에 product-level 외형 유사성 평가를 보조 실험으로 설계하기에 더 적합할 수 있으나 실제 SUITCASE 필터링·다운로드·모델 결과는 수행하지 않았다.
+- 내일 발표용으로 가능한 확인된 주장: Frozen DINOv2가 확인된 05 제품군의 유사 실물에서 Top1 0/7, pairwise AUC0.4804, calibration→다른 소수 실물 transfer에서 오탐·미탐이 발생했다. 모두 소규모 개발 사례이며 **파인튜닝을 반드시 해야 한다고 객관적으로 입증된 것은 아니다**. 학습/최종 Test 추가 실물0이라는 기존 연구 결론 C를 유지한다.
+
+### 다음 권장 작업
+
+1. 오늘 남은 시간에는 현재 자료의 점수 분포·confusion·AUC 및 14/15 라벨 정정(F1 0.8205→0.7442)의 발표용 결과를 출처·분모·제약을 보존해 우선 정리한다.
+2. 추가 시간이 확보될 경우 ABO 상품 단위 캐리어의 identity/view 라벨과 실제 다운로드 크기를 먼저 확인해 소규모 유사 상품 실험을 진행하거나, Roboflow의 별도 허가된 탐지 자료로 **미등록 음성만의 진단**을 시도한다. 이번 연구 데이터/최종 Test라고 허위 주장하지 않는다.
+3. 실제 파인튜닝 효과는 미래의 추가 독립 실물 train/validation/final Test를 확보한 뒤 비교한다.
