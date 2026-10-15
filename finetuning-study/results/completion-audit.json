@@ -1,0 +1,17 @@
+{
+  "data_assets": "DATASET_AUDIT.md + results/source-verification.csv + results/CO3D-metadata-verification.json",
+  "valid_protocol": "EVALUATION_PROTOCOL.md + results/plan.json + results/verification.json",
+  "actual_frozen_inference": "results/execution.json: 322 MPS inputs, optimizer0",
+  "actual_results": "results/closed-set-metrics.csv + open-set-transfer.csv + archival-cross-recording.csv",
+  "real_hard_negatives": "HARD_NEGATIVE_ANALYSIS.md + results/real-hard-negatives.csv (45 actual pairs, not495 IDs)",
+  "error_and_nontraining_improvements": "ERROR_ANALYSIS.md + results/paired-changes.csv + gallery-sensitivity.csv",
+  "autonomous_followup": "FOLLOWUP_PROTOCOL.md + results/calibration-optimal-transfer-sensitivity.csv",
+  "evidence_based_decision": "FINAL_DECISION.md: C insufficient evidence; no fine-tuning necessity claim",
+  "missing_data_and_acquisition_plan": "FINETUNING_ASSESSMENT.md + FINAL_DECISION.md",
+  "tests": "10+18+62 Python and9 Node passed; 10 measured artifacts byte-recomputed",
+  "history_preserved": "projects.md base prefix retained; baseline/identity-review/weights SHA unchanged",
+  "conditional_finetune": "gate failed: independent multiview train0, untouched final Test0; correctly not executed",
+  "unavailable_synthetic": "requested ZIP absent; 4 candidates NOT replaced or counted as real data",
+  "remaining_external_review": "human ROI/identity pending, no airport/final-Test validation",
+  "completion_scope": "C insufficiency determination and follow-up plan completed; Phase2 overall not complete"
+}

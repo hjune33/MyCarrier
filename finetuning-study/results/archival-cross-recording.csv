@@ -1,0 +1,11 @@
+processor,query,positive_cosine,highest_other_nominal_cosine,nominal_margin,nominal_rank,nominal_top1,historical_0_79_exceeded,scope
+center,test6-1_00040.jpg,0.6474796934697165,0.5567335156706379,0.09074617779907856,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+center,test6-1_00093.jpg,0.5663582001180631,0.52907490008181,0.03728330003625313,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+center,test6-1_00146.jpg,0.6293324021791422,0.5586570667167007,0.07067533546244154,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+center,test6-1_00199.jpg,0.562022206260187,0.5471477409077907,0.014874465352396227,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+center,test6-1_00238.jpg,0.5403357112896041,0.5109278237980118,0.02940788749159229,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+letterbox,test6-1_00040.jpg,0.665970164895101,0.5728827198454247,0.09308744504967625,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+letterbox,test6-1_00093.jpg,0.5461741928265769,0.5130981009605888,0.03307609186598803,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+letterbox,test6-1_00146.jpg,0.6214454176839769,0.5783487185544051,0.043096699129571814,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+letterbox,test6-1_00199.jpg,0.5846385285629272,0.5465705062951713,0.03806802226775585,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording
+letterbox,test6-1_00238.jpg,0.5382523381699045,0.5273046342039379,0.01094770396596656,1,test6,False,archived same-object relation; other nominal group distinctness pending; 1 Query recording

@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: CRC32 standard test vector
+ok 1 - CRC32 standard test vector
+  ---
+  duration_ms: 0.556541
+  type: 'test'
+  ...
+# Subtest: ZIP extraction {"method":0}
+ok 2 - ZIP extraction {"method":0}
+  ---
+  duration_ms: 36.9005
+  type: 'test'
+  ...
+# Subtest: ZIP extraction {"method":8}
+ok 3 - ZIP extraction {"method":8}
+  ---
+  duration_ms: 11.656709
+  type: 'test'
+  ...
+# Subtest: ZIP extraction {"zip64":true}
+ok 4 - ZIP extraction {"zip64":true}
+  ---
+  duration_ms: 6.338375
+  type: 'test'
+  ...
+# Subtest: ZIP extraction {"descriptor":true}
+ok 5 - ZIP extraction {"descriptor":true}
+  ---
+  duration_ms: 4.455208
+  type: 'test'
+  ...
+# Subtest: unsafe paths and malformed central directory rejected
+ok 6 - unsafe paths and malformed central directory rejected
+  ---
+  duration_ms: 0.682625
+  type: 'test'
+  ...
+# Subtest: CRC corruption and local header corruption rejected
+ok 7 - CRC corruption and local header corruption rejected
+  ---
+  duration_ms: 12.683417
+  type: 'test'
+  ...
+# Subtest: HTTP safety, retry, budget and timeout
+ok 8 - HTTP safety, retry, budget and timeout
+  ---
+  duration_ms: 63.231292
+  type: 'test'
+  ...
+# Subtest: worker interruption, restart reuse, corruption repair and archive change
+ok 9 - worker interruption, restart reuse, corruption repair and archive change
+  ---
+  duration_ms: 366.573417
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 578.713625

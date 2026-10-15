@@ -1,0 +1,52 @@
+[
+  {
+    "filename": "test6-1_00040.jpg",
+    "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00040.jpg",
+    "sha256": "e2751a358a32e9046f21046487ce1f5563267b4f23a6c7d83f8acd41d3c257b7",
+    "bytes": 102401,
+    "size_wh": [
+      768,
+      768
+    ]
+  },
+  {
+    "filename": "test6-1_00093.jpg",
+    "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00093.jpg",
+    "sha256": "f6b0a895b30eeb34fc89bc074d821f4234385e7bc4560919270793692a03ceac",
+    "bytes": 116888,
+    "size_wh": [
+      768,
+      768
+    ]
+  },
+  {
+    "filename": "test6-1_00146.jpg",
+    "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00146.jpg",
+    "sha256": "2fc5b8af11c5fe121af0f326d9b750fa4f1fb283de173fbb3bfd94605fa1ab0b",
+    "bytes": 91029,
+    "size_wh": [
+      768,
+      768
+    ]
+  },
+  {
+    "filename": "test6-1_00199.jpg",
+    "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00199.jpg",
+    "sha256": "6e06b04a24fb8a25e3f241e21b928147b088b854d8390e87b748ecdf2385bd32",
+    "bytes": 83958,
+    "size_wh": [
+      768,
+      768
+    ]
+  },
+  {
+    "filename": "test6-1_00238.jpg",
+    "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00238.jpg",
+    "sha256": "45901aefcd0e5872d3b54ab326c8c2266ce2ee3783280dc65ef21d043f962346",
+    "bytes": 98759,
+    "size_wh": [
+      768,
+      768
+    ]
+  }
+]

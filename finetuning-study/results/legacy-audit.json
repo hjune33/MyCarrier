@@ -1,0 +1,36 @@
+{
+  "changed_pair_labels": 8,
+  "limitations": "Original scores retained (two nominal gallery prototypes of the same physical ID). No threshold refit or new historic embedding. Remaining eight video identity groups unconfirmed. NOT open-set performance.",
+  "negative_relabelled": 352,
+  "nominal_Top1": 1.0,
+  "old_reference_0_79": {
+    "F1": 0.8205128205128205,
+    "FMR": 0.016666666666666666,
+    "FN": 8,
+    "FNMR": 0.2,
+    "FP": 6,
+    "TN": 354,
+    "TP": 32,
+    "precision": 0.8421052631578947,
+    "recall": 0.8,
+    "unknown_rejection_rate": 0.9833333333333333
+  },
+  "old_rows": 400,
+  "physical_projection_Top1": 1.0,
+  "positive_old": 40,
+  "positive_relabelled": 48,
+  "relabelled_reference_0_79": {
+    "F1": 0.744186046511628,
+    "FMR": 0.017045454545454544,
+    "FN": 16,
+    "FNMR": 0.3333333333333333,
+    "FP": 6,
+    "TN": 346,
+    "TP": 32,
+    "precision": 0.8421052631578947,
+    "recall": 0.6666666666666666,
+    "unknown_rejection_rate": 0.9829545454545454
+  },
+  "source_csv_sha256": "c15bce2aa9f835d33405a6b152b0404922f1aa0d381521cf359049f46059fc79",
+  "unchanged_numeric_scores": true
+}

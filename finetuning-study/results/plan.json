@@ -1,0 +1,4449 @@
+{
+  "CO3D": [
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:24",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/24-proposed-Mask.png",
+      "mask_sha256": "0c36112eb39d79519de98517f52cbb91ec96f868c16eadd1bd2a4d5ddeb073c5",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/24-proposed-RGB.png",
+      "rgb_sha256": "0f5ae26b38f1a512233e79e10f95b1dadc3e1bc7b95f988c152f225d7791566a",
+      "role": "Gallery"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:73",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/73-proposed-Mask.png",
+      "mask_sha256": "abba1a64277c934e4d88f3e173526a2099b28fd99b4362bf2ddfcf89ff77174d",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/73-proposed-RGB.png",
+      "rgb_sha256": "89224c3da7af6bdb1f5cd457920a10358db6af87ccf0b1da1c97b4810e385be1",
+      "role": "Gallery"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:122",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/122-proposed-Mask.png",
+      "mask_sha256": "be329f1bedd9d3663056a8f48cf7c3ea7d310872ff70ab67bb50028e4f48d8f3",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/122-proposed-RGB.png",
+      "rgb_sha256": "b4d761b022bc08e2cee371bd31af3095f6bf44bc137a2407037cfe7055513fa2",
+      "role": "Gallery"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:36",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/36-proposed-Mask.png",
+      "mask_sha256": "d83bdd1c289bf4183fa617029ea26d33b751c9cc1593443a914cb6c8957546b3",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/36-proposed-RGB.png",
+      "rgb_sha256": "e2ea6597197e29d49284675000264769cfe3f009194fb305d64561a78a6ef169",
+      "role": "Query"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:49",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/49-proposed-Mask.png",
+      "mask_sha256": "c5a11b6a4f3374044c82a4d07dbf128c3f5f133e75055bfdce05c6ffa9749d13",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/49-proposed-RGB.png",
+      "rgb_sha256": "d60fe3107de55cf783b7838f3083197dff5dc6e747eb46c55d7f3004ea6c9a53",
+      "role": "Query"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:111",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/111-proposed-Mask.png",
+      "mask_sha256": "a791afeae2db151d4b70782f0fe976601596d109126025c044f51106caa7825d",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/111-proposed-RGB.png",
+      "rgb_sha256": "e3103bdd3e20b4628c599761feb8d47840ee9ca93d29df4a223686d0a96c6fa7",
+      "role": "Query"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:134",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/134-proposed-Mask.png",
+      "mask_sha256": "d6a0e3b35c8adb587139830de89041b60ca3a59e2f420a35fea4abe2ef7b9886",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/134-proposed-RGB.png",
+      "rgb_sha256": "81866c07c0751340af451816d5f3a1706ae39a672ba9f683a71ae1162ef227ff",
+      "role": "Query"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:146",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/146-proposed-Mask.png",
+      "mask_sha256": "87921e27accbe4327956ec1ae637205bdd6f99071dc48484345c702d7d5458a3",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/146-proposed-RGB.png",
+      "rgb_sha256": "7a75acee2caa52774574b0c3b0bf2e9a6d06087f67d338f53db4481e5465f251",
+      "role": "Query"
+    },
+    {
+      "human_mask_status": "pending",
+      "id": "188_20349_38443:173",
+      "identity_status": "pending",
+      "mask_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/173-proposed-Mask.png",
+      "mask_sha256": "7eaad3bbcaffb9d2711647f9988790c57b6ab669e3dff8e20f59f4087518064e",
+      "rgb_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/co3dv2-first-carrier/inspection/37624a07dde229288423/frames/173-proposed-RGB.png",
+      "rgb_sha256": "6debea40e662f59f6569058ce04c99b5aa8ce575995851454ef627e7cfa8ff63",
+      "role": "Query"
+    }
+  ],
+  "analysis_role": "development only; no untouched final Test",
+  "archival": [
+    {
+      "image_id": "video_baseline_data/reference/test1/test1_00027.jpg",
+      "nominal_id": "test1",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm.jpg",
+      "role": "Gallery",
+      "sha256": "b4be55b89268b69fa3a7826893e8c746e0396a89504efd61f2c278090c1318b9"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test1/test1_00068.jpg",
+      "nominal_id": "test1",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1_4PCXouw_sDdLh22oBWjaGbAj_PdImKU.jpg",
+      "role": "Gallery",
+      "sha256": "6bd46ac93f2823b1370e4519ba3b03401aef5e26f58700ebca3f32d9248fff32"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test1/test1_00109.jpg",
+      "nominal_id": "test1",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1kgIVEMRV0yFfxrVIvx-yKXzYb7hoS4qC.jpg",
+      "role": "Gallery",
+      "sha256": "b532852699ee808ee7212331cbb59d8b709e534ff703d3079b8c018047e9c4ca"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test10/test10_00032.jpg",
+      "nominal_id": "test10",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Y4mBd5z5VKUFEwZAoLMlE6RR5eX-WAwJ.jpg",
+      "role": "Gallery",
+      "sha256": "0b9f018385d5bf169f076d7166f5da2d31bf69b3a3f48039b1b313f9cd3b1333"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test10/test10_00080.jpg",
+      "nominal_id": "test10",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/14Vlk1pLOfZeEQx6P48cWZnNt_Df1ap8p.jpg",
+      "role": "Gallery",
+      "sha256": "d8ec47590207e01b039544103f57e795ce098d9c74a77dc21966431abff5e05e"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test10/test10_00128.jpg",
+      "nominal_id": "test10",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1M4m93QlxmXOoiRc4QddteLV5yU3X7yZk.jpg",
+      "role": "Gallery",
+      "sha256": "93e33bb3b7a9c2b1f8afa07248b503b56769fb314fb642cbeb340e9d1368f25b"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test2/test2_00031.jpg",
+      "nominal_id": "test2",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58.jpg",
+      "role": "Gallery",
+      "sha256": "55f04c93c86fdef72d096c519f56560a1a4a24d8ac66172b7442e8f1ec0a659b"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test2/test2_00076.jpg",
+      "nominal_id": "test2",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1ZgQkid3N4xyUVJVPVOz0w5WDrougVTA-.jpg",
+      "role": "Gallery",
+      "sha256": "90f35d352604314dc18574934d9513be88383dc5f7265978446a5af4fd2ebd56"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test2/test2_00122.jpg",
+      "nominal_id": "test2",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11XKqpA38a_qwmU5w3H8odYYM2C7HbI_m.jpg",
+      "role": "Gallery",
+      "sha256": "cd2249903392bb373b2f53cd64f1ccd72adfad302cef22d04fdf190dd8584f44"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test3/test3_00047.jpg",
+      "nominal_id": "test3",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1FvxfAFwlTMlK0LtcTA9HdwdxcjAsH5cP.jpg",
+      "role": "Gallery",
+      "sha256": "c93dabb639235f64af8397900d00e29b66917af6533c476b276f517de54fece7"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test3/test3_00125.jpg",
+      "nominal_id": "test3",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1q2zHY5ChSqBGNJAgDUDZ7DOqrAMsZY4A.jpg",
+      "role": "Gallery",
+      "sha256": "22eb148d7bc145f75c42c0dbf1decafd1949c57b82b7cf49f96147e19bb1f870"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test3/test3_00203.jpg",
+      "nominal_id": "test3",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4.jpg",
+      "role": "Gallery",
+      "sha256": "6c98cef77c104a47f3bbaeec986a61059705ad211421aa0e68da22c5e9c77fc3"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test4/test4_00031.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq.jpg",
+      "role": "Gallery",
+      "sha256": "5cb2800a920339c1b0165e3970920eec0d7c3329b208e3bf455a2f03ca552fe7"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test4/test4_00078.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd.jpg",
+      "role": "Gallery",
+      "sha256": "a4af1c86db2942d540228979fc6403953f373a8356872c92c0e750a8e15fa25c"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test4/test4_00124.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc.jpg",
+      "role": "Gallery",
+      "sha256": "42a611f159a50f464e302df889ae702b9805e1dc940afed5885fa81e478562d8"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test5/tes5_00029.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL.jpg",
+      "role": "Gallery",
+      "sha256": "7c17900a591f7e81485316ddf59306a4f0a59ec5aa29dff676387fabca92ad9f"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test5/tes5_00074.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0.jpg",
+      "role": "Gallery",
+      "sha256": "f96d920a507c4b441d9d15bc25e9fb9f5ca1a8695a9f21acf872b6960e7a1af9"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test5/tes5_00118.jpg",
+      "nominal_id": "USER_CONFIRMED_TEST4_TEST5",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og.jpg",
+      "role": "Gallery",
+      "sha256": "d3b58ecbf3efcbbf1558419fc102e043fd2418aabf299379143312e8411112cd"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test6/test6_00029.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/14q17kq53NHsqkzR0zfTaJ75IC-kJ2YWD.jpg",
+      "role": "Gallery",
+      "sha256": "ececb9cb3329304e8d9136b150acd893860de2cd5d214d79b1d55ed2362ba0f9"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test6/test6_00074.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/17EZBoOnofpVnHovLuQAmebxu0J1bjqI4.jpg",
+      "role": "Gallery",
+      "sha256": "142982ee974e90042eed8729157db6edba16b523ddcb26b9264cd2b932b34808"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test6/test6_00118.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR.jpg",
+      "role": "Gallery",
+      "sha256": "d01b8cce5854b47ba90e11293a79cbb97bfcd0050c4a891d314d975d30bc1d60"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test7/test7_00053.jpg",
+      "nominal_id": "test7",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI.jpg",
+      "role": "Gallery",
+      "sha256": "3f569e68fcf3f585ba4a6e81072370df0299548f8b299ea1376ac61a0086ca3c"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test7/test7_00133.jpg",
+      "nominal_id": "test7",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11vw7sEDDnZ_j81uw1QV_2q-mMMzdtli_.jpg",
+      "role": "Gallery",
+      "sha256": "2942c7502ada12d3f8af4ffccd6dd24bfaac5831ed85f32c31f1e4419b658db8"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test7/test7_00213.jpg",
+      "nominal_id": "test7",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1E_B3_Su6RoKabOZ5if3vll57g2WY5ufo.jpg",
+      "role": "Gallery",
+      "sha256": "e78dcf47dff478bae847212e2259b867c12afb2393ca512ffea6b4191677c8bf"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test8/test8_00049.jpg",
+      "nominal_id": "test8",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1nYwJw5eX1N1PRU9xSWZmfGBlh4Q0si8j.jpg",
+      "role": "Gallery",
+      "sha256": "49add4b76c7617dd9e261c77fe9f21a460b57412f75a388a1caba0f1de279b37"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test8/test8_00123.jpg",
+      "nominal_id": "test8",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1bqFEvggpKROaPa0gH2v_rsON9RyLPi_q.jpg",
+      "role": "Gallery",
+      "sha256": "8cd0e0ba9aeb8b8e73d3a653d0166a78d16828a3f973536445271884659834af"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test8/test8_00197.jpg",
+      "nominal_id": "test8",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm.jpg",
+      "role": "Gallery",
+      "sha256": "61e73365ed0865cd7fa741fb2af016f203fc2578ef1c672a85ca491ef7b3c095"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test9/test9_00045.jpg",
+      "nominal_id": "test9",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1DWmgy_WjzvD7gcJ9OtAfT8_MGov7KCD_.jpg",
+      "role": "Gallery",
+      "sha256": "52dba2b83187740c32ae1f831e534e720eee45760d779ba7c725986f200f86c6"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test9/test9_00112.jpg",
+      "nominal_id": "test9",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t.jpg",
+      "role": "Gallery",
+      "sha256": "81720b20a1344de328b5406c20b2eafb50fbfa67151b0bef55a339c0e133ff57"
+    },
+    {
+      "image_id": "video_baseline_data/reference/test9/test9_00180.jpg",
+      "nominal_id": "test9",
+      "path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1KBzx1r40kK1EX_bYoInkC5BbrxsFLvP1.jpg",
+      "role": "Gallery",
+      "sha256": "a673058735db5db281a202b8889a03c3d3a9d5a39ffa7748f171997e66e53194"
+    },
+    {
+      "image_id": "test6-1_00040.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/.codex/worktrees/finetuning-necessity-study/MyCarrier/datasets/finetuning-study/archival/test6-1_00040.jpg",
+      "role": "Query",
+      "sha256": "e2751a358a32e9046f21046487ce1f5563267b4f23a6c7d83f8acd41d3c257b7"
+    },
+    {
+      "image_id": "test6-1_00093.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/.codex/worktrees/finetuning-necessity-study/MyCarrier/datasets/finetuning-study/archival/test6-1_00093.jpg",
+      "role": "Query",
+      "sha256": "f6b0a895b30eeb34fc89bc074d821f4234385e7bc4560919270793692a03ceac"
+    },
+    {
+      "image_id": "test6-1_00146.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/.codex/worktrees/finetuning-necessity-study/MyCarrier/datasets/finetuning-study/archival/test6-1_00146.jpg",
+      "role": "Query",
+      "sha256": "2fc5b8af11c5fe121af0f326d9b750fa4f1fb283de173fbb3bfd94605fa1ab0b"
+    },
+    {
+      "image_id": "test6-1_00199.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/.codex/worktrees/finetuning-necessity-study/MyCarrier/datasets/finetuning-study/archival/test6-1_00199.jpg",
+      "role": "Query",
+      "sha256": "6e06b04a24fb8a25e3f241e21b928147b088b854d8390e87b748ecdf2385bd32"
+    },
+    {
+      "image_id": "test6-1_00238.jpg",
+      "nominal_id": "test6",
+      "path": "/Users/junu/.codex/worktrees/finetuning-necessity-study/MyCarrier/datasets/finetuning-study/archival/test6-1_00238.jpg",
+      "role": "Query",
+      "sha256": "45901aefcd0e5872d3b54ab326c8c2266ce2ee3783280dc65ef21d043f962346"
+    }
+  ],
+  "baseline_code_sha256": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b",
+  "basic_gallery": {
+    "MC_005_GRAY_LARGE": [
+      {
+        "bbox_xyxy": [
+          2099,
+          857,
+          4027,
+          4855
+        ],
+        "candidate_physical_id": "MC_005_GRAY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "그레이",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            1992,
+            685,
+            4155,
+            5027
+          ],
+          "padded_xyxy": [
+            1992,
+            685,
+            4155,
+            5027
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 200,
+          "source_size_wh": [
+            4284,
+            5712
+          ],
+          "source_xyxy": [
+            2099,
+            857,
+            4027,
+            4855
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--large.png",
+        "crop_sha256": "1a7018c9668237fca746f5ab86ec0c718eda63c1d51c4d488a4b53c74d82e736",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User reply2026-10-15: all four gray photographs show the same small/large physical pair; large differs from small and navy.",
+        "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          4284,
+          5712
+        ],
+        "physical_id": "MC_005_GRAY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+        "size_variant": "large",
+        "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+        "source_folder": "캐리어05_그레이_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "측면"
+      }
+    ],
+    "MC_005_GRAY_SMALL": [
+      {
+        "bbox_xyxy": [
+          193,
+          1571,
+          1842,
+          4684
+        ],
+        "candidate_physical_id": "MC_005_GRAY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "그레이",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            86,
+            1428,
+            1906,
+            4855
+          ],
+          "padded_xyxy": [
+            86,
+            1428,
+            1906,
+            4840
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 156,
+          "source_size_wh": [
+            4284,
+            5712
+          ],
+          "source_xyxy": [
+            193,
+            1571,
+            1842,
+            4684
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png",
+        "crop_sha256": "6c563881a584118a61b409212c089ed372358fa62097764c6c562dea017df7ba",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User reply2026-10-15: all four gray photographs show the same small/large physical pair; gray differs from navy.",
+        "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          4284,
+          5712
+        ],
+        "physical_id": "MC_005_GRAY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+        "size_variant": "small",
+        "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+        "source_folder": "캐리어05_그레이_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "측면"
+      }
+    ],
+    "MC_005_NAVY_LARGE": [
+      {
+        "bbox_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            968,
+            1640,
+            2184,
+            3320
+          ],
+          "padded_xyxy": [
+            974,
+            1667,
+            2184,
+            3273
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 73,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1047,
+            1740,
+            2117,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+        "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      }
+    ],
+    "MC_005_NAVY_SMALL": [
+      {
+        "bbox_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            182,
+            869,
+            1958,
+            3311
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 111,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            293,
+            980,
+            1847,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+        "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 1,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      }
+    ]
+  },
+  "basic_queries": [
+    {
+      "bbox_xyxy": [
+        833,
+        1320,
+        1621,
+        2280
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          766,
+          1240,
+          1689,
+          2360
+        ],
+        "padded_xyxy": [
+          785,
+          1272,
+          1669,
+          2328
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 48,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          833,
+          1320,
+          1621,
+          2280
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83--small.png",
+      "crop_sha256": "1748bcd45cb5edbd45999c58e112b9e231a8904453fdebdf3d233255fdd1c7d6",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5d0b58d1c229fb59ae493fd9816d0cc14f9e9c20579276ca9ece66f316c1c0e0",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        383,
+        1260,
+        1712,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          304,
+          1181,
+          1791,
+          2919
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 79,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          383,
+          1260,
+          1712,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu--small.png",
+      "crop_sha256": "4d7b7058dc7315b9d208f6b9ccc52db825e3d271d1cb64d63c6a3ad870847515",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "2e55a32380f620652a7b9eca2b63865c2cc01257607069a218b6a62ed4bde1de",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1400,
+        1621,
+        2880
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1400,
+          1689,
+          3000
+        ],
+        "padded_xyxy": [
+          586,
+          1400,
+          1689,
+          2954
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 74,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1400,
+          1621,
+          2880
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW--large.png",
+      "crop_sha256": "b92bf17582f431fb35c90b830db565bf46934b3d281edd62e8846fb97748a87b",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "b3df8b15b0a0e2ba4a081237a87deecd9def37babc847109db6f0774c9874d55",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_02.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        1171,
+        1000,
+        2184,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          1103,
+          880,
+          2252,
+          2960
+        ],
+        "padded_xyxy": [
+          1103,
+          908,
+          2252,
+          2932
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 92,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          1171,
+          1000,
+          2184,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--large.png",
+      "crop_sha256": "a1c1215fded8a4639f9f36aea704c64d8141540b39a4448185655db6814770ce",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        203,
+        1240,
+        1013,
+        2680
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          135,
+          1120,
+          1070,
+          2800
+        ],
+        "padded_xyxy": [
+          135,
+          1168,
+          1070,
+          2752
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 72,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          203,
+          1240,
+          1013,
+          2680
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--small.png",
+      "crop_sha256": "2065f8c091a00cea5078a13e6594ddae9e0d456c2aadcc372dce747ed0c5f96e",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1960,
+        1666,
+        3520
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1880,
+          1734,
+          3600
+        ],
+        "padded_xyxy": [
+          586,
+          1882,
+          1734,
+          3598
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 78,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1960,
+          1666,
+          3520
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--large.png",
+      "crop_sha256": "c57e03fb1a006240ac42bd9d10d4da3d9719f80fd3f41df22cf02fda4b53d757",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        766,
+        560,
+        1576,
+        1740
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          698,
+          480,
+          1644,
+          1800
+        ],
+        "padded_xyxy": [
+          707,
+          501,
+          1635,
+          1799
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 59,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          766,
+          560,
+          1576,
+          1740
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--small.png",
+      "crop_sha256": "d6dffdb004c474364233be952c8632e6a9c617aa0aa43d0b28ed05459ddd80e5",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    }
+  ],
+  "config": {
+    "batch_size": 2,
+    "crop_conditions": [
+      "padded",
+      "tight"
+    ],
+    "data_role": "Previously inspected development/diagnostic data; NO untouched final Test",
+    "fine_tuning_allowed_without_independent_labels": false,
+    "historical_threshold": {
+      "use": "forensic reference only, not independently validated operational threshold",
+      "value": 0.79
+    },
+    "maximum_forward_images": 400,
+    "maximum_forward_seconds": 900,
+    "minimum_free_bytes": 2147483648,
+    "model": "facebook/dinov2-base",
+    "new_raw_downloads_allowed": false,
+    "processors": [
+      "center224",
+      "letterbox224",
+      "long_axis_CW",
+      "C4_mean"
+    ],
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "schema": 1,
+    "seed": 42,
+    "service_success_criterion": null,
+    "statistics": "Report physical/source counts, per-ID results and conditional differences. Do not treat frames/pairs as independent. No deployment CI from two Query IDs.",
+    "stress_conditions": [
+      "low_resolution56",
+      "brightness065",
+      "occlusion10"
+    ],
+    "stress_scope": "Controlled transforms of real images, not generative hard negatives or new real identities",
+    "synthetic_zip": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/output/MyCarrier_synthetic_HN_candidates_2026-10-15.zip",
+    "threshold_rule": "Calibration knownness F1 maximum; ties choose the highest threshold. Candidate thresholds are -1, 1, scores, and nextafter(scores,+inf). Transfer scores never select threshold.",
+    "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+  },
+  "g1": {
+    "MC_005_NAVY_LARGE": [
+      {
+        "bbox_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            968,
+            1640,
+            2184,
+            3320
+          ],
+          "padded_xyxy": [
+            974,
+            1667,
+            2184,
+            3273
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 73,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1047,
+            1740,
+            2117,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+        "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      }
+    ],
+    "MC_005_NAVY_SMALL": [
+      {
+        "bbox_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            182,
+            869,
+            1958,
+            3311
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 111,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            293,
+            980,
+            1847,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+        "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 1,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      }
+    ]
+  },
+  "g2diverse": {
+    "MC_005_NAVY_LARGE": [
+      {
+        "bbox_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            968,
+            1640,
+            2184,
+            3320
+          ],
+          "padded_xyxy": [
+            974,
+            1667,
+            2184,
+            3273
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 73,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1047,
+            1740,
+            2117,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+        "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      },
+      {
+        "bbox_xyxy": [
+          1171,
+          1000,
+          2184,
+          2840
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            1103,
+            880,
+            2252,
+            2960
+          ],
+          "padded_xyxy": [
+            1103,
+            908,
+            2252,
+            2932
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 92,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1171,
+            1000,
+            2184,
+            2840
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--large.png",
+        "crop_sha256": "a1c1215fded8a4639f9f36aea704c64d8141540b39a4448185655db6814770ce",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "측면"
+      }
+    ],
+    "MC_005_NAVY_SMALL": [
+      {
+        "bbox_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            182,
+            869,
+            1958,
+            3311
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 111,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            293,
+            980,
+            1847,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+        "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 1,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      },
+      {
+        "bbox_xyxy": [
+          203,
+          1240,
+          1013,
+          2680
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            135,
+            1120,
+            1070,
+            2800
+          ],
+          "padded_xyxy": [
+            135,
+            1168,
+            1070,
+            2752
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 72,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            203,
+            1240,
+            1013,
+            2680
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--small.png",
+        "crop_sha256": "2065f8c091a00cea5078a13e6594ddae9e0d456c2aadcc372dce747ed0c5f96e",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "측면"
+      }
+    ]
+  },
+  "g2same": {
+    "MC_005_NAVY_LARGE": [
+      {
+        "bbox_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            968,
+            1640,
+            2184,
+            3320
+          ],
+          "padded_xyxy": [
+            974,
+            1667,
+            2184,
+            3273
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 73,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1047,
+            1740,
+            2117,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+        "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      },
+      {
+        "bbox_xyxy": [
+          1171,
+          1000,
+          2184,
+          2840
+        ],
+        "candidate_physical_id": "MC_005_NAVY_LARGE",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            1103,
+            880,
+            2252,
+            2960
+          ],
+          "padded_xyxy": [
+            1103,
+            908,
+            2252,
+            2932
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 92,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            1171,
+            1000,
+            2184,
+            2840
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--large.png",
+        "crop_sha256": "a1c1215fded8a4639f9f36aea704c64d8141540b39a4448185655db6814770ce",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+        "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_LARGE",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+        "size_variant": "large",
+        "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "측면"
+      }
+    ],
+    "MC_005_NAVY_SMALL": [
+      {
+        "bbox_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "padded_xyxy": [
+            182,
+            869,
+            1958,
+            3311
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 111,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            293,
+            980,
+            1847,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+        "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 1,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      },
+      {
+        "bbox_xyxy": [
+          56,
+          1960,
+          833,
+          3200
+        ],
+        "candidate_physical_id": "MC_005_NAVY_SMALL",
+        "capture_datetime": "",
+        "capture_session": "unverified",
+        "color": "네이비",
+        "crop_parameters": {
+          "mask_bbox_used": false,
+          "neighbor_exclusion_xyxy": [
+            0,
+            1840,
+            923,
+            3320
+          ],
+          "padded_xyxy": [
+            0,
+            1898,
+            895,
+            3262
+          ],
+          "padding_fraction": 0.05,
+          "padding_pixels": 62,
+          "source_size_wh": [
+            2252,
+            4000
+          ],
+          "source_xyxy": [
+            56,
+            1960,
+            833,
+            3200
+          ],
+          "transform": "native crop; no resize or rotation",
+          "whole_source_roi": false
+        },
+        "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--small.png",
+        "crop_sha256": "7642d1377d35a4cbb95ef80919acd382fcb3711221163d453a3f7f9b92a817b1",
+        "exif_orientation": 6,
+        "identity_confidence": "confirmed",
+        "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+        "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:small",
+        "incidental_carriers": "present_or_possible",
+        "model_family": "DE LSEY brown-zip family (user same design)",
+        "object_count": 2,
+        "oriented_size_wh": [
+          2252,
+          4000
+        ],
+        "physical_id": "MC_005_NAVY_SMALL",
+        "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+        "review_status": "ready",
+        "rgb_quality": "candidate",
+        "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+        "roi_source": "Codex_RGB_visual_proposal",
+        "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+        "size_variant": "small",
+        "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+        "source_folder": "캐리어05_네이비_브라운지퍼",
+        "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+        "source_type": "photo_original",
+        "source_video_evidence": "not_verified",
+        "source_video_id": "",
+        "view_label": "정면"
+      }
+    ]
+  },
+  "maximum_planned_view_count": 322,
+  "model_selection_from_transfer_forbidden": true,
+  "paired_queries": [
+    {
+      "bbox_xyxy": [
+        833,
+        1320,
+        1621,
+        2280
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          766,
+          1240,
+          1689,
+          2360
+        ],
+        "padded_xyxy": [
+          785,
+          1272,
+          1669,
+          2328
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 48,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          833,
+          1320,
+          1621,
+          2280
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83--small.png",
+      "crop_sha256": "1748bcd45cb5edbd45999c58e112b9e231a8904453fdebdf3d233255fdd1c7d6",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5d0b58d1c229fb59ae493fd9816d0cc14f9e9c20579276ca9ece66f316c1c0e0",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        383,
+        1260,
+        1712,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          304,
+          1181,
+          1791,
+          2919
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 79,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          383,
+          1260,
+          1712,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu--small.png",
+      "crop_sha256": "4d7b7058dc7315b9d208f6b9ccc52db825e3d271d1cb64d63c6a3ad870847515",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "2e55a32380f620652a7b9eca2b63865c2cc01257607069a218b6a62ed4bde1de",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1400,
+        1621,
+        2880
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1400,
+          1689,
+          3000
+        ],
+        "padded_xyxy": [
+          586,
+          1400,
+          1689,
+          2954
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 74,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1400,
+          1621,
+          2880
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW--large.png",
+      "crop_sha256": "b92bf17582f431fb35c90b830db565bf46934b3d281edd62e8846fb97748a87b",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "b3df8b15b0a0e2ba4a081237a87deecd9def37babc847109db6f0774c9874d55",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_02.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1960,
+        1666,
+        3520
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1880,
+          1734,
+          3600
+        ],
+        "padded_xyxy": [
+          586,
+          1882,
+          1734,
+          3598
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 78,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1960,
+          1666,
+          3520
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--large.png",
+      "crop_sha256": "c57e03fb1a006240ac42bd9d10d4da3d9719f80fd3f41df22cf02fda4b53d757",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        766,
+        560,
+        1576,
+        1740
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          698,
+          480,
+          1644,
+          1800
+        ],
+        "padded_xyxy": [
+          707,
+          501,
+          1635,
+          1799
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 59,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          766,
+          560,
+          1576,
+          1740
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--small.png",
+      "crop_sha256": "d6dffdb004c474364233be952c8632e6a9c617aa0aa43d0b28ed05459ddd80e5",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    }
+  ],
+  "primary_ids": [
+    "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:small",
+    "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:large",
+    "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83:small",
+    "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+    "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+    "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+    "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:small",
+    "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+    "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+    "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+    "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+    "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small"
+  ],
+  "protocol_sha256": "1ff25044cdbc85cc6c74b92f9541364bf8ed720a613edb45d292c15c5af8090c",
+  "rows": [
+    {
+      "bbox_xyxy": [
+        193,
+        1571,
+        1842,
+        4684
+      ],
+      "candidate_physical_id": "MC_005_GRAY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "그레이",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          86,
+          1428,
+          1906,
+          4855
+        ],
+        "padded_xyxy": [
+          86,
+          1428,
+          1906,
+          4840
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 156,
+        "source_size_wh": [
+          4284,
+          5712
+        ],
+        "source_xyxy": [
+          193,
+          1571,
+          1842,
+          4684
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png",
+      "crop_sha256": "6c563881a584118a61b409212c089ed372358fa62097764c6c562dea017df7ba",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User reply2026-10-15: all four gray photographs show the same small/large physical pair; gray differs from navy.",
+      "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        4284,
+        5712
+      ],
+      "physical_id": "MC_005_GRAY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "size_variant": "small",
+      "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_그레이_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        2099,
+        857,
+        4027,
+        4855
+      ],
+      "candidate_physical_id": "MC_005_GRAY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "그레이",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          1992,
+          685,
+          4155,
+          5027
+        ],
+        "padded_xyxy": [
+          1992,
+          685,
+          4155,
+          5027
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 200,
+        "source_size_wh": [
+          4284,
+          5712
+        ],
+        "source_xyxy": [
+          2099,
+          857,
+          4027,
+          4855
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--large.png",
+      "crop_sha256": "1a7018c9668237fca746f5ab86ec0c718eda63c1d51c4d488a4b53c74d82e736",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User reply2026-10-15: all four gray photographs show the same small/large physical pair; large differs from small and navy.",
+      "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        4284,
+        5712
+      ],
+      "physical_id": "MC_005_GRAY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "size_variant": "large",
+      "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_그레이_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        833,
+        1320,
+        1621,
+        2280
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          766,
+          1240,
+          1689,
+          2360
+        ],
+        "padded_xyxy": [
+          785,
+          1272,
+          1669,
+          2328
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 48,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          833,
+          1320,
+          1621,
+          2280
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83--small.png",
+      "crop_sha256": "1748bcd45cb5edbd45999c58e112b9e231a8904453fdebdf3d233255fdd1c7d6",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5d0b58d1c229fb59ae493fd9816d0cc14f9e9c20579276ca9ece66f316c1c0e0",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1400,
+        1621,
+        2880
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1400,
+          1689,
+          3000
+        ],
+        "padded_xyxy": [
+          586,
+          1400,
+          1689,
+          2954
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 74,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1400,
+          1621,
+          2880
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW--large.png",
+      "crop_sha256": "b92bf17582f431fb35c90b830db565bf46934b3d281edd62e8846fb97748a87b",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "b3df8b15b0a0e2ba4a081237a87deecd9def37babc847109db6f0774c9874d55",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_02.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        766,
+        560,
+        1576,
+        1740
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          698,
+          480,
+          1644,
+          1800
+        ],
+        "padded_xyxy": [
+          707,
+          501,
+          1635,
+          1799
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 59,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          766,
+          560,
+          1576,
+          1740
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--small.png",
+      "crop_sha256": "d6dffdb004c474364233be952c8632e6a9c617aa0aa43d0b28ed05459ddd80e5",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1960,
+        1666,
+        3520
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1880,
+          1734,
+          3600
+        ],
+        "padded_xyxy": [
+          586,
+          1882,
+          1734,
+          3598
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 78,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1960,
+          1666,
+          3520
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--large.png",
+      "crop_sha256": "c57e03fb1a006240ac42bd9d10d4da3d9719f80fd3f41df22cf02fda4b53d757",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        56,
+        1960,
+        833,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          0,
+          1840,
+          923,
+          3320
+        ],
+        "padded_xyxy": [
+          0,
+          1898,
+          895,
+          3262
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 62,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          56,
+          1960,
+          833,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--small.png",
+      "crop_sha256": "7642d1377d35a4cbb95ef80919acd382fcb3711221163d453a3f7f9b92a817b1",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        1047,
+        1740,
+        2117,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          968,
+          1640,
+          2184,
+          3320
+        ],
+        "padded_xyxy": [
+          974,
+          1667,
+          2184,
+          3273
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 73,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+      "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        203,
+        1240,
+        1013,
+        2680
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          135,
+          1120,
+          1070,
+          2800
+        ],
+        "padded_xyxy": [
+          135,
+          1168,
+          1070,
+          2752
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 72,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          203,
+          1240,
+          1013,
+          2680
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--small.png",
+      "crop_sha256": "2065f8c091a00cea5078a13e6594ddae9e0d456c2aadcc372dce747ed0c5f96e",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        1171,
+        1000,
+        2184,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          1103,
+          880,
+          2252,
+          2960
+        ],
+        "padded_xyxy": [
+          1103,
+          908,
+          2252,
+          2932
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 92,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          1171,
+          1000,
+          2184,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--large.png",
+      "crop_sha256": "a1c1215fded8a4639f9f36aea704c64d8141540b39a4448185655db6814770ce",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    },
+    {
+      "bbox_xyxy": [
+        383,
+        1260,
+        1712,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          304,
+          1181,
+          1791,
+          2919
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 79,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          383,
+          1260,
+          1712,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu--small.png",
+      "crop_sha256": "4d7b7058dc7315b9d208f6b9ccc52db825e3d271d1cb64d63c6a3ad870847515",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "2e55a32380f620652a7b9eca2b63865c2cc01257607069a218b6a62ed4bde1de",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        293,
+        980,
+        1847,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          182,
+          869,
+          1958,
+          3311
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 111,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+      "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq--single.png",
+      "crop_sha256": "f06099e20bfc550f58d9d9f4f72baac7b0bbb03933cd92e25d5aa82e7de90b76",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5cb2800a920339c1b0165e3970920eec0d7c3329b208e3bf455a2f03ca552fe7",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_정면+측면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "정면+측면+상단"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd--single.png",
+      "crop_sha256": "bea2112a0cd04adc2da541aecfdc206cc806c8be9b263416d1ca353c222c281d",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1yEZjosGXatjufWuVwj4gHxTj_81lL2wd:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "a4af1c86db2942d540228979fc6403953f373a8356872c92c0e750a8e15fa25c",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_측면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "측면+상단"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc--single.png",
+      "crop_sha256": "b2ec35d0723ae13ba7024e9f5d02608e7e1759ba6d93067c651cffe60b34c8c6",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "42a611f159a50f464e302df889ae702b9805e1dc940afed5885fa81e478562d8",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_후면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "후면+상단"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL--single.png",
+      "crop_sha256": "ee242007d462f049f81eecc2a4d17b2882d3ee46f3e48554cca6612782b45d5b",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "7c17900a591f7e81485316ddf59306a4f0a59ec5aa29dff676387fabca92ad9f",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면+측면_01.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면+측면"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0--single.png",
+      "crop_sha256": "f778e2682572a0be8fe4f9f02c92b4b86070229723577d9391eb479778f1e844",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "f96d920a507c4b441d9d15bc25e9fb9f5ca1a8695a9f21acf872b6960e7a1af9",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면+측면_02.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면+측면"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og--single.png",
+      "crop_sha256": "42f08fa7428e3aa578065a5254f7bd413a4e3a6aed336bf2e05b4612fb507be9",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "d3b58ecbf3efcbbf1558419fc102e043fd2418aabf299379143312e8411112cd",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면_01.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면"
+    }
+  ],
+  "source_identity_review_sha256": "e7b5fc37dde31c06397aa15b532de7396d8d61bfdca6ca839d783f4da7f506ed",
+  "watch_cal_gallery": [
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq--single.png",
+      "crop_sha256": "f06099e20bfc550f58d9d9f4f72baac7b0bbb03933cd92e25d5aa82e7de90b76",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5cb2800a920339c1b0165e3970920eec0d7c3329b208e3bf455a2f03ca552fe7",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_정면+측면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "정면+측면+상단"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd--single.png",
+      "crop_sha256": "bea2112a0cd04adc2da541aecfdc206cc806c8be9b263416d1ca353c222c281d",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1yEZjosGXatjufWuVwj4gHxTj_81lL2wd:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "a4af1c86db2942d540228979fc6403953f373a8356872c92c0e750a8e15fa25c",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_측면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "측면+상단"
+    }
+  ],
+  "watch_cal_queries": [
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc--single.png",
+      "crop_sha256": "b2ec35d0723ae13ba7024e9f5d02608e7e1759ba6d93067c651cffe60b34c8c6",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "42a611f159a50f464e302df889ae702b9805e1dc940afed5885fa81e478562d8",
+      "size_variant": "single",
+      "source_filename": "캐리어14_블랙_영상크롭_test4_후면+상단_01.jpg",
+      "source_folder": "캐리어14_블랙_소프트_test4",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test4",
+      "view_label": "후면+상단"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL--single.png",
+      "crop_sha256": "ee242007d462f049f81eecc2a4d17b2882d3ee46f3e48554cca6612782b45d5b",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "7c17900a591f7e81485316ddf59306a4f0a59ec5aa29dff676387fabca92ad9f",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면+측면_01.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면+측면"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0--single.png",
+      "crop_sha256": "f778e2682572a0be8fe4f9f02c92b4b86070229723577d9391eb479778f1e844",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "f96d920a507c4b441d9d15bc25e9fb9f5ca1a8695a9f21acf872b6960e7a1af9",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면+측면_02.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면+측면"
+    },
+    {
+      "bbox_xyxy": [
+        123,
+        0,
+        645,
+        768
+      ],
+      "candidate_physical_id": "MC_014_015_BLACK_SOFT",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "블랙",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          84,
+          0,
+          684,
+          768
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 39,
+        "source_size_wh": [
+          768,
+          768
+        ],
+        "source_xyxy": [
+          123,
+          0,
+          645,
+          768
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og--single.png",
+      "crop_sha256": "42f08fa7428e3aa578065a5254f7bd413a4e3a6aed336bf2e05b4612fb507be9",
+      "exif_orientation": 1,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed folders 14 and 15 depict the same physical suitcase, different angles; never negative/unknown relative to each other.",
+      "image_id": "1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og:single",
+      "incidental_carriers": "not_assessed",
+      "model_family": "unverified",
+      "object_count": 1,
+      "oriented_size_wh": [
+        768,
+        768
+      ],
+      "physical_id": "MC_014_015_BLACK_SOFT",
+      "quality_evidence": "부분 관찰/상단 중심 또는 원본 절단·손/손수건 가림 가능. full-object 기본 평가에서 제외하고 확인된 ID만 별도 진단 가능.",
+      "review_status": "pending",
+      "rgb_quality": "pending",
+      "roi_evidence": "영상크롭의 기존 회색 패딩을 제외한 RGB 사각형 제안. 본체가 원본 경계에 닿거나 일부 특징이 잘려 있음.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "d3b58ecbf3efcbbf1558419fc102e043fd2418aabf299379143312e8411112cd",
+      "size_variant": "single",
+      "source_filename": "캐리어15_블랙_영상크롭_test5_정면_01.jpg",
+      "source_folder": "캐리어15_블랙_소프트_test5",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og.jpg",
+      "source_type": "video_crop",
+      "source_video_evidence": "filename_only_unverified",
+      "source_video_id": "test5",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        193,
+        1571,
+        1842,
+        4684
+      ],
+      "candidate_physical_id": "MC_005_GRAY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "그레이",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          86,
+          1428,
+          1906,
+          4855
+        ],
+        "padded_xyxy": [
+          86,
+          1428,
+          1906,
+          4840
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 156,
+        "source_size_wh": [
+          4284,
+          5712
+        ],
+        "source_xyxy": [
+          193,
+          1571,
+          1842,
+          4684
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png",
+      "crop_sha256": "6c563881a584118a61b409212c089ed372358fa62097764c6c562dea017df7ba",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User reply2026-10-15: all four gray photographs show the same small/large physical pair; gray differs from navy.",
+      "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        4284,
+        5712
+      ],
+      "physical_id": "MC_005_GRAY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "size_variant": "small",
+      "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_그레이_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    }
+  ],
+  "watch_transfer_gallery": [
+    {
+      "bbox_xyxy": [
+        293,
+        980,
+        1847,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          182,
+          869,
+          1958,
+          3311
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 111,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          293,
+          980,
+          1847,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE---small.png",
+      "crop_sha256": "f282bcbb62f91fe905b64389b0f44d6cbde9d5d7680f21e3c6a386a14d7eb629",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "aa26a59f0be9dc23ec9da30b3bce08e8ec0e61733ba252d8ef2ffed949dac1fe",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        203,
+        1240,
+        1013,
+        2680
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          135,
+          1120,
+          1070,
+          2800
+        ],
+        "padded_xyxy": [
+          135,
+          1168,
+          1070,
+          2752
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 72,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          203,
+          1240,
+          1013,
+          2680
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--small.png",
+      "crop_sha256": "2065f8c091a00cea5078a13e6594ddae9e0d456c2aadcc372dce747ed0c5f96e",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "측면"
+    }
+  ],
+  "watch_transfer_queries": [
+    {
+      "bbox_xyxy": [
+        833,
+        1320,
+        1621,
+        2280
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          766,
+          1240,
+          1689,
+          2360
+        ],
+        "padded_xyxy": [
+          785,
+          1272,
+          1669,
+          2328
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 48,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          833,
+          1320,
+          1621,
+          2280
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83--small.png",
+      "crop_sha256": "1748bcd45cb5edbd45999c58e112b9e231a8904453fdebdf3d233255fdd1c7d6",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "5d0b58d1c229fb59ae493fd9816d0cc14f9e9c20579276ca9ece66f316c1c0e0",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        766,
+        560,
+        1576,
+        1740
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          698,
+          480,
+          1644,
+          1800
+        ],
+        "padded_xyxy": [
+          707,
+          501,
+          1635,
+          1799
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 59,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          766,
+          560,
+          1576,
+          1740
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--small.png",
+      "crop_sha256": "d6dffdb004c474364233be952c8632e6a9c617aa0aa43d0b28ed05459ddd80e5",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        56,
+        1960,
+        833,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          0,
+          1840,
+          923,
+          3320
+        ],
+        "padded_xyxy": [
+          0,
+          1898,
+          895,
+          3262
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 62,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          56,
+          1960,
+          833,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--small.png",
+      "crop_sha256": "7642d1377d35a4cbb95ef80919acd382fcb3711221163d453a3f7f9b92a817b1",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    },
+    {
+      "bbox_xyxy": [
+        383,
+        1260,
+        1712,
+        2840
+      ],
+      "candidate_physical_id": "MC_005_NAVY_SMALL",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "padded_xyxy": [
+          304,
+          1181,
+          1791,
+          2919
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 79,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          383,
+          1260,
+          1712,
+          2840
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu--small.png",
+      "crop_sha256": "4d7b7058dc7315b9d208f6b9ccc52db825e3d271d1cb64d63c6a3ad870847515",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the solo navy suitcase equals the small suitcase in the navy two-size photographs.",
+      "image_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 1,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_SMALL",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "RGB 개요에서 본체·고정 손잡이/하부가 들어오는 사각형 제안. 의미 품질의 사람 승인 아님.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "2e55a32380f620652a7b9eca2b63865c2cc01257607069a218b6a62ed4bde1de",
+      "size_variant": "small",
+      "source_filename": "캐리어05_네이비_단독_상단_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1400,
+        1621,
+        2880
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1400,
+          1689,
+          3000
+        ],
+        "padded_xyxy": [
+          586,
+          1400,
+          1689,
+          2954
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 74,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1400,
+          1621,
+          2880
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW--large.png",
+      "crop_sha256": "b92bf17582f431fb35c90b830db565bf46934b3d281edd62e8846fb97748a87b",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "b3df8b15b0a0e2ba4a081237a87deecd9def37babc847109db6f0774c9874d55",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_02.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        653,
+        1960,
+        1666,
+        3520
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          586,
+          1880,
+          1734,
+          3600
+        ],
+        "padded_xyxy": [
+          586,
+          1882,
+          1734,
+          3598
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 78,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          653,
+          1960,
+          1666,
+          3520
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--large.png",
+      "crop_sha256": "c57e03fb1a006240ac42bd9d10d4da3d9719f80fd3f41df22cf02fda4b53d757",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "상단"
+    },
+    {
+      "bbox_xyxy": [
+        1047,
+        1740,
+        2117,
+        3200
+      ],
+      "candidate_physical_id": "MC_005_NAVY_LARGE",
+      "capture_datetime": "",
+      "capture_session": "unverified",
+      "color": "네이비",
+      "crop_parameters": {
+        "mask_bbox_used": false,
+        "neighbor_exclusion_xyxy": [
+          968,
+          1640,
+          2184,
+          3320
+        ],
+        "padded_xyxy": [
+          974,
+          1667,
+          2184,
+          3273
+        ],
+        "padding_fraction": 0.05,
+        "padding_pixels": 73,
+        "source_size_wh": [
+          2252,
+          4000
+        ],
+        "source_xyxy": [
+          1047,
+          1740,
+          2117,
+          3200
+        ],
+        "transform": "native crop; no resize or rotation",
+        "whole_source_roi": false
+      },
+      "crop_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+      "crop_sha256": "dcd0d1dbd91fef92d75ca46606793aef1c474625e2e2dfaf43f4d70bca48dc52",
+      "exif_orientation": 6,
+      "identity_confidence": "confirmed",
+      "identity_evidence": "User confirmed the large navy suitcase is a different physical object from the small navy suitcase.",
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+      "incidental_carriers": "present_or_possible",
+      "model_family": "DE LSEY brown-zip family (user same design)",
+      "object_count": 2,
+      "oriented_size_wh": [
+        2252,
+        4000
+      ],
+      "physical_id": "MC_005_NAVY_LARGE",
+      "quality_evidence": "명확한 심한 흐림/가림은 개요에서 보이지 않음. ROI 확대·바퀴/손잡이 경계 추가 검수 가능.",
+      "review_status": "ready",
+      "rgb_quality": "candidate",
+      "roi_evidence": "05 작은/큰 대상별 독립 사각형. 다른 대상이 여백에 들어오지 않도록 safe 영역으로 5% 확장을 제한.",
+      "roi_source": "Codex_RGB_visual_proposal",
+      "sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "size_variant": "large",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "source_folder": "캐리어05_네이비_브라운지퍼",
+      "source_path": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "source_type": "photo_original",
+      "source_video_evidence": "not_verified",
+      "source_video_id": "",
+      "view_label": "정면"
+    }
+  ]
+}

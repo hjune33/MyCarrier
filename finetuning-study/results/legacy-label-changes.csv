@@ -1,0 +1,9 @@
+query_path,true_bag_id,reference_bag_id,is_same,similarity,corrected_is_same,evidence
+video_baseline_data/crops/test4/test4_00187.jpg,test4,test5,False,0.2950083613395691,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test4/test4_00218.jpg,test4,test5,False,0.6204125881195068,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test4/test4_00249.jpg,test4,test5,False,0.7550080418586731,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test4/test4_00280.jpg,test4,test5,False,0.7274543642997742,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test5/tes5_00176.jpg,test5,test4,False,0.7484045028686523,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test5/tes5_00206.jpg,test5,test4,False,0.7028020620346069,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test5/tes5_00235.jpg,test5,test4,False,0.6165791749954224,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5
+video_baseline_data/crops/test5/tes5_00265.jpg,test5,test4,False,0.7045475840568542,True,user14/15 + exact SHA upload mapping to historical reference/test4/test5

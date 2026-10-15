@@ -1,0 +1,14 @@
+{
+  "CO3D_human_confirmed_IDs": 0,
+  "confirmed_selfshot_IDs": 5,
+  "decision": "C: insufficient independent evidence; frozen failure modes diagnosed, fine-tuning necessity not established",
+  "development_used_IDs": 5,
+  "fine_tuning_gate_passed": false,
+  "gray_large_source_overlap_with_calibration": true,
+  "independent_train_IDs_with_multiview": 0,
+  "service_targets_approved": false,
+  "training_steps": 0,
+  "unallocated_gray_large_images": 1,
+  "unavailable_synthetic_experiment": "missing original/4synthetic bytes and authoritative mapping",
+  "untouched_final_Test_IDs": 0
+}

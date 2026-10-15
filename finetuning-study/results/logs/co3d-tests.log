@@ -1,0 +1,75 @@
+test_actual_proposals_cannot_promote_human_readiness (test_crop_evaluation.CropTests.test_actual_proposals_cannot_promote_human_readiness) ... ok
+test_additive_migration_never_promotes_combined_legacy_decision (test_crop_evaluation.CropTests.test_additive_migration_never_promotes_combined_legacy_decision) ... ok
+test_bad_missing_mask_does_not_change_rgb_crop (test_crop_evaluation.CropTests.test_bad_missing_mask_does_not_change_rgb_crop) ... ok
+test_duplicate_and_split_leakage_and_time_checks (test_crop_evaluation.CropTests.test_duplicate_and_split_leakage_and_time_checks) ... ok
+test_empty_mask_is_independent_semantic_failure (test_crop_evaluation.CropTests.test_empty_mask_is_independent_semantic_failure) ... ok
+test_human_fields_and_source_cannot_be_inferred (test_crop_evaluation.CropTests.test_human_fields_and_source_cannot_be_inferred) ... ok
+test_invalid_roi_no_implicit_full_source (test_crop_evaluation.CropTests.test_invalid_roi_no_implicit_full_source) ... ok
+test_matching_subset_has_identical_ids_roles_roi_split_preprocessing (test_crop_evaluation.CropTests.test_matching_subset_has_identical_ids_roles_roi_split_preprocessing) ... ok
+test_pending_identity_and_cross_sequence_relation_block_final (test_crop_evaluation.CropTests.test_pending_identity_and_cross_sequence_relation_block_final) ... ok
+test_rgb_final_ignores_rejected_masks_but_legacy_remains_strict (test_crop_evaluation.CropTests.test_rgb_final_ignores_rejected_masks_but_legacy_remains_strict) ... ok
+test_shared_roi_and_deterministic_pixels (test_crop_evaluation.CropTests.test_shared_roi_and_deterministic_pixels) ... ok
+test_uncertain_links_through_withheld_group_block_split (test_crop_evaluation.CropTests.test_uncertain_links_through_withheld_group_block_split) ... ok
+test_whole_source_cannot_be_approved (test_crop_evaluation.CropTests.test_whole_source_cannot_be_approved) ... ok
+test_changed_human_roi_input_blocks_overwriting_existing_version (test_first_carrier.FirstCarrierTests.test_changed_human_roi_input_blocks_overwriting_existing_version) ... ok
+test_custom_identity_review_replay_preserves_edits_and_freezes_sources (test_first_carrier.FirstCarrierTests.test_custom_identity_review_replay_preserves_edits_and_freezes_sources) ... ok
+test_existing_downloaded_copy_is_verified_and_never_modified (test_first_carrier.FirstCarrierTests.test_existing_downloaded_copy_is_verified_and_never_modified) ... ok
+test_existing_media_are_required_before_download (test_first_carrier.FirstCarrierTests.test_existing_media_are_required_before_download) ... ok
+test_gallery_query_proposals_do_not_require_mask (test_first_carrier.FirstCarrierTests.test_gallery_query_proposals_do_not_require_mask) ... ok
+test_geometry_bins_boundaries_and_missing_pose (test_first_carrier.FirstCarrierTests.test_geometry_bins_boundaries_and_missing_pose) ... ok
+test_human_review_edit_is_preserved_and_wrong_path_rejected (test_first_carrier.FirstCarrierTests.test_human_review_edit_is_preserved_and_wrong_path_rejected) ... ok
+test_low_quality_or_insufficient_frames_cannot_force_eight_queries (test_first_carrier.FirstCarrierTests.test_low_quality_or_insufficient_frames_cannot_force_eight_queries) ... ok
+test_metadata_selection_deterministic_hidden_excluded_and_official_paths (test_first_carrier.FirstCarrierTests.test_metadata_selection_deterministic_hidden_excluded_and_official_paths) ... ok
+test_near_camera_view_is_a_diagnostic_not_an_identity_or_quality_approval (test_first_carrier.FirstCarrierTests.test_near_camera_view_is_a_diagnostic_not_an_identity_or_quality_approval) ... ok
+test_pending_user_identity_still_blocks_final_export (test_first_carrier.FirstCarrierTests.test_pending_user_identity_still_blocks_final_export) ... ok
+test_recorded_rgb_landmarks_preserved_after_real_three_roi_changes (test_first_carrier.FirstCarrierTests.test_recorded_rgb_landmarks_preserved_after_real_three_roi_changes) ... ok
+test_roi_pixel_correspondence_original_and_mask_independence (test_first_carrier.FirstCarrierTests.test_roi_pixel_correspondence_original_and_mask_independence) ... ok
+test_sha_time_and_perceptual_duplicates_block_configuration (test_first_carrier.FirstCarrierTests.test_sha_time_and_perceptual_duplicates_block_configuration) ... ok
+test_template_retains_manual_roi_and_prior_quality_independently (test_first_carrier.FirstCarrierTests.test_template_retains_manual_roi_and_prior_quality_independently) ... ok
+test_exact_duplicate_excluded_and_similarity_never_confirms_identity (test_inspection.InspectionTests.test_exact_duplicate_excluded_and_similarity_never_confirms_identity) ... ok
+test_held_proposal_reason_commas_and_invalid_rows (test_inspection.InspectionTests.test_held_proposal_reason_commas_and_invalid_rows) ... ok
+test_inspection_replay_mapping_preservation_and_pending_gate (test_inspection.InspectionTests.test_inspection_replay_mapping_preservation_and_pending_gate) ... ok
+test_source_and_frozen_input_changes_are_rejected (test_inspection.InspectionTests.test_source_and_frozen_input_changes_are_rejected) ... ok
+test_bom_proposal_acceptance_with_unknown_views_and_candidate_guard (test_pipeline.PipelineTests.test_bom_proposal_acceptance_with_unknown_views_and_candidate_guard) ... ok
+test_cache_reuse_hash_and_lock_checks (test_pipeline.PipelineTests.test_cache_reuse_hash_and_lock_checks) ... ok
+test_candidate_filter_and_unknown_metadata (test_pipeline.PipelineTests.test_candidate_filter_and_unknown_metadata) ... ok
+test_cli_lock_and_stale_recovery (test_pipeline.PipelineTests.test_cli_lock_and_stale_recovery) ... ok
+test_cli_synthetic_workflow_and_manifest_reproducibility (test_pipeline.PipelineTests.test_cli_synthetic_workflow_and_manifest_reproducibility) ... ok
+test_configuration_budgets_and_ratios (test_pipeline.PipelineTests.test_configuration_budgets_and_ratios) ... ok
+test_cross_batch_comparison_marks_only_proposals (test_pipeline.PipelineTests.test_cross_batch_comparison_marks_only_proposals) ... ok
+test_decode_mask_quality_contact_and_corruption (test_pipeline.PipelineTests.test_decode_mask_quality_contact_and_corruption) ... ok
+test_excluded_sequences_and_alternative_frames_are_reproducible (test_pipeline.PipelineTests.test_excluded_sequences_and_alternative_frames_are_reproducible) ... ok
+test_final_manifest_gallery_query_and_leakage (test_pipeline.PipelineTests.test_final_manifest_gallery_query_and_leakage) ... ok
+test_multibatch_review_import_combines_ready_groups (test_pipeline.PipelineTests.test_multibatch_review_import_combines_ready_groups) ... ok
+test_only_ready_candidates_enter_split (test_pipeline.PipelineTests.test_only_ready_candidates_enter_split) ... ok
+test_partial_acceptance_and_legacy_csv_do_not_confirm_identity (test_pipeline.PipelineTests.test_partial_acceptance_and_legacy_csv_do_not_confirm_identity) ... ok
+test_pending_identity_cannot_hide_duplicate_connections (test_pipeline.PipelineTests.test_pending_identity_cannot_hide_duplicate_connections) ... ok
+test_quality_proxy_and_ranking_are_proposals_only (test_pipeline.PipelineTests.test_quality_proxy_and_ranking_are_proposals_only) ... ok
+test_quality_search_reuses_pool_and_preserves_review (test_pipeline.PipelineTests.test_quality_search_reuses_pool_and_preserves_review) ... ok
+test_representative_determinism_spacing_and_geometry (test_pipeline.PipelineTests.test_representative_determinism_spacing_and_geometry) ... ok
+test_review_csv_and_pending_gate (test_pipeline.PipelineTests.test_review_csv_and_pending_gate) ... ok
+test_safe_paths (test_pipeline.PipelineTests.test_safe_paths) ... ok
+test_snapshot_no_media_and_export_hash_check (test_pipeline.PipelineTests.test_snapshot_no_media_and_export_hash_check) ... ok
+test_split_counts_unknown_and_duplicate_gate (test_pipeline.PipelineTests.test_split_counts_unknown_and_duplicate_gate) ... ok
+test_ai_accept_and_unattributed_human_accept_blocked (test_preparation.PreparationTests.test_ai_accept_and_unattributed_human_accept_blocked) ... ok
+test_cli_respects_active_lock_without_touching_inputs (test_preparation.PreparationTests.test_cli_respects_active_lock_without_touching_inputs) ... Error: source data is active/locked
+ok
+test_identity_sources_preserved_and_relation_cannot_create_split (test_preparation.PreparationTests.test_identity_sources_preserved_and_relation_cannot_create_split) ... ok
+test_metadata_plan_no_network_or_download_and_hidden_frames_filtered (test_preparation.PreparationTests.test_metadata_plan_no_network_or_download_and_hidden_frames_filtered) ... ok
+test_missing_duplicate_wrong_path_and_filename_offset (test_preparation.PreparationTests.test_missing_duplicate_wrong_path_and_filename_offset) ... ok
+test_official_mapping_accepts_filename_offset_and_blocks_spoofed_paths (test_preparation.PreparationTests.test_official_mapping_accepts_filename_offset_and_blocks_spoofed_paths) ... ok
+test_selection_deterministic_hash_time_near_duplicate_and_no_promotion (test_preparation.PreparationTests.test_selection_deterministic_hash_time_near_duplicate_and_no_promotion) ... ok
+test_soft_mask_metrics_are_proxies_and_native_rois_in_bounds (test_preparation.PreparationTests.test_soft_mask_metrics_are_proxies_and_native_rois_in_bounds) ... ok
+test_sources_and_human_are_preserved_and_deprioritize_is_not_reject (test_preparation.PreparationTests.test_sources_and_human_are_preserved_and_deprioritize_is_not_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 8.518s
+
+OK
+{"final_approved_groups": 0, "network": {"downloaded": 28, "reused": 24, "transferred": 0}, "pairs": 26, "source_pairs_reused": 12}
+{"final_approved_groups": 0, "network": {"downloaded": 0, "reused": 52, "transferred": 0}, "pairs": 26, "source_pairs_reused": 12}
+{"pending": 0, "accept": 12, "reject": 0, "ready_sequences": 0, "ready_physical_groups": 0}
+{"candidate_review": {"accept": 12, "pending": 0, "ready_physical_groups": 12, "ready_sequences": 12, "reject": 0}, "crc_sha_decode": "passed", "human_review": "completed", "masks": 150, "pairs": 150, "rgb": 150, "split_leakage": "passed"}
+{"pending": 0, "accept": 12, "reject": 0, "ready_sequences": 12, "ready_physical_groups": 12}
+{"pending": 0, "accept": 12, "reject": 0, "ready_sequences": 12, "ready_physical_groups": 12}
+{"bytes": 650, "cross_session_persistence": "not_verified", "destination": "/private/var/folders/2t/sblds93573d96jz2pdz3c_vc0000gn/T/tmpy5_u3qp2/restored", "files": 3, "sha256_copy_check": "passed"}

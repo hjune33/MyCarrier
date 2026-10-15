@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "seed": 42,
+  "batch_size": 2,
+  "maximum_forward_images": 400,
+  "maximum_forward_seconds": 900,
+  "minimum_free_bytes": 2147483648,
+  "new_raw_downloads_allowed": false,
+  "fine_tuning_allowed_without_independent_labels": false,
+  "data_role": "Previously inspected development/diagnostic data; NO untouched final Test",
+  "crop_conditions": ["padded", "tight"],
+  "processors": ["center224", "letterbox224", "long_axis_CW", "C4_mean"],
+  "stress_conditions": ["low_resolution56", "brightness065", "occlusion10"],
+  "stress_scope": "Controlled transforms of real images, not generative hard negatives or new real identities",
+  "threshold_rule": "Calibration knownness F1 maximum; ties choose the highest threshold. Candidate thresholds are -1, 1, scores, and nextafter(scores,+inf). Transfer scores never select threshold.",
+  "service_success_criterion": null,
+  "statistics": "Report physical/source counts, per-ID results and conditional differences. Do not treat frames/pairs as independent. No deployment CI from two Query IDs.",
+  "synthetic_zip": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/output/MyCarrier_synthetic_HN_candidates_2026-10-15.zip",
+  "historical_threshold": {"value": 0.79, "use": "forensic reference only, not independently validated operational threshold"}
+}

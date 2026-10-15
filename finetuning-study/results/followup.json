@@ -1,0 +1,10 @@
+{
+  "calibration_optimal_candidates_all_reported": 44,
+  "figures": 4,
+  "local_contact_sheets": 4,
+  "new_model_forwards": 0,
+  "paired_comparisons": 99,
+  "protocol_sha256": "5aa1395bbbb41543ac7c042f75c368ea3ba1d948d43949a3377b850f3e0452e6",
+  "threshold_chosen_using_transfer": false,
+  "watch_query_scores": 264
+}

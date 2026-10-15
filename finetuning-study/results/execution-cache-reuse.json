@@ -1,0 +1,23 @@
+{
+  "MPS_available": true,
+  "Pillow": "12.3.0",
+  "baseline_processor_tensor_checks": 36,
+  "baseline_processor_tensor_exact_match": true,
+  "device": "mps",
+  "elapsed_seconds": 0.3947961670346558,
+  "fine_tuning": false,
+  "frozen_inference_hook_verified": true,
+  "model": "facebook/dinov2-base",
+  "model_views": 322,
+  "new_raw_downloads": 0,
+  "newly_embedded_this_run": 0,
+  "numpy": "2.3.5",
+  "optimizer_steps": 0,
+  "previous_selfshot_letterbox_max_abs_difference": 0.0,
+  "python": "3.12.14",
+  "reused_features": 322,
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+}

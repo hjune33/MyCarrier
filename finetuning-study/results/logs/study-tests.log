@@ -1,0 +1,15 @@
+test_C4_mean_is_invariant_to_cycle_permutation (test_study.InputTests.test_C4_mean_is_invariant_to_cycle_permutation) ... ok
+test_CSV_repeat_is_LF_and_byte_deterministic (test_study.InputTests.test_CSV_repeat_is_LF_and_byte_deterministic) ... ok
+test_center_crop_retains_only_a_rectangle_fraction (test_study.InputTests.test_center_crop_retains_only_a_rectangle_fraction) ... ok
+test_native_inputs_are_read_only_and_changed_source_blocks (test_study.InputTests.test_native_inputs_are_read_only_and_changed_source_blocks) ... ok
+test_FMR_FNMR_definitions (test_study.ProtocolTests.test_FMR_FNMR_definitions) ... ok
+test_calibration_needs_both_labels (test_study.ProtocolTests.test_calibration_needs_both_labels) ... ok
+test_legacy_4_5_are_same_not_negative (test_study.ProtocolTests.test_legacy_4_5_are_same_not_negative) ... ok
+test_physical_and_source_embargo (test_study.ProtocolTests.test_physical_and_source_embargo) ... ok
+test_real_negative_does_not_accept_shared_identity (test_study.ProtocolTests.test_real_negative_does_not_accept_shared_identity) ... ok
+test_threshold_only_calibration_and_deterministic_tie_rule (test_study.ProtocolTests.test_threshold_only_calibration_and_deterministic_tie_rule) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK

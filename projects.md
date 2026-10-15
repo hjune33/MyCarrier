@@ -598,3 +598,21 @@
 - 연구 분류는 현재 허가 조건에서 D01/B01 **C 탐색용**, B02 **D 보류**. 영구적 권한 확보 불가라는 단정은 아니며, 구체적 회신·실물·사진 검수 후 재분류할 수 있다. A/B0건이다. 정책 근거·남은 미확인 범위·판매자/플랫폼 문의 초안을 `RIGHTS_CHECK.md`에 기록하고 자동 발송하지 않았다.
 - 다음 권고는 **직접 촬영·새 사진 기증을 주 경로로 검토**하고 가능하면3개 제품군/6개 실물의3쌍을 확보하는 것이다. 현재3매물만으로 목표는 입증하지 못했다. 플랫폼 허가/권리자 동의/복수 실물·다중 시점 확인 전 추가 수십 매물 탐색·이미지 수집·모델 실행을 하지 않는다. 네 가지 경로의 시간·노력·품질 비교와 실행 조건은 `NEXT_STEPS.md`에 기록했다.
 - 결과물: `LISTING_VERIFICATION.md`, `candidate-review.csv`, `RIGHTS_CHECK.md`, `NEXT_STEPS.md`. CSV 3행/39열, 필수 필드, 수량, 미확정 플래그 검증을 통과했다. 기존 추적 261파일을 원격 기준과 대조했고 기존 CSV 13개의 저장소 지정 CRLF 체크아웃 차이 외 기존 보고서/결과 변경 0, projects.md 기존 바이트 접두부 보존을 확인했다. 문서/CSV만 추가해 코드 테스트·빌드·모델 평가는 실행하지 않았다. main 수정/자동 Merge 없이 같은 작업 브랜치와 Draft PR #1을 유지한다.
+
+
+## 2026-10-15 — 파인튜닝 판단 근거 연구: 제한적 실측과 결론 C
+
+**상태: 접근 가능한 자료의 동결 비교·후속 오류 진단·근거 부족 판정 완료. 파인튜닝 필요성 검증, Phase 2 전체 데이터셋, 공항 성능 검증은 미완료.**
+
+- 기존 checkout에 다른 실험의 미커밋 자료가 있어 managed worktree와 `experiment/finetuning-necessity-study` 브랜치를 만들었다. 기존 main·Phase 1·CO3D·selfshot·모델·과거 수치는 보존했다. 새 코드는 `finetuning-study/`에 추가하고 기존 CLS extraction/device/ROI/평가 helper를 재사용했다.
+- 원본75장 SHA·디코딩, 사용자 확인5실물/pending17개를 검증했다. 후속 답변의 **05 그레이4장은 같은 작은/큰 실물 한 쌍**, 나머지17개 일부 관계 미확인 상태를 유지했다. ROI human accept0으로 실제 품질 승인이 끝났다고 처리하지 않았다.
+- 과거 업로드 계획33행을 실제 Drive 원본 SHA와 연결해 **test4/test5=14/15 동일 실물**임을 확인했다. 기존400점수 중 음성8행은 실제 양성이었다. 점수·threshold0.79를 고정한 forensic 재집계의 F1은0.820513→0.744186(TP/FP/FN/TN=32/6/16/346). 원래 보고서를 덮어쓰지 않았고 이 결과를 merged-prototype 재평가나 open-set 운영성능으로 부르지 않았다.
+- 별도 촬영 test6-1의 실제 Query5장(493,035 bytes)을 복원해 SHA·디코딩하고, 기존 Gallery30장과 두 전처리로 새 추론했다. 동일 실물 관계는 과거 보고서의 사용자 확인 기록에 근거하나 다른 그룹의 distinctness는 pending이다. 4/5 병합 후 명목9그룹에서 center/letterbox 모두 rank1 5/5, positive cosine은 각각0.540–0.647/0.538–0.666, 기존0.79 수용0/5였다. 한 실물·한 Query 영상의 제한적 관찰이며5개 독립 성공으로 세지 않았다.
+- 모델 `facebook/dinov2-base` revision `f9e44c814b77203eaa57a6bdbbd535f21ede1415`, weights SHA `d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841`을 동결해 **MPS322입력/768D CLS**를 실제 추론했다. 기존 processor와36개 tensor 완전 일치, 기존 letterbox18개 embedding 최대차0. 학습0회·가중치 변경0이다.
+- 11개 전처리/통제 스트레스 조건에서 closed-set88개·open-set22개·Gallery66개 구성을 모두 보고했다. 기본4-ID/7Query는 padded center·letterbox 모두 Top1 0/7. 같은2-ID/5Query에서 letterbox Mean의 G1/G2같은면/G2다른면은3/5·2/5·3/5였다. 일부 C4/가림 조건의 더 높은 개발 결과를 독립 Test나 선택된 최종 모델 성능으로 쓰지 않았다.
+- Open-set은 calibration과 transfer의 실물·원본 SHA를 분리했다. calibration known4/unknown1, transfer known4/unknown3 Query이며 각 unknown은1실물이다. calibration F1=1.0이어도 letterbox G1 transfer는 TP1/FP1/FN3/TN2, G2는 TP2/FP3/FN2/TN0이었다. 추가 진단으로 calibration 동률 최적 threshold44개를 모두 적용하고 결과 범위를 보존했다. transfer로 threshold 재선정0회이며 이미 본 development 자료를 untouched final Test로 부르지 않았다.
+- 실제 기본RGB12개의 다른 실물45이미지쌍×11조건=495점수와 동일실물36쌍×11=396점수, Query별 margin/순위·혼동행렬·paired99비교를 저장했다. 14/15를 음성으로 만들지 않았다. CO3D 동일 ROI9 RGB/Mask쌍은 pending 상태의 배경 민감도만 분석했고 단일시퀀스 검색 정확도는 계산하지 않았다. 지정 생성형 합성 ZIP/매핑이 없어4개 후보 실험은 미실행이다.
+- 신규 Python10/10 + 기존 selfshot18/18 + CO3D62/62 + Node9/9로 자동 테스트99개가 통과했다. 실제75원본/35archival source/322입력 SHA·unit vector·source/physical 누출·22개 calibration threshold를 확인하고10개 분석 산출물을 재계산해 바이트 동일을 검증했다. 완성 캐시322개 재사용/추가 forward0도 실제 확인했다. 테스트 fixture의 사람 검수 완료 출력은 실제 검수로 계산하지 않았다.
+- 로컬 Mac M1 Max/32GiB, 시작 여유 약6.58GiB, 새 연구 데이터 약19MiB다. 원본·Crop·특징·모델은 Git 제외다. 로컬 재실행은 검증했지만 외부 백업·새 호스트 복원은 미검증이다. README에 복구·실행 절차와 절대 경로 한계를 기록했다.
+- **최종 판단 C**: 확정5실물은 이미 본 개발 자료이고 독립 다중뷰train0/untouched final Test0/CO3D human physical0, 공식 FP/FN 목표 미정이다. 남는 그레이large1장도 calibration 원본과 겹친다. 따라서 조건부 파인튜닝 gate를 통과하지 못했다. 새 실물·독립 촬영·유사 미등록 개체·사람 ROI 검수를 확보하고 운영 기준을 합의한 뒤 baseline→전처리/등록→조건부 학습을 독립 자료에서 비교한다. 초기50개도 충분한 표본수라고 가정하지 않는다.
+- 산출물: `DATASET_AUDIT.md`, `EVALUATION_PROTOCOL.md`, `BASELINE_RESULTS.md`, `HARD_NEGATIVE_ANALYSIS.md`, `ERROR_ANALYSIS.md`, `FINETUNING_ASSESSMENT.md`, `FINAL_DECISION.md`, CLI/설정/테스트/CSV/수치SVG4개. `finetuning-study/README.md`에서 연결한다. 기존 Draft PR #1은 유지하고 자동 merge하지 않는다.

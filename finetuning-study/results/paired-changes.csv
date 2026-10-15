@@ -1,0 +1,100 @@
+comparison,arm_A,design_A,method_A,arm_B,design_B,method_B,same_Query_count,correct_A,correct_B,improved,worsened,unchanged
+registration,padded__center224,g1,mean,padded__center224,g2same,mean,5,3,2,0,1,4
+registration,padded__center224,g1,mean,padded__center224,g2diverse,mean,5,3,2,0,1,4
+registration,padded__center224,g1,max,padded__center224,g2same,max,5,3,2,0,1,4
+registration,padded__center224,g1,max,padded__center224,g2diverse,max,5,3,4,2,1,2
+"add gray distractors, same Query and navy Gallery",padded__center224,g1,mean,padded__center224,matched4,mean,5,3,0,0,3,2
+matching,padded__center224,g1,mean,padded__center224,g1,max,5,3,3,0,0,5
+matching,padded__center224,g2same,mean,padded__center224,g2same,max,5,2,2,0,0,5
+matching,padded__center224,g2diverse,mean,padded__center224,g2diverse,max,5,2,4,3,1,1
+registration,padded__letterbox224,g1,mean,padded__letterbox224,g2same,mean,5,3,2,0,1,4
+registration,padded__letterbox224,g1,mean,padded__letterbox224,g2diverse,mean,5,3,3,2,2,1
+registration,padded__letterbox224,g1,max,padded__letterbox224,g2same,max,5,3,2,0,1,4
+registration,padded__letterbox224,g1,max,padded__letterbox224,g2diverse,max,5,3,3,2,2,1
+"add gray distractors, same Query and navy Gallery",padded__letterbox224,g1,mean,padded__letterbox224,matched4,mean,5,3,0,0,3,2
+matching,padded__letterbox224,g1,mean,padded__letterbox224,g1,max,5,3,3,0,0,5
+matching,padded__letterbox224,g2same,mean,padded__letterbox224,g2same,max,5,2,2,0,0,5
+matching,padded__letterbox224,g2diverse,mean,padded__letterbox224,g2diverse,max,5,3,3,0,0,5
+registration,padded__long_axis_CW,g1,mean,padded__long_axis_CW,g2same,mean,5,3,2,0,1,4
+registration,padded__long_axis_CW,g1,mean,padded__long_axis_CW,g2diverse,mean,5,3,3,2,2,1
+registration,padded__long_axis_CW,g1,max,padded__long_axis_CW,g2same,max,5,3,2,0,1,4
+registration,padded__long_axis_CW,g1,max,padded__long_axis_CW,g2diverse,max,5,3,3,2,2,1
+"add gray distractors, same Query and navy Gallery",padded__long_axis_CW,g1,mean,padded__long_axis_CW,matched4,mean,5,3,0,0,3,2
+matching,padded__long_axis_CW,g1,mean,padded__long_axis_CW,g1,max,5,3,3,0,0,5
+matching,padded__long_axis_CW,g2same,mean,padded__long_axis_CW,g2same,max,5,2,2,0,0,5
+matching,padded__long_axis_CW,g2diverse,mean,padded__long_axis_CW,g2diverse,max,5,3,3,0,0,5
+registration,padded__C4_mean,g1,mean,padded__C4_mean,g2same,mean,5,2,2,0,0,5
+registration,padded__C4_mean,g1,mean,padded__C4_mean,g2diverse,mean,5,2,4,2,0,3
+registration,padded__C4_mean,g1,max,padded__C4_mean,g2same,max,5,2,2,0,0,5
+registration,padded__C4_mean,g1,max,padded__C4_mean,g2diverse,max,5,2,3,3,2,0
+"add gray distractors, same Query and navy Gallery",padded__C4_mean,g1,mean,padded__C4_mean,matched4,mean,5,2,0,0,2,3
+matching,padded__C4_mean,g1,mean,padded__C4_mean,g1,max,5,2,2,0,0,5
+matching,padded__C4_mean,g2same,mean,padded__C4_mean,g2same,max,5,2,2,0,0,5
+matching,padded__C4_mean,g2diverse,mean,padded__C4_mean,g2diverse,max,5,4,3,1,2,2
+registration,tight__center224,g1,mean,tight__center224,g2same,mean,5,3,2,2,3,0
+registration,tight__center224,g1,mean,tight__center224,g2diverse,mean,5,3,4,2,1,2
+registration,tight__center224,g1,max,tight__center224,g2same,max,5,3,2,2,3,0
+registration,tight__center224,g1,max,tight__center224,g2diverse,max,5,3,4,2,1,2
+"add gray distractors, same Query and navy Gallery",tight__center224,g1,mean,tight__center224,matched4,mean,5,3,0,0,3,2
+matching,tight__center224,g1,mean,tight__center224,g1,max,5,3,3,0,0,5
+matching,tight__center224,g2same,mean,tight__center224,g2same,max,5,2,2,0,0,5
+matching,tight__center224,g2diverse,mean,tight__center224,g2diverse,max,5,4,4,0,0,5
+registration,tight__letterbox224,g1,mean,tight__letterbox224,g2same,mean,5,2,2,0,0,5
+registration,tight__letterbox224,g1,mean,tight__letterbox224,g2diverse,mean,5,2,3,2,1,2
+registration,tight__letterbox224,g1,max,tight__letterbox224,g2same,max,5,2,2,0,0,5
+registration,tight__letterbox224,g1,max,tight__letterbox224,g2diverse,max,5,2,2,2,2,1
+"add gray distractors, same Query and navy Gallery",tight__letterbox224,g1,mean,tight__letterbox224,matched4,mean,5,2,0,0,2,3
+matching,tight__letterbox224,g1,mean,tight__letterbox224,g1,max,5,2,2,0,0,5
+matching,tight__letterbox224,g2same,mean,tight__letterbox224,g2same,max,5,2,2,0,0,5
+matching,tight__letterbox224,g2diverse,mean,tight__letterbox224,g2diverse,max,5,3,2,0,1,4
+registration,tight__long_axis_CW,g1,mean,tight__long_axis_CW,g2same,mean,5,2,2,0,0,5
+registration,tight__long_axis_CW,g1,mean,tight__long_axis_CW,g2diverse,mean,5,2,3,2,1,2
+registration,tight__long_axis_CW,g1,max,tight__long_axis_CW,g2same,max,5,2,2,0,0,5
+registration,tight__long_axis_CW,g1,max,tight__long_axis_CW,g2diverse,max,5,2,2,2,2,1
+"add gray distractors, same Query and navy Gallery",tight__long_axis_CW,g1,mean,tight__long_axis_CW,matched4,mean,5,2,0,0,2,3
+matching,tight__long_axis_CW,g1,mean,tight__long_axis_CW,g1,max,5,2,2,0,0,5
+matching,tight__long_axis_CW,g2same,mean,tight__long_axis_CW,g2same,max,5,2,2,0,0,5
+matching,tight__long_axis_CW,g2diverse,mean,tight__long_axis_CW,g2diverse,max,5,3,2,0,1,4
+registration,tight__C4_mean,g1,mean,tight__C4_mean,g2same,mean,5,2,2,0,0,5
+registration,tight__C4_mean,g1,mean,tight__C4_mean,g2diverse,mean,5,2,3,1,0,4
+registration,tight__C4_mean,g1,max,tight__C4_mean,g2same,max,5,2,2,0,0,5
+registration,tight__C4_mean,g1,max,tight__C4_mean,g2diverse,max,5,2,2,2,2,1
+"add gray distractors, same Query and navy Gallery",tight__C4_mean,g1,mean,tight__C4_mean,matched4,mean,5,2,0,0,2,3
+matching,tight__C4_mean,g1,mean,tight__C4_mean,g1,max,5,2,2,0,0,5
+matching,tight__C4_mean,g2same,mean,tight__C4_mean,g2same,max,5,2,2,0,0,5
+matching,tight__C4_mean,g2diverse,mean,tight__C4_mean,g2diverse,max,5,3,2,1,2,2
+registration,stress__low_resolution56,g1,mean,stress__low_resolution56,g2same,mean,5,2,2,0,0,5
+registration,stress__low_resolution56,g1,mean,stress__low_resolution56,g2diverse,mean,5,2,1,0,1,4
+registration,stress__low_resolution56,g1,max,stress__low_resolution56,g2same,max,5,2,2,0,0,5
+registration,stress__low_resolution56,g1,max,stress__low_resolution56,g2diverse,max,5,2,2,2,2,1
+"add gray distractors, same Query and navy Gallery",stress__low_resolution56,g1,mean,stress__low_resolution56,matched4,mean,5,2,0,0,2,3
+matching,stress__low_resolution56,g1,mean,stress__low_resolution56,g1,max,5,2,2,0,0,5
+matching,stress__low_resolution56,g2same,mean,stress__low_resolution56,g2same,max,5,2,2,0,0,5
+matching,stress__low_resolution56,g2diverse,mean,stress__low_resolution56,g2diverse,max,5,1,2,2,1,2
+registration,stress__brightness065,g1,mean,stress__brightness065,g2same,mean,5,2,2,1,1,3
+registration,stress__brightness065,g1,mean,stress__brightness065,g2diverse,mean,5,2,3,2,1,2
+registration,stress__brightness065,g1,max,stress__brightness065,g2same,max,5,2,2,1,1,3
+registration,stress__brightness065,g1,max,stress__brightness065,g2diverse,max,5,2,3,2,1,2
+"add gray distractors, same Query and navy Gallery",stress__brightness065,g1,mean,stress__brightness065,matched4,mean,5,2,0,0,2,3
+matching,stress__brightness065,g1,mean,stress__brightness065,g1,max,5,2,2,0,0,5
+matching,stress__brightness065,g2same,mean,stress__brightness065,g2same,max,5,2,2,0,0,5
+matching,stress__brightness065,g2diverse,mean,stress__brightness065,g2diverse,max,5,3,3,0,0,5
+registration,stress__occlusion10,g1,mean,stress__occlusion10,g2same,mean,5,5,3,0,2,3
+registration,stress__occlusion10,g1,mean,stress__occlusion10,g2diverse,mean,5,5,3,0,2,3
+registration,stress__occlusion10,g1,max,stress__occlusion10,g2same,max,5,5,3,0,2,3
+registration,stress__occlusion10,g1,max,stress__occlusion10,g2diverse,max,5,5,3,0,2,3
+"add gray distractors, same Query and navy Gallery",stress__occlusion10,g1,mean,stress__occlusion10,matched4,mean,5,5,0,0,5,0
+matching,stress__occlusion10,g1,mean,stress__occlusion10,g1,max,5,5,5,0,0,5
+matching,stress__occlusion10,g2same,mean,stress__occlusion10,g2same,max,5,3,3,0,0,5
+matching,stress__occlusion10,g2diverse,mean,stress__occlusion10,g2diverse,max,5,3,3,0,0,5
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,padded__center224,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,padded__letterbox224,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,padded__long_axis_CW,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,padded__C4_mean,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,tight__center224,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,tight__letterbox224,basic4,mean,7,0,1,1,0,6
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,tight__long_axis_CW,basic4,mean,7,0,1,1,0,6
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,tight__C4_mean,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,stress__low_resolution56,basic4,mean,7,0,1,1,0,6
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,stress__brightness065,basic4,mean,7,0,0,0,0,7
+"preprocessing, same basic4 Query",padded__letterbox224,basic4,mean,stress__occlusion10,basic4,mean,7,0,0,0,0,7

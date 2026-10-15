@@ -1,0 +1,50 @@
+{
+  "CO3D_approved_inspection_RGB_mask_pairs": 182,
+  "CO3D_approved_inspection_sequences": 14,
+  "CO3D_focus_additional_pairs": 6,
+  "CO3D_human_confirmed_physical_IDs": 0,
+  "CO3D_same_ROI_mask_diagnostic_pairs": 9,
+  "archived_different_recording_positive_IDs": 1,
+  "archived_relation_evidence": "evidence/archival-cross-recording-report.md; does not resolve 17 pending folder relations",
+  "cloud_assets": {
+    "video_baseline_data/crops": {
+      "dataless_placeholders": 40,
+      "declared_bytes": 2656581,
+      "decode_in_this_study": "not used; exact recovered gallery photos and historical CSV available",
+      "files": 40
+    },
+    "video_baseline_data/reference": {
+      "dataless_placeholders": 30,
+      "declared_bytes": 2095540,
+      "decode_in_this_study": "not used; exact recovered gallery photos and historical CSV available",
+      "files": 30
+    },
+    "videos": {
+      "dataless_placeholders": 11,
+      "declared_bytes": 53378919,
+      "decode_in_this_study": "not used; exact recovered gallery photos and historical CSV available",
+      "files": 11
+    }
+  },
+  "confirmed_physical_IDs": 5,
+  "disk_free_bytes": 7064780800,
+  "legacy_confirmed_distinct_physical_count": null,
+  "legacy_identity_merge_proven": true,
+  "legacy_nominal_groups_after_proven_merge": 9,
+  "legacy_nominal_recording_labels": 10,
+  "marketplace_reason": "existing rights audit blocks collection; no new marketplace fetching",
+  "marketplace_usable_images": 0,
+  "minimum_free_bytes": 2147483648,
+  "network": "git fetch succeeded; inference uses local cached weights; no new dataset/model download",
+  "pending_candidates": 17,
+  "raw_data_modified": false,
+  "selfshot_object_rows": 84,
+  "selfshot_sources_verified": 75,
+  "source_sessions_verified_independent": 0,
+  "synthetic_loaded_candidates": 0,
+  "synthetic_requested_candidates": 4,
+  "synthetic_scope": "No replacement generation. Missing bytes/mapping cannot establish real identities or measured synthetic similarity.",
+  "synthetic_zip": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/output/MyCarrier_synthetic_HN_candidates_2026-10-15.zip",
+  "synthetic_zip_exists": false,
+  "upload_bridge_rows": 33
+}

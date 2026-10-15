@@ -1,0 +1,10 @@
+frame,role,pose_proxy_degrees,same_frame_RGB_mask_cosine,RGB_gallery_cosine,mask_gallery_cosine,scope
+188_20349_38443:24,Gallery,1.2074182697257333e-06,0.9289537823793259,0.8927082207458393,0.8790982586535733,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:73,Gallery,1.2074182697257333e-06,0.8975752535178795,0.9377693137544303,0.9294750934702057,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:122,Gallery,0.0,0.9043755031750087,0.899734085758916,0.894616744129199,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:36,Query,19.169357107525386,0.9035247185096575,0.8999932910305014,0.8709930995960271,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:49,Query,27.899386261781423,0.8475123069233769,0.8417729588847688,0.7260174740326291,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:111,Query,17.193647211487537,0.8964305623152891,0.8658484622521041,0.8659816961190321,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:134,Query,25.014961696363443,0.8873778063698663,0.896930251580344,0.8957402961471487,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:146,Query,46.93540533661942,0.9033440435454043,0.9116189342425753,0.8920438581150222,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
+188_20349_38443:173,Query,82.79382891092845,0.9399514761348744,0.8355419876052486,0.8334420334805736,"pending physical/mask identity; positive-only sensitivity, NO retrieval accuracy"
