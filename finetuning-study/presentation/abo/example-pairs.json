@@ -1,0 +1,18 @@
+[
+  {
+    "a": "71FkFQtXlyL",
+    "b": "81rx3wHLGTL",
+    "item_a": "B07C7D5JRC",
+    "item_b": "B07FNQP22N",
+    "same_product": false,
+    "cosine": 0.9240248203277588
+  },
+  {
+    "a": "71v5Nj5mA2L",
+    "b": "91B7imxpUqL",
+    "item_a": "B07C3W7839",
+    "item_b": "B07C3W7839",
+    "same_product": true,
+    "cosine": 0.22544139623641968
+  }
+]

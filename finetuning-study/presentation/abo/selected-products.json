@@ -1,0 +1,4087 @@
+[
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 30.71
+        },
+        "unit": "inches",
+        "value": 30.71
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 21.06
+        },
+        "unit": "inches",
+        "value": 21.06
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 12.79
+        },
+        "unit": "inches",
+        "value": 12.79
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "zh_TW",
+        "value": "橙色，大型 30 英寸硬邊旋轉行李 - 適合長達一週"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "內部容量：105 公升"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "重量：11.77 磅。"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "保護硬殼具有防刮表面；採用超厚的 ABS 製成（比競爭對手更厚），以增強強度和耐用性"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "全襯裡內含分叉器；150D聚酯內襯組織器，3 個拉鍊口袋，方便存放較小物品"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "可擴展最多 15% 的額外包裝能力；堅固、堅固的拉鍊；伸縮手柄可舒適操作；安全安裝短手柄"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "4 個雙旋轉輪確保任何方向的平滑滾動移動"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "手提箱尺寸：外（含車輪）：21 x 12.7 x 30.7 英寸；內部：19.2 x 12 x 27.5 英寸"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודת ספינר בכתום, גדולה בעובי 76.2 ס\"מ - אידאלית לטיולים שמחזיקים מעמד יותר משבוע"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "קיבולת פנימית: 105 ליטר"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "משקל: 5.3 קילוגרם."
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מעטפת מגן קשיחה עם גימור עמיד בפני שריטות; עשוי ABS עבה במיוחד (עבה יותר מהמתחרים) לחוזק ועמידות משופרים"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "חלק פנימי מרופד לחלוטין עם מחיצה; ארגונית פנימית 150D-פוליאסטר עם 3 כיסים עם רוכסן לאחסון נוח של פריטים קטנים יותר"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "ניתן להרחבה עד 15% קיבולת אריזה נוספת; רוכסנים מוצקים וחזקים; ידית טלסקופית לתמרון נוח; ידית קצרה מותקנת בצורה מאובטחת"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "4 גלגלי ספינר כפולים מבטיחים תנועה חלקה של גלגול בכל כיוון"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מידות המזוודה: חיצוני (כולל גלגלים): 53 x 12.7 x 30.7 ס\"מ; פנים: 19.2 x 12 x 27.5 ס\"מ"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة دوارة متينة وكبيرة الحجم مقاس 76.2 سم - مثالية للرحلات التي تدوم لفترة أطول من أسبوع."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "السعة الداخلية: 105 لتر"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "الوزن: 5.31 كجم."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "هيكل صلب واقٍ مع لمسة نهائية مقاومة للخدش؛ مصنوع من مادة أكريلونتريل بوتادين ستايرين السميكة للغاية (أكثر سمكًا من المنافسة) لتعزيز القوة والمتانة"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "جزء داخلي مبطن بالكامل مع مقسم؛ منظم داخلي من البوليستر 150 دينير مع 3 جيوب بسحاب لتخزين الأشياء الأصغر بشكل مريح."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "قابلة للتوسيع بما يصل إلى 15% سعة إضافية للتعبب؛ سحابات صلبة وقوية ومقبض تصغير للتحريك المريح؛ مقبض قصير مثبت بأمان."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "4 عجلات دوارة مزدوجة تضمن حركة سلسة في أي اتجاه."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "أبعاد الحقيبة: الخارجي (بما في ذلك العجلات): 21 × 12.7 × 30.7 بوصة ؛ الداخلية: 19.2 × 12 × 27.5 بوصة"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Orange, große 76,2 cm Hartschalenkoffer – ideal für Reisen, die länger als eine Woche halten."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Fassungsvermögen: 105 Liter"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Gewicht: 5 kg."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Schützende Hartschale mit kratzfester Oberfläche; aus extra dickem ABS (dicker als die Konkurrenz) für erhöhte Festigkeit und Haltbarkeit"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Vollständig gefütterter Innenraum mit Trennwände; 150D-Polyester-Innentasche mit 3 Reißverschlusstaschen zum bequemen Verstauen kleinerer Gegenstände."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Erweiterbar für bis zu 15% zusätzliche Packkapazität; solide, starke Reißverschlüsse; Teleskopgriff für komfortables Manövrieren; fest montierter kurzer Griff"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "4 doppelte Spinnerrollen sorgen für leichtgängige Beweglichkeit in alle Richtungen"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Maße des Koffers: außen (inkl. Räder): 53,3 x 32,8 x 78,7 cm; innen: 49,2 x 30,5 x 27,5 cm."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Orange, Large 30-inch hardside spinner luggage - ideal for trips lasting longer than a week"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 105 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 11.77 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Protective hard shell with scratch-resistant finish; made of extra-thick ABS (thicker than the competition) for enhanced strength and durability"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Fully lined interior with divider; 150D-polyester interior organizer with 3 zippered pockets for conveniently storing smaller items"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Expandable for up to 15% additional packing capacity; solid, strong zippers; telescoping handle for comfortable maneuvering; securely mounted short handle"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "4 double spinner wheels ensure smooth-rolling mobility in any direction"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Suitcase Dimensions: Outer (including wheels): 21 x 12.7 x 30.7 Inches; Interior: 19.2 x 12 x 27.5 Inches"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "橘色"
+        ],
+        "value": "橘色"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "כתום"
+        ],
+        "value": "כתום"
+      },
+      {
+        "language_tag": "ar_AE",
+        "standardized_values": [
+          "برتقالي"
+        ],
+        "value": "برتقالي"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Orange"
+        ],
+        "value": "Orange"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Orange"
+        ],
+        "value": "Orange"
+      }
+    ],
+    "item_id": "B071DXB6DY",
+    "item_name": [
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 여행용 4바퀴 하드캐리어, 진한 주황색), N989"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 硬壳万向轮行李箱 – 多件套), N989"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics Hardside Spinner, Carry-On, Expandable 手提箱行李含輪子), N989"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics Valija r&iacute;gida con ruedas, de 28 pulgadas., Anaranjado), N989"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics hardside Spinner, com), N989"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "AmazonBasics Hardside Spinner, עלייה למטוס, מזוודה ניתנת להרחבה עם גלגלים), N989"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة دوارة صلبة من أمازون بيسيكس، حقيبة قابلة للحمل وقابلة للتوسيع مع عجلات, برتقالي), N989"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Hardside Spinner, Handgepäck, erweiterbar, mit Rollen, Orange), N989"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Hardside Spinner, Carry-On, Expandable Suitcase Luggage with Wheels, 30 Inch, Orange"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 12.7
+        },
+        "unit": "pounds",
+        "value": 12.7
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "ar_AE",
+        "value": "أكريلونيتريل بوتادين ستيرين"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Acrylnitril-Butadien-Styrol"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Acrylonitrile Butadiene Styrene"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "N989"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "zh_CN",
+        "value": "标准"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "סטנדרטי"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "76,2-cm (30 Zoll)"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "30-inch"
+      }
+    ],
+    "main_image_id": "913fpd6ODnL",
+    "other_image_id": [
+      "616brwm9j+L",
+      "91sFnhfS9zL",
+      "91kVyjO9FGL",
+      "91Ow2YewoeL",
+      "91MxIbq00oL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "small"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "de"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "basics"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "away"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "winfield"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "con"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "21\""
+      },
+      {
+        "language_tag": "en_US",
+        "value": "baggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "bags"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "usb"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "29"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "scale"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "american"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "polypropylene"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "medium"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "\"u65b0\"u79c0\"u4e3d"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "lightweight"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "85l"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "crew"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "rolling"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "platinum"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "split"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "checked"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "case"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "on"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "set"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "sided"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "swiss"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardshell"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "check"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "amazon"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "inch"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "gear"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage sets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hardside luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "hard suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shell suitcase"
+      }
+    ],
+    "color_code": [
+      "#AA381E"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 2477388011,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Suitcases"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 27.9
+        },
+        "unit": "inches",
+        "value": 27.9
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 20.6
+        },
+        "unit": "inches",
+        "value": 20.6
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 11
+        },
+        "unit": "inches",
+        "value": 11
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "zh_CN",
+        "value": "外部尺寸(包括车轮):20.6 x 11 x 27.9 英寸;内部尺寸:18.1 x 9.6 x 24.6 英寸"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "内部容量:70 升"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "重量:3.7 千克。"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "28 英寸登机旅行箱适用于 3-5 天旅行"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "2 个内联轮和坚固的伸缩手柄确保舒适滚动。"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "战略性放置的支撑稳定器有助于防止倾倒"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "保护加固包括防撞轮壳、防滑防护和模制护角"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "内置 TSA 海关锁增加了安全性;漂亮的紫色"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "외부 치수 (바퀴 포함): 20.6 x 11 x 27.9 인치; 내부 치수: 45.9 x 24.6 인치"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "내부 용량: 70리터"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "무게: 3.6 kg."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "71.1cm (28인치) 체크인 수트케이스."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "2개의 인라인 휠과 튼튼한 텔레스코핑 손잡이로 편안한 롤링을 보장합니다."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "전략적으로 배치된 지지 스태빌라이저는 기울어짐을 방지합니다."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "보호 보강재에는 크래시 가드 휠 하우징, 스키드 가드 및 몰드 코너 가드가 포함됩니다."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "내장된 TSA 잠금 장치는 추가적인 수준의 보안을 제공합니다. 예쁜 보라색 색상."
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "外部尺寸(包括輪子):20.6 x 11 x 27.9 英吋;內部尺寸:18.1 x 9.6 x 24.6 英吋"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "內部容量:70 公升"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "重量:3.7 磅(約 3.7 公斤)。"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "28 英吋(約 71.1 公分)托運行李箱,適合3 至 5 天旅行"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "2 個直排輪和堅固的伸縮手柄確保舒適的滾動。"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "策略性放置的支撐穩定器有助於防止翻倒"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "保護加固件包括防撞護輪罩、防滑護罩和模塑邊角護板"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "內建 TSA 鎖提供更高的安全性;漂亮的紫色。"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מידות חיצוניות (כולל גלגלים): 20.6 x 27.9 x 27.9 ס\"מ; מידות פנימיות: 18.1 x 9.6 x 24.6 ס\"מ"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "קיבולת פנימית: 70 ליטר"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "משקל: 3.7 קילוגרם."
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "28 ס\"מ מזוודת צ'ק אין לטיולים 3- 5 ימים"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "2 גלגלים מובנים וידית טלסקופית חזקה מבטיחים גלגול נוח"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מייצבי תמיכה ממוקמים אסטרטגית מסייעים במניעת הטייה"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "חיזוקי מגן כוללים תושבות גלגלים נגד התרסקות, מגן החלקה ומגני פינות יצוקים"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מנעול TSA מובנה מציע רמה נוספת של ביטחון; צבע סגול יפה"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Dimensões externas (incluindo rodas): 52 x 28 x 69 cm; Dimensões internas: 46 x 24 cm"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Capacidade interior: 70 litros"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Peso: 8,2 libras."
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Mala de entrada de 71 cm para viagens de 3 a 5 dias"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "2 rodas em linha e alça telescópica resistente garantem rolamento confortável"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Estabilizadores de suporte estrategicamente posicionados ajudam a evitar a ponta."
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Os reforços de proteção incluem carcaças de roda de proteção contra impactos, proteção contra deslizamento e protetores de canto moldados"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "O cadeado TSA integrado oferece um nível de segurança adicional; cor roxa bonita"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Außenmaße (inkl. Räder): 20,6 x 11 x 27,9 Zoll; Innenmaße: 18,1 x 9,6 x 24,6 Zoll"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Fassungsvermögen: 70 Liter."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Gewicht: 3,7 kg."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "28\" Check-in Koffer für 3- bis 5-Tage-Touren"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "2 Inline-Rollen und stabiler Teleskopgriff sorgen für komfortables Rollen"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Strategisch platzierte Stützstabilisatoren verhindern Umkippen."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Schützende Verstärkungen umfassen Crash-Guard-Radgehäuse, Rutschschutz und geformte Eckenschutz."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Integriertes TSA-Schloss bietet ein zusätzliches Maß an Sicherheit; hübsche violette Farbe."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 20.6 x 11 x 27.9 Inches; Interior dimensions: 18.1 x 9.6 x 24.6 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 70 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 8.2 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28-inch check-in suitcase for 3- to 5-day trips"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "2 inline wheels and sturdy telescoping handle ensure comfortable rolling"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Strategically placed support stabilizers help prevent tipping"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Protective reinforcements include crash-guard wheel housings, skid guard, and molded corner guards"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Built-in TSA lock offers an added level of security; pretty Purple color"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "zh_CN",
+        "standardized_values": [
+          "紫色"
+        ],
+        "value": "紫色"
+      },
+      {
+        "language_tag": "ko_KR",
+        "standardized_values": [
+          "퍼플"
+        ],
+        "value": "퍼플"
+      },
+      {
+        "language_tag": "es_US",
+        "standardized_values": [
+          "Morado"
+        ],
+        "value": "Púrpura"
+      },
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "紫色"
+        ],
+        "value": "紫色"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "סגול"
+        ],
+        "value": "סגול"
+      },
+      {
+        "language_tag": "pt_BR",
+        "standardized_values": [
+          "roxo"
+        ],
+        "value": "Roxa"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Violett"
+        ],
+        "value": "violett"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Purple"
+        ],
+        "value": "Purple"
+      }
+    ],
+    "fabric_type": [
+      {
+        "language_tag": "zh_CN",
+        "value": "聚酯纤维"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "폴리에스터"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "聚酯纖維"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "פוליאסטר"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Polyester"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Polyester"
+      }
+    ],
+    "item_id": "B07BG5D83C",
+    "item_name": [
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 업라이트 스피너 확장 가능한 소프트사이드 여행 가방 TSA 잠금 및 바퀴 포함), YMX04-19"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 亚马逊倍思 直立旋转可扩展软侧行李箱,带 TSA 锁和轮子, 紫色), YMX04-19"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Maleta prémium con ruedas giratorias, candado TSA y costado blando extensible AmazonBasics, Púrpura), YMX04-19"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 直立式旋轉輪 可擴展 軟側 手提箱 行李箱 帶 TSA 鎖和輪子), YMX04-19"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics Mala de mala com rodinhas verticais expansíveis e malas macias com trava TSA e rodas, Roxa), YMX04-19"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודת יד רכה מסתובבת אנכית של AmazonBasics עם מנעול TSA וגלגלים), YMX04-19"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Handgepäck mit TSA-Schloss und Rollen, violett), YMX04-19"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Expandable Softside Rolling Luggage Suitcase With TSA Lock And Wheels - 28 Inch, Purple"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 8.23
+        },
+        "unit": "pounds",
+        "value": 8.23
+      }
+    ],
+    "model_number": [
+      {
+        "value": "YMX04-19"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "es_US",
+        "value": "71.12 cm"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "71,12 cm (28 polegadas)"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28-inch"
+      }
+    ],
+    "main_image_id": "81i6GhNBbmL",
+    "other_image_id": [
+      "61L5a+sG2OL",
+      "81ZoX9ZnQnL",
+      "81JwofGXgFL",
+      "91zcuOgelIL",
+      "91x-MrAgWML",
+      "81kuIb5-KtL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "luggage,spinner,bag,luggage spinner,suit case,suitcase,hard luggage,hardside luggage,checked luggage,travel,suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      }
+    ],
+    "color_code": [
+      "#341731"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 23.2
+        },
+        "unit": "inches",
+        "value": 23.2
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 15.7
+        },
+        "unit": "inches",
+        "value": 15.7
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 9
+        },
+        "unit": "inches",
+        "value": 9
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 15.7 x 9 x 23.2 Inches; Interior dimensions: 14.5 x 7.8 x 19.2 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 36 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 7.19 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Premium 23-inch carry-on softside spinner for savvy travelers; built-in TSA lock provides an added level of security"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "4 double-wheeled spinners and sturdy telescoping handle ensure comfortable rolling and easy maneuverability"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Strategically placed support stabilizers help prevent the suitcase from tipping over"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Protective design features include crash-guard wheel housings, a skid guard, and molded corner guards"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Pretty Purple color; backed by an AmazonBasics 3-year limited warranty"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "ko_KR",
+        "standardized_values": [
+          "퍼플"
+        ],
+        "value": "퍼플"
+      },
+      {
+        "language_tag": "zh_CN",
+        "standardized_values": [
+          "紫色"
+        ],
+        "value": "紫色"
+      },
+      {
+        "language_tag": "es_US",
+        "standardized_values": [
+          "Morado"
+        ],
+        "value": "Púrpura"
+      },
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "紫色"
+        ],
+        "value": "紫色"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "סגול"
+        ],
+        "value": "סגול"
+      },
+      {
+        "language_tag": "pt_BR",
+        "standardized_values": [
+          "roxo"
+        ],
+        "value": "Roxa"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Violett"
+        ],
+        "value": "violett"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Purple"
+        ],
+        "value": "Purple"
+      }
+    ],
+    "fabric_type": [
+      {
+        "language_tag": "ko_KR",
+        "value": "폴리에스터"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "聚酯纤维"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "聚酯纖維"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "פוליאסטר"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Polyester"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Polyester"
+      }
+    ],
+    "item_id": "B07BL636P7",
+    "item_name": [
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 亚马逊倍思优质可扩展软边万向轮行李箱 带 TSA 锁和轮子, 紫色), YMX06-26"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics TSA 자물쇠와 바퀴가 달린 프리미엄 확장형 소프트 사이드 스피너 슈트케이스 러기지), YMX06-26"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics - Maleta prémium con ruedas giratorias, candado TSA y costado suave expandible, Púrpura), YMX06-26"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 優質可擴展軟邊旋轉手提箱，附 TSA 鎖和車輪), YMX06-26"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics Mala de viagem premium expansível com rodinhas e trava TSA, Roxa), YMX06-26"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודה פרימיום של AmazonBasics Softside Spinner עם מנעול וגלגלים TSA), YMX06-26"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Premium Softside Spinner Koffer mit TSA-Schloss und Rollen, violett), YMX06-26"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Expandable Softside Carry-On Spinner Luggage Suitcase With TSA Lock And Wheels - 23 Inch, Purple"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 7.19
+        },
+        "unit": "pounds",
+        "value": 7.19
+      }
+    ],
+    "model_number": [
+      {
+        "value": "YMX06-26"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "zh_CN",
+        "value": "21 英寸"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "58,4 cm (23\\\")"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "23-inch"
+      }
+    ],
+    "main_image_id": "813Fu21wS8L",
+    "other_image_id": [
+      "81+oZ4pza6L",
+      "61L5a+sG2OL",
+      "81Z2jgS-p4L",
+      "814-BRYiBYL",
+      "81TG9rZ2bEL",
+      "91ykzJd7a-L"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "luggage,carry on,carry on luggage,carry-on luggage,bag,travel,suit case,suitcase,bags"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry-on-luggage"
+      }
+    ],
+    "color_code": [
+      "#5D3954"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 26.77
+        },
+        "unit": "inches",
+        "value": 26.77
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 17.71
+        },
+        "unit": "inches",
+        "value": 17.71
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 10.56
+        },
+        "unit": "inches",
+        "value": 10.56
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 18.3 x 11.42 x 26.77 Inches; Interior dimensions: 16.3 x 11 x 23.62 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 69 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 9.33 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Premium hardside spinner luggage for weekend getaways or international carry-on; built-In TSA lock"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Protective hard shell made of supremely durable, yet flexible, polycarbonate material (instead of ABS like the original); choice of stylish color"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Fully lined interior with divider; compression pad helps free up space; 150D-polyester interior organizer with 3 zippered pockets for securing smaller items"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Expandable for up to 15% additional packing capacity; solid, strong zippers; sturdy telescoping handle; securely mounted short handle"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "4 double spinning wheels ensure smooth-rolling mobility in any direction; AmazonBasics 3-year limited warranty for luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "To open luggage for the first time: set code to “000” and slide the button with keyhole"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "To open luggage for the first time: set code to “000” and slide the button with keyhole. To set your new code: keep the code at \"000\" and push button with a pen; remove the pen; set your unique code (e.g. 836); slide the button forward; the code is set"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "ko_KR",
+        "standardized_values": [
+          "그린"
+        ],
+        "value": "그린"
+      },
+      {
+        "language_tag": "zh_CN",
+        "standardized_values": [
+          "绿色"
+        ],
+        "value": "绿色"
+      },
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "綠色"
+        ],
+        "value": "綠色"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "ירוק"
+        ],
+        "value": "ירוק"
+      },
+      {
+        "language_tag": "pt_BR",
+        "standardized_values": [
+          "verde"
+        ],
+        "value": "Verde"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Grün"
+        ],
+        "value": "grün"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Green"
+        ],
+        "value": "Green"
+      }
+    ],
+    "item_id": "B07C3W7839",
+    "item_name": [
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 내장 TSA 자물쇠와 바퀴가 달린 프리미엄 하드사이드 스피너 슈트케이스 수화물), T1916-14"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 亚马逊倍思优质硬壳万向轮行李箱，内置 TSA 锁和轮子, 绿色), T1916-14"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 優質硬邊旋轉手提箱，附內建 TSA 鎖和車輪), T1916-14"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics Equipaje premium giratorio con cierre TSA incorporado ), T1916-14"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics – Mala com rodinhas e trava TSA integrada, Verde), T1916-14"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודה פרימיום עם מנעול וגלגלים מובנים TSA), T1916-14"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Premium Hardside Spinner Koffer, mit integriertem TSA-Schloss und Rollen, grün), T1916-14"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Premium Hardside Spinner Luggage with Built-In TSA Lock - 26-Inch, Green"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 9.33
+        },
+        "unit": "pounds",
+        "value": 9.33
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "zh_CN",
+        "value": "聚碳酸酯"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Policarbonato"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Polycarbonat"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Polycarbonate"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "T1916-14"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "zh_CN",
+        "value": "26 英寸"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "24\""
+      },
+      {
+        "language_tag": "en_US",
+        "value": "26-inch"
+      }
+    ],
+    "main_image_id": "71v5Nj5mA2L",
+    "other_image_id": [
+      "61L5a+sG2OL",
+      "91Gy4oj3p2L",
+      "91B7imxpUqL",
+      "71UAh0H1xqL",
+      "71vKqPZJecL",
+      "71wkTge4CgL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "luggage,spinner,bag,luggage spinner,suit case,suitcase,hard luggage,hardside luggage,checked luggage,travel,suitcases"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      }
+    ],
+    "color_code": [
+      "#3A4B47"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 2477388011,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Suitcases"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 28.346456664
+        },
+        "unit": "centimeters",
+        "value": 72
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 10.236220462
+        },
+        "unit": "centimeters",
+        "value": 26
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 16.535433054
+        },
+        "unit": "centimeters",
+        "value": 42
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "Eono"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Dimensions/Specifications - Handle Retracted (Including Wheels): 72x42x26cm, Body: 64.5x41x25cm, Total Height (Handle Extended): 100cm, Weight: 2.2kg, Capacity: 68L"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Lightweight & Hard-Wearing Rip-Resistant 600 Denier Polyester Material"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Large Front-Zip Pocket and Smaller Top Pocket for Extra Storage & Quick Access to Essentials"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "4 Spinner Wheels for Seamless 360 Degree Movement + Retractable Handle"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "3 Digit Combination Barrel Padlock for Added Security"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "en_US",
+        "value": "Black"
+      }
+    ],
+    "item_id": "B07C7D5JRC",
+    "item_name": [
+      {
+        "language_tag": "en_US",
+        "value": "EONO Essentials Medium 26\" Ultra Lightweight Travel Trolley Check In Hold Luggage Suitcase with 4 Wheels, Black"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 4.850169764
+        },
+        "unit": "kilograms",
+        "value": 2.2
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "main_image_id": "71FkFQtXlyL",
+    "other_image_id": [
+      "71vHH28zMBL",
+      "61SGtsGRzWL",
+      "61a1kHcU-VL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "cabin bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin bags 4 wheels"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin case"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin size hard case"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cabin size suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry on suitcase"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "travel bag"
+      }
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743251,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 21.85
+        },
+        "unit": "inches",
+        "value": 21.85
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 14.76
+        },
+        "unit": "inches",
+        "value": 14.76
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 9.84
+        },
+        "unit": "inches",
+        "value": 9.84
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 14.7 x 9.8 x 21.8 Inches; Interior dimensions: 13.3 x 9.6 x 18.1 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 39 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 6.81 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Rolling luggage case with durable scratch-resistant exterior"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Great for air travel, road trips, or business"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Spacious, fully-lined interior with multiple zipper pockets"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Four 360-degree spinner wheels for smooth, agile mobility"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Telescopic trolley with top and side handles for easy lifting"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Durable hard-shelled construction with subtle monochromatic pattern"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "ko_KR",
+        "standardized_values": [
+          "그린"
+        ],
+        "value": "그린"
+      },
+      {
+        "language_tag": "zh_CN",
+        "standardized_values": [
+          "绿色"
+        ],
+        "value": "绿色"
+      },
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "綠色"
+        ],
+        "value": "綠色"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "ירוק"
+        ],
+        "value": "ירוק"
+      },
+      {
+        "language_tag": "ar_AE",
+        "standardized_values": [
+          "جريه مارل"
+        ],
+        "value": "جريه مارل"
+      },
+      {
+        "language_tag": "pt_BR",
+        "standardized_values": [
+          "verde"
+        ],
+        "value": "Verde"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Grün"
+        ],
+        "value": "grün"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Green"
+        ],
+        "value": "Green"
+      }
+    ],
+    "item_id": "B07FNP9LXT",
+    "item_name": [
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 牛津行李箱可扩展行李箱转轮，带 TSA 锁和轮子, 绿色), T16459-10"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics TSA 자물쇠와 바퀴가 달린 옥스포드 수화물 확장 가능한 슈트케이스 스피너), T16459-10"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 牛津行李可擴展手提箱旋轉帶 TSA 鎖和車輪), T16459-10"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics - Maleta extensible Oxford para equipaje con candado TSA), T16459-10"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics — Mala Oxford expansível com trava e rodas TSA, Verde), T16459-10"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "AmazonBasics אוקספורד מזוודה מתרחבת עם מנעול וגלגלים TSA), T16459-10"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة سبينر القابلة للتوسيع من أمازون بيسكس أكسفورد مع قفل وعجلات TSA, جريه مارل), T16459-10"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Oxford Gepäck-Spinner mit TSA-Schloss und Rollen, grün), T16459-10"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Oxford Carry-On Expandable Spinner Luggage Suitcase with TSA Lock - 21.8 Inch, Green"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 5.52
+        },
+        "unit": "pounds",
+        "value": 5.52
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "de_DE",
+        "value": "ABS + PC"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "ABS+PC"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "T16459-10"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "zh_CN",
+        "value": "20 英寸"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "50.8 cm"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "21.8-inch"
+      }
+    ],
+    "main_image_id": "81bKu66q1bL",
+    "other_image_id": [
+      "91q9BFpRXcL",
+      "810rOfcOQmL",
+      "91k+BMjzTjL",
+      "91+K-OBDfTL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "ERROR:#N/A"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      }
+    ],
+    "color_code": [
+      "#3A4B47"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 2477388011,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Suitcases"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 22.24
+        },
+        "unit": "inches",
+        "value": 22.24
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 14.37
+        },
+        "unit": "inches",
+        "value": 14.37
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 10.63
+        },
+        "unit": "inches",
+        "value": 10.63
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 14.3 x 10.6 x 22.2 Inches; Interior dimensions: 13.7 x 6.3-8.4 x 19.2 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 32 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 6.42 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "22 inch rolling luggage case with durable hybrid exterior"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Small enough to use as a carry-on for vacation or business trips"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Spacious dual-compartment expandable interior with padded pocket for devices"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Four 360-degree spinner wheels for smooth, agile mobility"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Two-position adjustable handle system with ergonomic grip"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "ko_KR",
+        "standardized_values": [
+          "블랙"
+        ],
+        "value": "블랙"
+      },
+      {
+        "language_tag": "zh_CN",
+        "standardized_values": [
+          "黑色"
+        ],
+        "value": "黑色"
+      },
+      {
+        "language_tag": "zh_TW",
+        "standardized_values": [
+          "黑色"
+        ],
+        "value": "黑色"
+      },
+      {
+        "language_tag": "es_US",
+        "standardized_values": [
+          "Negro"
+        ],
+        "value": "Negro"
+      },
+      {
+        "language_tag": "he_IL",
+        "standardized_values": [
+          "שחור"
+        ],
+        "value": "שחור"
+      },
+      {
+        "language_tag": "ar_AE",
+        "standardized_values": [
+          "اسود"
+        ],
+        "value": "اسود"
+      },
+      {
+        "language_tag": "pt_BR",
+        "standardized_values": [
+          "preto"
+        ],
+        "value": "Preto"
+      },
+      {
+        "language_tag": "de_DE",
+        "standardized_values": [
+          "Schwarz"
+        ],
+        "value": "schwarz"
+      },
+      {
+        "language_tag": "en_US",
+        "standardized_values": [
+          "Black"
+        ],
+        "value": "Black"
+      }
+    ],
+    "fabric_type": [
+      {
+        "language_tag": "ko_KR",
+        "value": "100% 폴리에스터."
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "100% 聚酯纤维"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "100% 聚酯纖維"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "100 % Poliéster"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "100% פוליאסטר"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "100% poliéster"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "100 % Polyester"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "100% Polyester"
+      }
+    ],
+    "item_id": "B07FNQP22N",
+    "item_name": [
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 亚马逊倍思 Hybrid Hard-Softside 可扩展拉杆箱，带轮子，22 英寸随身携带, 黑色), T16718-1"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 하이브리드 하드 소프트 사이드 확장 가능한 스피너 슈트케이스 휠이 달린 수하물, 55.88cm 휴대용), T16718-1"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 混合硬殼可伸縮旋轉手提箱，附輪子，22英寸可隨身攜帶), T16718-1"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics - Maleta giratoria híbrida con ruedas, 22.0 in, Negro), T16718-1"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics – Mala híbrida de rodinhas com rodas, 55 cm de bagagem de mão, Preto), T16718-1"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "AmazonBasics מזוודה מסתובבת היברידית קשה להרחבה עם גלגלים, 50.8 ס\"מ), T16718-1"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة سفر بعجلات قابلة للتمدد من أمازون بيسكس هايبرد مصنوعة من الجلد الصلب، 56 سم, اسود), T16718-1"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Hybrid-Hartschalen-Koffer, erweiterbar, mit Rollen, 55,9 cm, schwarz), T16718-1"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Hybrid Exterior Carry-On Expandable Spinner Luggage Suitcase - 22 Inch, Black"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 6.42
+        },
+        "unit": "pounds",
+        "value": 6.42
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "zh_CN",
+        "value": "ABS"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "abs"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "ABS"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "ABS"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "ABS"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "T16718-1"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "main_image_id": "81rx3wHLGTL",
+    "other_image_id": [
+      "91z4GYUyyeL",
+      "81M8Z7uHLwL",
+      "81Hckc5yZoL",
+      "91yCh792VnL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Carry On Luggage"
+      }
+    ],
+    "color_code": [
+      "#242124"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 27.17
+        },
+        "unit": "inches",
+        "value": 27.17
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 16.73
+        },
+        "unit": "inches",
+        "value": 16.73
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 10.63
+        },
+        "unit": "inches",
+        "value": 10.63
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "zh_CN",
+        "value": "外部尺寸（含轮子）：26.92 x 41.94 x 68.07 cm；内部尺寸：24.00 x 33.98 x 55.11 cm"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "内部容量：48 升"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "重量：7.01 磅"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "轻便的滚动行李箱，外侧柔软。"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "由耐用的编织涤纶面料制成，具有微妙的光泽"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "외부 치수(바퀴 포함): 10.6 x 16.7 x 27.1 인치; 내부 치수: 9.6 x 13.9 x 21.8 인치"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "내부 용량: 48 리터"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "무게: 7.01 lbs."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "부드러운 옆면 외부의 경량 롤링 수하물 케이스"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "섬세한 광택을 주는 내구성 있는 우븐 폴리에스터 원단으로 제작되었습니다."
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "外部尺寸（含車輪）：10.6 x 16.7 x 27.1 英寸；內飾尺寸：9.6 x 13.9 x 21.8 英寸"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "內部容量：48 升"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "重量：7.01 磅。"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "輕量滾動行李箱，帶軟側外觀"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "以耐用編織聚酯纖維布料製成，散發微妙光澤"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מידות חיצוניות (כולל גלגלים): 26.9x16.7 x 27.1 אינץ'; מידות פנימיות: 22.8x13.9 x 55.8 ס\"מ"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "קיבולת פנימית: 48 ליטר"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "משקל: 3.2 ק\"ג."
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "תיק מזוודה מתגלגל קל משקל עם צד חיצוני רך"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מיוצר מבד פוליאסטר ארוג עמיד המעניק ברק עדין"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Dimensões externas (incluindo rodas): 26,6 x 41,7 x 27,1 polegadas; Dimensões internas: 9,6 x 13,9 x 21,8 polegadas"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Capacidade interior: 48 litros"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Peso: 3,5 kg."
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Estojo leve para bagagem de mão com exterior macio"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Construído com tecido de poliéster durável que dá um brilho sutil"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Außenmaße (inkl. Räder): 26,9 x 41,9 x 27,1 cm; Innenmaß: 9,6 x 13,9 x 21,8 Zoll"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Innenvolumen: 48 Liter"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Gewicht: 7,01 lbs"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Leichter Rollgepäckkoffer mit Softside Außenseite"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Hergestellt aus strapazierfähigem gewebtem Polyestergewebe, der einen dezenten Glanz verleiht"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Outer dimensions (including wheels): 10.6 x 16.7 x 27.1 Inches; Interior dimensions: 9.6 x 13.9 x 21.8 Inches"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Interior capacity: 48 Liters"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Weight: 7.01 lbs."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Lightweight rolling luggage case with softside exterior"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Constructed with durable woven polyester fabric that gives off a subtle sheen"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Recessed TSA-friendly lock for security"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Adjustable telescoping handle with molded grip"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "360-degree spinner wheels for excellent mobility"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Multiple packing compartments for clothing, toiletries, devices and more"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "zh_CN",
+        "value": "红色"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "레드"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "紅色"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "אדום (red)"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Vermelho"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "rot"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Red"
+      }
+    ],
+    "fabric_type": [
+      {
+        "language_tag": "zh_CN",
+        "value": "聚酯纤维"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "폴리에스터"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "聚酯纖維"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "פוליאסטר"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "poliéster"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Polyester"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Polyester"
+      }
+    ],
+    "item_id": "B07HG728H9",
+    "item_name": [
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 轻质行李箱，Softside Spinner 带轮旅行行李箱 - 27 英寸，粉色"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 경량 수하물, 소프트 사이드 스피너 여행 슈트케이스 바퀴 포함 - 68.58cm, 핑크"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics - Maleta de mano con ruedas flexible y ligera), N968-14"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 輕質行李箱，軟邊旋轉旅行手提箱附輪 - 27 吋，粉紅色"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics bagagem leve, mala de viagem giratória macia com rodas – 68,58 cm, rosa"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודה קלת משקל של AmazonBasics, תיק נסיעות מסתובב רך עם גלגלים - 68.6 ס\"מ, ורוד"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics Leichtgewichtiger Softside Spinner Reisekoffer mit Rollen, 68,6 cm, Pink"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Lightweight Luggage, Softside Spinner Travel Suitcase with Wheels - 27 Inch, Pink"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 6.94
+        },
+        "unit": "pounds",
+        "value": 6.94
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "en_US",
+        "value": "Polyester"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "N968-14"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "en_US",
+        "value": "27-inch"
+      }
+    ],
+    "main_image_id": "91HibfNKHML",
+    "other_image_id": [
+      "91J8sM3xMdL",
+      "81aofWcCTmL",
+      "911oIs7qTAL",
+      "91v14XUJ+uL"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "luggage,carry on,carry on luggage,spinner,luggage spinner,suitcase,suit case,carry-on luggage,bag,suitcases"
+      }
+    ],
+    "color_code": [
+      "#DE6FA1"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 21.65
+        },
+        "unit": "inches",
+        "value": 21.65
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 15.75
+        },
+        "unit": "inches",
+        "value": 15.75
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 7.87
+        },
+        "unit": "inches",
+        "value": 7.87
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "en_US",
+        "value": "Meets cabin bag restrictions for Europe's most popular airlines, including Ryanair, Vueling, EasyJet, Lufthansa, British Airways, Norwegian and more"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "55 cm hard-shell travel luggage case with brushed metallic finish"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Can be used as a carry-on but spacious enough for the essentials"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Multiple compartments with straps and zippers"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "360-degree dual spinner wheels for easy mobility"
+      }
+    ],
+    "item_id": "B07HKYQDJS",
+    "item_name": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics Metallic Spinner- Carry-on size, 55 x 40 x 20 cm, Graphite"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 6.48
+        },
+        "unit": "pounds",
+        "value": 6.48
+      }
+    ],
+    "model_number": [
+      {
+        "value": "T18073-9"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "main_image_id": "718jQtnN88L",
+    "other_image_id": [
+      "61L5a+sG2OL",
+      "71v0el2BE8L",
+      "81y0Q7M+LgL",
+      "71fzlgZUtBL",
+      "814yfajZDgL",
+      "71WxH5UNa5L"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "seat"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carryon"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "rolling"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "underseat"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "samsonite"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "purple"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "american"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "tote"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "tourister"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "under"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "on"
+      }
+    ],
+    "color_code": [
+      "#57554C"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  },
+  {
+    "item_dimensions": {
+      "height": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 30.8
+        },
+        "unit": "inches",
+        "value": 30.8
+      },
+      "length": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 20.7
+        },
+        "unit": "inches",
+        "value": 20.7
+      },
+      "width": {
+        "normalized_value": {
+          "unit": "inches",
+          "value": 13.6
+        },
+        "unit": "inches",
+        "value": 13.6
+      }
+    },
+    "brand": [
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics"
+      }
+    ],
+    "bullet_point": [
+      {
+        "language_tag": "ko_KR",
+        "value": "71cm 딱딱한 스피너 수하물. 1주일 이상 지속되는 여행에 이상적입니다."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "외부 치수(바퀴 포함): 20.5 x 12.5 x 30.7 인치; 내부 치수: 19.6 x 32.6 x 27.5 인치; 내부 용량: 112.0 리터; 무게: 10.9파운드"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "긁힘 방지 마감의 보호 하드 쉘, 강도와 내구성을 높이기 위해 두꺼운 ABS로 제작되었습니다."
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "칸막이가 있는 전체 안감 내부; 150D-폴리에스터 내부 오거나이저, 작은 물건을 편리하게 보관할 수 있는 3개의 지퍼가 달린 포켓"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "최대 15%의 추가 포장 용량으로 확장 가능; 견고하고 강한 지퍼; 편안한 조작을 위한 텔레스코핑 핸들; 단단히 장착 된 짧은 손잡이"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "4개의 더블 스피너 바퀴로 어떤 방향에서도 부드럽게 움직일 수 있습니다."
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "28 英寸（约 71.1 厘米）硬壳万向轮行李箱；非常适合持续一周以上的旅行"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "外部尺寸（含轮子）：20.5 x 12.5 x 30.7 英寸；内部尺寸：19.6 x 12.6 x 27.5 英寸；内部容量：112.0 升；重量：10.9 磅"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "保护硬壳防刮表面；超厚 ABS 制成，增强强度和耐用性"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "全衬里内部带分隔；150D 涤纶内部收纳袋，带 3 个拉链口袋，方便存放较小物品"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "可扩展至 15％ 的额外包装容量；坚固的坚固拉链；可伸缩手柄，操作舒适；牢固安装的短手柄"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "4 个双万向轮确保从各个方向顺畅滚动。"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Equipaje giratorio de 28 pulgadas, ideal para viajes de más de una semana."
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Dimensiones exteriores (incluyendo ruedas): 20.5 x 12.5 x 30.7 pulgadas. Dimensiones interiores: 19.6 x 12.6 x 27.5 pulgadas. Capacidad interior: 112.0 litros. Peso: 10.9 libras."
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Carcasa rígida protectora con acabado resistente a los arañazos; hecha de ABS extra grueso para mayor resistencia y durabilidad."
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Interior totalmente forrado con divisor; organizador interior de poliéster 150D con 3 bolsillos con cremallera para guardar objetos más pequeños."
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Ampliable hasta un 15% de capacidad de embalaje adicional; cremalleras sólidas y fuertes; mango telescópico para una cómoda maniobra; mango corto de montaje seguro."
+      },
+      {
+        "language_tag": "es_US",
+        "value": "4 ruedas giratorias dobles que garantizan una movilidad suave en cualquier dirección."
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "28 英寸硬邊微調行李；適合旅行時間超過一週"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "外部尺寸（含車輪）：20.5 x 12.5 x 30.7 英寸；內部尺寸：19.6 x 12.6 x 27.5 英寸；內部容量：112.0 升；重量：10.9 磅"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "保護硬殼，防刮處理；採用超厚 ABS 製成，增強強度和耐用性"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "全襯裡內含分叉器；150D聚酯內襯組織器，3 個拉鍊口袋，方便存放較小物品"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "可擴展最多 15% 的額外包裝能力；堅固、堅固的拉鍊；伸縮手柄可舒適操作；安全安裝短手柄"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "4 個雙旋轉輪確保任何方向的平滑滾動移動"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מזוודה מסתובבת קשיחה באורך 71.1 ס\"מ; אידאלית לטיולים שמחזיקים מעמד יותר משבוע"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מידות חיצוניות (כולל גלגלים): 20.5 x 12.5 x 30.7 ס\"מ; מידות פנימיות: 19.6 x 12.6 x 27.5 ס\"מ; קיבולת פנימית: 112 ליטר; משקל: 10.9 ק\"ג"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "מעטפת מגן קשיחה עם גימור עמיד בפני שריטות; עשוי ABS עבה במיוחד לחוזק ועמידות משופרים"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "חלק פנימי מרופד לחלוטין עם מחיצה; ארגונית פנימית 150D-פוליאסטר עם 3 כיסים עם רוכסן לאחסון נוח של פריטים קטנים יותר"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "ניתן להרחבה עד 15% קיבולת אריזה נוספת; רוכסנים מוצקים וחזקים; ידית טלסקופית לתמרון נוח; ידית קצרה מותקנת בצורה מאובטחת"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "4 גלגלי ספינר כפולים מבטיחים תנועה חלקה של גלגול בכל כיוון"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Mala com rodinhas rígidas de 71 cm; ideal para viagens que duram mais de uma semana"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Dimensões externas (incluindo rodas): 52 x 32 x 77 cm; Dimensões internas: 50 x 32 x 70 cm; Capacidade interna: 112 L; Peso: 22 kg"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Capa rígida protetora com acabamento resistente a riscos; feita de ABS extragrosso para maior resistência e durabilidade"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Interior totalmente forrado com divisória; organizador interior de 150D-poliéster com 3 bolsos com zíper para armazenar itens menores de forma conveniente."
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Expansível para até 15% de capacidade de embalagem adicional; zíperes sólidos e fortes; alça telescópica para manobras confortáveis; alça curta firmemente montada"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "4 rodas giratórias duplas garantem mobilidade suave em qualquer direção"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة الدوار الصلب 28 بوصة، مثالية للرحلات التي تدوم لفترة أطول من أسبوع."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "الأبعاد الخارجية (بما في ذلك العجلات): 20. 5 × 12.5 × 30. 7 بوصة؛ الأبعاد الداخلية: 19. 6 × 12. 6 × 27. 5 بوصة؛ السعة الداخلية: 112. 0 لتر؛ الوزن: 4. 9 كجم"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "هيكل صلب واقٍ مع لمسة نهائية مقاومة للخدش؛ مصنوع من أكريلونتريل بوتادين ستايرين السميك للغاية لتعزيز القوة والمتانة"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "مبطن بالكامل من الداخل مع مقسم ؛ منظم داخلي من البوليستر 150D مع 3 جيوب بسحاب لتخزين الأشياء الصغيرة بشكل مريح."
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "قابلة للتوسيع حتى 15% سعة تعبئة إضافية؛ سحابات صلبة وقوية؛ مقبض تلسكوب للمناورة المريحة؛ مقبض قصير مثبت بإحكام"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "4 عجلات دوارة مزدوجة تضمن حركة سلسة في أي اتجاه."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "71,1 cm Hardside-Spinnergepäck; ideal für Fahrten, die länger als eine Woche halten."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Außenmaße (inkl. Räder): 20,5 x 12,5 x 30,7 Zoll; Innenmaße: 49,6 x 12,6 x 27,5 Zoll; Innenvolumen: 112,0 Liter; Gewicht: 10,9 Pfund"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Schützende Hartschale mit kratzfester Oberfläche; aus extra dickem ABS für erhöhte Festigkeit und Haltbarkeit."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Vollständig gefütterter Innenraum mit Trennwände; 150D-Polyester-Innentasche mit 3 Reißverschlusstaschen zum bequemen Verstauen kleinerer Gegenstände."
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Erweiterbar für bis zu 15% zusätzliche Packkapazität; solide, starke Reißverschlüsse; Teleskopgriff für komfortables Manövrieren; fest montierter kurzer Griff"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "4 doppelte Spinnerrollen sorgen für leichtgängige Beweglichkeit in alle Richtungen"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28-inch hardside spinner luggage; ideal for trips lasting longer than a week"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Exterior dimensions (including wheels): 20.5 x 12.5 x 30.7 inches; Interior dimensions: 19.6 x 12.6 x 27.5 inches; interior capacity: 112.0 liters; weight: 10.9 pounds"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Protective hard shell with scratch-resistant finish; made of extra-thick ABS for enhanced strength and durability"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Fully lined interior with divider; 150D-polyester interior organizer with 3 zippered pockets for conveniently storing smaller items"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Expandable for up to 15% additional packing capacity; solid, strong zippers; telescoping handle for comfortable maneuvering; securely mounted short handle"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "4 double spinner wheels ensure smooth-rolling mobility in any direction"
+      }
+    ],
+    "color": [
+      {
+        "language_tag": "ko_KR",
+        "value": "레드"
+      },
+      {
+        "language_tag": "zh_CN",
+        "value": "红色"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "Rojo"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "紅色"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "אדום (red)"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "Vermelho"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "احمر"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "rot"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Red"
+      }
+    ],
+    "item_id": "B07R7G6M7N",
+    "item_name": [
+      {
+        "language_tag": "zh_CN",
+        "value": "AmazonBasics 28英寸（约71.1厘米）ABS硬壳万向轮行李箱, 红色), JL-485-28Red"
+      },
+      {
+        "language_tag": "ko_KR",
+        "value": "AmazonBasics 71cm ABS 하드사이드 스피너 수하물, 레드), JL-485-28Red"
+      },
+      {
+        "language_tag": "es_US",
+        "value": "AmazonBasics 28\" ABS Hardside Spinner equipaje, Rojo), JL-485-28Red"
+      },
+      {
+        "language_tag": "zh_TW",
+        "value": "AmazonBasics 28\" ABS Hardside Spinner Luggage 黑色, 紅色), JL-485-28Red"
+      },
+      {
+        "language_tag": "pt_BR",
+        "value": "AmazonBasics Mala giratória de 71 cm ABS rígida, Vermelho), JL-485-28Red"
+      },
+      {
+        "language_tag": "he_IL",
+        "value": "AmazonBasics 28\" מטען ספינר ABS Hardside Spinner, אדום (red)), JL-485-28Red"
+      },
+      {
+        "language_tag": "ar_AE",
+        "value": "حقيبة أمازون بيسكس الدوارة ذات الجانب الصلب من أكريلونتريل بوتادين ستايرين 71.12 سم, احمر), JL-485-28Red"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "AmazonBasics ABS-Hartschale, 71 cm, rot), JL-485-28Red"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "AmazonBasics 28\" ABS Hardside Spinner Luggage, Red"
+      }
+    ],
+    "item_weight": [
+      {
+        "normalized_value": {
+          "unit": "pounds",
+          "value": 11.5
+        },
+        "unit": "pounds",
+        "value": 11.5
+      }
+    ],
+    "material": [
+      {
+        "language_tag": "ar_AE",
+        "value": "أكريلونيتريل بوتادين ستيرين"
+      },
+      {
+        "language_tag": "de_DE",
+        "value": "Acrylnitril-Butadien-Styrol"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "Acrylonitrile Butadiene Styrene"
+      }
+    ],
+    "model_number": [
+      {
+        "value": "JL-485-28Red"
+      }
+    ],
+    "product_type": [
+      {
+        "value": "SUITCASE"
+      }
+    ],
+    "style": [
+      {
+        "language_tag": "es_US",
+        "value": "veliz para abdominales de 28 pulgadas."
+      },
+      {
+        "language_tag": "en_US",
+        "value": "28\" Abs Luggage"
+      }
+    ],
+    "main_image_id": "91BNU4+ciCL",
+    "other_image_id": [
+      "B1cxOfZVesS",
+      "91Pgzm3GVwL",
+      "91C3Dhs0YpL",
+      "91WKb7ZgLNL",
+      "A1VslKTjVrL",
+      "91wsRrLDl-L"
+    ],
+    "item_keywords": [
+      {
+        "language_tag": "en_US",
+        "value": "bassinet"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "no"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "camino"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "samsonite"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "bogg"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "bags"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "yetti"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "bag"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "tumblr"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "utility"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "american"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "best"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "laptop"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "products"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cover"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "rolling"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "underseat"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "totes"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "insulated"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "teacher"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "trip"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "luggage"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "car"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "road"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "divider"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "nurse"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "tote"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "stroller"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "waterproof"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "cups"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "stand"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "shoulder"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "flip"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "yeti'"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "on"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "soft"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "all"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "seat"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "the"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carryon"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "purple"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "carry"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "tourister"
+      },
+      {
+        "language_tag": "en_US",
+        "value": "under"
+      }
+    ],
+    "color_code": [
+      "#AB4E52"
+    ],
+    "country": "US",
+    "marketplace": "Amazon",
+    "domain_name": "amazon.com",
+    "node": [
+      {
+        "node_id": 15743261,
+        "node_name": "/Departments/Luggage & Travel Gear/Luggage/Carry-Ons"
+      }
+    ]
+  }
+]

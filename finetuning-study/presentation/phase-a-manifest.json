@@ -1,0 +1,44 @@
+{
+  "status": "phase_A_complete",
+  "figures": {
+    "similarity_distribution.png": {
+      "sha256": "0561382d64b5bf13d0ef974139fa19a91aec4daec65d25e591d2b455d38385f0",
+      "bytes": 41511,
+      "evidence_class": "A",
+      "source_arm": "padded__letterbox224"
+    },
+    "roc_curve.png": {
+      "sha256": "8cf111567ebf9ac3e593f025f4d1448776785ab6ad1bea5f2bb5eee262c460cf",
+      "bytes": 47801,
+      "evidence_class": "A",
+      "source_arm": "padded__letterbox224"
+    },
+    "confusion_matrix.png": {
+      "sha256": "6899efdd1f930509e517b3e3819235a2a043e67215d4fd4fede6349543a01fe6",
+      "bytes": 45279,
+      "evidence_class": "A",
+      "source_arm": "padded__letterbox224"
+    },
+    "gallery_comparison.png": {
+      "sha256": "f40fec17b39dba8fb256e5dd471da859a296fbd7ad54ac7d6a94ffcefafdadf3",
+      "bytes": 49052,
+      "evidence_class": "A",
+      "source_arm": "padded center vs letterbox; identical paired5Queries"
+    },
+    "hard_negative_examples.png": {
+      "sha256": "5e3737403a2e99903c45703f4648ff414e3c6186edc869c5811c2e8d678e5f94",
+      "bytes": 663422,
+      "evidence_class": "A",
+      "source_arm": "padded__letterbox224"
+    },
+    "hard_positive_examples.png": {
+      "sha256": "f48362bf9822233f787ec94fe4a690c59f2b44f95a8e57908d69ac1a811e6f7b",
+      "bytes": 239464,
+      "evidence_class": "A",
+      "source_arm": "padded__letterbox224"
+    }
+  },
+  "required_report_written": true,
+  "new_model_inputs": 0,
+  "new_download_images": 0
+}

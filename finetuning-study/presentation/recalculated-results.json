@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-15",
+  "source_arm": "padded__letterbox224",
+  "evidence_class": "A_existing_measurements",
+  "operation_this_run": "B_recalculation_no_model_forward",
+  "positive_image_pairs": 21,
+  "negative_image_pairs": 45,
+  "negative_physical_pairs": 6,
+  "physical_ids": [
+    "MC_005_NAVY_SMALL",
+    "MC_005_NAVY_LARGE",
+    "MC_005_GRAY_SMALL",
+    "MC_005_GRAY_LARGE"
+  ],
+  "positive_physical_ids": [
+    "MC_005_NAVY_LARGE",
+    "MC_005_NAVY_SMALL"
+  ],
+  "positive_median": 0.5852970493828645,
+  "negative_median": 0.6176362201453138,
+  "pairwise_auc": 0.4804232804232804,
+  "exclude_same_original_negative_auc": 0.5121951219512195,
+  "same_original_negative_count": 4,
+  "gallery_ids": [
+    "MC_005_NAVY_SMALL",
+    "MC_005_NAVY_LARGE",
+    "MC_005_GRAY_SMALL",
+    "MC_005_GRAY_LARGE"
+  ],
+  "query_images": 7,
+  "query_physical_ids": 2,
+  "correct": 0,
+  "confusion_matrix": [
+    [
+      0,
+      1,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "gallery_query_source_sha_intersection": [],
+  "f1_original": {
+    "TP": 32,
+    "FP": 6,
+    "FN": 8,
+    "TN": 354,
+    "F1": 0.8205128205128205
+  },
+  "f1_label_corrected": {
+    "TP": 32,
+    "FP": 6,
+    "FN": 16,
+    "TN": 346,
+    "F1": 0.7441860465116279
+  },
+  "f1_changed_labels": 8,
+  "new_model_inputs_phase_A": 0,
+  "new_image_downloads_phase_A": 0,
+  "historical_model_inputs": 322,
+  "historical_tests": 99,
+  "human_ROI_accept": 0,
+  "independent_final_test_physical_ids": 0,
+  "source_csv_sha256": {
+    "positive-pairs.csv": "0198d055bba02fd4d1e8efdffbc6eca49bb7f8ea7bd8f28d99e7835136cdd074",
+    "real-hard-negatives.csv": "c1c9f20e5f75751d14a64524c120701aab27aa4764d65a011a5922844cc6b6b8",
+    "closed-set-ranking.csv": "df03e7d6d4d0ab6caa3f358b24f943487c69875126be4bc6c76a725bb4b16ec4",
+    "open-set-transfer.csv": "8d6abf556f34e29412862bc55a36a88b4f57c673928bb50988f72129f7b326c9"
+  }
+}

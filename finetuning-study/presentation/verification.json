@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-15",
+  "status": "pass",
+  "local_HTML_link_references_checked": 35,
+  "local_HTML_missing_files": 0,
+  "PNG_decode_checked": 9,
+  "source_CSV_hashes_unchanged": true,
+  "old_tracked_results_diff_empty": true,
+  "primary_counts_AUC_confusion_F1_confirmed": true,
+  "ABO_cached_cosines_recomputed": 351,
+  "ABO_predictions_recomputed": 17,
+  "ABO_plan_original_SHA_matches": true,
+  "ABO_source_images_rehashed": 27,
+  "ABO_product_ids_not_physical_ids": true,
+  "browser_visual_check": "blocked: file URL rejected by browser security policy; no workaround attempted",
+  "PPTX_slides": 7,
+  "PPTX_native_charts": 4,
+  "PPTX_native_tables": 2,
+  "PPTX_structural_layout_import_checks": "pass",
+  "PPTX_final_render_review": "all 7 inspected",
+  "PowerPoint_GoogleSlides_native_app_check": "not_run",
+  "PPTX_sha256": "aa86617bec069ffcb5b317dfd6b07d8d5dd1afe9900ad38fce58949a77364e93",
+  "automatic_unit_tests_current": 39,
+  "automatic_unit_tests_current_breakdown": {
+    "new_metrics": 6,
+    "new_ABO_safety": 5,
+    "existing_study": 10,
+    "existing_selfshot": 18
+  },
+  "automatic_tests_historical": 99
+}

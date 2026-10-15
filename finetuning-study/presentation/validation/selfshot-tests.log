@@ -1,0 +1,23 @@
+test_exif_orientation_and_source_hash_preserved (test_selfshot.CropTests.test_exif_orientation_and_source_hash_preserved) ... ok
+test_import_checks_sha_and_leaves_original_and_video_untouched (test_selfshot.CropTests.test_import_checks_sha_and_leaves_original_and_video_untouched) ... ok
+test_import_missing_data_does_not_invent_images (test_selfshot.CropTests.test_import_missing_data_does_not_invent_images) ... ok
+test_invalid_bbox_rejected (test_selfshot.CropTests.test_invalid_bbox_rejected) ... ok
+test_letterbox_keeps_all_object_corners (test_selfshot.CropTests.test_letterbox_keeps_all_object_corners) ... ok
+test_multi_object_padding_cannot_include_neighbor (test_selfshot.CropTests.test_multi_object_padding_cannot_include_neighbor) ... ok
+test_unapproved_manual_ROI_invalidates_AI_readiness_and_preserves_old_outputs (test_selfshot.CropTests.test_unapproved_manual_ROI_invalidates_AI_readiness_and_preserves_old_outputs) ... ok
+test_all_RGB_pairs_include_distractor_only_ID_but_no_positive (test_selfshot.EvaluationTests.test_all_RGB_pairs_include_distractor_only_ID_but_no_positive) ... ok
+test_csv_repeatable_and_human_edits_preserved (test_selfshot.EvaluationTests.test_csv_repeatable_and_human_edits_preserved) ... ok
+test_deterministic_gallery_and_equal_paired_queries (test_selfshot.EvaluationTests.test_deterministic_gallery_and_equal_paired_queries) ... ok
+test_failure_margin_and_true_rank (test_selfshot.EvaluationTests.test_failure_margin_and_true_rank) ... ok
+test_mean_is_normalized_and_max_is_distinct (test_selfshot.EvaluationTests.test_mean_is_normalized_and_max_is_distinct) ... ok
+test_no_silent_insufficient_query_metrics (test_selfshot.EvaluationTests.test_no_silent_insufficient_query_metrics) ... ok
+test_shared_original_multi_ROI_cannot_cross_sides (test_selfshot.EvaluationTests.test_shared_original_multi_ROI_cannot_cross_sides) ... ok
+test_pending_gate_before_model (test_selfshot.IdentityTests.test_pending_gate_before_model) ... ok
+test_same14_15_never_negative (test_selfshot.IdentityTests.test_same14_15_never_negative) ... ok
+test_unconfirmed_is_not_truth_and_color_merge_blocked (test_selfshot.IdentityTests.test_unconfirmed_is_not_truth_and_color_merge_blocked) ... ok
+test_user_confirmed_relations (test_selfshot.IdentityTests.test_user_confirmed_relations) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.063s
+
+OK

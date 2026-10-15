@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-15",
+  "evidence_class": "B_new_actual_inference",
+  "scope": "ABO product-level exploration; NOT physical instance Re-ID",
+  "products": 10,
+  "review_accepted_images": 27,
+  "gallery_images": 10,
+  "query_images": 17,
+  "correct": 6,
+  "top1": 0.35294117647058826,
+  "positive_image_pairs": 25,
+  "negative_image_pairs": 326,
+  "negative_product_relations": 45,
+  "positive_median": 0.5832620859146118,
+  "negative_median": 0.49054451286792755,
+  "pairwise_auc": 0.6456441717791411,
+  "physical_id_verified_count": 0,
+  "independent_final_test": false,
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "weights_sha256_before_after_equal": true,
+  "device": "mps",
+  "new_model_inputs": 27,
+  "frozen": true,
+  "optimizer_steps": 0,
+  "inference_flags_verified": true,
+  "batch_forward_calls": 14,
+  "elapsed_seconds": 2.173117541940883,
+  "preprocessing": {
+    "id": "selfshot_letterbox224_v1",
+    "size": 224,
+    "interpolation": "BICUBIC",
+    "preserve_aspect": true,
+    "background_rgb": [
+      128,
+      128,
+      128
+    ],
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "plan_sha256": "903393162817c4c48b4d319b969182ebf7c8d6e6ed301f027bf8417a255687fc",
+  "catalog_photo_vs_render": "unknown",
+  "human_review": "AI visual review only; no human final acceptance",
+  "downloaded_image_references": 40,
+  "downloaded_unique_image_files": 37,
+  "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "Pillow": "12.3.0"
+}

@@ -1,0 +1,12 @@
+{
+  "cap_bytes": 500000000,
+  "total_payload_bytes": 113427712,
+  "metadata_archives_bytes": 93910855,
+  "image_bytes": 19487148,
+  "free_bytes_after": 6890979328,
+  "raw_image_git_commit": false,
+  "image_references": 40,
+  "unique_image_files": 37,
+  "unique_image_ids": 37,
+  "transfer_count_definition": "Actual unique file bodies; repeated metadata image references reused locally; HTTP headers and browser policy-page payloads excluded."
+}
