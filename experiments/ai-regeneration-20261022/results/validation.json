@@ -1,0 +1,10 @@
+{
+  "independent_matrix_score_check_count": 675,
+  "max_absolute_error": 1.9984014443252818e-15,
+  "csv_recomputed_identically": false,
+  "frozen_input_hash_checks": 180,
+  "all_45_generation_results_included": true,
+  "inference_repeated": false,
+  "physical_identity_accuracy_measured": false,
+  "operating_threshold_validated": false
+}

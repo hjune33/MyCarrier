@@ -1,0 +1,156 @@
+{
+  "records": [
+    {
+      "id": "S01",
+      "drive_id": "1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2",
+      "reference": "datasets/ai-regeneration-20261022/references/S01.png",
+      "source_sha256": "e7369559ff56b40e2e538721c6dbfb74ec4f335e8d3f4d4cc70b340f21b66e44",
+      "reference_sha256": "210d3a027928f0723d4366ba142cba5f619eb271e8c328f4b42b378b1c3a0404",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S02",
+      "drive_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+      "reference": "datasets/ai-regeneration-20261022/references/S02.png",
+      "source_sha256": "3fdd2099222b196f136bae0c5277ce90ff6898d56fd246c49c9e620b40b4911a",
+      "reference_sha256": "9cba68373e67a60ec6c4fa61bbcacf103f78937b1035bf1179f83ee64808531a",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S03",
+      "drive_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "reference": "datasets/ai-regeneration-20261022/references/S03.png",
+      "source_sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "reference_sha256": "6c563881a584118a61b409212c089ed372358fa62097764c6c562dea017df7ba",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S04",
+      "drive_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83",
+      "reference": "datasets/ai-regeneration-20261022/references/S04.png",
+      "source_sha256": "5d0b58d1c229fb59ae493fd9816d0cc14f9e9c20579276ca9ece66f316c1c0e0",
+      "reference_sha256": "6c7ed1cbca1ed69f3bfbcd494c23c1925e8528544e3e651fb89e1c899ad6b521",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S05",
+      "drive_id": "1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z",
+      "reference": "datasets/ai-regeneration-20261022/references/S05.png",
+      "source_sha256": "722ddf7de241d5c80e3a3eb98675684191bc24df30b37bb518e37b57fcc023f2",
+      "reference_sha256": "b88c24133fecbb320c988fb23d76928cb2835a01ab904a300d120831a9350fbc",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S06",
+      "drive_id": "1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm",
+      "reference": "datasets/ai-regeneration-20261022/references/S06.png",
+      "source_sha256": "b4be55b89268b69fa3a7826893e8c746e0396a89504efd61f2c278090c1318b9",
+      "reference_sha256": "f57243088e7a0892d6d690e25d98a2e9c0ab273ed8b8c273661d79ffccdb470e",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S07",
+      "drive_id": "16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM",
+      "reference": "datasets/ai-regeneration-20261022/references/S07.png",
+      "source_sha256": "bfc9dbf2a2be53685a60d617d2a15f704afa6f17837c0070fdda7fbd9d9d80f8",
+      "reference_sha256": "c9ba0d65198313bd81e9fa36fe96e0b0a73e4ab6e7086f807921df0a7eaec519",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S08",
+      "drive_id": "1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J",
+      "reference": "datasets/ai-regeneration-20261022/references/S08.png",
+      "source_sha256": "c9e563b2386d3277232cbf4231caef8fc3decd2221ba3e8fdfd7722429f368e0",
+      "reference_sha256": "eb75cbadbaef7341c08d6ac14820e57924665c796a2cd07503fd35565967fde8",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S09",
+      "drive_id": "1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58",
+      "reference": "datasets/ai-regeneration-20261022/references/S09.png",
+      "source_sha256": "55f04c93c86fdef72d096c519f56560a1a4a24d8ac66172b7442e8f1ec0a659b",
+      "reference_sha256": "b19f6779cc65c8a277583dbb68b0f571a8bcd271745af295d32f3b3b4d59e974",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S10",
+      "drive_id": "16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4",
+      "reference": "datasets/ai-regeneration-20261022/references/S10.png",
+      "source_sha256": "6c98cef77c104a47f3bbaeec986a61059705ad211421aa0e68da22c5e9c77fc3",
+      "reference_sha256": "e8672f900d0ab469fd721d31014cab5ee7466b9d4a1af94363536a43da5096fc",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S11",
+      "drive_id": "1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og",
+      "reference": "datasets/ai-regeneration-20261022/references/S11.png",
+      "source_sha256": "d3b58ecbf3efcbbf1558419fc102e043fd2418aabf299379143312e8411112cd",
+      "reference_sha256": "42f08fa7428e3aa578065a5254f7bd413a4e3a6aed336bf2e05b4612fb507be9",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S12",
+      "drive_id": "1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR",
+      "reference": "datasets/ai-regeneration-20261022/references/S12.png",
+      "source_sha256": "d01b8cce5854b47ba90e11293a79cbb97bfcd0050c4a891d314d975d30bc1d60",
+      "reference_sha256": "9da811df323b4ee00bd2fce6f34e8469bfd712ea66091a9b6207a7c210883695",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S13",
+      "drive_id": "1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI",
+      "reference": "datasets/ai-regeneration-20261022/references/S13.png",
+      "source_sha256": "3f569e68fcf3f585ba4a6e81072370df0299548f8b299ea1376ac61a0086ca3c",
+      "reference_sha256": "4723c482cd41ba2da1e803dff9bf3fde6620b78852a4104fcb39afe1f6f9ab65",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S14",
+      "drive_id": "1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm",
+      "reference": "datasets/ai-regeneration-20261022/references/S14.png",
+      "source_sha256": "61e73365ed0865cd7fa741fb2af016f203fc2578ef1c672a85ca491ef7b3c095",
+      "reference_sha256": "ef97d79d05d799942914abaca182bb32ba8bbb51d72bc02522a52527c30e5a11",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    },
+    {
+      "id": "S15",
+      "drive_id": "1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t",
+      "reference": "datasets/ai-regeneration-20261022/references/S15.png",
+      "source_sha256": "81720b20a1344de328b5406c20b2eafb50fbfa67151b0bef55a339c0e133ff57",
+      "reference_sha256": "6f8d669d0a6e0b4709763e9ef684f19d18b2e288e14308fb9c95e03ca545227f",
+      "remote_id_name_size_mtime_match": true,
+      "remote_content_checksum_verified": false,
+      "bytes_reused_from_previous_drive_download": true
+    }
+  ],
+  "selection_frozen_before_generation": true,
+  "model_inference_run": false
+}

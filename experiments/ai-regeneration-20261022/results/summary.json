@@ -1,0 +1,42 @@
+{
+  "A": {
+    "n": 15,
+    "source_top1_count": 15,
+    "source_top1_rate": 1.0,
+    "source_top3_count": 15,
+    "source_cosine_mean": 0.8718004289103377,
+    "source_cosine_min": 0.7419158407085693,
+    "source_cosine_max": 0.9390759740324113,
+    "source_margin_mean": 0.17544246277308512
+  },
+  "B": {
+    "n": 15,
+    "source_top1_count": 14,
+    "source_top1_rate": 0.9333333333333333,
+    "source_top3_count": 15,
+    "source_cosine_mean": 0.8945954895683702,
+    "source_cosine_min": 0.6601716411534082,
+    "source_cosine_max": 0.9757918137816977,
+    "source_margin_mean": 0.16197469910912776
+  },
+  "C": {
+    "n": 15,
+    "source_top1_count": 15,
+    "source_top1_rate": 1.0,
+    "source_top3_count": 15,
+    "source_cosine_mean": 0.8509102027747587,
+    "source_cosine_min": 0.7180851066139063,
+    "source_cosine_max": 0.928629529625256,
+    "source_margin_mean": 0.15353933684069782
+  },
+  "ALL": {
+    "n": 45,
+    "source_top1_count": 44,
+    "source_top1_rate": 0.9777777777777777,
+    "source_top3_count": 45,
+    "source_cosine_mean": 0.8724353737511555,
+    "source_cosine_min": 0.6601716411534082,
+    "source_cosine_max": 0.9757918137816977,
+    "source_margin_mean": 0.16365216624097026
+  }
+}

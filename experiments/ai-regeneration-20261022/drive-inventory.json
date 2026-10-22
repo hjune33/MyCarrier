@@ -1,0 +1,667 @@
+{
+  "retrieved_at": "2026-10-22",
+  "root_id": "1ahliT3jK5Zlo6y09JAUC4pXM9VfGnPoW",
+  "image_count": 66,
+  "files": [
+    {
+      "id": "1QQRVIFGftAxHGN1RJyrTsvOs8Vip3_Wq",
+      "title": "캐리어08_그레이_등록사진_test1_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "371500",
+      "url": "https://drive.google.com/file/d/1QQRVIFGftAxHGN1RJyrTsvOs8Vip3_Wq/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1HwzOReQA5bBvOU96qWf3LfDr0jshtQxG",
+      "title": "캐리어08_그레이_등록사진_test1_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "341485",
+      "url": "https://drive.google.com/file/d/1HwzOReQA5bBvOU96qWf3LfDr0jshtQxG/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1Q378g2YYkwk7rshRvT9XtcXYyTxt2XMO",
+      "title": "캐리어08_그레이_등록사진_test1_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "325976",
+      "url": "https://drive.google.com/file/d/1Q378g2YYkwk7rshRvT9XtcXYyTxt2XMO/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1KBzx1r40kK1EX_bYoInkC5BbrxsFLvP1",
+      "title": "캐리어19_네이비_영상크롭_test9_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "95032",
+      "url": "https://drive.google.com/file/d/1KBzx1r40kK1EX_bYoInkC5BbrxsFLvP1/view?usp=drivesdk",
+      "parent_ids": [
+        "1nU5COvwFfAwVygrI4l_Y30rs0ACXyRfz"
+      ]
+    },
+    {
+      "id": "1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t",
+      "title": "캐리어19_네이비_영상크롭_test9_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "79640",
+      "url": "https://drive.google.com/file/d/1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t/view?usp=drivesdk",
+      "parent_ids": [
+        "1nU5COvwFfAwVygrI4l_Y30rs0ACXyRfz"
+      ]
+    },
+    {
+      "id": "1DWmgy_WjzvD7gcJ9OtAfT8_MGov7KCD_",
+      "title": "캐리어19_네이비_영상크롭_test9_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "68976",
+      "url": "https://drive.google.com/file/d/1DWmgy_WjzvD7gcJ9OtAfT8_MGov7KCD_/view?usp=drivesdk",
+      "parent_ids": [
+        "1nU5COvwFfAwVygrI4l_Y30rs0ACXyRfz"
+      ]
+    },
+    {
+      "id": "1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm",
+      "title": "캐리어18_다크그레이_영상크롭_test8_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "73895",
+      "url": "https://drive.google.com/file/d/1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm/view?usp=drivesdk",
+      "parent_ids": [
+        "1v-218vcGjVl9dGl59vxeWPex_7J6W29y"
+      ]
+    },
+    {
+      "id": "1bqFEvggpKROaPa0gH2v_rsON9RyLPi_q",
+      "title": "캐리어18_다크그레이_영상크롭_test8_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "76233",
+      "url": "https://drive.google.com/file/d/1bqFEvggpKROaPa0gH2v_rsON9RyLPi_q/view?usp=drivesdk",
+      "parent_ids": [
+        "1v-218vcGjVl9dGl59vxeWPex_7J6W29y"
+      ]
+    },
+    {
+      "id": "1nYwJw5eX1N1PRU9xSWZmfGBlh4Q0si8j",
+      "title": "캐리어18_다크그레이_영상크롭_test8_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "72925",
+      "url": "https://drive.google.com/file/d/1nYwJw5eX1N1PRU9xSWZmfGBlh4Q0si8j/view?usp=drivesdk",
+      "parent_ids": [
+        "1v-218vcGjVl9dGl59vxeWPex_7J6W29y"
+      ]
+    },
+    {
+      "id": "1E_B3_Su6RoKabOZ5if3vll57g2WY5ufo",
+      "title": "캐리어17_화이트_영상크롭_test7_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "48730",
+      "url": "https://drive.google.com/file/d/1E_B3_Su6RoKabOZ5if3vll57g2WY5ufo/view?usp=drivesdk",
+      "parent_ids": [
+        "1Bk6i3XSKicvxOA-jF2Sd6RWEozjgrAy1"
+      ]
+    },
+    {
+      "id": "11vw7sEDDnZ_j81uw1QV_2q-mMMzdtli_",
+      "title": "캐리어17_화이트_영상크롭_test7_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "54464",
+      "url": "https://drive.google.com/file/d/11vw7sEDDnZ_j81uw1QV_2q-mMMzdtli_/view?usp=drivesdk",
+      "parent_ids": [
+        "1Bk6i3XSKicvxOA-jF2Sd6RWEozjgrAy1"
+      ]
+    },
+    {
+      "id": "1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI",
+      "title": "캐리어17_화이트_영상크롭_test7_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "63850",
+      "url": "https://drive.google.com/file/d/1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI/view?usp=drivesdk",
+      "parent_ids": [
+        "1Bk6i3XSKicvxOA-jF2Sd6RWEozjgrAy1"
+      ]
+    },
+    {
+      "id": "1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR",
+      "title": "캐리어16_라벤더_영상크롭_test6_후면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "73616",
+      "url": "https://drive.google.com/file/d/1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR/view?usp=drivesdk",
+      "parent_ids": [
+        "1r4B1ISaXtyHfjeKlwKE3Fw25yk_KPzga"
+      ]
+    },
+    {
+      "id": "17EZBoOnofpVnHovLuQAmebxu0J1bjqI4",
+      "title": "캐리어16_라벤더_영상크롭_test6_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "77965",
+      "url": "https://drive.google.com/file/d/17EZBoOnofpVnHovLuQAmebxu0J1bjqI4/view?usp=drivesdk",
+      "parent_ids": [
+        "1r4B1ISaXtyHfjeKlwKE3Fw25yk_KPzga"
+      ]
+    },
+    {
+      "id": "14q17kq53NHsqkzR0zfTaJ75IC-kJ2YWD",
+      "title": "캐리어16_라벤더_영상크롭_test6_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "87160",
+      "url": "https://drive.google.com/file/d/14q17kq53NHsqkzR0zfTaJ75IC-kJ2YWD/view?usp=drivesdk",
+      "parent_ids": [
+        "1r4B1ISaXtyHfjeKlwKE3Fw25yk_KPzga"
+      ]
+    },
+    {
+      "id": "1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og",
+      "title": "캐리어15_블랙_영상크롭_test5_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "63252",
+      "url": "https://drive.google.com/file/d/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og/view?usp=drivesdk",
+      "parent_ids": [
+        "1DwSoO__8FJIH9MCitbwl66iHuz6RUWJp"
+      ]
+    },
+    {
+      "id": "16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0",
+      "title": "캐리어15_블랙_영상크롭_test5_정면+측면_02.jpg",
+      "mime_type": "image/jpeg",
+      "size": "66678",
+      "url": "https://drive.google.com/file/d/16xYKHrwQPMC84cpDQ5qT41U4Dt7DNjv0/view?usp=drivesdk",
+      "parent_ids": [
+        "1DwSoO__8FJIH9MCitbwl66iHuz6RUWJp"
+      ]
+    },
+    {
+      "id": "19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL",
+      "title": "캐리어15_블랙_영상크롭_test5_정면+측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "77151",
+      "url": "https://drive.google.com/file/d/19JtIc7o6BjTSgq-K00aOTC_xD6uRPomL/view?usp=drivesdk",
+      "parent_ids": [
+        "1DwSoO__8FJIH9MCitbwl66iHuz6RUWJp"
+      ]
+    },
+    {
+      "id": "1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc",
+      "title": "캐리어14_블랙_영상크롭_test4_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "61403",
+      "url": "https://drive.google.com/file/d/1ByGCQodpRR0-xwvfdy-LNiegJPz8r-Kc/view?usp=drivesdk",
+      "parent_ids": [
+        "1czViRcr6kGUZlSQc6Oa60wbG5hLvcAKI"
+      ]
+    },
+    {
+      "id": "1yEZjosGXatjufWuVwj4gHxTj_81lL2wd",
+      "title": "캐리어14_블랙_영상크롭_test4_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "70900",
+      "url": "https://drive.google.com/file/d/1yEZjosGXatjufWuVwj4gHxTj_81lL2wd/view?usp=drivesdk",
+      "parent_ids": [
+        "1czViRcr6kGUZlSQc6Oa60wbG5hLvcAKI"
+      ]
+    },
+    {
+      "id": "1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq",
+      "title": "캐리어14_블랙_영상크롭_test4_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "70292",
+      "url": "https://drive.google.com/file/d/1SK7HKvmrBjSypUd8iuHthL8XGiltOHSq/view?usp=drivesdk",
+      "parent_ids": [
+        "1czViRcr6kGUZlSQc6Oa60wbG5hLvcAKI"
+      ]
+    },
+    {
+      "id": "16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4",
+      "title": "캐리어13_그레이_영상크롭_test3_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "69053",
+      "url": "https://drive.google.com/file/d/16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4/view?usp=drivesdk",
+      "parent_ids": [
+        "11yvOh4S28VOcFwp_yD42H6ciOl8WSFkY"
+      ]
+    },
+    {
+      "id": "1q2zHY5ChSqBGNJAgDUDZ7DOqrAMsZY4A",
+      "title": "캐리어13_그레이_영상크롭_test3_후면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "60884",
+      "url": "https://drive.google.com/file/d/1q2zHY5ChSqBGNJAgDUDZ7DOqrAMsZY4A/view?usp=drivesdk",
+      "parent_ids": [
+        "11yvOh4S28VOcFwp_yD42H6ciOl8WSFkY"
+      ]
+    },
+    {
+      "id": "1FvxfAFwlTMlK0LtcTA9HdwdxcjAsH5cP",
+      "title": "캐리어13_그레이_영상크롭_test3_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "76866",
+      "url": "https://drive.google.com/file/d/1FvxfAFwlTMlK0LtcTA9HdwdxcjAsH5cP/view?usp=drivesdk",
+      "parent_ids": [
+        "11yvOh4S28VOcFwp_yD42H6ciOl8WSFkY"
+      ]
+    },
+    {
+      "id": "11XKqpA38a_qwmU5w3H8odYYM2C7HbI_m",
+      "title": "캐리어12_다크그레이_영상크롭_test2_측면+상단_02.jpg",
+      "mime_type": "image/jpeg",
+      "size": "60854",
+      "url": "https://drive.google.com/file/d/11XKqpA38a_qwmU5w3H8odYYM2C7HbI_m/view?usp=drivesdk",
+      "parent_ids": [
+        "1S-v_M1w8TWMiBAXpQ7RF7igqz-O02LYZ"
+      ]
+    },
+    {
+      "id": "1ZgQkid3N4xyUVJVPVOz0w5WDrougVTA-",
+      "title": "캐리어12_다크그레이_영상크롭_test2_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "62129",
+      "url": "https://drive.google.com/file/d/1ZgQkid3N4xyUVJVPVOz0w5WDrougVTA-/view?usp=drivesdk",
+      "parent_ids": [
+        "1S-v_M1w8TWMiBAXpQ7RF7igqz-O02LYZ"
+      ]
+    },
+    {
+      "id": "1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58",
+      "title": "캐리어12_다크그레이_영상크롭_test2_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "64675",
+      "url": "https://drive.google.com/file/d/1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58/view?usp=drivesdk",
+      "parent_ids": [
+        "1S-v_M1w8TWMiBAXpQ7RF7igqz-O02LYZ"
+      ]
+    },
+    {
+      "id": "1M4m93QlxmXOoiRc4QddteLV5yU3X7yZk",
+      "title": "캐리어20_화이트_영상크롭_test10_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "57204",
+      "url": "https://drive.google.com/file/d/1M4m93QlxmXOoiRc4QddteLV5yU3X7yZk/view?usp=drivesdk",
+      "parent_ids": [
+        "1wsWH7D0u5bTadPIVpT6rSPSMMSzQt9d_"
+      ]
+    },
+    {
+      "id": "14Vlk1pLOfZeEQx6P48cWZnNt_Df1ap8p",
+      "title": "캐리어20_화이트_영상크롭_test10_넓은면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "68054",
+      "url": "https://drive.google.com/file/d/14Vlk1pLOfZeEQx6P48cWZnNt_Df1ap8p/view?usp=drivesdk",
+      "parent_ids": [
+        "1wsWH7D0u5bTadPIVpT6rSPSMMSzQt9d_"
+      ]
+    },
+    {
+      "id": "1Y4mBd5z5VKUFEwZAoLMlE6RR5eX-WAwJ",
+      "title": "캐리어20_화이트_영상크롭_test10_넓은면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "53163",
+      "url": "https://drive.google.com/file/d/1Y4mBd5z5VKUFEwZAoLMlE6RR5eX-WAwJ/view?usp=drivesdk",
+      "parent_ids": [
+        "1wsWH7D0u5bTadPIVpT6rSPSMMSzQt9d_"
+      ]
+    },
+    {
+      "id": "1kgIVEMRV0yFfxrVIvx-yKXzYb7hoS4qC",
+      "title": "캐리어08_그레이_영상크롭_test1_후면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "83872",
+      "url": "https://drive.google.com/file/d/1kgIVEMRV0yFfxrVIvx-yKXzYb7hoS4qC/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1_4PCXouw_sDdLh22oBWjaGbAj_PdImKU",
+      "title": "캐리어08_그레이_영상크롭_test1_정면+측면+상단_02.jpg",
+      "mime_type": "image/jpeg",
+      "size": "80108",
+      "url": "https://drive.google.com/file/d/1_4PCXouw_sDdLh22oBWjaGbAj_PdImKU/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm",
+      "title": "캐리어08_그레이_영상크롭_test1_정면+측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "76516",
+      "url": "https://drive.google.com/file/d/1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "11rH2_KW3lgCL15sdqsXxpjJXh5tmZBgo",
+      "title": "캐리어11_민트_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3110405",
+      "url": "https://drive.google.com/file/d/11rH2_KW3lgCL15sdqsXxpjJXh5tmZBgo/view?usp=drivesdk",
+      "parent_ids": [
+        "13gj1jtFQ606P6uimnW3PGdLRdcazGc10"
+      ]
+    },
+    {
+      "id": "1ZB0pWVaNRqgzjQbvUA89Gz6_72kjgxAL",
+      "title": "캐리어11_민트_정면+측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3240713",
+      "url": "https://drive.google.com/file/d/1ZB0pWVaNRqgzjQbvUA89Gz6_72kjgxAL/view?usp=drivesdk",
+      "parent_ids": [
+        "13gj1jtFQ606P6uimnW3PGdLRdcazGc10"
+      ]
+    },
+    {
+      "id": "1kxISCRqm-N59CZfsFtFieszBSHHgvrkG",
+      "title": "캐리어11_민트_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3305973",
+      "url": "https://drive.google.com/file/d/1kxISCRqm-N59CZfsFtFieszBSHHgvrkG/view?usp=drivesdk",
+      "parent_ids": [
+        "13gj1jtFQ606P6uimnW3PGdLRdcazGc10"
+      ]
+    },
+    {
+      "id": "1Rr-7Rl5UjebP_hdkrkZrpxERqFJzLB-5",
+      "title": "캐리어11_민트_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3834590",
+      "url": "https://drive.google.com/file/d/1Rr-7Rl5UjebP_hdkrkZrpxERqFJzLB-5/view?usp=drivesdk",
+      "parent_ids": [
+        "13gj1jtFQ606P6uimnW3PGdLRdcazGc10"
+      ]
+    },
+    {
+      "id": "1XdRM2bmF7s-wBH63EKDNncQ3XuBw1D9D",
+      "title": "캐리어10_라벤더_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3136489",
+      "url": "https://drive.google.com/file/d/1XdRM2bmF7s-wBH63EKDNncQ3XuBw1D9D/view?usp=drivesdk",
+      "parent_ids": [
+        "17R5KjudOoxAIMXSkEWS1MM88d5A_JFfV"
+      ]
+    },
+    {
+      "id": "1axPbrdknqHbD2h5oSoRae0H5SnLAMu5n",
+      "title": "캐리어10_라벤더_정면+측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3397148",
+      "url": "https://drive.google.com/file/d/1axPbrdknqHbD2h5oSoRae0H5SnLAMu5n/view?usp=drivesdk",
+      "parent_ids": [
+        "17R5KjudOoxAIMXSkEWS1MM88d5A_JFfV"
+      ]
+    },
+    {
+      "id": "11WNaOzrjo-IPoSCOZzSfEkJfzmtkvODy",
+      "title": "캐리어10_라벤더_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3377154",
+      "url": "https://drive.google.com/file/d/11WNaOzrjo-IPoSCOZzSfEkJfzmtkvODy/view?usp=drivesdk",
+      "parent_ids": [
+        "17R5KjudOoxAIMXSkEWS1MM88d5A_JFfV"
+      ]
+    },
+    {
+      "id": "1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J",
+      "title": "캐리어10_라벤더_후면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "4211534",
+      "url": "https://drive.google.com/file/d/1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J/view?usp=drivesdk",
+      "parent_ids": [
+        "17R5KjudOoxAIMXSkEWS1MM88d5A_JFfV"
+      ]
+    },
+    {
+      "id": "16yZ41wyDQYNgFLjvKH4RNlfg2dqPF1a4",
+      "title": "캐리어10_라벤더_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "4142392",
+      "url": "https://drive.google.com/file/d/16yZ41wyDQYNgFLjvKH4RNlfg2dqPF1a4/view?usp=drivesdk",
+      "parent_ids": [
+        "17R5KjudOoxAIMXSkEWS1MM88d5A_JFfV"
+      ]
+    },
+    {
+      "id": "1f_l55EUDqyP9WIaOtKElCaDnuOZ1ZGGl",
+      "title": "캐리어09_네이비_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3226225",
+      "url": "https://drive.google.com/file/d/1f_l55EUDqyP9WIaOtKElCaDnuOZ1ZGGl/view?usp=drivesdk",
+      "parent_ids": [
+        "1Yfp1jSkgnBVqoJGfMlnOJXoNpVwLBXPe"
+      ]
+    },
+    {
+      "id": "1Khhd2eO5XoFGGLgKVA9Lh28Jf_DWPExU",
+      "title": "캐리어09_네이비_측면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3265398",
+      "url": "https://drive.google.com/file/d/1Khhd2eO5XoFGGLgKVA9Lh28Jf_DWPExU/view?usp=drivesdk",
+      "parent_ids": [
+        "1Yfp1jSkgnBVqoJGfMlnOJXoNpVwLBXPe"
+      ]
+    },
+    {
+      "id": "16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM",
+      "title": "캐리어09_네이비_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3549627",
+      "url": "https://drive.google.com/file/d/16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM/view?usp=drivesdk",
+      "parent_ids": [
+        "1Yfp1jSkgnBVqoJGfMlnOJXoNpVwLBXPe"
+      ]
+    },
+    {
+      "id": "1abWbELZv7G5GT4D7FMXpuLK-SMEfJ33_",
+      "title": "캐리어08_그레이_후면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3803076",
+      "url": "https://drive.google.com/file/d/1abWbELZv7G5GT4D7FMXpuLK-SMEfJ33_/view?usp=drivesdk",
+      "parent_ids": [
+        "1hYDDXEtMV1a1I7T1hucNdOLlwhraUwRS"
+      ]
+    },
+    {
+      "id": "1E6cIpwJKYlQ0k077nZdW4dHAT4_si49r",
+      "title": "캐리어07_네이비_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "4367280",
+      "url": "https://drive.google.com/file/d/1E6cIpwJKYlQ0k077nZdW4dHAT4_si49r/view?usp=drivesdk",
+      "parent_ids": [
+        "1Tz3VXZdE9rDcGTmGwmZGuSEg-UzNdMLx"
+      ]
+    },
+    {
+      "id": "1nXvyq8Ubfl2XZUsYS4g2GzZPzRQlB0ym",
+      "title": "캐리어07_네이비_후면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "5281996",
+      "url": "https://drive.google.com/file/d/1nXvyq8Ubfl2XZUsYS4g2GzZPzRQlB0ym/view?usp=drivesdk",
+      "parent_ids": [
+        "1Tz3VXZdE9rDcGTmGwmZGuSEg-UzNdMLx"
+      ]
+    },
+    {
+      "id": "10xuu99HQbA6phdy9zgG3wlDG3H3OV0Or",
+      "title": "캐리어06_다크그레이_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "3933897",
+      "url": "https://drive.google.com/file/d/10xuu99HQbA6phdy9zgG3wlDG3H3OV0Or/view?usp=drivesdk",
+      "parent_ids": [
+        "15EfMYDXRwdm_618HdR2yrspw7NDlEPhL"
+      ]
+    },
+    {
+      "id": "1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z",
+      "title": "캐리어06_다크그레이_후면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "4158116",
+      "url": "https://drive.google.com/file/d/1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z/view?usp=drivesdk",
+      "parent_ids": [
+        "15EfMYDXRwdm_618HdR2yrspw7NDlEPhL"
+      ]
+    },
+    {
+      "id": "1t21aqKPo48FeUALeSCWerGt5js9CAIrR",
+      "title": "캐리어06_다크그레이_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "4512656",
+      "url": "https://drive.google.com/file/d/1t21aqKPo48FeUALeSCWerGt5js9CAIrR/view?usp=drivesdk",
+      "parent_ids": [
+        "15EfMYDXRwdm_618HdR2yrspw7NDlEPhL"
+      ]
+    },
+    {
+      "id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+      "title": "캐리어05_그레이_2사이즈_정면+상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "5552153",
+      "url": "https://drive.google.com/file/d/10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD/view?usp=drivesdk",
+      "parent_ids": [
+        "1S0hgHjLf5iPmDKI8uytB-EVUquMGdvnN"
+      ]
+    },
+    {
+      "id": "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE",
+      "title": "캐리어05_그레이_2사이즈_정면+측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "6278869",
+      "url": "https://drive.google.com/file/d/1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE/view?usp=drivesdk",
+      "parent_ids": [
+        "1S0hgHjLf5iPmDKI8uytB-EVUquMGdvnN"
+      ]
+    },
+    {
+      "id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "title": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "7255541",
+      "url": "https://drive.google.com/file/d/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6/view?usp=drivesdk",
+      "parent_ids": [
+        "1S0hgHjLf5iPmDKI8uytB-EVUquMGdvnN"
+      ]
+    },
+    {
+      "id": "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC",
+      "title": "캐리어05_그레이_2사이즈_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "7707986",
+      "url": "https://drive.google.com/file/d/1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC/view?usp=drivesdk",
+      "parent_ids": [
+        "1S0hgHjLf5iPmDKI8uytB-EVUquMGdvnN"
+      ]
+    },
+    {
+      "id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd",
+      "title": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2100165",
+      "url": "https://drive.google.com/file/d/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW",
+      "title": "캐리어05_네이비_2사이즈_상단_02.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2339262",
+      "url": "https://drive.google.com/file/d/1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83",
+      "title": "캐리어05_네이비_2사이즈_상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2280349",
+      "url": "https://drive.google.com/file/d/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs",
+      "title": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2514373",
+      "url": "https://drive.google.com/file/d/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp",
+      "title": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2686381",
+      "url": "https://drive.google.com/file/d/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu",
+      "title": "캐리어05_네이비_단독_상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "1842446",
+      "url": "https://drive.google.com/file/d/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1wejzbI7yo_QJc0u2brcSyiW296GEmuCz",
+      "title": "캐리어05_네이비_단독_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "1962234",
+      "url": "https://drive.google.com/file/d/1wejzbI7yo_QJc0u2brcSyiW296GEmuCz/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-",
+      "title": "캐리어05_네이비_단독_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2453456",
+      "url": "https://drive.google.com/file/d/1xpnXfsg2xi9Xj2NfZvFcC9LvqOoXGTE-/view?usp=drivesdk",
+      "parent_ids": [
+        "17nAEQH-F_bHSp4KCrB_zvAcqxXfJDNWU"
+      ]
+    },
+    {
+      "id": "1D9c5N9GUDlP1y_N6F6n6vSExyk8Q2D8E",
+      "title": "캐리어01_퍼플_상단_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2396990",
+      "url": "https://drive.google.com/file/d/1D9c5N9GUDlP1y_N6F6n6vSExyk8Q2D8E/view?usp=drivesdk",
+      "parent_ids": [
+        "1UgYa9WGiEOxEcShztpqcQ-DLfRnk4tJJ"
+      ]
+    },
+    {
+      "id": "1HLRh2-rbU_lXP0Nn5zBfCJHNuHtg-Cwd",
+      "title": "캐리어01_퍼플_측면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2245928",
+      "url": "https://drive.google.com/file/d/1HLRh2-rbU_lXP0Nn5zBfCJHNuHtg-Cwd/view?usp=drivesdk",
+      "parent_ids": [
+        "1UgYa9WGiEOxEcShztpqcQ-DLfRnk4tJJ"
+      ]
+    },
+    {
+      "id": "1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2",
+      "title": "캐리어01_퍼플_정면_01.jpg",
+      "mime_type": "image/jpeg",
+      "size": "2296795",
+      "url": "https://drive.google.com/file/d/1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2/view?usp=drivesdk",
+      "parent_ids": [
+        "1UgYa9WGiEOxEcShztpqcQ-DLfRnk4tJJ"
+      ]
+    }
+  ]
+}
