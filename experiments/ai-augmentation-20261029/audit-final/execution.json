@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-10-29T15:09:22.314683+00:00",
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "python": "3.12.14",
+  "model_forward_executed": false,
+  "status": "audit_passed_no_inference",
+  "inference_complete": false,
+  "training_steps": 0,
+  "packages": {
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.1",
+    "safetensors": "0.8.0"
+  },
+  "processor": "Prepared object crop/padding per manifest; main.py EXIF-RGB, bicubic short-side 256, center224, ImageNet normalization",
+  "code_sha256": {
+    "main.py": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b",
+    "augmentation_data.py": "70b50b37871d106fc9e5255fc04ceb44e37a2623f99d71891838124a91e5bcf7",
+    "augmentation_metrics.py": "67d5b597b471854c7bb26c629fa50c86741a5eb84f8694cacd99505ced365ab0",
+    "compare_augmentation.py": "cc911e21cc158e98c32a89b082872d65bbe34c03e0b7a687f20f9050f439fc8b"
+  },
+  "query_protocol": "source_disjoint_exploratory",
+  "finished_utc": "2026-10-29T15:09:25.568326+00:00"
+}

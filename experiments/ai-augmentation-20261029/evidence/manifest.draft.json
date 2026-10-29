@@ -1,0 +1,907 @@
+{
+  "schema_version": 1,
+  "protocol_reviewed": false,
+  "image_root": "../../../datasets/ai-augmentation-20261029",
+  "images": [
+    {
+      "image_id": "S01",
+      "carrier_id": "MC_001",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S01.png",
+      "sha256": "210d3a027928f0723d4366ba142cba5f619eb271e8c328f4b42b378b1c3a0404",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2",
+      "drive_url": "https://drive.google.com/file/d/1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1X41tdW-O-cnz2v58H3ytOByFrr_bpUv2--single.png"
+    },
+    {
+      "image_id": "S02",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S02.png",
+      "sha256": "9cba68373e67a60ec6c4fa61bbcacf103f78937b1035bf1179f83ee64808531a",
+      "identity_verified": true,
+      "capture_id": "unverified",
+      "source_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+      "drive_url": "https://drive.google.com/file/d/10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD--large.png"
+    },
+    {
+      "image_id": "S03",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S03.png",
+      "sha256": "6c563881a584118a61b409212c089ed372358fa62097764c6c562dea017df7ba",
+      "identity_verified": true,
+      "capture_id": "unverified",
+      "source_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "drive_url": "https://drive.google.com/file/d/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png"
+    },
+    {
+      "image_id": "S04",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S04.png",
+      "sha256": "6c7ed1cbca1ed69f3bfbcd494c23c1925e8528544e3e651fb89e1c899ad6b521",
+      "identity_verified": true,
+      "capture_id": "unverified",
+      "source_id": "11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83",
+      "drive_url": "https://drive.google.com/file/d/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/11FPeMU7MM3XzW8W5SgHiUYuJ3a804q83--large.png"
+    },
+    {
+      "image_id": "S05",
+      "carrier_id": "MC_006",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S05.png",
+      "sha256": "b88c24133fecbb320c988fb23d76928cb2835a01ab904a300d120831a9350fbc",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z",
+      "drive_url": "https://drive.google.com/file/d/1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1ue5THt89hPYyxIA3_CB25xm6yQvWSF0z--single.png"
+    },
+    {
+      "image_id": "S06",
+      "carrier_id": "MC_008",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S06.png",
+      "sha256": "f57243088e7a0892d6d690e25d98a2e9c0ab273ed8b8c273661d79ffccdb470e",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm",
+      "drive_url": "https://drive.google.com/file/d/1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1FNVbxM2tiW3KQpEYnGAtxlaEFhEwnDXm--single.png"
+    },
+    {
+      "image_id": "S07",
+      "carrier_id": "MC_009",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S07.png",
+      "sha256": "c9ba0d65198313bd81e9fa36fe96e0b0a73e4ab6e7086f807921df0a7eaec519",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM",
+      "drive_url": "https://drive.google.com/file/d/16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/16XQuKKFx6uRcZQlOmByQhtl-Zk-BxTIM--single.png"
+    },
+    {
+      "image_id": "S08",
+      "carrier_id": "MC_010",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S08.png",
+      "sha256": "eb75cbadbaef7341c08d6ac14820e57924665c796a2cd07503fd35565967fde8",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J",
+      "drive_url": "https://drive.google.com/file/d/1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1kZpPmuxUnqaiKtQomN2P3Y0X7OstIz6J--single.png"
+    },
+    {
+      "image_id": "S09",
+      "carrier_id": "MC_012",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S09.png",
+      "sha256": "b19f6779cc65c8a277583dbb68b0f571a8bcd271745af295d32f3b3b4d59e974",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58",
+      "drive_url": "https://drive.google.com/file/d/1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1IMgh-ZHtE9SBKy37Ref63yHp6vD0qe58--single.png"
+    },
+    {
+      "image_id": "S10",
+      "carrier_id": "MC_013",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S10.png",
+      "sha256": "e8672f900d0ab469fd721d31014cab5ee7466b9d4a1af94363536a43da5096fc",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4",
+      "drive_url": "https://drive.google.com/file/d/16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/16SwCCAuZqbH6JT0B1xvbQJxqg6iT5hN4--single.png"
+    },
+    {
+      "image_id": "S11",
+      "carrier_id": "MC_014_015_BLACK_SOFT",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S11.png",
+      "sha256": "42f08fa7428e3aa578065a5254f7bd413a4e3a6aed336bf2e05b4612fb507be9",
+      "identity_verified": true,
+      "capture_id": "unverified",
+      "source_id": "1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og",
+      "drive_url": "https://drive.google.com/file/d/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1x0NTp-pWn5_os6JpGeP9BqBxtUeYX1Og--single.png"
+    },
+    {
+      "image_id": "S12",
+      "carrier_id": "MC_016",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S12.png",
+      "sha256": "9da811df323b4ee00bd2fce6f34e8469bfd712ea66091a9b6207a7c210883695",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR",
+      "drive_url": "https://drive.google.com/file/d/1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR--single.png"
+    },
+    {
+      "image_id": "S13",
+      "carrier_id": "MC_017",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S13.png",
+      "sha256": "4723c482cd41ba2da1e803dff9bf3fde6620b78852a4104fcb39afe1f6f9ab65",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI",
+      "drive_url": "https://drive.google.com/file/d/1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1BNm4wtXRYsHuWCauYyAsTJUJQoBzyZQI--single.png"
+    },
+    {
+      "image_id": "S14",
+      "carrier_id": "MC_018",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S14.png",
+      "sha256": "ef97d79d05d799942914abaca182bb32ba8bbb51d72bc02522a52527c30e5a11",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm",
+      "drive_url": "https://drive.google.com/file/d/1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1AZCusw1xBZOAj_97eK-5DWsknG1ZajNm--single.png"
+    },
+    {
+      "image_id": "S15",
+      "carrier_id": "MC_019",
+      "role": "gallery",
+      "kind": "real",
+      "path": "real/S15.png",
+      "sha256": "6f8d669d0a6e0b4709763e9ef684f19d18b2e288e14308fb9c95e03ca545227f",
+      "identity_verified": false,
+      "capture_id": "unverified",
+      "source_id": "1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t",
+      "drive_url": "https://drive.google.com/file/d/1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t/view?usp=drivesdk",
+      "restore_from": "/Users/junu/Documents/ChatGPT/MyCarrier/datasets/selfshot-reid/derived/990531f1b53b3054add4/1u1B9n2kKs8wiUq__7B2hjZ_pXQLmyp5t--single.png"
+    },
+    {
+      "image_id": "S01-A",
+      "carrier_id": "MC_001",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S01-A.png",
+      "sha256": "79f98f5a5f0c5237ad2bbdad5127487c613a2c91623cdbd67276dce52b9fc3c7",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S01"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-378a7de5-b3df-44b7-9c39-aeab6e8b7440.png"
+    },
+    {
+      "image_id": "S01-B",
+      "carrier_id": "MC_001",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S01-B.png",
+      "sha256": "845e86f7fe3826f0f75343bfda5879d7cd985aa09f698deebd52f26c8bd5ce88",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S01"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-55807fc6-caba-43dc-b7d2-8c7e3e3c20ea.png"
+    },
+    {
+      "image_id": "S01-C",
+      "carrier_id": "MC_001",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S01-C.png",
+      "sha256": "b01ccda510df4f6800b9689a9394e24426ca678de4810861710af9d1ba9e21a5",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S01"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-174dbd5f-2893-411c-8b08-f99e5827c1ed.png"
+    },
+    {
+      "image_id": "S02-A",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S02-A.png",
+      "sha256": "f2cc8e5d1c4ad26e1816b4b58ec2db4fc4667d161edae3070f6836a40e4124db",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S02"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-293047b6-c7a4-4665-b5b4-ad6038d2a6ee.png"
+    },
+    {
+      "image_id": "S02-B",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S02-B.png",
+      "sha256": "94a40ff65c9951713fef247fc3773e82b4414bd55aedea645c8ec56c5e98e647",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S02"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-930febff-1284-47bc-b879-46dd376ea643.png"
+    },
+    {
+      "image_id": "S02-C",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S02-C.png",
+      "sha256": "1d4a924d986d0d71a6734f0541a5d36fc406bcfc1a4c649f48e9ecb3ca385105",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S02"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-e1724eaf-8023-4eb6-b327-3f60a48c0cf6.png"
+    },
+    {
+      "image_id": "S03-A",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S03-A.png",
+      "sha256": "e2955611bad4ac27f04117e6e4439499786addce6a965143dac734410969a9c2",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S03"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-b8450215-02dd-48d4-89e4-856997a9da69.png"
+    },
+    {
+      "image_id": "S03-B",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S03-B.png",
+      "sha256": "a77dfcf382592ad28ad776538aeaadc3f285def101dca9c1a589c1ee635b476d",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S03"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-5c84ed82-92bb-4222-a119-903cc38b60a2.png"
+    },
+    {
+      "image_id": "S03-C",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S03-C.png",
+      "sha256": "ecb9454682988b0d043edd3dc6b2691d3d105d2712f78c8835f829424250a4e6",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S03"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-a2a9d36f-d401-4171-90be-ecd93193a05a.png"
+    },
+    {
+      "image_id": "S04-A",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S04-A.png",
+      "sha256": "06260f8825a6e154c09e79bac77147053283c53af4506180dac99a81357d268f",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S04"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-30ae95e4-0e14-4e61-a1db-cfbbe5171415.png"
+    },
+    {
+      "image_id": "S04-B",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S04-B.png",
+      "sha256": "8f20d1a51e1a8fc326e8e704fc1805ac99acb934cc95ec12864658ea4c8e9d65",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S04"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-39ed4be8-dd80-49f1-9d7f-315924e7981f.png"
+    },
+    {
+      "image_id": "S04-C",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S04-C.png",
+      "sha256": "2048fc67aafa3895c81e67e484539675ada53090c4bf0fb703e276dd832d1769",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S04"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-a2275b00-c00d-4ce0-ad71-73dd59ce6c2b.png"
+    },
+    {
+      "image_id": "S05-A",
+      "carrier_id": "MC_006",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S05-A.png",
+      "sha256": "497974866839ea4ce62fadefbfa8ff6573ac4624d71dd214e0236346d61325b0",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S05"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-05cfd014-72e0-4355-9340-e0fabf1bb3f6.png"
+    },
+    {
+      "image_id": "S05-B",
+      "carrier_id": "MC_006",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S05-B.png",
+      "sha256": "998759132546ae6e05637340811e1a2b9d0d99ca6bad1eb1678f3d435574aba9",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S05"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-69411d4b-d060-4438-b07c-7315be303640.png"
+    },
+    {
+      "image_id": "S05-C",
+      "carrier_id": "MC_006",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S05-C.png",
+      "sha256": "25d17a77cae844d5d9745ee5e7b55c21aa943b0ef9f8ee3d983ea3d21bfc381b",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S05"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-0f4acaec-f6a6-4b86-a1a7-f53ad0b901a2.png"
+    },
+    {
+      "image_id": "S06-A",
+      "carrier_id": "MC_008",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S06-A.png",
+      "sha256": "741d20fee2f5065b01324e0074957c4ce053b0cb35d87dcf463f04eacaec6de5",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S06"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-c50db899-2111-4656-9a63-14036fe53549.png"
+    },
+    {
+      "image_id": "S06-B",
+      "carrier_id": "MC_008",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S06-B.png",
+      "sha256": "8400d383883259cd3325e0f7a99ddc50d6d8286a50380954793e9e6f9525f8fe",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S06"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-1defd339-fbdf-4e04-a5d1-4c341c1d0fc2.png"
+    },
+    {
+      "image_id": "S06-C",
+      "carrier_id": "MC_008",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S06-C.png",
+      "sha256": "3711393071932aa719611dcf518d4ccbebbba49ac42e1b0fb852548021212383",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S06"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-4eddc256-3ddc-4845-8682-8231629904f9.png"
+    },
+    {
+      "image_id": "S07-A",
+      "carrier_id": "MC_009",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S07-A.png",
+      "sha256": "58029a210bfaa3cf4d7c5985e5e88008d3c9103f0c883e879ba3a6a1758bc87e",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S07"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-ccb30695-ca85-4bfd-a70b-64e519c63ef6.png"
+    },
+    {
+      "image_id": "S07-B",
+      "carrier_id": "MC_009",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S07-B.png",
+      "sha256": "1e2d5144ae3a84b13a810fffe51f77347bad1a36a6cc3fdd5ee1abe3a103b472",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S07"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-0570e058-2f74-4605-ad3f-014186c08109.png"
+    },
+    {
+      "image_id": "S07-C",
+      "carrier_id": "MC_009",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S07-C.png",
+      "sha256": "5e9aca4fa4f486afeeaa26225a366c5566349b0d710601107e4080a6f4e754dd",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S07"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-44b1b0f7-d9db-4bec-bed4-c00da7e7c3a0.png"
+    },
+    {
+      "image_id": "S08-A",
+      "carrier_id": "MC_010",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S08-A.png",
+      "sha256": "27a4733e055164284c2e2cb4785ff79c3784a8d03d17bd5cccc36666e855efb0",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S08"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-71f45228-27de-4f52-8dc6-989916e4d603.png"
+    },
+    {
+      "image_id": "S08-B",
+      "carrier_id": "MC_010",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S08-B.png",
+      "sha256": "543f2ba35dce3400fca0eaff7ecebf3c6d837d9a66054438d9195108c27bac4b",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S08"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-f4da50bb-3e7c-47fc-8abb-c0b85651faeb.png"
+    },
+    {
+      "image_id": "S08-C",
+      "carrier_id": "MC_010",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S08-C.png",
+      "sha256": "d565be4b3a04aa3be08339199d02cbb3594ce51bf5436601387027524a7af212",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S08"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-a6e0a8d3-484e-4533-8f14-8b796c61216a.png"
+    },
+    {
+      "image_id": "S09-A",
+      "carrier_id": "MC_012",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S09-A.png",
+      "sha256": "a5eaf36d98250b2303bd660820a101b759faedb2a95604934b8dd201e64800be",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S09"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-1d4a02a0-1676-4726-9c4f-14dea2ca4975.png"
+    },
+    {
+      "image_id": "S09-B",
+      "carrier_id": "MC_012",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S09-B.png",
+      "sha256": "9a3b957e3fefd0afb27a7e11498281a1190b8ca72e6ed954113a1128e244f200",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S09"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-ddd5d1e5-0bc4-46e3-8378-6f8e88a187ab.png"
+    },
+    {
+      "image_id": "S09-C",
+      "carrier_id": "MC_012",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S09-C.png",
+      "sha256": "2a033cb2ed107cb0ceb0a83590c35edad86465cac71c4c6092a39032eabb9b69",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S09"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-5282b4b1-1d7a-4d64-b761-1e85b50869cc.png"
+    },
+    {
+      "image_id": "S10-A",
+      "carrier_id": "MC_013",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S10-A.png",
+      "sha256": "ef1eaa4eef72faa904fdade122c8efdf823ef3cb9073bb4af9d06949a40dca35",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S10"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-36995321-4dc4-407e-98cd-a2dd068853c0.png"
+    },
+    {
+      "image_id": "S10-B",
+      "carrier_id": "MC_013",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S10-B.png",
+      "sha256": "d8a37b786b836202f798cde696a5fcd7052fe7e2495663f5b632961bfac25098",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S10"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-ad1942a4-1354-4c4e-8363-e5774bc4c638.png"
+    },
+    {
+      "image_id": "S10-C",
+      "carrier_id": "MC_013",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S10-C.png",
+      "sha256": "30c1c2556aaf2fc44f80029d0f846cc3048ddf6827f98e4d8d327b21f128cc80",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S10"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-34c8c1a7-87d3-4d31-8e89-e91dfc93503b.png"
+    },
+    {
+      "image_id": "S11-A",
+      "carrier_id": "MC_014_015_BLACK_SOFT",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S11-A.png",
+      "sha256": "f122c328abf699ad5d737167a6c4a149f1d088a9d3dcc017cac1852d488750a4",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S11"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-7c625b8d-0ee4-4e91-ad0a-ba2a50d315c5.png"
+    },
+    {
+      "image_id": "S11-B",
+      "carrier_id": "MC_014_015_BLACK_SOFT",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S11-B.png",
+      "sha256": "9de0a21e5a95031dc2d5240d4bd9c2ff455e61b8ac4f0bddb9bde4804c9c278b",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S11"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-cd70e149-38e5-4420-a4d0-cfd3142d8393.png"
+    },
+    {
+      "image_id": "S11-C",
+      "carrier_id": "MC_014_015_BLACK_SOFT",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S11-C.png",
+      "sha256": "d696147bb7af45d48089c2b6ad12600631b915ee081e688529035e7281179919",
+      "identity_verified": true,
+      "generation_reference_ids": [
+        "S11"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-332da12b-a503-4ce4-a6b5-ee3340a84138.png"
+    },
+    {
+      "image_id": "S12-A",
+      "carrier_id": "MC_016",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S12-A.png",
+      "sha256": "07a89ea045655e471d5e33a931f78cd95078bfd035da0482a7c16aba72e40b5d",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S12"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-54615fcb-599e-4d1a-a226-652d9b371e61.png"
+    },
+    {
+      "image_id": "S12-B",
+      "carrier_id": "MC_016",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S12-B.png",
+      "sha256": "397ddd7c2bcb301f679c20f7dc9500b0ab33011bc7db334e6d67eec0ddf820a6",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S12"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-f9d7bcec-8ab1-48dd-9132-1a4490746dff.png"
+    },
+    {
+      "image_id": "S12-C",
+      "carrier_id": "MC_016",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S12-C.png",
+      "sha256": "8ef5bc76dd9d1589a6a2f1377d50cbc4e1d3615d0bda59e81cfe23ad3bb11918",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S12"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-73496b3a-d42f-4e4a-baf2-9c2b42cde18d.png"
+    },
+    {
+      "image_id": "S13-A",
+      "carrier_id": "MC_017",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S13-A.png",
+      "sha256": "b9b78a60daecdb8f67805153a07ffaa6cd8a5ad8fc127417ab87afe18fba463f",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S13"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-945d7c11-2bd1-4005-9b23-09ad87dce359.png"
+    },
+    {
+      "image_id": "S13-B",
+      "carrier_id": "MC_017",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S13-B.png",
+      "sha256": "f51e9af099c688c410c88356438de03376fbf2fe101a981ce03876f4c4ea5788",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S13"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-43282a3e-f630-4054-a31e-777f3b723e27.png"
+    },
+    {
+      "image_id": "S13-C",
+      "carrier_id": "MC_017",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S13-C.png",
+      "sha256": "82a54296e163da82aa7d2e2b4b01082841c86086e97a52a5b09089510f1107bd",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S13"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-c20ca5f3-c967-4b99-b99a-343c86c3dafc.png"
+    },
+    {
+      "image_id": "S14-A",
+      "carrier_id": "MC_018",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S14-A.png",
+      "sha256": "7d462e2e32e9154b7d3aaf8d6d3d444e1d4d9b30f19a8b417bb5a2ba7aafe51e",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S14"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-6429f10c-f360-41ae-af7e-997b3a5ddfe9.png"
+    },
+    {
+      "image_id": "S14-B",
+      "carrier_id": "MC_018",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S14-B.png",
+      "sha256": "f5a945bbd62e2186bf4fcd623ebdf5001c51f36d5467643bfb1b700efbe49997",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S14"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-22ed0988-ec2e-4756-9352-c9fbe4b28848.png"
+    },
+    {
+      "image_id": "S14-C",
+      "carrier_id": "MC_018",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S14-C.png",
+      "sha256": "998a36f322ee7ca6e9b192390198723d40670713ad85bded00258dd3814b11e0",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S14"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-0c6a8559-777e-4d1c-8c30-589eb3440bfd.png"
+    },
+    {
+      "image_id": "S15-A",
+      "carrier_id": "MC_019",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S15-A.png",
+      "sha256": "87b7524db93e37e400c466dbd14cb3158a0e3171d977009837c767377284f1cc",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S15"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-2c9d6c65-1022-40df-a2d3-8a0437aabd17.png"
+    },
+    {
+      "image_id": "S15-B",
+      "carrier_id": "MC_019",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S15-B.png",
+      "sha256": "98bbea0d3b0c54be2680886079fc7ef25d99a4298d53020f631542b02e472f95",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S15"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-39bf9357-3f67-4bb8-9a01-1b7411127531.png"
+    },
+    {
+      "image_id": "S15-C",
+      "carrier_id": "MC_019",
+      "role": "ai",
+      "kind": "ai",
+      "path": "ai/S15-C.png",
+      "sha256": "86bc6d5add8d487e0f9218eb74fabe7622788d66164c40091719aaf4f03bb890",
+      "identity_verified": false,
+      "generation_reference_ids": [
+        "S15"
+      ],
+      "lineage_complete": true,
+      "restore_from": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-81a80a28-c5c4-4f4a-9ee9-e01e0dda4046.png"
+    },
+    {
+      "image_id": "test6-1_00040",
+      "carrier_id": "MC_016",
+      "role": "query",
+      "kind": "real",
+      "path": "query/test6-1_00040.jpg",
+      "sha256": "e2751a358a32e9046f21046487ce1f5563267b4f23a6c7d83f8acd41d3c257b7",
+      "identity_verified": false,
+      "capture_id": "test6-1.mp4",
+      "source_id": "test6-1_00040",
+      "independence_verified": true,
+      "restore_from": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00040.jpg",
+      "evidence": "Archival user-confirmed test6/test6-1 separate recording; global distinctness still pending"
+    },
+    {
+      "image_id": "test6-1_00093",
+      "carrier_id": "MC_016",
+      "role": "query",
+      "kind": "real",
+      "path": "query/test6-1_00093.jpg",
+      "sha256": "f6b0a895b30eeb34fc89bc074d821f4234385e7bc4560919270793692a03ceac",
+      "identity_verified": false,
+      "capture_id": "test6-1.mp4",
+      "source_id": "test6-1_00093",
+      "independence_verified": true,
+      "restore_from": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00093.jpg",
+      "evidence": "Archival user-confirmed test6/test6-1 separate recording; global distinctness still pending"
+    },
+    {
+      "image_id": "test6-1_00146",
+      "carrier_id": "MC_016",
+      "role": "query",
+      "kind": "real",
+      "path": "query/test6-1_00146.jpg",
+      "sha256": "2fc5b8af11c5fe121af0f326d9b750fa4f1fb283de173fbb3bfd94605fa1ab0b",
+      "identity_verified": false,
+      "capture_id": "test6-1.mp4",
+      "source_id": "test6-1_00146",
+      "independence_verified": true,
+      "restore_from": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00146.jpg",
+      "evidence": "Archival user-confirmed test6/test6-1 separate recording; global distinctness still pending"
+    },
+    {
+      "image_id": "test6-1_00199",
+      "carrier_id": "MC_016",
+      "role": "query",
+      "kind": "real",
+      "path": "query/test6-1_00199.jpg",
+      "sha256": "6e06b04a24fb8a25e3f241e21b928147b088b854d8390e87b748ecdf2385bd32",
+      "identity_verified": false,
+      "capture_id": "test6-1.mp4",
+      "source_id": "test6-1_00199",
+      "independence_verified": true,
+      "restore_from": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00199.jpg",
+      "evidence": "Archival user-confirmed test6/test6-1 separate recording; global distinctness still pending"
+    },
+    {
+      "image_id": "test6-1_00238",
+      "carrier_id": "MC_016",
+      "role": "query",
+      "kind": "real",
+      "path": "query/test6-1_00238.jpg",
+      "sha256": "45901aefcd0e5872d3b54ab326c8c2266ce2ee3783280dc65ef21d043f962346",
+      "identity_verified": false,
+      "capture_id": "test6-1.mp4",
+      "source_id": "test6-1_00238",
+      "independence_verified": true,
+      "restore_from": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00238.jpg",
+      "evidence": "Archival user-confirmed test6/test6-1 separate recording; global distinctness still pending"
+    }
+  ],
+  "notes": [
+    "Restore plan only; not approved evaluation data.",
+    "Confirm global physical IDs, real capture sources, and all reference lineage before execution.",
+    "Review/re-freeze identical object crop protocol across real/AI; historical crop SHA does not apply after edits."
+  ]
+}

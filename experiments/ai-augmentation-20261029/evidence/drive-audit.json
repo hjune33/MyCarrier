@@ -1,0 +1,87 @@
+{
+  "observed_date": "2026-10-29",
+  "root_url": "https://drive.google.com/drive/folders/1ahliT3jK5Zlo6y09JAUC4pXM9VfGnPoW",
+  "collection_method": "Google Drive connector fetch root and all27 direct carrier folders; each listing smaller than100 children; no binary image download in this audit",
+  "folder_count": 27,
+  "image_file_count": 107,
+  "mime_counts": {
+    "image/heic": 32,
+    "image/jpeg": 75
+  },
+  "duplicate_titles": [
+    {
+      "key": "캐리어21_베이지_레드포인트::캐리어21_베이지_정면+상단_01.HEIC",
+      "ids": [
+        "1nQplKPTg56A1gScSdhpHYdwGLQaTqvUl",
+        "1rwUF2DpTiFMErtgFrbsWt2WPBNWyHXAb"
+      ]
+    }
+  ],
+  "limitations": [
+    "Metadata inspection alone does not establish actual image identity or pixel duplication.",
+    "Creation/modification times are Drive times, not independent capture-session proof.",
+    "No full generated images discovered; all107 carrier filenames indicate real photos/video crops, not independently verified semantics.",
+    "Folder numeric05 exists twice and mixes large/small physical suitcases; explicit physical identity mapping required.",
+    "Different HEIC IDs share one filename in carrier21; bytes not downloaded, duplication unknown."
+  ],
+  "prior_ai_source_id_check": {
+    "total": 15,
+    "matched_ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "missing_ids": [],
+    "note": "Drive metadata IDs matched; bytes not downloaded or hash-revalidated."
+  },
+  "searches": [
+    {
+      "query": "ai-regeneration",
+      "n_results": 0,
+      "error": false
+    },
+    {
+      "query": "S01-A",
+      "n_results": 0,
+      "error": false
+    },
+    {
+      "query": "generated",
+      "n_results": 1,
+      "error": false
+    },
+    {
+      "query": "캐리어",
+      "n_results": 26,
+      "error": false
+    },
+    {
+      "query": "생성",
+      "n_results": 5,
+      "error": false
+    },
+    {
+      "query": "trashed = false and (mimeType = 'image/png' or name contains 'S01' or name contains 'AI')",
+      "n_results": 3,
+      "error": false
+    },
+    {
+      "query": "trashed = false and (name contains 'AI' or name contains '생성' or name contains 'regeneration' or name contains 'MyCarrier')",
+      "n_results": 0,
+      "error": false
+    }
+  ],
+  "download_status_at_initial_audit": "Metadata only;9 originals subsequently downloaded and SHA-verified in live preparation"
+}

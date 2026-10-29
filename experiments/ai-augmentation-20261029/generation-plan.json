@@ -1,0 +1,27 @@
+{
+  "frozen_before_inference": true,
+  "n_jobs": 4,
+  "selection_policy": "One image per confirmed ID from baseline A only. No query/control images supplied. No score-driven retries.",
+  "jobs": [
+    {
+      "id": "MC_005_GRAY_LARGE_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/MC_005_GRAY_LARGE_gallery.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation image of the SINGLE suitcase in the supplied reference. This is a reference-preserving luggage re-identification experiment. Preserve this particular suitcase's metallic gray shell, fine diagonal texture, brown zipper/trim, DELSEY round brown center badge, seam layout, handle and wheels, proportions and visible individual details. Preserve the yellow DELSEY PARIS hanging tag. Do not substitute a different suitcase, do not change its size variant or add accessories. Remove neighboring suitcases and shopping boxes. Show this suitcase alone in a quiet airport arrivals hall with soft daylight and a modest 20-degree horizontal viewpoint change relative to the reference. Keep the entire suitcase visible with its orientation matching the reference, centered with a small surrounding margin; no person, no occlusion, no text overlays, no collage. Infer hidden parts conservatively; do not claim unseen geometry is ground truth. Generate a single normal photograph."
+    },
+    {
+      "id": "MC_005_GRAY_SMALL_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/MC_005_GRAY_SMALL_gallery.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation image of the SINGLE suitcase in the supplied reference. This is a reference-preserving luggage re-identification experiment. Preserve this particular suitcase's metallic gray shell, fine diagonal texture, brown zipper/trim, DELSEY round brown center badge, seam layout, handle and wheels, proportions and visible individual details.  Do not substitute a different suitcase, do not change its size variant or add accessories. Remove neighboring suitcases and shopping boxes. Show this suitcase alone in a quiet airport arrivals hall with soft daylight and a modest 20-degree horizontal viewpoint change relative to the reference. Keep the entire suitcase visible with its orientation matching the reference, centered with a small surrounding margin; no person, no occlusion, no text overlays, no collage. Infer hidden parts conservatively; do not claim unseen geometry is ground truth. Generate a single normal photograph."
+    },
+    {
+      "id": "MC_005_NAVY_LARGE_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/MC_005_NAVY_LARGE_gallery.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation image of the SINGLE suitcase in the supplied reference. This is a reference-preserving luggage re-identification experiment. Preserve this particular suitcase's dark navy shell, fine diagonal texture, brown zipper/trim, DELSEY round brown center badge, seam layout, handle and wheels, proportions and visible individual details.  Do not substitute a different suitcase, do not change its size variant or add accessories. Remove neighboring suitcases and shopping boxes. Show this suitcase alone in a quiet airport arrivals hall with soft daylight and a modest 20-degree horizontal viewpoint change relative to the reference. Keep the entire suitcase visible with its orientation matching the reference, centered with a small surrounding margin; no person, no occlusion, no text overlays, no collage. Infer hidden parts conservatively; do not claim unseen geometry is ground truth. Generate a single normal photograph."
+    },
+    {
+      "id": "MC_005_NAVY_SMALL_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/MC_005_NAVY_SMALL_gallery.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation image of the SINGLE suitcase in the supplied reference. This is a reference-preserving luggage re-identification experiment. Preserve this particular suitcase's dark navy shell, fine diagonal texture, brown zipper/trim, DELSEY round brown center badge, seam layout, handle and wheels, proportions and visible individual details.  Do not substitute a different suitcase, do not change its size variant or add accessories. Remove neighboring suitcases and shopping boxes. Show this suitcase alone in a quiet airport arrivals hall with soft daylight and a modest 20-degree horizontal viewpoint change relative to the reference. Keep the entire suitcase visible with its orientation matching the reference, centered with a small surrounding margin; no person, no occlusion, no text overlays, no collage. Infer hidden parts conservatively; do not claim unseen geometry is ground truth. Generate a single normal photograph."
+    }
+  ]
+}

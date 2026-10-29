@@ -7,6 +7,7 @@ DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-1
 - [기존 회전 영상 예비 실험 보고서](dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md)
 - [CO3Dv2 Suitcase Phase 1 보고서](CO3Dv2_Suitcase_Report.md)
 - [업로드 파일·원본 해시·제외 목록](IMPORT_INVENTORY.json)
+- [실사 vs 실사+AI 증강 비교 준비·차단 보고서](experiments/ai-augmentation-20261029/REPORT.md) — 신규 AI 4장·통제군 준비, 모델 추론은 네트워크 차단으로 미실행
 
 베이스라인의 소스·의존성·실험 CSV와 히스토그램을 보존했습니다. 회전 영상 예비 실험은 촬영 조건이 공유된 소규모 실험이며, 실제 공항 환경의 일반화 성능을 입증하지 않습니다. Phase 2 데이터셋 구축과 새로운 모델 실행은 이번 업로드에서 수행하지 않았습니다.
 

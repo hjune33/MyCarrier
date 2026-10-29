@@ -1,0 +1,8 @@
+{
+  "path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/MEDIA_BACKUP.zip",
+  "bytes": 206191605,
+  "sha256": "5d58d410b98fd1be819a5f9507f4af24295168249bf0d13749f93310addccbc0",
+  "n_verified_files": 48,
+  "all_archive_content_sha256_verified": true,
+  "restore": "Unzip dataset entries at repository root. Restore tool-output-backup files to output_path in generation-receipts.json before rerunning preparation. Existing metadata uses /workspace/MyCarrier paths."
+}

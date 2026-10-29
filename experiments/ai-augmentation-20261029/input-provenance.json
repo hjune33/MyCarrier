@@ -1,0 +1,620 @@
+{
+  "real_records": [
+    {
+      "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:small",
+      "role": "gallery",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "source_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+      "original_sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "oriented_original_size_wh": [
+        4284,
+        5712
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png",
+      "tight_crop_sha256": "fdd6b363517b63210488b752ad1af05e98b76702134b4ecc4b96f8dfeca095cd",
+      "tight_crop_pixel_sha256": "85292556762ee067e3c1b029e81dba343e29b6a38ecba6701ff81f7618f61059",
+      "roi_xyxy": [
+        193,
+        1571,
+        1842,
+        4684
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1649,
+          3113
+        ],
+        "square_size_wh": [
+          3892,
+          3892
+        ],
+        "paste_xy": [
+          1121,
+          389
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "83c8351e2801cb42de4b4b22450583dc67ac7ed0208ba013111554e4ecbd20ea",
+        "input_pixel_sha256": "a31f0fb136e4683eb89f9a8372457ab5fafbced3245923b4d47b700f58ae9f2f"
+      }
+    },
+    {
+      "image_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6:large",
+      "role": "gallery",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "source_id": "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "source_filename": "캐리어05_그레이_2사이즈_측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6.jpg",
+      "original_sha256": "5edbc5569b5f659e6edbf7a97b48148c406c75a46ae29b44cd36c0c6091943ef",
+      "oriented_original_size_wh": [
+        4284,
+        5712
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--large.png",
+      "tight_crop_sha256": "c1be9ac05504b96f232a14772f25dd5bd15d5573193550814705f686e67cc1fd",
+      "tight_crop_pixel_sha256": "3d8ada765808d9073a08768e9b82cf022201c73985feb0de6af79533c4f4dc19",
+      "roi_xyxy": [
+        2099,
+        857,
+        4027,
+        4855
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1928,
+          3998
+        ],
+        "square_size_wh": [
+          4998,
+          4998
+        ],
+        "paste_xy": [
+          1535,
+          500
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "746dcfba43a56b6678923184102ed136fc11a8086de3e15e8680323ae26cf0bc",
+        "input_pixel_sha256": "1b56f3267c38620dd91e29e1d2d22706581efcfafa8bc86e9f504f51afbb43b6"
+      }
+    },
+    {
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:small",
+      "role": "gallery",
+      "carrier_id": "MC_005_NAVY_SMALL",
+      "source_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "original_sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--small.png",
+      "tight_crop_sha256": "72d4e5cf2700de65e30a8dfb18fdcb0d4f896e537719f39bf0295c07b9d4a5a7",
+      "tight_crop_pixel_sha256": "9f71861fb19682df90da7a4a40a4bd4859164da1447815b5176c5220a4bf4a66",
+      "roi_xyxy": [
+        56,
+        1960,
+        833,
+        3200
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          777,
+          1240
+        ],
+        "square_size_wh": [
+          1550,
+          1550
+        ],
+        "paste_xy": [
+          386,
+          155
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "826a6a9366c8330a2b3379246ce8b4791b72c07f71750cd0c2a40ab7a0144ba7",
+        "input_pixel_sha256": "14f9c5ccc8d01ded5011c5a4d39b50f9d5ae729f9febd6fdfecfc2b05fcdd01b"
+      }
+    },
+    {
+      "image_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp:large",
+      "role": "gallery",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "source_id": "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp",
+      "source_filename": "캐리어05_네이비_2사이즈_정면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp.jpg",
+      "original_sha256": "e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+      "tight_crop_sha256": "a75bb21341380b49cc8d027bc42c12476b8a68414d5ef5f71fac2d54981936ed",
+      "tight_crop_pixel_sha256": "50bb9536a1608c47aec0976606f2999c5aa9b1ea7bdbcf94f14faa3515ab8400",
+      "roi_xyxy": [
+        1047,
+        1740,
+        2117,
+        3200
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1070,
+          1460
+        ],
+        "square_size_wh": [
+          1825,
+          1825
+        ],
+        "paste_xy": [
+          377,
+          182
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "edd6463da024e3ec722d5b3a3efd37bde428187ee015d6ba36c1f0fe703f6344",
+        "input_pixel_sha256": "df687b36ac7c25bd513f539deba4e1a86483605cb6ecb31d0195e194cd4b698f"
+      }
+    },
+    {
+      "image_id": "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE:small",
+      "role": "control",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "source_id": "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE",
+      "source_filename": "캐리어05_그레이_2사이즈_정면+측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE.jpg",
+      "original_sha256": "7daedf94209b20464a05262003b47d52f8e2061dcc6d8b18a293d5833eabe435",
+      "oriented_original_size_wh": [
+        5712,
+        4284
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE--small.png",
+      "tight_crop_sha256": "287e6674fe92ece65407d1cfc175879da557e9158d7e12ed0bfbc3604780a5b7",
+      "tight_crop_pixel_sha256": "c136737833c5f107d8fd0554f66e41470a23550cebcd35c7bfecc313668ef746",
+      "roi_xyxy": [
+        0,
+        1499,
+        2542,
+        3042
+      ],
+      "historical_rgb_quality": "pending",
+      "preparation": {
+        "roi_size_wh": [
+          2542,
+          1543
+        ],
+        "square_size_wh": [
+          3178,
+          3178
+        ],
+        "paste_xy": [
+          318,
+          817
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "bc2fd83425d04811e03756a6e01a6bdca54ff753bb685eb89649fa4236d6abb6",
+        "input_pixel_sha256": "9e7354bbfbfb791535f10c127fe3d285c6115367aafb08f66b18461949c2a453"
+      }
+    },
+    {
+      "image_id": "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE:large",
+      "role": "control",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "source_id": "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE",
+      "source_filename": "캐리어05_그레이_2사이즈_정면+측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE.jpg",
+      "original_sha256": "7daedf94209b20464a05262003b47d52f8e2061dcc6d8b18a293d5833eabe435",
+      "oriented_original_size_wh": [
+        5712,
+        4284
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE--large.png",
+      "tight_crop_sha256": "9b3abd5de13cc3fbb47c7f75644585e5655c694c954f276bc9bb5d0c921337b3",
+      "tight_crop_pixel_sha256": "373e029e1bbf8d644d687d39f8bef84952ae93441734aec39d7ca329958ea633",
+      "roi_xyxy": [
+        2599,
+        1050,
+        5712,
+        3084
+      ],
+      "historical_rgb_quality": "pending",
+      "preparation": {
+        "roi_size_wh": [
+          3113,
+          2034
+        ],
+        "square_size_wh": [
+          3892,
+          3892
+        ],
+        "paste_xy": [
+          389,
+          929
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "427f64db60d2dbad9e1483dc839e18337f52cc046252e5bb4603816d22062d98",
+        "input_pixel_sha256": "c2cc061aeb1f565e28e18b745afe0bf4f232a11396417a3b54f99d270a4821b8"
+      }
+    },
+    {
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:small",
+      "role": "control",
+      "carrier_id": "MC_005_NAVY_SMALL",
+      "source_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "original_sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--small.png",
+      "tight_crop_sha256": "2d72c5074b297f3d9fb2e880fe37415ebff941cc7d9704d9f19ea065b9443e28",
+      "tight_crop_pixel_sha256": "1830b31fc75e037d860c79a0bae984b80ba8c13a981ddb13ff19e62b829861b5",
+      "roi_xyxy": [
+        203,
+        1240,
+        1013,
+        2680
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          810,
+          1440
+        ],
+        "square_size_wh": [
+          1800,
+          1800
+        ],
+        "paste_xy": [
+          495,
+          180
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "c78c3df0e36cbb01aeb00b0482419792107f7b0873994d4556aaa0509ec8f920",
+        "input_pixel_sha256": "233bbb376e00f97180053d7179622ca5f89e3afdf04556226f18b76a0fd31aea"
+      }
+    },
+    {
+      "image_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs:large",
+      "role": "control",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "source_id": "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs",
+      "source_filename": "캐리어05_네이비_2사이즈_측면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs.jpg",
+      "original_sha256": "1fbd3312f116599f81eb290ddd67bcb68971cdc4d1281a19c0173965bc83a8b6",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs--large.png",
+      "tight_crop_sha256": "975a23d4a53e9fe6f0ebfd79a6a0c3ab54c80fba295a5d02348fcccea858173c",
+      "tight_crop_pixel_sha256": "83ec619bdfb58039defe64e8b9060fa6bbef9f18aeb1e073415106cfb8d56a16",
+      "roi_xyxy": [
+        1171,
+        1000,
+        2184,
+        2840
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1013,
+          1840
+        ],
+        "square_size_wh": [
+          2300,
+          2300
+        ],
+        "paste_xy": [
+          643,
+          230
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "deee2161b7c385b36fd04223ff8c06ba05ed2c14b46c91d2e8bf4d11962ef99c",
+        "input_pixel_sha256": "1b69b0a65a7edc29b7fc40ad067475b270388370503b5b11fcb06d448eeb020f"
+      }
+    },
+    {
+      "image_id": "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC:small",
+      "role": "query",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "source_id": "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC",
+      "source_filename": "캐리어05_그레이_2사이즈_정면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC.jpg",
+      "original_sha256": "121e81a3dc1d3e1293b1560d0418e590b6f4391b0722bdf2b278fc23e7deed5f",
+      "oriented_original_size_wh": [
+        4284,
+        5712
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC--small.png",
+      "tight_crop_sha256": "0d9aa4eff45a74254901e9a30fd66094ea9d5865ada9bc67fe1d7eb3622bdd9d",
+      "tight_crop_pixel_sha256": "6b1b8e40327a77e62fd1ef4df1ccc8e10c58c31eb101e5825e8fa23e38a8dc08",
+      "roi_xyxy": [
+        214,
+        1742,
+        1971,
+        4398
+      ],
+      "historical_rgb_quality": "pending",
+      "preparation": {
+        "roi_size_wh": [
+          1757,
+          2656
+        ],
+        "square_size_wh": [
+          3320,
+          3320
+        ],
+        "paste_xy": [
+          781,
+          332
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "94ee1941f5743635b4f03d27aef8c94d539cbee291feedb5b3e3b4613434a5df",
+        "input_pixel_sha256": "4b76206940c46afc6102693b387bb1bd412dd68bf89e80cd1aaa7bb385b57ae0"
+      }
+    },
+    {
+      "image_id": "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC:large",
+      "role": "query",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "source_id": "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC",
+      "source_filename": "캐리어05_그레이_2사이즈_정면_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC.jpg",
+      "original_sha256": "121e81a3dc1d3e1293b1560d0418e590b6f4391b0722bdf2b278fc23e7deed5f",
+      "oriented_original_size_wh": [
+        4284,
+        5712
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC--large.png",
+      "tight_crop_sha256": "8ecf0cb22cc621b9c48ebd309ee7b5898aa9c9e8785780c1f476a2e221d9cb5d",
+      "tight_crop_pixel_sha256": "98ee4bb78a4027c898feb84895bf24b5da1fcc4176663c7ab5f065965e11247f",
+      "roi_xyxy": [
+        1949,
+        1142,
+        4284,
+        4684
+      ],
+      "historical_rgb_quality": "pending",
+      "preparation": {
+        "roi_size_wh": [
+          2335,
+          3542
+        ],
+        "square_size_wh": [
+          4428,
+          4428
+        ],
+        "paste_xy": [
+          1046,
+          443
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "8755d7d02cdb146adf50f2d88432a3baf07fa7f26b54de15ac83a6f1229239d7",
+        "input_pixel_sha256": "d5be9093cfd67d04a0e613292b1241024bbcef1932cd8ae72d98f3d4259a9921"
+      }
+    },
+    {
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:small",
+      "role": "query",
+      "carrier_id": "MC_005_NAVY_SMALL",
+      "source_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "original_sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--small.png",
+      "tight_crop_sha256": "f4272026915eac9cde1ea25cee7a9e16b6e63fef3f07f71313f8da18f0c5f34e",
+      "tight_crop_pixel_sha256": "19d419c6d78b7d2093845f24ee8a643fd101243184857b23934309b447976918",
+      "roi_xyxy": [
+        766,
+        560,
+        1576,
+        1740
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          810,
+          1180
+        ],
+        "square_size_wh": [
+          1475,
+          1475
+        ],
+        "paste_xy": [
+          332,
+          147
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "88c5373ba458816b3565b9798b7c2f942ee52a42c2d729f39e0126670ee9a4d9",
+        "input_pixel_sha256": "e0a733d098ba9b74430e244b1becfe44f31fca5f7d20df75568224593ab60ce7"
+      }
+    },
+    {
+      "image_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "role": "query",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "source_id": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd",
+      "source_filename": "캐리어05_네이비_2사이즈_상단_03.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd.jpg",
+      "original_sha256": "28b66be18b8b10689544e31c6791816886e2f014a2b3f0c415454da5e5b14edd",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd--large.png",
+      "tight_crop_sha256": "1d7de03cef1d6d50c1d6ffbbcf1a22dd013063687e1816c429287f945417497a",
+      "tight_crop_pixel_sha256": "573c8b146cdf02b77cbd4ec8034a9d48d03000f35f5601479f55f880b34c6f5f",
+      "roi_xyxy": [
+        653,
+        1960,
+        1666,
+        3520
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1013,
+          1560
+        ],
+        "square_size_wh": [
+          1950,
+          1950
+        ],
+        "paste_xy": [
+          468,
+          195
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "e56af6bfd551703f3544797c8ea634cb98ae4b0c72c60ec3edd819f996d864c2",
+        "input_pixel_sha256": "5f8e58d15555a3dd7e4699cd19aed0feed5040a93f457a9df232b72ab2997eeb"
+      }
+    },
+    {
+      "image_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu:small",
+      "role": "query",
+      "carrier_id": "MC_005_NAVY_SMALL",
+      "source_id": "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu",
+      "source_filename": "캐리어05_네이비_단독_상단_01.jpg",
+      "original_path": "datasets/ai-augmentation-20261029/originals/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu.jpg",
+      "original_sha256": "2e55a32380f620652a7b9eca2b63865c2cc01257607069a218b6a62ed4bde1de",
+      "oriented_original_size_wh": [
+        2252,
+        4000
+      ],
+      "tight_crop_path": "datasets/ai-augmentation-20261029/crops/1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu--small.png",
+      "tight_crop_sha256": "a251d28ec403abae48f58b322ad756e6b8b060daf1e5b228fab598f59043c68e",
+      "tight_crop_pixel_sha256": "92e844d2ede32dad6e3e4b9031e38d73f929c60149be626e760dcc45591acbc3",
+      "roi_xyxy": [
+        383,
+        1260,
+        1712,
+        2840
+      ],
+      "historical_rgb_quality": "candidate",
+      "preparation": {
+        "roi_size_wh": [
+          1329,
+          1580
+        ],
+        "square_size_wh": [
+          1975,
+          1975
+        ],
+        "paste_xy": [
+          323,
+          197
+        ],
+        "padding_rgb": [
+          128,
+          128,
+          128
+        ],
+        "longest_side_fraction": 0.8,
+        "resized_during_preparation": false,
+        "input_sha256": "87d11313fb29298bc97d910b7887370520cd7eeb7d99ad18faa3815cda633b78",
+        "input_pixel_sha256": "b7c55b18a102e71d28d1dd6f546cafb3cfa1f78d970d96eedfe85469394f2578"
+      }
+    }
+  ],
+  "source_manifest_sha256": "fab2dab4d2cb19b58f55393258dfbcb1ffa12ba1288bc0db1800ff72185b8c57",
+  "source_disjoint_review": {
+    "query_original_source_ids": [
+      "1USw_88m12QmzjwjzT7ubwcBBVw4Sx8vu",
+      "1qG5CJBwoCxRoBT0OXsTIsAg3jKlz5AmC",
+      "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd"
+    ],
+    "nonquery_original_source_ids": [
+      "1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp",
+      "1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6",
+      "1TbllBHJP73w5b13jDpWJLoFx9VkP8LCE",
+      "1wZjeV_jtIY8x-HRzU9kkk4JvJDO6oqQs"
+    ],
+    "intersection": []
+  },
+  "capture_session": "selfshot_20261014_1037_1039",
+  "capture_session_independent": false,
+  "preparation_script_sha256": "6646cd2506fbdb00f38e8c38a1f6e45a1c202c3c6d2681d6d8baa4dacd36ae71"
+}

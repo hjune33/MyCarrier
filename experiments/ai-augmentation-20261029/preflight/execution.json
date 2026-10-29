@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-10-29T14:49:36.121437+00:00",
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "python": "3.12.14",
+  "model_forward_executed": false,
+  "status": "blocked_data",
+  "inference_complete": false,
+  "training_steps": 0,
+  "finished_utc": "2026-10-29T14:49:36.125044+00:00"
+}

@@ -23,6 +23,7 @@ secrets/
 *.pfx
 
 # Source videos, dataset images, archives, and model artifacts
+/datasets/
 *.mp4
 *.mov
 *.avi

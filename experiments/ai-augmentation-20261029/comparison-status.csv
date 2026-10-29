@@ -1,0 +1,4 @@
+experiment,gallery_images,candidate_ids,queries,top1_accuracy,top3_accuracy,mean_margin,status
+A,4,4,5,,,,not_measured_model_download_blocked
+B,8,4,5,,,,not_measured_model_download_blocked
+C,8,4,5,,,,not_measured_model_download_blocked

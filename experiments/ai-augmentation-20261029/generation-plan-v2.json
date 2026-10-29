@@ -1,0 +1,28 @@
+{
+  "frozen_before_inference": true,
+  "n_jobs": 4,
+  "selection_policy": "One image per confirmed ID from baseline A only; no query/control references. No score-driven retries.",
+  "earlier_attempt": "Parallel batch failed immediately because obsolete gallery alias paths had been renamed; no image returned.",
+  "jobs": [
+    {
+      "id": "MC_005_GRAY_LARGE_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--large.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation photograph of the SINGLE suitcase shown in the supplied reference crop. Preserve this specific metallic gray large suitcase: shell shape and proportions, fine diagonal shell texture, brown double zipper/trim, visible seam layout, grip, wheels, and visible branding/details. Keep its size variant, current orientation and visible face; do not replace it with another product or copy a neighboring suitcase. Remove shopping boxes, adjacent bags and incidental objects. Place the suitcase alone in a quiet airport arrivals hall with soft daylight, viewed from a modest approximately 20-degree horizontal shift relative to the reference. Keep the entire visible body centered with a small margin. No person, no occlusion, no collage, no text overlays. Preserve observed details; infer unseen parts conservatively. Generate one ordinary photograph, not a comparison board."
+    },
+    {
+      "id": "MC_005_GRAY_SMALL_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/1Qff7BZ7cpCNbXa299Fyc7wDvrsdC7Uo6--small.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation photograph of the SINGLE suitcase shown in the supplied reference crop. Preserve this specific metallic gray small suitcase: shell shape and proportions, fine diagonal shell texture, brown double zipper/trim, visible seam layout, grip, wheels, and visible branding/details. Keep its size variant, current orientation and visible face; do not replace it with another product or copy a neighboring suitcase. Remove shopping boxes, adjacent bags and incidental objects. Place the suitcase alone in a quiet airport arrivals hall with soft daylight, viewed from a modest approximately 20-degree horizontal shift relative to the reference. Keep the entire visible body centered with a small margin. No person, no occlusion, no collage, no text overlays. Preserve observed details; infer unseen parts conservatively. Generate one ordinary photograph, not a comparison board."
+    },
+    {
+      "id": "MC_005_NAVY_LARGE_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--large.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation photograph of the SINGLE suitcase shown in the supplied reference crop. Preserve this specific dark navy large suitcase: shell shape and proportions, fine diagonal shell texture, brown double zipper/trim, visible seam layout, grip, wheels, and visible branding/details. Keep its size variant, current orientation and visible face; do not replace it with another product or copy a neighboring suitcase. Remove shopping boxes, adjacent bags and incidental objects. Place the suitcase alone in a quiet airport arrivals hall with soft daylight, viewed from a modest approximately 20-degree horizontal shift relative to the reference. Keep the entire visible body centered with a small margin. No person, no occlusion, no collage, no text overlays. Preserve observed details; infer unseen parts conservatively. Generate one ordinary photograph, not a comparison board."
+    },
+    {
+      "id": "MC_005_NAVY_SMALL_ai",
+      "reference_path": "/workspace/MyCarrier/datasets/ai-augmentation-20261029/crops/1-fwBdPE9JpInUsetD9LM2eJd64cYe-qp--small.png",
+      "prompt": "Create exactly ONE photorealistic research augmentation photograph of the SINGLE suitcase shown in the supplied reference crop. Preserve this specific dark navy small suitcase: shell shape and proportions, fine diagonal shell texture, brown double zipper/trim, visible seam layout, grip, wheels, and visible branding/details. Keep its size variant, current orientation and visible face; do not replace it with another product or copy a neighboring suitcase. Remove shopping boxes, adjacent bags and incidental objects. Place the suitcase alone in a quiet airport arrivals hall with soft daylight, viewed from a modest approximately 20-degree horizontal shift relative to the reference. Keep the entire visible body centered with a small margin. No person, no occlusion, no collage, no text overlays. Preserve observed details; infer unseen parts conservatively. Generate one ordinary photograph, not a comparison board."
+    }
+  ]
+}

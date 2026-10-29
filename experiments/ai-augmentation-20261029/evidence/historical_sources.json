@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "commit": "2b300952fa74d6a78505c7298cd818ccd59cab64",
+    "path": "experiments/ai-regeneration-20261022/source-manifest.csv",
+    "sha256": "1812a0c989f3770515ae4e99c82afb2e28bce35e7db7b5bcd3694db471aa81a3"
+  },
+  "selection": {
+    "commit": "2b300952fa74d6a78505c7298cd818ccd59cab64",
+    "path": "experiments/ai-regeneration-20261022/selection.json",
+    "sha256": "891fd93f440547d23a6ca4d48cc77e6a83e5d7a700147700bdba3d57e69cd31f"
+  },
+  "receipts": {
+    "commit": "2b300952fa74d6a78505c7298cd818ccd59cab64",
+    "path": "experiments/ai-regeneration-20261022/generation-receipts.json",
+    "sha256": "ddddc8b529a68d591a7c88deb156bb1e8016d3c2cc7c4ea8c7794c26ee08d7cb"
+  },
+  "archival_queries": {
+    "commit": "3ec1893791f9fbcebf57c6b057d1987ea7db3932",
+    "path": "finetuning-study/evidence/archival-query.json",
+    "sha256": "8491fb6b6b6d6d8255179e79ba6c2b97be7e0cf30c4f60168c7068097d51a31d"
+  },
+  "counts": {
+    "gallery_records": 15,
+    "ai_records": 45,
+    "archival_query_records": 5,
+    "archival_query_bytes": 493035,
+    "confirmed_source_ids": 4,
+    "initial_workspace_dataset_files_observed": 0
+  }
+}

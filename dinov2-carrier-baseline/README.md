@@ -100,3 +100,20 @@ python main.py \
 `test6-1.mp4`가 `test6.mp4`와 같은 실제 캐리어인지 확인되면 `--test6-1-identity same`, 다른 캐리어라면 `--test6-1-identity different`를 사용합니다. 준비 스크립트는 기존 `video_baseline_data/`가 있으면 덮어쓰지 않고 종료하므로, 다른 `--output-root`를 지정해 새 실험을 만드세요.
 
 이 자동 crop은 대략적인 중앙 영역을 사용합니다. 생성된 `video_baseline_data/manifest.csv`와 이미지를 보고 캐리어가 충분히 보이는지 확인해야 합니다. 대부분 같은 촬영본의 앞/뒤 구간을 등록·테스트로 나누기 때문에, 결과는 코드와 특징 비교가 작동하는지 확인하는 **예비 수치**이며 실제 수취대 성능을 나타내지는 않습니다.
+
+## 실사 등록 vs 실사+AI 등록 비교
+
+`compare_augmentation.py`는 기존 processor·CLS 추출 함수를 재사용하고, ID 평균 prototype/cosine으로 A(실사), B(A+AI), 선택적 C(A+같은 장수의 추가 실사)를 같은 실제 Query에서 비교합니다. [2026-10-29 준비·실행 보고서](../experiments/ai-augmentation-20261029/REPORT.md)를 먼저 확인하세요. 해당 작업의 실제 모델 비교는 네트워크 정책으로 미실행 상태입니다.
+
+```bash
+python compare_augmentation.py \
+  --manifest ../experiments/ai-augmentation-20261029/manifest.json \
+  --output-dir outputs/ai-augmentation-new-run
+python -m unittest discover -s tests -v
+```
+
+manifest에는 고유 `image_id`, `carrier_id`, `path`, `role`(gallery/ai/query/control), `kind`, `identity_verified`, 실사의 `source_id`·`capture_id`, Query의 `independence_verified`, AI의 `generation_reference_ids`·`lineage_complete`를 기록합니다. 경로는 manifest의 `image_root` 기준입니다. ID·출처 확인 플래그는 실제 근거를 확인한 뒤 설정해야 합니다. AI 레퍼런스는 동일 ID의 A 등록 이미지여야 합니다.
+
+기본 `query_protocol=independent_capture`는 같은 촬영 출처를 거부합니다. `source_disjoint_exploratory`는 다른 원본 사진을 사용하되 같은 촬영 세션을 명시하는 탐색 모드입니다. 두 결과의 일반화 의미를 구분하세요. 정확한 경로/파일/RGB 중복·Query 레퍼런스 사용·잘못된 ID·미확인 근접중복·누락 파일은 평가를 중단합니다. `--audit-only`는 가중치 다운로드 없이 검사하고, 기존 결과 폴더에는 덮어쓰지 않습니다.
+
+실행 성공 시 Query별 순위·정답/최상위 오답 유사도·margin, 모든 후보 점수, paired 개선/악화, 개체별 지표, 비교표·SVG·Markdown 보고서와 임베딩을 저장합니다. 입력이 읽히지 않으면 조용히 제외하지 않습니다. 실패 시 실제 성능 CSV를 생성하지 않습니다.

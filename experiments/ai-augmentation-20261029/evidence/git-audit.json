@@ -1,0 +1,337 @@
+{
+  "audit_date_client": "2026-10-29 Asia/Seoul",
+  "auditor_scope": "Read-only repository and /workspace audit; fetched explicit existing remote refs. No image generation, model inference, dataset download or worktree mutation.",
+  "remote_repository": "https://github.com/wnsdn822/MyCarrier.git",
+  "refs": {
+    "origin/main": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+    "origin/experiment/ai-regeneration-15x3-20261022": "2b300952fa74d6a78505c7298cd818ccd59cab64",
+    "origin/experiment/finetuning-necessity-study": "3ec1893791f9fbcebf57c6b057d1987ea7db3932",
+    "origin/phase2/co3dv2-reid-dataset": "4fd0292fbbd5a3f3b962b1a42ecebfeeb11dc45c"
+  },
+  "current_workspace_data": {
+    "workspace_dataset_images": 0,
+    "workspace_dataset_videos": 0,
+    "sole_existing_image_at_initial_scan": "dinov2-carrier-baseline/outputs/video_baseline/similarity_histogram.png",
+    "sole_existing_image_bytes": 49884,
+    "baseline_manifest_rows": 70,
+    "baseline_reference_rows": 30,
+    "baseline_query_rows": 40,
+    "baseline_manifest_missing_paths": 70,
+    "baseline_unique_image_paths": 70,
+    "baseline_duplicate_video_frame_keys": 0,
+    "baseline_shared_recording_ids": 10,
+    "limitation": "No image bytes means SHA/content/near-duplicate validation cannot be completed. Counts describe initial dataset scan before concurrent implementation; later generated report/test assets are not original dataset media."
+  },
+  "prior_ai_experiment": {
+    "ref": "2b300952fa74d6a78505c7298cd818ccd59cab64",
+    "report_path": "experiments/ai-regeneration-20261022/REPORT.md",
+    "scope": "15 actual source images as gallery, 45 AI images generated from those sources as query; original-source correspondence retrieval, NOT AI gallery augmentation effect on independent real query. Fifteen groups include 4 physically confirmed and 11 provisional IDs; 7 real photos and 8 video crops.",
+    "source_manifest_path": "experiments/ai-regeneration-20261022/source-manifest.csv",
+    "generation_receipts_path": "experiments/ai-regeneration-20261022/generation-receipts.json",
+    "input_freeze_path": "experiments/ai-regeneration-20261022/results/input-freeze.json",
+    "all_scores_path": "experiments/ai-regeneration-20261022/results/all-scores.csv",
+    "retrieval_path": "experiments/ai-regeneration-20261022/results/retrieval-results.csv",
+    "numeric_verification": {
+      "method": "Python stdlib independently sort all 675 saved cosine pairs per query, locate intended source, recalculate ranks/counts/means, compare rank/top1/source score to saved retrieval rows. This verifies stored scores, not new DINOv2 inference.",
+      "pair_count": 675,
+      "query_count": 45,
+      "gallery_candidates_per_query": [
+        15
+      ],
+      "retrieval_mismatches": [],
+      "recomputed_summary": {
+        "A": {
+          "query_count": 15,
+          "top1_count": 15,
+          "top3_count": 15,
+          "source_cosine_mean": 0.8718004289103378
+        },
+        "B": {
+          "query_count": 15,
+          "top1_count": 14,
+          "top3_count": 15,
+          "source_cosine_mean": 0.8945954895683701
+        },
+        "C": {
+          "query_count": 15,
+          "top1_count": 15,
+          "top3_count": 15,
+          "source_cosine_mean": 0.8509102027747587
+        },
+        "ALL": {
+          "query_count": 45,
+          "top1_count": 44,
+          "top3_count": 45,
+          "source_cosine_mean": 0.8724353737511555
+        }
+      },
+      "failures": [
+        {
+          "query_id": "S08-B",
+          "condition": "B",
+          "rank": 3,
+          "source_cosine": 0.6601716411534082,
+          "top1_id": "S06",
+          "source_minus_best_other": -0.08646859074236057
+        }
+      ]
+    },
+    "full_generated_pngs_tracked": false,
+    "full_generated_data_path": "datasets/ai-regeneration-20261022/generated/",
+    "receipts_count": 45,
+    "example_receipt": {
+      "id": "S01-A",
+      "source_id": "S01",
+      "condition": "A",
+      "output_path": "/Users/junu/.codex/.chatgpt-projects/g-p-6a8fafe86f448191b83914a012355616/generated_images/exec-378a7de5-b3df-44b7-9c39-aeab6e8b7440.png",
+      "engine": "image_gen.imagegen",
+      "attempt": 1,
+      "path": "datasets/ai-regeneration-20261022/generated/S01-A.png",
+      "sha256": "79f98f5a5f0c5237ad2bbdad5127487c613a2c91623cdbd67276dce52b9fc3c7",
+      "size_wh": [
+        942,
+        1669
+      ],
+      "prompt_sha256": "fe34a4783604f9a8af0978806a3577b2fcfec1e3b5042f6439c8896db8a068b2",
+      "selected_using_dino_score": false
+    },
+    "five_small_preview_webps_scope": "Display-only composite thumbnails; cannot restore full model inputs or substitute for full PNGs."
+  },
+  "prior_video_baseline": {
+    "ref": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+    "report_path": "dinov2-carrier-baseline/outputs/video_baseline/EXPERIMENT_REPORT.md",
+    "scope": "Same-recording front/back frame pilot using 10 nominal recording labels; labels not ten proven distinct physical objects.",
+    "pair_count": 400,
+    "query_count": 40,
+    "recomputed_top1_count": 40,
+    "recomputed_top3_count": 40,
+    "saved_ranking_mismatches": [],
+    "numeric_verification_method": "Python stdlib sort 400 saved cosine pairs and compare highest nominal recording label to truth; no new DINOv2 inference."
+  },
+  "corrected_identity": {
+    "ref": "3ec1893791f9fbcebf57c6b057d1987ea7db3932",
+    "same_object_aliases": [
+      "test4",
+      "test5",
+      "MC_014_015_BLACK_SOFT"
+    ],
+    "evidence_paths": [
+      "selfshot-reid/reports/identity-review.csv",
+      "finetuning-study/results/legacy-drive-bridge.csv",
+      "finetuning-study/results/legacy-label-changes.csv"
+    ],
+    "incorrect_negative_pair_rows_corrected": 8,
+    "legacy_nominal_groups_after_merge": 9,
+    "distinct_physical_negative_ids_verified": false
+  },
+  "archived_independent_recording_query": {
+    "ref": "3ec1893791f9fbcebf57c6b057d1987ea7db3932",
+    "evidence_report": "finetuning-study/evidence/archival-cross-recording-report.md",
+    "evidence_json": "finetuning-study/evidence/archival-query.json",
+    "relation": "Archived report explicitly records user confirmation that test6.mp4 and test6-1.mp4 depict same suitcase in separate recordings. Does not establish unknown negative IDs.",
+    "aliases": [
+      "test6",
+      "MC_016",
+      "S12"
+    ],
+    "ai_source": {
+      "source_id": "S12",
+      "group_id": "MC_016",
+      "source_folder": "캐리어16_라벤더_세로줄",
+      "source_filename": "캐리어16_라벤더_영상크롭_test6_후면+측면+상단_01.jpg",
+      "drive_id": "1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR",
+      "drive_url": "https://drive.google.com/file/d/1-uAsK6664BB5n27dBhnRx1dSP0lCp9pR/view?usp=drivesdk",
+      "source_type": "video_crop",
+      "physical_identity_confirmed": "False",
+      "original_sha256": "d01b8cce5854b47ba90e11293a79cbb97bfcd0050c4a891d314d975d30bc1d60",
+      "reference_crop_sha256": "9da811df323b4ee00bd2fce6f34e8469bfd712ea66091a9b6207a7c210883695"
+    },
+    "query_count": 5,
+    "total_bytes": 493035,
+    "records": [
+      {
+        "filename": "test6-1_00040.jpg",
+        "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00040.jpg",
+        "sha256": "e2751a358a32e9046f21046487ce1f5563267b4f23a6c7d83f8acd41d3c257b7",
+        "bytes": 102401,
+        "size_wh": [
+          768,
+          768
+        ]
+      },
+      {
+        "filename": "test6-1_00093.jpg",
+        "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00093.jpg",
+        "sha256": "f6b0a895b30eeb34fc89bc074d821f4234385e7bc4560919270793692a03ceac",
+        "bytes": 116888,
+        "size_wh": [
+          768,
+          768
+        ]
+      },
+      {
+        "filename": "test6-1_00146.jpg",
+        "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00146.jpg",
+        "sha256": "2fc5b8af11c5fe121af0f326d9b750fa4f1fb283de173fbb3bfd94605fa1ab0b",
+        "bytes": 91029,
+        "size_wh": [
+          768,
+          768
+        ]
+      },
+      {
+        "filename": "test6-1_00199.jpg",
+        "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00199.jpg",
+        "sha256": "6e06b04a24fb8a25e3f241e21b928147b088b854d8390e87b748ecdf2385bd32",
+        "bytes": 83958,
+        "size_wh": [
+          768,
+          768
+        ]
+      },
+      {
+        "filename": "test6-1_00238.jpg",
+        "source_path": "/Users/junu/Library/Mobile Documents/com~apple~CloudDocs/Cau/3-2/MyCarrier/test/02_test6_cross_session/query/test6/test6-1_00238.jpg",
+        "sha256": "45901aefcd0e5872d3b54ab326c8c2266ce2ee3783280dc65ef21d043f962346",
+        "bytes": 98759,
+        "size_wh": [
+          768,
+          768
+        ]
+      }
+    ],
+    "current_query_bytes_available": false,
+    "separate_recording_accuracy_scope": "Five correlated frames from one object/one recording. Previous nominal 5/5 cannot be generalized to independent physical-ID accuracy."
+  },
+  "query_feasibility": {
+    "selfshot_object_manifest_path": "selfshot-reid/reports/manifest.csv",
+    "selfshot_object_rows": 84,
+    "capture_session_counts": {
+      "unverified": 84
+    },
+    "all_full_ai_source_originals_globally_reserved": true,
+    "remaining_candidates_by_ai_group": [
+      {
+        "source_id": "S01",
+        "group_id": "MC_001",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 2,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S02",
+        "group_id": "MC_005_GRAY_LARGE",
+        "physical_identity_confirmed": true,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S03",
+        "group_id": "MC_005_GRAY_SMALL",
+        "physical_identity_confirmed": true,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S04",
+        "group_id": "MC_005_NAVY_LARGE",
+        "physical_identity_confirmed": true,
+        "remaining_image_disjoint_object_rows": 4,
+        "rgb_candidate_count": 4,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S05",
+        "group_id": "MC_006",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 2,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S06",
+        "group_id": "MC_008",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 6,
+        "rgb_candidate_count": 4,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S07",
+        "group_id": "MC_009",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 2,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S08",
+        "group_id": "MC_010",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 4,
+        "rgb_candidate_count": 2,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S09",
+        "group_id": "MC_012",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S10",
+        "group_id": "MC_013",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S11",
+        "group_id": "MC_014_015_BLACK_SOFT",
+        "physical_identity_confirmed": true,
+        "remaining_image_disjoint_object_rows": 5,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S12",
+        "group_id": "MC_016",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S13",
+        "group_id": "MC_017",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S14",
+        "group_id": "MC_018",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      },
+      {
+        "source_id": "S15",
+        "group_id": "MC_019",
+        "physical_identity_confirmed": false,
+        "remaining_image_disjoint_object_rows": 2,
+        "rgb_candidate_count": 0,
+        "capture_session_independence_verified": false
+      }
+    ],
+    "conclusion": "Current available bytes cannot support A/B DINOv2 execution. Restore full AI PNGs by receipt SHA, original real files by source SHA, and archived5 separate-recording queries by SHA. Without archived5 bytes, selfshot records alone do not establish independent-session queries. Control C needs extra real images reserved independently of query and generation sources; feasibility is not established."
+  }
+}

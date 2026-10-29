@@ -1,0 +1,66 @@
+{
+  "historical_source_manifest_path": "experiments/ai-augmentation-20261029/evidence/historical-generation-sources.csv",
+  "historical_source_manifest_sha256": "1812a0c989f3770515ae4e99c82afb2e28bce35e7db7b5bcd3694db471aa81a3",
+  "historical_generation_reference_count": 15,
+  "all_active_query_sources_checked_against_historical_references": true,
+  "active_query_historical_source_intersection": [],
+  "manual_visual_duplicate_review": "Codex root reviewed contact sheets before inference. Conservative removal supplements dHash; it is not historical human ROI approval",
+  "active_query_counts_by_carrier": {
+    "MC_005_GRAY_SMALL": 1,
+    "MC_005_GRAY_LARGE": 1,
+    "MC_005_NAVY_SMALL": 2,
+    "MC_005_NAVY_LARGE": 1
+  },
+  "records": [
+    {
+      "image_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD:small",
+      "carrier_id": "MC_005_GRAY_SMALL",
+      "source_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+      "original_sha256": "3fdd2099222b196f136bae0c5277ce90ff6898d56fd246c49c9e620b40b4911a",
+      "reason": "The original photograph was previously an AI generation reference; reserve it globally even though those older AI images are not used in this B arm",
+      "historical_reference": {
+        "source_id": "S02",
+        "group_id": "MC_005_GRAY_LARGE",
+        "source_folder": "캐리어05_그레이_브라운지퍼",
+        "source_filename": "캐리어05_그레이_2사이즈_정면+상단_01.jpg",
+        "drive_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+        "drive_url": "https://drive.google.com/file/d/10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD/view?usp=drivesdk",
+        "source_type": "photo_original",
+        "physical_identity_confirmed": "True",
+        "original_sha256": "3fdd2099222b196f136bae0c5277ce90ff6898d56fd246c49c9e620b40b4911a",
+        "reference_crop_sha256": "9cba68373e67a60ec6c4fa61bbcacf103f78937b1035bf1179f83ee64808531a"
+      },
+      "historical_commit": "2b300952fa74d6a78505c7298cd818ccd59cab64"
+    },
+    {
+      "image_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD:large",
+      "carrier_id": "MC_005_GRAY_LARGE",
+      "source_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+      "original_sha256": "3fdd2099222b196f136bae0c5277ce90ff6898d56fd246c49c9e620b40b4911a",
+      "reason": "The original photograph was previously an AI generation reference; reserve it globally even though those older AI images are not used in this B arm",
+      "historical_reference": {
+        "source_id": "S02",
+        "group_id": "MC_005_GRAY_LARGE",
+        "source_folder": "캐리어05_그레이_브라운지퍼",
+        "source_filename": "캐리어05_그레이_2사이즈_정면+상단_01.jpg",
+        "drive_id": "10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD",
+        "drive_url": "https://drive.google.com/file/d/10Y7umG6EI0GMLjKlmdjXQ6MzcWytX1JD/view?usp=drivesdk",
+        "source_type": "photo_original",
+        "physical_identity_confirmed": "True",
+        "original_sha256": "3fdd2099222b196f136bae0c5277ce90ff6898d56fd246c49c9e620b40b4911a",
+        "reference_crop_sha256": "9cba68373e67a60ec6c4fa61bbcacf103f78937b1035bf1179f83ee64808531a"
+      },
+      "historical_commit": "2b300952fa74d6a78505c7298cd818ccd59cab64"
+    },
+    {
+      "image_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW:large",
+      "carrier_id": "MC_005_NAVY_LARGE",
+      "source_id": "1rvnL7vAUTw_UBFDpZU5uW8ezGqzuVyOW",
+      "original_sha256": "b3df8b15b0a0e2ba4a081237a87deecd9def37babc847109db6f0774c9874d55",
+      "reason": "Conservative near-duplicate removal before model scores: navy large top02 and retained top03 show nearly the same pose, captured approximately four seconds apart. Model-input dHash did not flag this visual redundancy",
+      "near_duplicate_of": "1y7Dx67behkrzlzKbzyJCAGYXuXh5fmBd:large",
+      "reviewer": "Codex root agent visual contact-sheet inspection; not human approval",
+      "selection_used_model_scores": false
+    }
+  ]
+}

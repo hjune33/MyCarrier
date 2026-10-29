@@ -1,0 +1,27 @@
+{
+  "started_utc": "2026-10-29T15:04:31.913118+00:00",
+  "model": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "python": "3.12.14",
+  "model_forward_executed": false,
+  "status": "failed",
+  "inference_complete": false,
+  "training_steps": 0,
+  "packages": {
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.57.1",
+    "safetensors": "0.8.0"
+  },
+  "processor": "Prepared object crop/padding per manifest; main.py EXIF-RGB, bicubic short-side 256, center224, ImageNet normalization",
+  "code_sha256": {
+    "main.py": "97641d1bd3c797898315a3aebb5f27d6fb853c4636fe36e70d480bdf5862a59b",
+    "augmentation_data.py": "70b50b37871d106fc9e5255fc04ceb44e37a2623f99d71891838124a91e5bcf7",
+    "augmentation_metrics.py": "67d5b597b471854c7bb26c629fa50c86741a5eb84f8694cacd99505ced365ab0",
+    "compare_augmentation.py": "8a93af1a742cf56a4250f81823e2cc56983d2f2e00555daf8b737629fd2b213f"
+  },
+  "query_protocol": "source_disjoint_exploratory",
+  "error": "ProxyError: (MaxRetryError(\"HTTPSConnectionPool(host='huggingface.co', port=443): Max retries exceeded with url: /facebook/dinov2-base/resolve/f9e44c814b77203eaa57a6bdbbd535f21ede1415/config.json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))\"), '(Request ID: cae98ed3-e6dc-45fd-8e33-5f1380f7b0e2)')",
+  "finished_utc": "2026-10-29T15:05:01.984229+00:00"
+}
