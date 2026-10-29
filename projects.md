@@ -154,3 +154,16 @@
 보고서: `CO3Dv2_Suitcase_Report.md`  
 증빙: `CO3Dv2_Suitcase_Evidence.zip` — 원본 메타데이터, 시퀀스별 CSV, 직접 집계 JSON, ZIP 목록, 샘플 및 재현 스크립트.  
 주요 공식 출처: https://github.com/facebookresearch/co3d/blob/main/co3d/links.json
+
+
+## 2026-10-29 — 실사 Gallery vs 실사+AI Gallery 비교 실험 준비
+
+**상태: 실험 방향 확정·비교 도구 구현 및 단위 검증 완료. 실제 DINOv2 모델 평가 미실행.**
+
+- 이전에 논의한 AI Gallery → 실사 Query 역방향 실험은 취소했다.
+- 변경된 비교: A=실사 Gallery, B=동일 실사+AI Gallery, C(선택)=실사+같은 장수의 추가 실사 사진. A/B/C의 Query와 모델·전처리·캐리어 ID를 동일하게 유지한다.
+- 기존 `dinov2-carrier-baseline/main.py`의 CLS 임베딩·ID별 평균 prototype·cosine 방식에 맞춘 독립 비교 스크립트 및 단위 테스트/프로토콜을 별도 산출물로 준비했다. **현재 해당 스크립트는 Git 저장소에 업로드되지 않았으며 사용자에게 다운로드 산출물로 제공한다.**
+- 평가 코드 검증: `pytest` **5개 통과**, `py_compile` 통과. **모델 추론 및 실제 실험 통과를 뜻하지 않는다.**
+- Google Drive `캐리어사진`에 캐리어별 폴더 27개와 일부 실사 뷰를 확인했다. 그러나 이전 생성 AI 이미지 45장의 현 위치·원본 매핑 및 독립 촬영 Query는 미확인이다.
+- 본 실행 환경에서 `transformers` 미설치 및 AI 이미지 데이터 미확보로 DINOv2 A/B/C 실험은 **보류**했으며 실제 Top-1·향상 폭 수치는 없다.
+- **다음:** iCloud/로컬의 AI 파일·생성 원본 관계 및 Query 독립성 확인 → 동일 실사 Query 기반 A/B 실행 → C 가능 시 장수 통제 → 결과 검수 및 projects.md/Git 결과 반영.
