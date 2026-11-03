@@ -100,3 +100,49 @@ python main.py \
 `test6-1.mp4`가 `test6.mp4`와 같은 실제 캐리어인지 확인되면 `--test6-1-identity same`, 다른 캐리어라면 `--test6-1-identity different`를 사용합니다. 준비 스크립트는 기존 `video_baseline_data/`가 있으면 덮어쓰지 않고 종료하므로, 다른 `--output-root`를 지정해 새 실험을 만드세요.
 
 이 자동 crop은 대략적인 중앙 영역을 사용합니다. 생성된 `video_baseline_data/manifest.csv`와 이미지를 보고 캐리어가 충분히 보이는지 확인해야 합니다. 대부분 같은 촬영본의 앞/뒤 구간을 등록·테스트로 나누기 때문에, 결과는 코드와 특징 비교가 작동하는지 확인하는 **예비 수치**이며 실제 수취대 성능을 나타내지는 않습니다.
+
+## Phase 1: 정지 이미지 데이터셋 Audit
+
+Baseline과 독립된 CPU 도구입니다. `main.py`와 기존 Baseline의 동작은 유지합니다.
+
+- [Phase 1 설치·실행·검수 CSV 안내](../docs/phase1_dataset_audit_usage.md)
+- [실제 850개 파일 Audit 결과와 남은 검수](../docs/phase1_dataset_audit_results_2026-11-02.md)
+- [Head-only 전체 실행 계획](../docs/head_only_finetuning_plan.md)
+
+```bash
+python3 -m venv .venv-audit
+source .venv-audit/bin/activate
+python -m pip install -r requirements-dev.txt
+python -m pytest tests -q
+
+# CARRIER_DATA_ROOT에는 실제 ID 폴더의 부모를 지정해야 합니다.
+python audit_dataset.py --data-root "$CARRIER_DATA_ROOT" --output-dir "$CARRIER_RUN_ROOT/audit-v1"
+```
+
+기본 검증 대상은 C138을 제외한 174개 ID·850개 파일입니다. 모든 파일은 기본 `review_required`이며, 정상 디코딩이 실물 라벨 승인을 뜻하지 않습니다. 데이터가 없거나 수량·디코딩 검사가 실패하면 비정상 종료합니다. 검수 미완료 여부는 `summary.json`의 `next_stage_ready`로 별도 확인하세요. 원본 내부 출력 및 기존 출력 덮어쓰기는 거부합니다.
+
+## Phase 2: 관계 검수·Proxy 프로토콜
+
+기존 Audit 결과를 보존한 채 `review_dataset.py prepare`로 ID/이미지/후보 쌍/MPO/예약/평가 선택 CSV를 준비하고, 사람이 작성한 뒤 `compile`로 검증합니다. 미입력 양식을 컴파일하면 실제 차단 사유를 출력하며 자동 승인하지 않습니다.
+
+- [실행·사람 검수 입력 방법](../docs/phase2_review_usage.md)
+- [후속 SupCon/Triplet의 관계 배열 계약](../docs/phase2_training_contract.md)
+- [실제 Phase 2 결과와 readiness](../docs/phase2_review_results_2026-11-02.md)
+- [Holdout 5개 예약·174개 시각 검수 초안 및 현재 결과](../docs/phase2_five_holdout_review_2026-11-02.md)
+- [Proxy 묶음별 사용자 검수 진행 및 최신 채택 결과](../docs/phase2_proxy_review_progress_2026-11-02.md)
+- [Proxy 데이터 최종 확정·분할·readiness](../docs/phase2_proxy_dataset_final_2026-11-02.md)
+
+같은 제품의 확인된 다른 실물은 Hard Negative로 유지합니다. 직접 불확실 관계만 Negative에서 제외하고, 제품/누출 그룹을 mask로 바꾸지 않습니다. `proxy_ready`와 엄격한 실물 평가 readiness는 별개이며 이 단계에서는 모델 추론·학습을 실행하지 않습니다.
+
+## Phase 3: DINOv2 Proxy Validation Baseline
+
+`proxy_baseline.py`는 확정된 Phase 2의 hash·역할을 검증하고 Train/Validation CLS 캐시와 Validation 검색 지표를 생성합니다. 기존 전처리와 frozen `facebook/dinov2-base`를 사용하며, Test 추론/평가와 Head 학습 명령은 없습니다. 기존 `main.py`는 pairwise 지표만 공통 평가 함수에 위임합니다.
+
+- [설치·실행·캐시·지표 정의](../docs/phase3_proxy_baseline_usage.md)
+- [실제 검증 결과와 모델 다운로드 차단 상태](../docs/phase3_proxy_baseline_results_2026-11-03.md)
+
+실제 pretrained 가중치 로딩과 추론에 성공해야 metrics/threshold를 저장합니다. 자동 테스트용 합성 데이터나 임시 캐시를 실제 Baseline 결과로 사용하지 않습니다.
+
+## 새 Cloud 환경으로 복원
+
+원본 850장·Phase 1 Audit·Phase 2 r08·Phase 3 코드의 별도 패키지와 검증·복원 절차는 [복원 안내](../docs/restore_package_usage_2026-11-03.md)를 따른다. `restore_package.py`는 표준 라이브러리만 사용하며 원본/기존 파일 덮어쓰기를 거부한다.

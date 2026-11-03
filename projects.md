@@ -167,3 +167,228 @@
 - Google Drive `캐리어사진`에 캐리어별 폴더 27개와 일부 실사 뷰를 확인했다. 그러나 이전 생성 AI 이미지 45장의 현 위치·원본 매핑 및 독립 촬영 Query는 미확인이다.
 - 본 실행 환경에서 `transformers` 미설치 및 AI 이미지 데이터 미확보로 DINOv2 A/B/C 실험은 **보류**했으며 실제 Top-1·향상 폭 수치는 없다.
 - **다음:** iCloud/로컬의 AI 파일·생성 원본 관계 및 Query 독립성 확인 → 동일 실사 Query 기반 A/B 실행 → C 가능 시 장수 통제 → 결과 검수 및 projects.md/Git 결과 반영.
+
+## 2026-11-02 — 실사 데이터 Head-only 파인튜닝 사전 조사·계획
+
+**상태: 현재 코드·Drive 폴더/파일 집계 및 실행 계획 작성 완료. 계획 검토용이며 코드 구현·전체 데이터 검수·신규 모델 평가·학습·자동 테스트·Mac/MPS 검증은 미실행.**
+
+- 현재 저장소의 `main.py`, 영상 준비 코드, README, requirements, `.gitignore`와 기존 프로젝트 기록을 확인했다. 정규화 CLS → ID별 평균 prototype → cosine 검색은 재사용할 수 있지만, session 중첩 로딩·HEIC·CUDA 선택·ID/그룹 분할·mAP·Validation 전용 threshold 보정·Head 학습은 추가 설계/구현이 필요하다.
+- Google Drive `캐리어사진`을 루트 및 **174개 ID 폴더, 175개 세션 폴더 전체의 직접 목록**으로 확인했다. C01~C175 중 C138만 없으며 C21·C24는 존재한다. 검색 결과의 누락은 직접 목록으로 교정했고 172개라는 초기 검색 수량을 채택하지 않았다.
+- 이미지 파일 엔트리는 **850개**: JPG 75, PNG 89, WebP 654, HEIC 32. ID당 2~10개, 중앙값 5개다. 2개뿐인 ID는 9개이며 목록상 빈/단일 사진 ID는 없다. 정상 디코딩·중복 제거 후 유효 사진 수나 고유 실물 수는 아직 확정하지 않았다.
+- 모든 ID에 session01이 있고 C15에만 session02가 추가되어 있다. 루트 MOV 4개는 이번 이미지 수량/학습 범위에서 제외했다. C21에는 동일 이름·다른 file ID의 HEIC 두 개가 있어 로컬 복원 시 덮어쓰기 방지가 필요하다.
+- 저장소 밖으로 표본 7장을 내려받아 육안·Pillow verify/전체 decode를 확인했다. 해당 7장은 디코딩에 성공했다. C05·C06의 정면 표본에는 서로 다른 크기의 캐리어 두 대가 함께 있어 주 입력 제외가 필요하다. C05/C06 실물별 라벨, C15 두 세션의 실물 동일성, 상품 이미지/스크린샷의 출처·실물 라벨은 검토 필요다. 원본은 수정하지 않았다.
+- 이번 비교는 `facebook/dinov2-base` Backbone 완전 동결 + Projection Head만 metric learning하는 방향이다. AI 생성 이미지와 이미지 증강을 사용하지 않으며, 이전 AI Gallery/CO3Dv2 실험 기록은 이력으로 보존한다.
+- 실행 계획에는 승인 실물/제품·중복 그룹별 60/20/20 분할, 등록/Query/미등록 역할 고정, frozen CLS 캐시, 두 Head × 두 loss × 세 seed 비교, Validation 선택/threshold와 Test 분리, 동일 평가 조건 및 자동 검증 기준을 제안했다. 실제 분할 ID 목록은 전체 검수 후 확정한다.
+- 현재 환경은 Linux x86_64/Python 3.12.14이며 torch/transformers/pytest/pillow-heif가 미설치다. 전체 원본의 로컬 경로는 미확인이다. 데이터 경로를 가정하지 않고 복원·환경변수 설정 방법을 계획에 명시했다. 신규 Baseline/Head 성능 수치는 없다.
+
+산출물:
+
+- [Head-only 실행 계획 및 변경 파일·예정 명령·검증 게이트](docs/head_only_finetuning_plan.md)
+- [실제 데이터 집계·표본 검수·제외/보류 구분 보고서](docs/head_only_dataset_audit_2026-11-02.md)
+- [174개 ID별 파일/포맷/세션 수량 CSV](docs/head_only_id_counts_2026-11-02.csv)
+
+**다음:** 계획 검토 → 실제 원본 경로/모델 확보 → 전체 무결성·라벨 검수 도구와 Git 제외 규칙 구현 → 승인 manifest/누출 없는 분할 → Baseline → Head 학습 → 고정 Test 비교. 각 중요 단계 후 기존 기록을 보존한 날짜별 항목으로 실제 실행·산출물·미실행 사유를 추가한다. 이번 단계에서 후속 학습을 자동 실행하지 않는다.
+
+## 2026-11-02 — Phase 1 Audit 구현 및 실제 전체 파일 검사
+
+**상태: Audit 시스템 구현·전체 850개 파일의 무결성 검사·Contact Sheet 생성·자동 테스트 완료. 실물 라벨/출처 검수 대기이며 분할·학습 진입 불가.**
+
+- 작업 전 기존 코드·Head-only 계획·데이터 조사 보고서·프로젝트 기록을 재확인했다. Drive 루트/174개 ID/175개 세션을 다시 직접 조회해 기존 850개 파일 목록과 일치함을 확인했다.
+- 원본을 수정하지 않고 `/workspace/datasets/carrier-source`에 전체 파일을 복원했다. C21 동명 HEIC 두 개는 file ID 별칭으로 모두 보존했고, 원래 이름·ID·경로·bytes는 `/workspace/datasets/carrier-source-manifest.json`에 기록했다. 850개 모두 예상 크기와 일치하고 로컬 파일 모드는 0444다.
+- `audit_dataset.py`, `audit_core.py`, `audit_contacts.py`를 추가했다. JPG/PNG/WebP/HEIC, ID/sessionXX 구조, verify 후 모든 프레임 load, EXIF/RGB 처리, SHA/pixel SHA/표준 pHash, 해시 기반 수동 판정, 검수 CSV·보고서·ID별 시트를 구현했다. 판매 게시물·제품 모델·검증된 물리적 실물 필드를 구분하며 미검수 이미지는 자동 승인하지 않는다.
+- 실제 실행: **174 ID, 850/850개 파일 전체 디코딩 성공(872프레임)**. HEIC 32개도 정상이다. 손상/decoder 차단/누락은 0개이며 원본 SHA와 폴더 상태는 실행 전후 일치했다. JPG 75개 중 22개가 2프레임 MPO로 감지되어 검토 사유를 추가했다.
+- **approved 0 / excluded 2 / review_required 848**. 두 제외 사진은 C05·C06의 다중 캐리어 정면 사진으로, 이전 육안 관찰과 이번 SHA가 일치해 적용했다. 검토가 남은 ID는 전체 174개다. C05/C06 크기별 실물, C15 세션 동일성, C21 원래 파일명 충돌, MPO 주프레임 정책, 모든 이미지의 실물/출처 근거는 미해결이다.
+- 바이트/정규화 픽셀 완전 중복은 0쌍, pHash 거리 ≤6 유사 후보는 **12쌍(23개 이미지)**이다. 다른 ID 후보는 C98–C103 1쌍(거리4)이다. 후보라는 이유로 라벨 병합·자동 제외하지 않았다.
+- Contact Sheet **174개 / 850셀 / 렌더 실패 0개**와 정적 HTML을 생성했다. C05/C15/C21의 실제 시트와 전체 셀↔inventory 대응을 확인했다.
+- 자동 테스트 **41 passed, 0 skipped**. 실제 포맷 fixture(HEIC 포함), 손상/결측/구조/원본 보존, 해시/판정 근거, 제품·실물 분리, 출력/Contact Sheet 누락·오류 및 readiness를 검증했다. AnyIO pytest 플러그인 deprecation 경고 1개가 있었다. Baseline main/영상 코드/기존 requirements는 HEAD와 동일함을 확인했고 Git 제외 규칙도 검사했다.
+- 실제 환경: Linux x86_64/Python 3.12.14, Pillow12.3.0, NumPy2.3.5, pillow-heif1.8.1, ImageHash4.3.2, pytest9.2.0. macOS Apple Silicon 실행과 전체 사진의 사람 검수는 미완료다. DINOv2 추론·Head 학습·최종 Test는 실행하지 않았다.
+
+실행 명령·입력/구현 hash·환경·결과: [Phase 1 결과 보고서](docs/phase1_dataset_audit_results_2026-11-02.md) / [설치·실행·검수 CSV 안내](docs/phase1_dataset_audit_usage.md)
+
+전체 산출물은 `/workspace/carrier-runs/phase1-audit-2026-11-02/`에 있으며 원본/시각화/전체 경로 manifest·대형 artifact는 Git에 포함하지 않는다. `summary.json`은 `integrity_passed=true`, `source_unchanged=true`, **`next_stage_ready=false`**다.
+
+**다음:** Contact Sheet·출처를 근거로 물리적 실물 ID/판매 게시물/제품 모델과 제외·보류를 검수하고 MPO·중복 후보를 판정한다. SHA에 연결된 CSV를 새 출력 경로에 재적용한 뒤, 다음 Phase에서 누출 그룹·실물당 고유 사진 수와 분할 가능성을 검증한다. 정상 디코딩만으로 분할/학습을 시작하지 않는다.
+
+## 2026-11-02 — Phase 2 관계 검수·Proxy 프로토콜 구현
+
+**상태: 검수 도구·manifest/분할·관계 배열·계약·테스트 구현 및 실제 미판정 자료 실행 완료. 사람 검수 대기이며 모델 추론·학습·최종 Test는 미실행.**
+
+- 작업 전 현재 코드·프로젝트 기록·Head-only 계획·Phase 1 결과를 재확인했다. 기존 Audit/Baseline/41개 테스트를 수정하지 않고 `review_dataset.py`, `split_dataset.py`와 Phase 2 테스트 4개 파일을 추가했다. 별도 웹앱·의존성은 추가하지 않았다.
+- `prepare`로 실제 ID 검수 174행, 이미지 850행, pHash 후보 12쌍, MPO 22개, 실물 예약 자리 표시자 3개와 평가 선택 양식을 생성했다. 기존 PNG를 재사용하는 HTML과 22개 주/보조 프레임 비교 PNG를 만들었으며 검수자·근거·실물 매핑을 채우지 않았다.
+- 제품·실물/Proxy·누출 그룹을 분리했다. 같은 제품의 확인된 다른 실물은 Hard Negative이며, 직접 불확실 쌍만 제외하고 확인된 동일 실물 alias에만 전파한다. 제품/누출 그룹 전체로 Negative mask를 만들지 않는다. 모호한 평가 후보·known/unknown 경쟁, 반복 뷰 Gallery/Query 교차, 상충하는 관계는 차단한다.
+- URL 없는 `folder_reviewed`는 명시적 검수 근거를 가진 저신뢰 Proxy이며 실물/실사 검증으로 자동 승격되지 않는다. 원본 SHA·ID 소속 목록 hash에 판정을 연결하고 이미지 제외를 우선한다. 실제 3개 캐리어의 기존 그룹 예약은 분할 전에 요구하되 예약 후 새 촬영 대기는 Proxy readiness를 막지 않는다.
+- 실제 미입력 `compile` 결과: **검증 실물 0 / Proxy 채택 0 / 기존 제외 2 / 보류 848**. 전체 라벨 신뢰도는 미확정이며 Train/Validation/Test 채택은 모두 0이다. 채택 집합의 Negative/Hard Negative/불확실 쌍 수는 0(미판정 원본이 모두 다르다는 의미가 아님), 후보 12쌍과 대표 프레임 22개는 미검수다. 원본 ID 소속 누출 묶음은 174개, 크기 2~10개이며 실제 실물/제품 그룹 확인 결과가 아니다.
+- `proxy_ready=false`, `physical_reid_ready=false`, `physical_aux_ready=false`, 예약 매핑 미완료다. 채택/유효 학습 쌍 부재, 3개 예약 미입력, 평가 최소 수량 미충족, 독립 촬영 manifest 부재를 구분해 기록했다. 기존 Phase 1 `next_stage_ready=false`는 그대로다.
+- 학습 ID 순서·관계 배열·manifest/protocol/hash와 SupCon 분모 제외·Triplet mining 전 차단·무효 anchor/batch 처리를 계약으로 저장했다. 정적 배열 검사만 실행했으며 loss/gradient나 실제 batch 검증 완료로 기록하지 않았다.
+- 최종 자동 테스트 **86 passed, 0 skipped**(기존 41 + 신규 45). AnyIO deprecation 경고 1개가 있었다. 원본 850개·Phase 1 산출물 191개·기존 코드/테스트의 SHA 불변을 작업 전 snapshot과 대조했다. 실제 미판정 컴파일과 빈 학습 계약의 해시/형식 검증도 통과했지만 학습 가능한 상태가 아니다.
+
+산출물: [Phase 2 실제 결과](docs/phase2_review_results_2026-11-02.md) / [입력·실행 방법](docs/phase2_review_usage.md) / [후속 학습 계약](docs/phase2_training_contract.md)
+
+실제 검수 입력은 `/workspace/carrier-runs/phase2-review-inputs-2026-11-02/`, 최신 최종 결과는 `/workspace/carrier-runs/phase2-review-results-2026-11-02-v2/`다. 전체 자료는 Git 밖에 있다. 외부 장기 저장소 복사본은 확인하지 않아 외부 백업 완료로 기록하지 않는다.
+
+**다음:** 사람이 3개 실물 예약과 C05/C06/C15/C21, 후보 쌍·MPO, 나머지 ID를 검수한다. 새 출력 버전에 판정을 적용해 각 readiness·누출·평가 후보·계약을 확인한 뒤 Proxy Baseline 준비로 넘어간다. DINOv2 추론·Head 학습·최종 Test·실제 loss/gradient·Mac 실행·신규 촬영은 이번에 수행하지 않았다.
+
+## 2026-11-02 — Phase 2 Holdout 5개 예약·전체 시각 검수 초안 적용
+
+**상태: 5개 예약·174개 시트의 검수 초안·사용자 확인 판정 반영·94개 테스트 완료. 출처 확인 불가로 새 채택 0장이며 Baseline 진입 불가. 이전 기록은 보존한다.**
+
+- 작업 전 현재 코드·프로젝트 기록·Phase 2 결과를 재확인했다. 기존 `review_dataset.py`/`split_dataset.py`의 예약 정책만 3개에서 5개로 확장했다. `source_state=existing|awaiting_photos`와 예약 registry를 추가하고 구형 CSV는 수정 없이 읽는다. 별도 웹앱이나 새 학습 의존성은 추가하지 않았다.
+- 사용자 요청에 따라 aux01=C09(7장), aux02=C10(3장), aux03~aux05=사진 없는 별도 실물 ID로 예약했다. **5개 예약 완료**, 기존 10장은 Proxy 모든 분할에서 제외된다. 미촬영 3개는 원본 폴더/가상 표본을 만들지 않고 예약 ID만 등록했다. 추가 촬영 대기는 Proxy 선행조건이 아니다.
+- 기존 Contact Sheet **174개·850셀을 실제 육안 검토**했다. 우선 4개 ID·24셀 및 나머지 **17개씩 10묶음(170 ID·826셀)**의 초안을 작성했다. 시각적 출처/제품 제안은 실제 라벨 승인과 구분했고 C05/C06/C15/C21 및 pHash 12쌍·MPO 22개를 우선 검토했다.
+- 사용자 답변 “다중 대상 9장 제외, 단독 3장 후보 유지”에 따라 C05 셀1~5와 C06 전체4장을 제외했다. 기존 제외2장을 포함한 **총 제외9장**이다. C05 단독3장은 보류 후보로 유지했다. C15의 두 세션은 사용자 확인으로 `confirmed_same`을 기록했으나 출처/독립 세션/검증 실물 승인은 하지 않았다.
+- C170/C171에 대한 사용자 답변 “같은제조사의 같은모델인데 실사용자가 달라.”를 근거로 같은 모델·서로 다른 실물 관계를 기록했다. 후속 채택 시 Hard Negative를 유지하며 제품 그룹을 Negative mask로 바꾸지 않는다. 시각적으로 스티커가 비슷하다는 이유로 동일 실물로 병합하지 않았다.
+- 판매·상품 사진 출처 확인 질문에 사용자가 **“확인 불가: 이번에는 검수 초안만 작성”**이라고 답했다. 이에 따라 실제 **verified_physical 0 / Proxy 채택 0 / 제외 9 / 검토 필요 841**로 컴파일했다. 검토 필요173개 ID 중 Holdout 10장을 빼면 Proxy 검토 후보는171개 ID·831장이다. 전체 라벨 신뢰도는 미확정850이며 `folder_reviewed` 자동 채택은 없다.
+- 초안 상태 제안은 Proxy 후보121 ID / 추가 검토46 / 제외 제안5 / 예약2다. 제외 제안5 중 C06만 실제 반영됐고 C20/C57/C68/C130은 미적용이다. pHash 초안은 다른 시점8·반복 후보3·비중복1이나 **12쌍 모두 실제 판정은 보류**다. MPO22개/44개 프레임 썸네일도 실제 검토했지만 대표 프레임 승인은0이다. 보조 프레임을 새 사진으로 세지 않았다.
+- 관계 입력은 사용자 확인 동일 실물1행·상이 실물1행/같은 제품1행이다. 누출 그룹173개·크기2~10장, 채택/분할 ID·유효 Negative·Hard Negative·잠재 anchor는0이다. C170/C171은 미채택이므로 관계는 보존하되 학습 배열에는 아직 들어가지 않는다. Train/Validation/Test 및 분할별 채택 출처·신뢰도도 모두 빈 상태다.
+- `reservation_complete=true`; **proxy_ready=false / physical_reid_ready=false / physical_aux_ready=false**. Proxy 차단은 채택 target/유효 쌍 부재와 Validation/Test 최소 known5·unknown5 미충족이며 촬영 대기는 차단 사유가 아니다. 독립 촬영 manifest 부재는 보조 평가의 별도 차단 사유다. Phase 1의 엄격한 `next_stage_ready=false`는 그대로다.
+- 실제 전체 자동 테스트 **94 passed, 0 failed/error/skipped**(기존41 + 종전 Phase2 45 + 신규8). 새 테스트는 2existing+3awaiting, C09/C10 모든 Proxy fold 제외, 잘못된 입력 차단, 구형 CSV/3개 예약, 촬영 대기 비차단을 포함한다. 실제 빈 training contract는 형식/hash 검증 `valid=true`, identity_count0이며 실제 loss/gradient/batch 검증이 아니다.
+- 원본850개·Phase 1 산출물191개·이전 Phase2 입력32개와 기존 Audit/Baseline/41개 테스트 코드의 SHA 불변을 확인했다. 새 입력/결과는 별도 디렉터리에 저장했다. `projects.md`는 작업 전 내용의 정확한 prefix를 보존했다.
+
+산출물: [현재 검수 결과·실행 명령·차단 사유](docs/phase2_five_holdout_review_2026-11-02.md) / [갱신된 입력 방법](docs/phase2_review_usage.md). 새 입력은 `/workspace/carrier-runs/phase2-five-inputs-2026-11-02/`, 결과는 `/workspace/carrier-runs/phase2-five-results-2026-11-02/`다. 결과의 `visual_drafts/index.md`에 우선 검수와 10개 묶음·원본 시트 링크가 있으며 `review_inputs/user_confirmations.json`에 실제 답변을 보존했다.
+
+입력 CSV/구성 hash 전체는 결과 `summary.json`에 있다. `protocol.json` SHA-256은 `c562aedb63d01d0bc868e556dad0fdfb7b11a30e2f828658476210ff4e99f006`, `training_contract.json`은 `c8c530f22a8da63ef38955e6aba3a02d3ed84600e11b8b8aad53235b9bbc7239`다. 실제 실행·보존 확인과 초안 hash는 `execution_record.json`으로 남긴다. 클라우드의 로컬 묶음은 외부 장기 백업 완료로 기록하지 않는다.
+
+**다음:** 실제 출처/AI 미사용 근거·범위 밖 가방·pHash 반복 후보·MPO 대표 프레임·불확실 관계를 사람이 확인해 현재 CSV의 새 버전에 반영한다. 승인 근거가 없는 자료는 계속 보류하고, 채택 자료로 누출·평가 후보·유효 쌍·최소 수량을 충족한 뒤 Proxy Baseline 준비로 이동한다. 이번에는 DINOv2 추론·Head 학습·최종 Test·RunPod·실제 loss/gradient·Mac/MPS 실행·신규 촬영을 수행하지 않았다.
+
+검수 자료 전달용 로컬 ZIP도 생성했다: `/workspace/carrier-runs/phase2-five-review-package-2026-11-02.zip`(79,616,003 bytes, 281 entries). 기존 Audit 시트·새 입력/프리뷰·현재 결과/초안·관련 문서를 포함하며 원본 이미지 파일은 포함하지 않는다. ZIP CRC 검사 통과, SHA-256 `cde2d662c2e973b1d817ea74f22a5b0a49eef45e3f17f3c219721034ef08204a`; 인접 `.sha256` 파일을 생성했다. 같은 클라우드 안의 로컬 패키지이며 외부 장기 백업 완료가 아니다.
+
+
+## 2026-11-02 — Proxy 묶음 검수 시작·실사 확인 반영 (진행 중)
+
+**상태: 850장 실사/AI 미사용 확인 반영·기존 도구 최소 보완·106개 테스트 통과. 첫 18 ID/70장 시각 확인 대기이며 새 Proxy 승인0장.**
+
+- 기존 코드·projects.md·Phase 2 결과를 재확인했다. 사용자 추가 확인에 따라850개 전체에 `ai_status=reviewed_no_ai`를 기록하고, 원본 inventory SHA와 실제 확인 원문을 새 `user_confirmations.json`에 연결했다. AI 여부만으로 재검수/차단하지 않으며 동일 실물 또는 묶음 승인으로 승격하지 않는다.
+- `review_dataset.py`만 최소 보완해 `source_type=unknown`을 저신뢰 `provisional_listing` + `folder_reviewed` + `reviewed_photo`에 허용했다. 실제 출처 유형을 만들어 채우지 않고 기존 엄격한 물리적 승인·검수 근거·SHA·MPO 조건을 유지한다. `tests/test_proxy_source_evidence.py` 신규12개 포함 전체 **106 passed**, 실패/오류/생략0, 기존 AnyIO 경고1개. 기존41개 테스트는 수정하지 않았다.
+- 후보121 ID·633장을18/17/17/17/17/17/18개씩7묶음으로 준비했다. 기존 HTML 생성 함수와 Contact Sheet를 재사용했다. 첫18개 시트를 실제 다시 확인했으며, 원본75장 중 C05 제외5장을 빼면 후보70장이다. C07/C11/C12의 MPO12개는 별도 검수다.
+- 첫 묶음 사용자 답변은 “Contact Sheet를 먼저 보여줘…문제가 없다면70장을…승인하자”이므로 아직 승인으로 적용하지 않았다. 각 ID에 서로 다른 캐리어가 섞였는지 확인할 수 있도록18개 시트를 표 없이 다시 개별 표시한다. C05 1~5제외 및 MPO 대표 프레임 별도 판정은 유지한다.
+- 승인 전 실제 컴파일: **verified_physical0 / Proxy0 / 제외9(2ID) / 보류841(173ID)**, Train/Validation/Test0. `proxy_ready=false`, `physical_reid_ready=false`, `physical_aux_ready=false`, 예약5개 완료. 추가 촬영은 Proxy 차단 사유가 아니다. pHash12쌍/MPO22개는 아직 최종 판정 대기다. AI 미사용 확인은 완료됐고 현재 미충족 항목은 사람의 묶음 승인 및 유효 학습/평가 수량이다.
+- 원본/이전 산출물/기존 Audit·Baseline 코드 SHA1252개를 작업 전 snapshot과 대조해 불변을 확인했다. 이전 projects.md 내용도 정확한 prefix로 보존한다. DINOv2 추론·Head 학습·최종 Test·RunPod는 실행하지 않았다.
+
+새 입력 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02/`, 승인 전 결과 `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r00/`. Protocol SHA `1db1959126714fcb4be5dbac869e90963a1a35de17d384631fe6f24e08657396`. 실제 사용자 응답·미적용 사유와 입력/테스트/보존 검증을 `review_progress_events.json`, `execution_record.json`, `tests.xml`로 남겼다.
+
+현재 진행 기록: [Proxy 검수 진행 결과](docs/phase2_proxy_review_progress_2026-11-02.md) / [입력 방법](docs/phase2_review_usage.md). 사용자 확인이 도착한 묶음만 승인하고 기존 CSV·분할·누출·관계·readiness를 새 결과 버전으로 검증한다. 현재 학습 데이터 확정 또는 proxy_ready 달성으로 기록하지 않는다.
+
+
+## 2026-11-02 — Proxy 첫 18 ID 사용자 승인 반영
+
+**상태: 사용자 라벨 승인 18 ID·70장. MPO 대표 프레임 12장 보류로 실제 Proxy manifest는 15 ID·58장. 전체 58채택/9제외/783보류, proxy_ready=false.**
+
+- 사용자가 18개 시트를 본 뒤 “모두 혼합없음, Proxy 승인”이라고 확인했다. 해당 ID의 소속 hash에 연결해 `provisional_listing`/`folder_reviewed`/`reviewed_photo`/출처 유형 `unknown`으로 기록했다. C05 1~5번과 기존 제외 9장은 유지했다. 물리적 실물·독립 세션·출처 URL 검증으로 승격하지 않았다.
+- C07 3장·C11 5장·C12 4장, 총 MPO 12장은 별도 프레임 검수 요청에 따라 보류했다. 승인 범위 70장과 실제 manifest 58장을 구분했다. 이미지 상태별 ID 수는 Proxy 15/제외 2/보류 158이며 C05가 Proxy/제외에 겹친다. 검증 실물은 0이다.
+- 새 입력 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r01`, 새 결과 `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r01`로 실제 compile했다. 원본·이전 입력/산출물 1322개 파일의 SHA 불변과 기존 projects.md prefix 보존을 확인했다.
+- 현재 분할은 Train 9 ID·35장 / Validation 3 ID·11장 / Test 3 ID·12장이다. 누출 그룹의 상위 분할 교차 0, 반복 뷰의 Gallery/Query 교차 0을 확인했다. Validation/Test 각각 known 2·unknown 1이라 최소 5·5에 미달해 proxy_ready=false다. 미확인 실물들이 서로 다르다고 증명한 것은 아니다.
+- 유효 Negative는 전체 채택 15 target에서 105쌍, Train 9 target에서 36쌍이며 모두 탐색적 Proxy 상이성 가정이다. 학습 Hard Negative/불확실 쌍 0, 정적 잠재 유효 anchor 35개다. C170/C171 관계는 보존했지만 아직 미채택이다. 실제 training contract 검증은 valid=true, identity_count=9다. 실제 loss/gradient/batch는 미실행이다.
+- Holdout 5개 예약을 유지했다. C09/C10 원본 10장은 모든 Proxy 분할에 없고 aux03~05는 사진 대기다. 추가 촬영은 Proxy 준비의 선행조건이 아니다. AI·출처·예약은 현재 차단 사유가 아니다.
+- 이번 단계는 코드 변경 없이 사용자 판정 CSV·manifest·분할의 통합 검증을 실행했다. 전체 pytest는 반복하지 않았고 동일 코드의 직전 106 passed 결과를 유지한다. 실행 기록은 r01의 execution_record.json에 있다. DINOv2 추론·Head 학습·최종 Test·RunPod는 실행하지 않았다.
+- 다음 17 ID·87장 시트를 실제 재확인했다: C30/C34/C35/C36/C37/C38/C39/C40/C41/C42/C43/C44/C45/C46/C47/C51/C52. MPO 0개, 기존 pHash는 C37 #2/#4 한 쌍이다. C40/C46 #1/#2는 추가 반복 후보 초안으로 additional_pair_drafts.json에 SHA로 연결했으며 자동 대표화하지 않았다. 다음 채택 compile 전에 기존 pair_reviews.csv에 미판정 관계로 추가해 판정 전 readiness를 차단해야 한다. C51 첫 사진 표식과 나머지 묶음도 사람 확인 때 유의한다.
+
+Protocol SHA-256: `57632cf8cff27931672f503b07beaf53edc81bfbb7b1493664e3c5feb0854698`. [최신 묶음별 진행 기록](docs/phase2_proxy_review_progress_2026-11-02.md). 다음 묶음 17개 시트를 개별 표시해 사용자 확인을 받으며 아직 승인하지 않는다. 현재 학습 데이터 확정 완료로 기록하지 않는다.
+
+
+## 2026-11-02 — Proxy 두 번째17 ID 사용자 승인 반영
+
+**상태: 누적 라벨 승인35 ID·157장, MPO12장 보류 후 실제 manifest32 ID·145장. 전체145채택/9제외/696보류, proxy_ready=false.**
+
+- 사용자가 두 번째17개 시트를 본 뒤 “모두 혼합없음, Proxy 승인”이라고 확인해87장에만 승인했다. source_type=unknown/folder_reviewed/reviewed_photo로 유지하며 실물·독립 세션·중복 관계로 승격하지 않았다. 기존 제외9장과 Holdout5개를 보존했다.
+- C40/C46 #1↔#2를 기존 pair_reviews.csv에 경로/SHA로 연결한 미판정 행으로 추가했다. 기존 pHash12쌍과 별도의 추가후보2쌍이며, 현재 채택범위의 C37/C40/C46 미판정3쌍이 readiness를 차단한다. 자동 대표화·검수자/근거 생성은 하지 않았다.
+- 새 입력/결과는 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r02` / `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r02`다. 원본·이전 입력/산출물1402개 SHA 불변과 기존 프로젝트 기록 prefix 보존을 확인했다.
+- 분할: Train19 ID·81장 / Validation7 ID·40장(known6·unknown1) / Test6 ID·24장(known5·unknown1). 확인된 누출 그룹 교차0·확인된 반복 뷰 Gallery/Query 교차0. 미판정3쌍은 현재 모두 Train에 있지만 반복 무누출을 입증한 것으로 기록하지 않는다. proxy_ready=false는 미판정 관계와 평가 unknown 최소수량 부족 때문이다.
+- 유효 Negative는 전체496쌍/Train171쌍이며 모두 탐색용 Proxy 가정이다. 학습 Hard Negative/불확실 실물 쌍0, 정적 유효 anchor81개. training contract 검증 valid=true, identity_count19. 실제 loss/gradient/batch는 미실행이다.
+- 코드 변경 없이 실제 CSV/manifest/분할·계약·원본 보존의 통합 검증을 실행했다. 동일 코드의 직전 전체106 passed 결과를 유지하며 이번에는 전체 pytest를 반복하지 않았다. DINOv2 추론·Head 학습·최종 Test·RunPod는 실행하지 않았다.
+- 세 번째17 ID·81장 시트를 모두 실제 확인했다(C53/C54/C55/C56/C58/C59/C60/C61/C62/C63/C64/C65/C66/C67/C69/C70/C71). MPO0·기존 pHash0. C55/C64/C71의 양면 연결, C56 #2 가림, C66의 적은 전체 시점에 유의해 사용자에게 표시한다. 비슷한 모델이라는 이유만으로 관계/그룹을 자동 생성하지 않았다. 아직 이 묶음은 승인하지 않았다.
+
+Protocol SHA-256: `5c48def79764c36500755aefa780ea599a670fdde76f98244006dc9d70209000`. 실행 상세는 r02의 execution_record.json, [누적 진행 기록](docs/phase2_proxy_review_progress_2026-11-02.md)에 남겼다. 현재 학습 데이터 확정 완료로 기록하지 않는다.
+
+
+## 2026-11-02 — Proxy 세 번째 17 ID 사용자 승인 반영
+
+**상태: 누적 라벨 승인 52 ID·238장, MPO 12장 보류 후 실제 manifest 49 ID·226장. 전체 226채택/9제외/615보류, proxy_ready=false.**
+
+- 사용자 원문 “혼합없음 프록시 승인”을 표시한 세 번째 17 ID·81장에 반영했다. 소속 hash·사용자 원문·실사 근거를 연결하고 unknown/folder_reviewed/reviewed_photo 저신뢰 경로를 유지했다. 교차 ID 제품·실물 그룹, 검증 실물/독립 세션으로 승격하지 않았다. 기존 제외 9장과 Holdout 5개를 보존했다.
+- 새 입력/결과는 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r03` / `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r03`다. 원본·이전 산출물 1482개 파일 SHA 불변과 기존 프로젝트 기록 prefix 보존을 검증했다.
+- Train 29 ID·129장 / Validation 10 ID·45장 / Test 10 ID·52장, 평가 양쪽 known 8·unknown 2다. 미판정 3쌍 및 unknown 최소수량 미충족으로 proxy_ready=false다. C37/C40은 양쪽 Train, C46은 양쪽 Test unknown_query다. 확인된 누출 그룹 교차 0·확인된 반복 뷰 Gallery/Query 교차 0이며 미판정 후보의 반복 여부까지 확정한 것은 아니다.
+- 유효 Negative 전체 1176쌍/Train 406쌍은 모두 Proxy 가정이다. 학습 Hard Negative/불확실 실물 쌍 0, 정적 유효 anchor 129개. training contract valid=true, identity_count29. 실제 loss/gradient/batch는 미실행이다.
+- 코드 변경 없이 실제 데이터/분할/계약/보존 검증을 실행했다. 진단용 미판정 집계에 확인된 C15 관계가 포함된 오류를 수정하고 최종 검증을 통과했다. 같은 코드의 직전 106 passed 전체 pytest는 반복하지 않았다. DINOv2 추론·Head 학습·최종 Test·RunPod는 실행하지 않았다.
+- 네 번째 17 ID·78장 시트를 모두 실제 확인했다(C72/C73/C74/C75/C76/C77/C78/C79/C80/C81/C82/C83/C84/C86/C88/C89/C91). MPO 0·기존 pHash 5쌍이다. C76의 양면 구조를 사용자 확인 때 유의한다. C81 #1/#5는 추가 반복 후보로 additional_pair_drafts.json에 경로/SHA를 기록했으며 다음 채택 전 기존 pair_reviews.csv에 미판정으로 등록해야 한다. 이 묶음은 아직 승인하지 않았다.
+
+Protocol SHA-256: `a8d0a23aaef5f9831567fbf89755c72ff12e7baa6e5e347d83d2586a09bd9ed2`. 실제 실행 상세는 r03의 execution_record.json, [누적 진행 기록](docs/phase2_proxy_review_progress_2026-11-02.md)에 남겼다. 현재 학습 준비 완료로 기록하지 않는다.
+
+
+## 2026-11-02 — Proxy 네 번째 17 ID 사용자 승인 반영
+
+**상태: 누적 라벨 승인69 ID·316장, MPO12장 보류 후 실제 manifest66 ID·304장. 전체304채택/9제외/537보류, proxy_ready=false.**
+
+- 사용자 원문 “혼합없음, 승인”을 표시한 네 번째17 ID·78장에만 반영했다. 저신뢰 unknown/folder_reviewed/reviewed_photo 경로를 유지하고 실물·독립 세션·반복 사진 판정으로 승격하지 않았다. C81 #1/#5는 기존 pair_reviews.csv에 미판정으로 등록해 선택 전 관계를 누락하지 않았다. 기존 제외9장·Holdout5개를 보존했다.
+- 새 입력/결과는 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r04` / `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r04`다. 원본/이전 산출물1562개 SHA 불변과 기존 projects.md prefix 보존을 확인했다.
+- Train40 ID·188장 / Validation13 ID·55장 / Test13 ID·61장, 평가 양쪽 known10·unknown3이다. 확인된 누출 그룹 교차0·확인된 반복 뷰 Gallery/Query 교차0. 현재 미판정9쌍은 C37/C46 양쪽 Validation Query, 나머지 양쪽 Train이다. proxy_ready=false는 미판정 관계와 평가 unknown 최소수량 부족 때문이다. 반복 관계가 확정된 것으로 기록하지 않았다.
+- 유효 Negative 전체2145쌍/Train780쌍은 모두 Proxy 가정이다. 학습 Hard Negative/불확실 실물 쌍0, 정적 유효 anchor188개. 계약 valid=true, identity_count40. 코드 변경 없이 실제 데이터/분할/계약/보존 검증을 실행했으며 직전106 passed 전체 pytest는 반복하지 않았다. 실제 loss/gradient·DINOv2 추론·Head 학습·최종 Test·RunPod는 미실행이다.
+- 다섯 번째17 ID·112장 시트를 모두 실제 확인했다(C94/C95/C97/C98/C99/C100/C102/C103/C105/C107/C110/C111/C112/C113/C114/C115/C116). MPO0·기존 pHash2쌍이다. C111 #6 배경 차이는 사용자 묶음 확인에 표시한다. C99 #3/#9/#10의 정면 반복 후보 세 직접 비교를 additional_pair_drafts.json에 SHA로 연결했으며 해당 ID 채택 전 기존 pair_reviews.csv에 미판정으로 등록해야 한다. 아직 이 묶음은 승인하지 않았다.
+
+Protocol SHA-256: `3cc50207fd50d843913a57d9f788d2d5962394a51f8791fdb3f56960ae7d50c9`. 실행 상세는 r04의 execution_record.json, [누적 진행 기록](docs/phase2_proxy_review_progress_2026-11-02.md)에 남겼다. 학습 준비 완료로 기록하지 않는다.
+
+
+## 2026-11-02 — 남은 Proxy 후보 묶음 전체 사용자 승인 반영
+
+**상태: 후보121 ID·633장 라벨 승인 완료. MPO12장 보류 후 실제 manifest118 ID·621장. 전체621채택/9제외/220보류, proxy_ready=false(선택 사진 관계 미판정).**
+
+- 사용자 원문 “이 뒤로는 전부 확인했어. 나머지 다 혼합없고, 프록시 승인 진행해”를 남은5~7묶음52 ID·317장에 반영했다. 소속 hash와 사용자 원문에 연결하고 unknown/folder_reviewed/reviewed_photo 저신뢰 경로를 유지했다. 후보 밖53 ID·기존 제외9장·Holdout5개·엄격한 실물 경로는 보존했다.
+- 새 입력/결과는 `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r05` / `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r05`다. 원본/이전 산출물1642개 SHA 불변과 기존 프로젝트 기록 prefix 보존을 검증했다.
+- 추가 반복 후보C40/C46/C81/C99세쌍/C156, 총7쌍을 기존 pair_reviews.csv에 미판정으로 등록했다. 전체pair21행 중2행은 기존 사용자관계이고19쌍은 미판정이다. 그중 선택된15쌍이 유일한 Proxy readiness 차단이다. 라벨 승인이나pHash만으로 사진 대표화/실물 판정을 적용하지 않았다.
+- Train71 ID·392장 / Validation24 ID·116장(known19·unknown5) / Test23 ID·113장(known18·unknown5)으로 최소평가수량을 충족했다. 확인된 누출 그룹 교차0·확인된 반복 뷰 Gallery/Query 교차0, 미판정15쌍의 현재 Gallery/Query 교차0을 확인했으나 관계를 확정한 것은 아니다.
+- 유효 Negative 전체6903쌍/Train2485쌍은 모두 Proxy 가정이다. 학습 Hard Negative/불확실 실물 쌍0, 정적 유효 anchor392개. 계약 valid=true, identity_count71. 코드 변경 없이 실제 데이터 통합 검증을 실행했으며 직전106 passed 전체 pytest는 반복하지 않았다. 실제 loss/gradient·DINOv2 추론·Head 학습·최종 Test·RunPod는 미실행이다.
+- 마지막52 ID의 기존 시트도 모두 실제 다시 확인했다(5묶음112장/6묶음99장/7묶음106장, MPO0). C145의 의미 있는 전체손잡이/근접뷰 차이는 유지했다. C156정면반복은 미판정후보로 등록했다. C142 #7 보관덮개로 본체전체가 가려진 사진은 제외를 제안했지만 현재승인상태를 바꾸지 않았다.
+- 사진 기술 권고안을 technical_review/proposal.json/md와 MPO22비교MD로 저장하고 사람에게3문항을 요청했다. 권고는 MPO22 frame0, 사진관계19쌍(반복후보10/다른시점8/비중복1), C142 #7 제외 및 C98/C103 실물관계다. 아직 기술 판정은 미적용이다. 권고안 SHA-256 `2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684`.
+
+Protocol SHA-256: `b2c2972be4a2a080220e8b712c87301139745e1fcf55f4168d9ae7e451f67257`. 실제 실행 상세는 r05의 execution_record.json, [누적 진행 기록](docs/phase2_proxy_review_progress_2026-11-02.md)에 남겼다. 라벨 검수 완료와 학습 준비 완료를 구분하며 현재 Baseline 진입은 차단 상태다.
+
+
+## 2026-11-02 — 사진 기술 검수 확정·Proxy 데이터 준비 완료
+
+**상태: proxy_ready=true. Proxy121 ID·632장 채택 / 제외10장 / 보류208장. 반복 대표 미사용7장 제외 후 실제625장 분할. 물리적 Re-ID/보조평가 준비와 모델 실행은 별개다.**
+
+- 사용자 응답 “22개 모두 frame 0 승인”, “권고안 전체 적용”, “서로 다른 실물로 확인”을 r06/r07/r08 입력에 순차 반영했다. MPO22개 RGB frame0만 사용하고 보조프레임을 추가 표본으로 세지 않는다. 사진관계19쌍(반복10/다른시점8/비중복1)과 C142 #7 본체 완전가림 제외, C98/C103 confirmed_distinct를 적용했다. 제품·물리적 실물 라벨·독립 세션/출처 검증으로 자동 승격하지 않았다.
+- 기존 제외9장에 C142 1장만 추가해 총10장(3ID)이며 C05/C142는 채택/제외 양쪽이다. 사진관계 반복10쌍은8그룹이고, 그중 채택6그룹에서7장을 대표 미사용으로 기록했다. 원본/라벨은 보존하며 C28/C31은 미채택 상태다. 같은제품의 다른실물 C170/C171 관계도 유지하지만 현재채택범위 밖이다.
+- 최종 입력/결과: `/workspace/carrier-runs/phase2-proxy-inputs-2026-11-02-r08` / `/workspace/carrier-runs/phase2-proxy-results-2026-11-02-r08`. 원본/이전 산출물1887개 SHA와 기존 Baseline/Audit/41개 테스트를 포함한9파일 SHA 불변, 기존 projects.md prefix 보존을 확인했다.
+- 고정분할: Train73 ID·378장 / Validation24 ID·119장(Gallery19/Query76/unknown24) / Test24 ID·128장(Gallery19/Query83/unknown26). 평가 양쪽 known19·unknown5, 확인된 누출그룹/반복뷰 GalleryQuery 교차 및 known/unknown ID중첩0이다. 모든 사용 반복그룹은 대표1장만 포함한다. 미판정 사진/프레임0이며 Proxy차단사유가 없다.
+- 유효 Negative 전체7260쌍=확인된상이실물1+Proxy가정7259, Train2628쌍은 모두Proxy가정이다. 학습 Hard Negative/불확실 쌍0, 정적유효anchor378, contract valid=true/identity_count73. 실제batch/loss/gradient는미실행이다. source_type=unknown/folder_reviewed/reviewed_photo의 저신뢰를 유지하며 verified_physical0이다.
+- Holdout5개예약완료(C09 7장/C10 3장/aux03~05사진대기)이며 원본10장은 모든Proxy분할에 없다. 추가촬영은Proxy선행조건이아니다. physical_reid_ready=false/physical_aux_ready=false/기존Phase1next_stage_ready=false를 유지한다.
+- 동일코드의 전체106passed JUnit/코드hash를 보존하고 최종실제입력의 승인범위·MPO/pixelSHA·반복대표·분할·관계배열·hash/order/계약/readiness를 자동/독립검증했다. 이번최종단계는CSV판정변경으로 전체pytest를 반복하지 않았다. DINOv2추론·Head학습·최종Test·RunPod·Mac/MPS는 미실행이다.
+- 데이터기준으로 Proxy Baseline 단계 진입가능하다. 기존main.py는 폴더입력 평가경로를 그대로 유지하므로 새manifest/역할·Validation전용threshold·mAP 연결은 후속구현이다. Proxy성능을 실제공항 물리적Re-ID 정확도로 해석하지 않는다. 후보밖52 ID·208장은 계속보류하며 원본/기존기록은 보존했다.
+
+Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052fd`, training_contract SHA-256 `98fe138351303fd752d9b31ccbf142a5e6933e252c54d333036b45ffeeb77a7f`. [최종 결과·검증·한계](docs/phase2_proxy_dataset_final_2026-11-02.md) / [사용법](docs/phase2_review_usage.md). 실제 사용자근거와 실행검증은 r08의 review_inputs/user_confirmations.json 및 execution_record.json에 있다. 데이터/시각화/대형산출물은 Git 밖에서 보관하며 외부장기백업은 미확인이다.
+
+최종 검수 자료 로컬 패키지 `/workspace/carrier-runs/phase2-proxy-ready-2026-11-02.zip`을 생성했다(79,827,779 bytes, 313 entries). ZIP CRC 검사 통과, SHA-256 `4a13877c3346957054e26e9dc52c3b4a84663889c9a528115e35938f1164e360`; 인접 `.sha256` 파일을 저장했다. 원본850개 사진 파일은 포함하지 않으며 Contact Sheet·프레임 비교·최종입력/결과·관련코드/문서를 포함한다. 패키지의 프로젝트 기록은 ZIP 생성 직전 스냅샷이다. 같은 클라우드의 로컬 패키지로 외부 장기 백업 완료는 아니다.
+
+
+## 2026-11-03 — Phase 3 Proxy Baseline 구현·테스트, 실제 모델 다운로드 차단
+
+**상태: Baseline 연결·캐시·공통 평가 구현과 219개 자동 테스트 통과. 현재 실행 환경의 Hugging Face 프록시403으로 실제 pretrained 모델·CLS·Validation 지표·threshold는 미생성이다. Phase 3 실측 완료로 기록하지 않는다.**
+
+- 작업 전 현재 코드·프로젝트 기록·Phase 2 최종 결과를 확인했다. baseline_data.py/dinov2_features.py/retrieval_metrics.py/proxy_baseline.py, requirements-baseline.txt, 테스트4개 파일을 추가했다. 기존 main.py는 threshold_metrics만 공통 pairwise 함수에 위임해 전처리·CLS·기존 지표 형식을 유지했다. 별도 웹앱이나 학습 시스템은 없다.
+- 공식 protocol51cd/contract98fe/inventoryfe9a hash를 pin하고 원본850 SHA·소속·625사용/632전체split·고정 Train73/Validation24/Test24 및 378/119/128장·역할·known/unknown·반복 대표·누출·Holdout을 실제 검증했다. 모델용 선택은 Train378+Validation119=497장이다. Test 추론/평가 경로는 없으며 원본·라벨·분할·Phase 1/2를 변경하지 않았다.
+- 기존 짧은 변256 bicubic→중앙224→ImageNet 정규화와 동일한 입력, 완전 동결·inference_mode CLS768 raw/L2 캐시, source/pixel/model/revision/전처리/순서/hash 검증과 원자적 저장을 구현했다. 원격 모델은 immutable commit·공식 LFS SHA·완전 checkpoint 로딩을 검증한다. 실제 JPG/MPO/WebP/HEIF/PNG 각1장 입력 검증은 통과했지만 실제 DINOv2 가중치 forward는 미실행이다.
+- 공통 평가는 known Query76만 Top-1/mAP에 포함하고 unknown24로 FPIR을 계산한다. Query-level 식별 P/R/F1·FNIR과 기존 pairwise 지표를 분리한다. threshold는 Validation 식별 F1 최대→FPIR 최소→높은 threshold로 고정했다. Test로 선택하지 않는다. 실제 성능 수치는 아직 없다.
+- 새 CPU 환경 `/workspace/scratch/carrier-baseline-venv`에 Torch2.7.1+cpu/Transformers4.51.3 등을 설치했다. CPU quota4코어·메모리16GiB이며 CUDA/MPS는 없다. 최종 전체 자동 테스트는 **219 passed, 0 failed/error/skipped**(기존106+신규113)다. 처음214개 통과 후 독립 리뷰의 Torch interop 재호출 문제를 수정하고5개 회귀 검사를 추가한 결과다. 합성/fake 테스트를 실제 pretrained 추론 성공으로 기록하지 않았다.
+- 사용자가 huggingface.co/cas-bridge.xethub.hf.co 허용 목록 수정과 재시도를 지시해 정상 proxy 경로로 재시도했다. 실제 CLI는 공개 모델 API 요청에서 ProxyError/tunnel403으로 exit1 종료했다. 최종 재확인도 같은403이며 현재 관측 정책은 restricted/enforced, spec_revision1, allowed_hosts=[]다. 저장된 설정의 ready와 현재 실행 환경 적용 상태를 구분했다. proxy 우회·임의 mirror·랜덤 가중치 대체는 하지 않았다.
+- pretrained 가중치0·실제 CLS 캐시0·Validation metrics/threshold 미생성이며 실제 캐시 기반 Head 준비는 차단 상태다. 성공 run 디렉터리를 발행하지 않았고 실패 기록은 별도 status 디렉터리에 저장했다. Test 모델 추론/평가·Head 학습·실제 loss/gradient·RunPod·유료 GPU 생성·macOS/MPS 실행은 미실행이다.
+
+테스트·hash·환경·실패 근거와 재개 명령은 `/workspace/carrier-runs/phase3-baseline-status-2026-11-03/`의 execution_record.json/tests.xml/environment-freeze.txt/resume_command.txt에 있다. [실행 방법](docs/phase3_proxy_baseline_usage.md) / [구현·실행 결과와 차단 원인](docs/phase3_proxy_baseline_results_2026-11-03.md). 원본850개·Phase 1 산출물191개·최종 Phase 2 산출물89개 및 기존 Audit/Review/Split/41개 테스트 등은 SHA 불변이다. main.py의 공통 지표 위임만 의도적으로 변경했다. 이전 프로젝트 기록은 정확한 prefix로 보존했다. 데이터·대용량 파일은 Git 밖에 있다.
+
+**다음:** 새 허용 설정이 현재 실행 환경에 적용되거나 기존 공식 로컬 safetensors snapshot이 제공되면 실제 모델 로딩→497 CLS 캐시→Validation 측정/threshold 저장→Head 연결 준비를 이어 진행한다. 현재 Phase 2 proxy_ready=true와 Phase 3 실측 완료는 별개이며 Proxy 성능을 공항 물리적 Re-ID 정확도로 해석하지 않는다.
+
+구현·실패근거 전달용 로컬 ZIP `/workspace/carrier-runs/phase3-baseline-implementation-2026-11-03.zip` 생성(155,515 bytes, 41 entries), CRC검사 통과, SHA-256 `4208050af01867dfe09cb39d8cd1eec050987c313c64c5563cae54f0bf276d10`. 원본·Phase2대형산출물·모델가중치·실제추론결과는 포함하지 않는다. 외부장기백업 완료는 아니다.
+
+
+## 2026-11-03 — 새 Codex Cloud 이관용 원본·코드 복원 패키지
+
+**상태: 실제 원본850장·최종r08의 SHA/고정분할을 확인하고 데이터 ZIP 생성 및 빈 디렉터리 복원을 검증했다. 전체 자동 테스트268 passed. 모델/실측결과를 새로 만들지 않았다. 외부 장기 백업은 미완료다.**
+
+- 원본174 ID·850개 파일(401,271,709 bytes), 원본 source manifest와 Phase1 사본 일치, C21/C24 존재·C138 부재, 원본0444를 확인했다. Phase1 전체191파일/174 Contact Sheet, Phase2 r08 입력56파일·결과33파일 및 검수근거/manifest/protocol/training contract/관계배열/ID순서, r00 테스트근거 summary, 기존 초기판정과 Phase3 실제 실패·219개 테스트 기록5파일을 확보했다. 누락 원본·가중치·결과를 재생성하지 않았다.
+- 새 데이터 ZIP은 `/workspace/restore-packages/2026-11-03/carrier-data-2026-11-03.zip`(479,618,289 bytes, payload1,138파일/487,125,060 bytes), SHA-256 `6b8daa6fa107e303745c0095ebf23541dcfa9b11783e8856ead73f8e43aa52a7`이다. 파일별 manifest를 포함한다. 동일 ZIP의25MiB 조각19개를 생성하고 실제 재조립 후 전체SHA 일치를 확인했다.
+- `restore_package.py`와49개 회귀 테스트를 추가했다. 표준 라이브러리로 ZIP SHA/CRC·파일별SHA/크기·경로/멤버십·모드 검증, 안전 추출, 기존 다른파일 덮어쓰기 거부, 분할 ZIP 검증/재조립을 제공한다. 별도 검수시스템은 만들지 않았다. 기존219개 포함 **268 passed/0 failed/error/skipped**를 실제 실행했고 JUnit은 새 패키지 폴더의 restore-tests.xml에 저장했다.
+- `/workspace/restore-checks/2026-11-03` 빈 루트에 실제 데이터ZIP을 추출하고1,138개 SHA/크기/모드 일치를 확인했다. 복원된 원본850 SHA·r08 protocol/contract/관계·예약·분할을 load_phase2_dataset으로 재검증했다. 원본625사용/632전체split, Train73 ID·378장/Validation24 ID·119장/Test24 ID·128장 및 Train+Validation497장이 일치한다. Test는 메타데이터 무결성만 확인했으며 추론/평가하지 않았다.
+- Proxy121 ID·632채택/10제외/208보류와 반복대표 미사용7장, proxy_ready=true 및 physical_reid_ready=false/physical_aux_ready=false를 유지한다. C09/C10 및 aux03~05의 Holdout5개 예약·분할제외도 유지한다. 원본·기존결과1,138개 SHA와권한 불변, 기존 projects.md prefix 보존을 다시 확인했다.
+- Git 반영대상은 실제 존재하는 Phase1/2/3 코드·테스트·문서와 복원도구다. 새코드ZIP은 반영 커밋의 추적파일 스냅샷으로, Git bundle은 이력 보존용으로 분리한다. 최종 코드커밋·ZIP SHA·코드와데이터의 동시 복원 검증은 패키지 폴더의 CODE_RESTORE_MANIFEST.json/RESTORE_VERIFICATION.json/SHA256SUMS에 기록한다. 원본·Audit대형파일·venv·모델은 Git에 넣지 않는다.
+- Phase3 실제 pretrained 가중치/CLS cache/Validation 지표/threshold는 현재403 차단으로 없으며 기존 실패기록만 보존했다. DINOv2 추론·Head 학습·최종Test·RunPod·유료GPU·Mac/MPS 실행은 이번에도 하지 않았다. 과거 Git의 소형CSV/그래프는 역사자료이며 새Phase3 실측이 아니다.
+
+[복원·다운로드·전송·검증 방법](docs/restore_package_usage_2026-11-03.md). 현재 Cloud 로컬 ZIP/채팅링크는 장기백업이 아니다. 사용자가 Mac/개인Drive/외장디스크에 복사하고 SHA를 확인한 후에만 외부백업 완료로 처리한다. 기존 파일의 절대경로 기록과 판정·분할·해시는 수정하지 않는다.

@@ -1,0 +1,11 @@
+# Audit decoders and deterministic image/hash handling.
+-r requirements-audit.txt
+
+# Install the matching CPU wheel separately on Linux CPU-only hosts.
+torch==2.7.1
+transformers==4.51.3
+safetensors>=0.5,<1
+
+# Existing main.py compatibility and result inspection.
+pandas>=2,<3
+matplotlib>=3.8,<4

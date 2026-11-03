@@ -22,6 +22,7 @@ import torch
 import torch.nn.functional as F
 from PIL import Image, ImageOps, UnidentifiedImageError
 from transformers import AutoModel
+from retrieval_metrics import pairwise_threshold_metrics
 
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff"}
@@ -129,24 +130,11 @@ def reference_vectors(
 
 
 def threshold_metrics(results: pd.DataFrame, thresholds: np.ndarray) -> pd.DataFrame:
-    y_true = results["is_same"].to_numpy(dtype=bool)
-    similarities = results["similarity"].to_numpy(dtype=float)
-    rows: list[dict[str, float | int]] = []
-    for threshold in thresholds:
-        y_pred = similarities >= threshold
-        tp = int(np.sum(y_true & y_pred))
-        fp = int(np.sum(~y_true & y_pred))
-        fn = int(np.sum(y_true & ~y_pred))
-        tn = int(np.sum(~y_true & ~y_pred))
-        precision = tp / (tp + fp) if tp + fp else 0.0
-        recall = tp / (tp + fn) if tp + fn else 0.0
-        f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
-        accuracy = (tp + tn) / len(y_true) if len(y_true) else 0.0
-        rows.append({
-            "threshold": float(threshold), "precision": precision, "recall": recall,
-            "f1": f1, "accuracy": accuracy, "tp": tp, "fp": fp, "fn": fn, "tn": tn,
-        })
-    return pd.DataFrame(rows)
+    return pd.DataFrame(pairwise_threshold_metrics(
+        results["is_same"].to_numpy(dtype=bool),
+        results["similarity"].to_numpy(dtype=float),
+        thresholds,
+    ))
 
 
 def save_histogram(results: pd.DataFrame, output_path: Path) -> None:

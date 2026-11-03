@@ -1,0 +1,5 @@
+# CPU-only dataset audit; does not install torch or transformers.
+Pillow>=12.1.1,<13
+numpy>=1.26,<3
+ImageHash==4.3.2
+pillow-heif==1.8.1

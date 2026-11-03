@@ -3,6 +3,8 @@
 .idea/
 .vscode/
 .venv/
+.venv-audit/
+.venv-baseline/
 venv/
 __pycache__/
 *.py[cod]
@@ -46,3 +48,19 @@ secrets/
 *.npz
 *.pkl
 *.pickle
+
+# Phase 1 source mirrors, review visuals, and model artifacts
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[cC][kK][pP][tT]
+*.bin
+*.onnx
+datasets/
+carrier-runs/
+audit-runs/
+contact_sheets/
+checkpoints/
+embedding_cache/
+htmlcov/
+.coverage
