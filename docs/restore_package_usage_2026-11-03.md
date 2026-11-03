@@ -74,7 +74,7 @@ Git 이력까지 필요하면 스냅샷 ZIP 대신 빈 목적지로 bundle을 �
 git clone MyCarrier.repository.bundle /workspace/restored/MyCarrier
 ```
 
-원격 Git을 사용할 때는 `codex/phase2-phase3-restore-20261103` 브랜치를 선택하고 `CODE_RESTORE_MANIFEST.json`의 커밋과 일치하는지 확인한다. 기본 브랜치에 새 코드가 병합되었다고 가정하지 않는다. bundle과 원격은 원본 데이터를 포함하지 않는다.
+이번 작업은 로컬 `codex/phase2-phase3-restore-20261103` 브랜치에 커밋했다. 원격 push는 전송 대상에 대한 명시적 승인 부족으로 자동 승인 검토가 거부했으며 원격 반영은 완료되지 않았다. 승인 후 push가 완료된 경우에만 원격에서 해당 브랜치를 선택하고 `CODE_RESTORE_MANIFEST.json`의 커밋과 대조한다. 기본 브랜치 병합도 가정하지 않는다. 현재는 bundle 또는 코드 ZIP으로 복원하면 된다. Git bundle은 원본 데이터를 포함하지 않는다.
 
 ## 동일 데이터·분할 확인
 

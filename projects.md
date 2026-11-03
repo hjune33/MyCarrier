@@ -392,3 +392,5 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 - Phase3 실제 pretrained 가중치/CLS cache/Validation 지표/threshold는 현재403 차단으로 없으며 기존 실패기록만 보존했다. DINOv2 추론·Head 학습·최종Test·RunPod·유료GPU·Mac/MPS 실행은 이번에도 하지 않았다. 과거 Git의 소형CSV/그래프는 역사자료이며 새Phase3 실측이 아니다.
 
 [복원·다운로드·전송·검증 방법](docs/restore_package_usage_2026-11-03.md). 현재 Cloud 로컬 ZIP/채팅링크는 장기백업이 아니다. 사용자가 Mac/개인Drive/외장디스크에 복사하고 SHA를 확인한 후에만 외부백업 완료로 처리한다. 기존 파일의 절대경로 기록과 판정·분할·해시는 수정하지 않는다.
+
+후속 확인: 로컬 브랜치 `codex/phase2-phase3-restore-20261103`에 실제 Phase1/2/3 코드·테스트·문서44파일을 커밋했다. 초기 코드ZIP107개 추적파일의 SHA/모드를 실제 추출 검증했고 Git bundle의 완전이력 검증·빈 디렉터리 clone·git fsck도 통과했다. 최종 문서보완 커밋을 포함한 코드ZIP/bundle의 최종SHA는 패키지 검증기록에 저장한다. 원격 `https://github.com/wnsdn822/MyCarrier.git` push는 자동승인 검토가 “사용자의 Git반영 요청은 해당 목적지로의 내용 전송을 명시적으로 승인하지 않았다”는 이유로 거부했다. 우회·재시도하지 않았으며 원격push는 미완료다. 로컬커밋/오프라인bundle 복원은 사용 가능하고, 원격전송은 최종 결과에서 대상·커밋을 제시한 후 별도승인을 받는다.
