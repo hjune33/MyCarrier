@@ -394,3 +394,17 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 [복원·다운로드·전송·검증 방법](docs/restore_package_usage_2026-11-03.md). 현재 Cloud 로컬 ZIP/채팅링크는 장기백업이 아니다. 사용자가 Mac/개인Drive/외장디스크에 복사하고 SHA를 확인한 후에만 외부백업 완료로 처리한다. 기존 파일의 절대경로 기록과 판정·분할·해시는 수정하지 않는다.
 
 후속 확인: 로컬 브랜치 `codex/phase2-phase3-restore-20261103`에 실제 Phase1/2/3 코드·테스트·문서44파일을 커밋했다. 초기 코드ZIP107개 추적파일의 SHA/모드를 실제 추출 검증했고 Git bundle의 완전이력 검증·빈 디렉터리 clone·git fsck도 통과했다. 최종 문서보완 커밋을 포함한 코드ZIP/bundle의 최종SHA는 패키지 검증기록에 저장한다. 원격 `https://github.com/wnsdn822/MyCarrier.git` push는 자동승인 검토가 “사용자의 Git반영 요청은 해당 목적지로의 내용 전송을 명시적으로 승인하지 않았다”는 이유로 거부했다. 우회·재시도하지 않았으며 원격push는 미완료다. 로컬커밋/오프라인bundle 복원은 사용 가능하고, 원격전송은 최종 결과에서 대상·커밋을 제시한 후 별도승인을 받는다.
+
+
+## 2026-11-03 — 비공개 GitHub 전송: 코드 Push 완료·Release 네트워크 차단
+
+**상태: 연결 계정/비공개 저장소 권한 확인 및 미반영 코드2커밋 Push 완료. Release 생성·데이터 업로드·원격 asset SHA 검증은 네트워크 차단으로 미완료다.**
+
+- 사용자로부터 GitHub를 통한 비공개 Release 업로드와 미반영 커밋 Push를 명시적으로 요청받았다. GitHub 연결 도구로 계정wnsdn822, 저장소wnsdn822/MyCarrier의 visibility=private 및 admin/maintain/push/pull 권한, 별도 collaborator permission=admin을 확인했다. 공개 저장소에는 업로드하지 않았다.
+- d4fa25b/01e0594의 변경은 실제 Phase1/2/3 구현·테스트·문서와 복원도구다. 원본/대형산출물 없는 범위를 확인한 후 origin의 codex/phase2-phase3-restore-20261103 브랜치에 정상 Push했다. git ls-remote로 원격HEAD `01e0594c29b75c9858b8d8d6df2065d0ae4a5aff`를 독립 확인했다. 강제Push/기본브랜치 병합/PR 생성은 하지 않았다.
+- 기존 데이터ZIP479,618,289 bytes·코드ZIP372,155 bytes 및 SHA256SUMS11항목을 실제 재검증했다. 코드ZIP107파일이01e0594의 Git blob과 전부일치했다. 원본·기존패키지·실험결과는 수정하지 않았다. 기존268 passed 결과를 보존하며 이번에 학습/추론/최종Test를 실행하지 않았다.
+- 현재 관측된 Cloud 정책은 restricted/enforced, revision1이다. gh api user 및 정상프록시 HTTPS 연결을 실제 시도했으나 api.github.com과uploads.github.com 양쪽 CONNECT403으로 실패했다. 연결도구의 GitHub 계정/저장소 권한과 Cloud CLI의 API 접근 가능 여부를 구분한다. CLI 계정·Release API 권한은 아직 확인할 수 없으며 우회나 토큰추출을 시도하지 않았다.
+- 예정Release태그는 carrier-restore-2026-11-03이다. 기존11개파일에 새 GitHub 다운로드가이드와 평탄한 asset명용 RELEASE_SHA256SUMS를 추가해13개 업로드대상을 준비·로컬SHA검증했다. /workspace/release-transfer/2026-11-03의 release_asset_plan.json/RELEASE_NOTES.md/publish_release.py가 실제 존재한다. 스크립트는 CLI계정·비공개/Push권한·원격커밋·로컬해시를 확인한 뒤 새 draft에 업로드하고 실제재다운로드SHA 확인 후에만 게시한다. 기존Release/asset 덮어쓰기는 하지 않는다.
+- 사용자에게 현재 실행환경의 허용목록에 api.github.com/uploads.github.com을 추가·적용하도록 요청했다. 적용 전 Release가 존재하거나 원격데이터 검증이 완료되었다고 기록하지 않는다. 실제생성 후 저장소·태그·asset크기/서버digest/재다운로드SHA를 새 release_transfer_result.json에 기록할 예정이다. 현재는 로컬원본 보존과 원격코드보관만 확인됐다.
+
+[새 환경 다운로드·SHA·복원 명령](docs/github_release_restore_2026-11-03.md). 기존 복원ZIP 내부의 remote_push_completed=false는 패키지생성시점 기록으로 보존하며 현재 Git Push 결과와 구분한다. 모델 가중치·CLS cache·Validation 지표·threshold는 여전히 없고 Head/Test/RunPod는 실행하지 않았다.
