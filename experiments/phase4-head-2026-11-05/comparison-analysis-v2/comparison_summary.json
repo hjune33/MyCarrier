@@ -1,0 +1,107 @@
+{
+  "scope": "Validation model-selection evidence only; no Test evaluation",
+  "study_model_selection_unchanged": true,
+  "new_threshold_fit": false,
+  "test_images_or_features_read": false,
+  "paired_query_path_and_role_equality_verified": true,
+  "known_queries": 76,
+  "unknown_queries": 24,
+  "selected_trial": {
+    "architecture": "linear",
+    "best_epoch": 55,
+    "directory": "linear-supcon-seed42",
+    "f1": 0.7659574468085106,
+    "fnir": 0.2894736842105263,
+    "fpir": 0.20833333333333334,
+    "loss": "supcon",
+    "mAP_known": 0.8585872576177284,
+    "precision": 0.8307692307692308,
+    "recall": 0.7105263157894737,
+    "seed": 42,
+    "threshold": 0.3986330161015996,
+    "top1_accuracy_known": 0.7894736842105263
+  },
+  "baseline": {
+    "top1_accuracy_known": 0.3815789473684211,
+    "mAP_known": 0.5523745496849213,
+    "f1": 0.36496350364963503,
+    "fpir": 0.5,
+    "fnir": 0.6710526315789473,
+    "precision": 0.4098360655737705,
+    "recall": 0.32894736842105265,
+    "threshold": 0.656487264606105
+  },
+  "selected_metrics": {
+    "top1_accuracy_known": 0.7894736842105263,
+    "mAP_known": 0.8585872576177284,
+    "f1": 0.7659574468085106,
+    "fpir": 0.20833333333333334,
+    "fnir": 0.2894736842105263,
+    "precision": 0.8307692307692308,
+    "recall": 0.7105263157894737,
+    "threshold": 0.3986330161015996
+  },
+  "selected_minus_baseline": {
+    "top1_accuracy_known": 0.40789473684210525,
+    "mAP_known": 0.3062127079328071,
+    "f1": 0.4009939431588756,
+    "fpir": -0.29166666666666663,
+    "fnir": -0.381578947368421,
+    "precision": 0.4209331651954603,
+    "recall": 0.381578947368421
+  },
+  "paired_changes": {
+    "known_top1_changes": {
+      "improved": 34,
+      "unchanged_wrong": 13,
+      "regressed": 3,
+      "unchanged_correct": 26
+    },
+    "unknown_acceptance_changes": {
+      "unchanged_rejected": 11,
+      "resolved_false_accept": 8,
+      "unchanged_false_accept": 4,
+      "new_false_accept": 1
+    },
+    "known_successful_identification_gained": 29,
+    "known_successful_identification_lost": 0
+  },
+  "independent_per_query_metric_checks": {
+    "baseline": {
+      "max_absolute_metric_difference": 0.0,
+      "top1_correct": 29,
+      "known_correct_accepted": 25,
+      "unknown_false_accept": 12,
+      "decision_counts": {
+        "unknown_rejected": 12,
+        "unknown_false_accept": 12,
+        "known_rejected": 27,
+        "known_misidentified": 24,
+        "known_correct": 25
+      }
+    },
+    "selected_head": {
+      "max_absolute_metric_difference": 0.0,
+      "top1_correct": 60,
+      "known_correct_accepted": 54,
+      "unknown_false_accept": 5,
+      "decision_counts": {
+        "unknown_rejected": 19,
+        "known_correct": 54,
+        "known_misidentified": 6,
+        "known_rejected": 16,
+        "unknown_false_accept": 5
+      }
+    }
+  },
+  "three_seed_spread_is_not_confidence_interval": true,
+  "input_sha256": {
+    "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/summary.json": "734814a2d4f2613279946704595818895862fc2f08a00cdb41f9ed27d098022f",
+    "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/trials.csv": "1329eda1ec67fb0951a1be00f49382863b112edd924a6862f1709e14399b4635",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1/ranking_results.csv": "a646a07cb92ceaa4de7df96960c0f70be1b99554074af042cfe6181f91edce04",
+    "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/selected/ranking_results.csv": "7a316518193caf5e277eb6a1a99a55e004f58373b7b1dbb67d4ab9277f243e19",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1/metrics.json": "419dc4b4e6bbb4b2541bd9c12abf3f478afae2a1dec38af02b7ee6bba8128fad",
+    "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/selected/metrics.json": "e2bd2643a7f43170e8dabdb9a9eecc683522ce8bd03b95b26f5488ea5d0265bc"
+  },
+  "script_sha256": "d9f2e2af516c0c8596b5650caa9d0ac7f763e4a3cd7e84c9403175cc14de1b06"
+}

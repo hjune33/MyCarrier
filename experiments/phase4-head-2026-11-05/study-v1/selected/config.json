@@ -1,0 +1,260 @@
+{
+  "architecture": "linear",
+  "architectures": [
+    "linear",
+    "mlp"
+  ],
+  "augmentation": false,
+  "backbone_instantiated_for_study": false,
+  "backbone_parameters_in_optimizer": 0,
+  "best_epoch": 55,
+  "checkpoint_selection": {
+    "epoch_zero_eligible": false,
+    "primary": "mAP_known",
+    "split": "validation",
+    "tie_break": [
+      "top1_accuracy_known",
+      "identity_f1",
+      "lower_fpir",
+      "earlier_epoch"
+    ]
+  },
+  "code_sha256": {
+    "baseline_data.py": "5a82c206b4f688eafd64cca2bb78b2b3e8196f5dcbdf80d98d3c410368e055db",
+    "dinov2_features.py": "0f72c751e4217f717de1f62a66e7cd380f9137dc2da3e41a69b14debefd47e80",
+    "head_study.py": "3570f50f11e5ebd89f5bdc313e1006d9981bad9fc4d9774ef984cc685b0668ec",
+    "head_training.py": "3e016fefe34258559f098a13dd28b57c04c77d67ec18efdf004dcf46e28dccdf",
+    "proxy_baseline.py": "42d8a59bf9835073a30846f3ab5daf65d0bcba10ff6b3e6ac9065fdf9f512fb6",
+    "retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90"
+  },
+  "created_utc": "2026-11-05T08:54:06.304502+00:00",
+  "dataset_identity": "reconstructed_recovery_version",
+  "family_selection": {
+    "primary": "mean_best_checkpoint_validation_mAP_across_three_seeds",
+    "representative_seed": "best_validation_checkpoint_within_selected_family; seed_ascending_final_tie",
+    "test_used": false,
+    "tie_break": [
+      "mean_top1",
+      "mean_identity_f1",
+      "lower_mean_fpir",
+      "lexical_family"
+    ]
+  },
+  "feature_input": "normalized_frozen_cls_768",
+  "head_weights_sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+  "historical_manifest_byte_equality_verified": false,
+  "historical_protocol_sha256": "51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052fd",
+  "loss": "supcon",
+  "losses": [
+    "supcon",
+    "triplet"
+  ],
+  "model_metadata": {
+    "attention_implementation": "eager",
+    "config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "dtype": "float32",
+    "hidden_size": 768,
+    "library_versions": {
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.5.4",
+      "pillow-heif": "1.8.1",
+      "safetensors": "0.8.0",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "model_id": "facebook/dinov2-base",
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "torch_threading": {
+      "inter_op": 1,
+      "intra_op": 4
+    },
+    "weight_files": {
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    },
+    "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+  },
+  "phase2_hashes": {
+    "graph_groups.json": "e13c7ca64933da05559e546d5510733933eb06982ce8bd70a06dcc7a8c9e9284",
+    "protocol.json": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+    "proxy_manifest.csv": "4aff8f3468306417f879b69478976e1539b8fd1f853c8ae53d988c56f284f86b",
+    "review_inputs/evaluation_reviews.csv": "eb6f0ec0a82bf826d110c49307b8cd080cdcc60f6011ca175dcadd6c1ab49795",
+    "review_inputs/frame_reviews.csv": "c8a463a24ddd96f9b5b90925590becc2f94f9c68b1d4340c4420b0cece971c76",
+    "review_inputs/holdouts.csv": "4ec998d67c9e024eafd819324bc9c27e32a35061a41e837627eb62305122c6c1",
+    "review_inputs/id_reviews.csv": "23030b87179ece274f97399d3a7e14867ecfa340450b2b075eeba86b35c759e5",
+    "review_inputs/image_reviews.csv": "652c32734d272547b9ebbb6d0fc32b0ee70e48ac1ab5722b42f2d73581930ffd",
+    "review_inputs/pair_reviews.csv": "fd431a6556c51695b2270588f3df6972fc4d420e087f2f11ee774ce5d716e4fc",
+    "review_inputs/review_context.json": "f9bd80352f59447e891b4a334d578b3d5021027f1363b75cf048538c55053620",
+    "review_inventory.csv": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483",
+    "source_membership_sha256": "5d88c3017113f07e261b22e2568f05372ecac524c54b20f77356682aee48b71f",
+    "split_manifest.csv": "358cbdb96b1ba317e827b27b5955bae1a32d3538275ba034f22d4a8a3d962529",
+    "summary.json": "2e68c771c516136b45d9c085c849bc7b66c8f8b856316bf9555dec9146cd831e",
+    "train_id_order.json": "f84250f3564699520cfa41874dc4fa6aec266acb859aaea04e4c02802c327c71",
+    "train_manifest.csv": "5c6df77bcd870dba289ac3422c77085d4000e6c7c77fc0b4b19d83b3d00a6546",
+    "train_relations.npz": "aea49e5d74b38ec78f734554661eb1901b4244f1e3ca61eb85e52ad5be48ffa3",
+    "training_contract.json": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805"
+  },
+  "preprocessing": {
+    "augmentation": false,
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "resample": "PIL_BICUBIC",
+    "resize_rounding": "python_round",
+    "resize_short_edge": 256,
+    "scale": "divide_by_255",
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1"
+  },
+  "reconstruction_proof_sha256": "3afd2e98187a230a35b80d64ce7da1e584e9635c9384cc4abb0b30c3bd34a346",
+  "recovery_contract_sha256": "e4037d8ef3c1d5420b43154eeed877f24ea2c7515260442e7d009e42023a71cd",
+  "recovery_expected_sha256": {
+    "expected_contract_sha256": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805",
+    "expected_inventory_sha256": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483",
+    "expected_protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2"
+  },
+  "runtime_versions": {
+    "Pillow": "12.3.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.5.4",
+    "pillow-heif": "1.8.1",
+    "safetensors": "0.8.0",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.51.3"
+  },
+  "schema": "carrier-head-study-v1",
+  "seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_cache_directory": "/workspace/carrier-runs/recovery-2026-11-05/phase3-cls-train-validation-v1",
+  "source_cache_file_sha256": {
+    "embeddings.npz": "b65ee4c6cc9ab93387521bd3416216f93c13a6a0cfc5503602ca24757dfbe9ad",
+    "index.csv": "a5bb8de2d05ea021e6d2bc3ab81025f2555ef0edbb9be2515b0381911481a215",
+    "metadata.json": "d126c297b5a4a027409bb16cb44588c75214ec59e76d7fddf121f4f5dec02081"
+  },
+  "source_cache_key": "0febbdba4c2204c6f3a77de1dfbcddc8bcf21e10bded926288f943ed13c2b285",
+  "source_manifest_sha256": "32ff7097fb7f22c17d4c3558d9b5a5751f766b05ecf0c13d8ce5ab9b6d13e89e",
+  "source_map_and_reconstructed_source_sha256_validated": true,
+  "test_evaluated": false,
+  "test_sample_count_in_cache": 0,
+  "threshold_selection": {
+    "acceptance_rule": "top1_cosine >= threshold",
+    "candidate_rule": "unique_validation_top1_scores_plus_-1_and_nextafter_1",
+    "objective": "max_identity_f1",
+    "split": "validation",
+    "tie_break": [
+      "min_fpir",
+      "max_threshold"
+    ]
+  },
+  "torch_threading": {
+    "inter_op": 1,
+    "intra_op": 4
+  },
+  "train_id_order": [
+    "proxy:C01",
+    "proxy:C03",
+    "proxy:C05",
+    "proxy:C07",
+    "proxy:C100",
+    "proxy:C102",
+    "proxy:C103",
+    "proxy:C105",
+    "proxy:C11",
+    "proxy:C110",
+    "proxy:C111",
+    "proxy:C114",
+    "proxy:C115",
+    "proxy:C116",
+    "proxy:C12",
+    "proxy:C121",
+    "proxy:C122",
+    "proxy:C126",
+    "proxy:C127",
+    "proxy:C128",
+    "proxy:C133",
+    "proxy:C134",
+    "proxy:C135",
+    "proxy:C136",
+    "proxy:C137",
+    "proxy:C139",
+    "proxy:C14",
+    "proxy:C143",
+    "proxy:C144",
+    "proxy:C145",
+    "proxy:C148",
+    "proxy:C15",
+    "proxy:C154",
+    "proxy:C157",
+    "proxy:C161",
+    "proxy:C164",
+    "proxy:C166",
+    "proxy:C168",
+    "proxy:C19",
+    "proxy:C21",
+    "proxy:C22",
+    "proxy:C36",
+    "proxy:C41",
+    "proxy:C42",
+    "proxy:C43",
+    "proxy:C46",
+    "proxy:C47",
+    "proxy:C52",
+    "proxy:C54",
+    "proxy:C55",
+    "proxy:C56",
+    "proxy:C58",
+    "proxy:C59",
+    "proxy:C60",
+    "proxy:C62",
+    "proxy:C63",
+    "proxy:C64",
+    "proxy:C65",
+    "proxy:C66",
+    "proxy:C67",
+    "proxy:C69",
+    "proxy:C71",
+    "proxy:C73",
+    "proxy:C76",
+    "proxy:C80",
+    "proxy:C81",
+    "proxy:C82",
+    "proxy:C83",
+    "proxy:C86",
+    "proxy:C88",
+    "proxy:C91",
+    "proxy:C94",
+    "proxy:C99"
+  ],
+  "training": {
+    "device": "cpu",
+    "epochs": 100,
+    "evaluation_interval": 5,
+    "hidden_dim": 256,
+    "k": 2,
+    "learning_rate": 0.001,
+    "margin": 0.2,
+    "output_dim": 128,
+    "p": 16,
+    "steps_per_epoch": 12,
+    "temperature": 0.07,
+    "weight_decay": 0.0001
+  },
+  "training_id_count": 73,
+  "training_sample_count": 378,
+  "validation_sample_count": 119
+}

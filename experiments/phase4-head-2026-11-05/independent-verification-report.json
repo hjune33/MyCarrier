@@ -1,0 +1,293 @@
+{
+  "status": "passed",
+  "reviewer_performed_training": false,
+  "test_evaluated": false,
+  "backbone_training": false,
+  "trial_count": 12,
+  "actual_optimizer_updates_total": 14400,
+  "all_trial_checkpoint_selection_verified": true,
+  "all_csv_metrics_independently_recomputed": true,
+  "all_saved_head_state_hashes_verified": true,
+  "all_artifact_ledgers_verified": true,
+  "family_statistics_and_winner_verified": true,
+  "selected_disk_checkpoint_validation_reproduced": true,
+  "selected_projection_exactly_matches_saved_array": true,
+  "protected_existing_files_unchanged": 934,
+  "selected_trial": {
+    "directory": "linear-supcon-seed42",
+    "architecture": "linear",
+    "loss": "supcon",
+    "seed": 42,
+    "epoch": 55,
+    "mAP": 0.8585872576177284,
+    "top1": 0.7894736842105263,
+    "f1": 0.7659574468085106,
+    "fpir": 0.20833333333333334,
+    "fnir": 0.2894736842105263,
+    "score": [
+      0.8585872576177284,
+      0.7894736842105263,
+      0.7659574468085106,
+      -0.20833333333333334,
+      -55
+    ],
+    "optimizer_updates": 1200,
+    "positive_gradient_steps": 1200
+  },
+  "family_mAP_gap": 0.0027545105453693486,
+  "validation_selection_is_not_independent_test_evidence": true,
+  "trials": [
+    {
+      "directory": "linear-supcon-seed42",
+      "architecture": "linear",
+      "loss": "supcon",
+      "seed": 42,
+      "epoch": 55,
+      "mAP": 0.8585872576177284,
+      "top1": 0.7894736842105263,
+      "f1": 0.7659574468085106,
+      "fpir": 0.20833333333333334,
+      "fnir": 0.2894736842105263,
+      "score": [
+        0.8585872576177284,
+        0.7894736842105263,
+        0.7659574468085106,
+        -0.20833333333333334,
+        -55
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "linear-supcon-seed43",
+      "architecture": "linear",
+      "loss": "supcon",
+      "seed": 43,
+      "epoch": 60,
+      "mAP": 0.8372422283779625,
+      "top1": 0.7631578947368421,
+      "f1": 0.7808219178082192,
+      "fpir": 0.2916666666666667,
+      "fnir": 0.25,
+      "score": [
+        0.8372422283779625,
+        0.7631578947368421,
+        0.7808219178082192,
+        -0.2916666666666667,
+        -60
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "linear-supcon-seed44",
+      "architecture": "linear",
+      "loss": "supcon",
+      "seed": 44,
+      "epoch": 30,
+      "mAP": 0.8219644506001846,
+      "top1": 0.6973684210526315,
+      "f1": 0.6666666666666666,
+      "fpir": 0.16666666666666666,
+      "fnir": 0.47368421052631576,
+      "score": [
+        0.8219644506001846,
+        0.6973684210526315,
+        0.6666666666666666,
+        -0.16666666666666666,
+        -30
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "linear-triplet-seed42",
+      "architecture": "linear",
+      "loss": "triplet",
+      "seed": 42,
+      "epoch": 55,
+      "mAP": 0.8267890120036935,
+      "top1": 0.7368421052631579,
+      "f1": 0.7066666666666667,
+      "fpir": 0.5416666666666666,
+      "fnir": 0.3026315789473684,
+      "score": [
+        0.8267890120036935,
+        0.7368421052631579,
+        0.7066666666666667,
+        -0.5416666666666666,
+        -55
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 510
+    },
+    {
+      "directory": "linear-triplet-seed43",
+      "architecture": "linear",
+      "loss": "triplet",
+      "seed": 43,
+      "epoch": 40,
+      "mAP": 0.8405108165149716,
+      "top1": 0.75,
+      "f1": 0.6758620689655173,
+      "fpir": 0.3333333333333333,
+      "fnir": 0.35526315789473684,
+      "score": [
+        0.8405108165149716,
+        0.75,
+        0.6758620689655173,
+        -0.3333333333333333,
+        -40
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 548
+    },
+    {
+      "directory": "linear-triplet-seed44",
+      "architecture": "linear",
+      "loss": "triplet",
+      "seed": 44,
+      "epoch": 80,
+      "mAP": 0.8422305764411028,
+      "top1": 0.7631578947368421,
+      "f1": 0.7051282051282052,
+      "fpir": 0.5,
+      "fnir": 0.27631578947368424,
+      "score": [
+        0.8422305764411028,
+        0.7631578947368421,
+        0.7051282051282052,
+        -0.5,
+        -80
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 536
+    },
+    {
+      "directory": "mlp-supcon-seed42",
+      "architecture": "mlp",
+      "loss": "supcon",
+      "seed": 42,
+      "epoch": 25,
+      "mAP": 0.8068504594820384,
+      "top1": 0.7105263157894737,
+      "f1": 0.6388888888888888,
+      "fpir": 0.4583333333333333,
+      "fnir": 0.39473684210526316,
+      "score": [
+        0.8068504594820384,
+        0.7105263157894737,
+        0.6388888888888888,
+        -0.4583333333333333,
+        -25
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "mlp-supcon-seed43",
+      "architecture": "mlp",
+      "loss": "supcon",
+      "seed": 43,
+      "epoch": 85,
+      "mAP": 0.8190580618212198,
+      "top1": 0.7236842105263158,
+      "f1": 0.6557377049180327,
+      "fpir": 0.125,
+      "fnir": 0.47368421052631576,
+      "score": [
+        0.8190580618212198,
+        0.7236842105263158,
+        0.6557377049180327,
+        -0.125,
+        -85
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "mlp-supcon-seed44",
+      "architecture": "mlp",
+      "loss": "supcon",
+      "seed": 44,
+      "epoch": 90,
+      "mAP": 0.7767809675704412,
+      "top1": 0.6710526315789473,
+      "f1": 0.6440677966101694,
+      "fpir": 0.0,
+      "fnir": 0.5,
+      "score": [
+        0.7767809675704412,
+        0.6710526315789473,
+        0.6440677966101694,
+        -0.0,
+        -90
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 1200
+    },
+    {
+      "directory": "mlp-triplet-seed42",
+      "architecture": "mlp",
+      "loss": "triplet",
+      "seed": 42,
+      "epoch": 25,
+      "mAP": 0.7969820384294068,
+      "top1": 0.6973684210526315,
+      "f1": 0.65,
+      "fpir": 0.4583333333333333,
+      "fnir": 0.3157894736842105,
+      "score": [
+        0.7969820384294068,
+        0.6973684210526315,
+        0.65,
+        -0.4583333333333333,
+        -25
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 568
+    },
+    {
+      "directory": "mlp-triplet-seed43",
+      "architecture": "mlp",
+      "loss": "triplet",
+      "seed": 43,
+      "epoch": 45,
+      "mAP": 0.813420192638459,
+      "top1": 0.75,
+      "f1": 0.7105263157894737,
+      "fpir": 0.375,
+      "fnir": 0.2894736842105263,
+      "score": [
+        0.813420192638459,
+        0.75,
+        0.7105263157894737,
+        -0.375,
+        -45
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 616
+    },
+    {
+      "directory": "mlp-triplet-seed44",
+      "architecture": "mlp",
+      "loss": "triplet",
+      "seed": 44,
+      "epoch": 30,
+      "mAP": 0.7888366750208855,
+      "top1": 0.7105263157894737,
+      "f1": 0.65625,
+      "fpir": 0.08333333333333333,
+      "fnir": 0.4473684210526316,
+      "score": [
+        0.7888366750208855,
+        0.7105263157894737,
+        0.65625,
+        -0.08333333333333333,
+        -30
+      ],
+      "optimizer_updates": 1200,
+      "positive_gradient_steps": 646
+    }
+  ]
+}

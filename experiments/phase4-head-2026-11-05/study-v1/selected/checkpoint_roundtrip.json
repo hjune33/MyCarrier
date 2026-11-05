@@ -1,0 +1,16 @@
+{
+  "projection_max_absolute_error": 0.0,
+  "status": "verified",
+  "test_used": false,
+  "validation_metric_absolute_errors": {
+    "mAP_known": 0.0,
+    "open_set_identification.f1": 0.0,
+    "open_set_identification.fnir": 0.0,
+    "open_set_identification.fpir": 0.0,
+    "open_set_identification.precision": 0.0,
+    "open_set_identification.recall": 0.0,
+    "threshold": 0.0,
+    "top1_accuracy_known": 0.0
+  },
+  "weights_loaded_from_disk_safetensors": true
+}

@@ -1,0 +1,16 @@
+{
+  "head_weights_sha256": "1198888f268535d37479309b637bacf601ab6007e4e83102d7ab9717a13c7625",
+  "selection_policy": {
+    "acceptance_rule": "top1_cosine >= threshold",
+    "candidate_rule": "unique_validation_top1_scores_plus_-1_and_nextafter_1",
+    "objective": "max_identity_f1",
+    "split": "validation",
+    "tie_break": [
+      "min_fpir",
+      "max_threshold"
+    ]
+  },
+  "split": "validation",
+  "test_used_for_selection": false,
+  "threshold": 0.5867433302355473
+}

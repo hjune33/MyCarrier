@@ -1,0 +1,28 @@
+{
+  "review_date_utc": "2026-11-05",
+  "method": "Direct visual inspection using view_image: all 11 initial error/control sheets plus 2 final gallery sheets; initial 11 JPEGs byte-identical to final outputs.",
+  "inspected_contact_sheet_sha256": {
+    "fixed-gallery-crops-01.jpg": "da583adffcf9a040b67cb6e373dcd820e7cd3356af599007bac0cb27726255d8",
+    "fixed-gallery-crops-02.jpg": "449e4a52b09318cea24e795d48f87064802d740eec2ae1adc932f4619600c739",
+    "known_correct-controls.jpg": "200d536600895e90016189b09f7623bb9a8c338e8cca7053c82eb11ed387b896",
+    "known_wrong-01.jpg": "d0cc5adeb275862b13dc1290cc28df0238cf65d4df9c76afc7d79a4f347dc6f2",
+    "known_wrong-02.jpg": "07aeccca0a29c6fa02b1a43ae40876a140c4ee1b83021b48582e228443698271",
+    "known_wrong-03.jpg": "2705551c90be59c57853ea2672f387d2538def76e7d06ff7d627b840e756052f",
+    "known_wrong-04.jpg": "6a2bdd4d491ccf88b692181796e69b9ff82c2b327624cc468be6162115c961cc",
+    "known_wrong-05.jpg": "c03961ea141b5e23581bf7be23b7baf5f211a3f61c7741957b94e7deb9b926b8",
+    "known_wrong-06.jpg": "c0092c180d952ec31452a577941797870a4b48c84076cd5e8f45c7759c12e015",
+    "known_wrong-07.jpg": "a958e069ceb09cc0c1372b7077ef915612c4828cada97c7eb85d2027b1049262",
+    "known_wrong-08.jpg": "b3f69d4a30fa6f137a360a7028baf3e0e254a8d9ce8a958db60f1fc6a9403383",
+    "unknown_false_accept-01.jpg": "4bddaea39ef43ef95ba02f12c9052745225de6ba7d92e5ae4ebc3d3330a1f832",
+    "unknown_false_accept-02.jpg": "b0c5617c4a385ce451e06e94d0d969a9c61b951af7b232cf439bae7e74ea2e68"
+  },
+  "known_wrong_queries_visualized_and_reviewed": 47,
+  "unknown_false_accept_queries_visualized_and_reviewed": 12,
+  "known_correct_controls_visualized_and_reviewed": 6,
+  "gallery_original_and_crop_visualized_and_reviewed": 19,
+  "physical_identity_labels_changed": false,
+  "preprocessing_changed": false,
+  "causal_crop_effect_measured": false,
+  "test_images_opened": 0,
+  "report": "/workspace/MyCarrier/docs/phase4_error_analysis_2026-11-05.md"
+}

@@ -1,6 +1,6 @@
 # MyCarrier 작업 연속성
 
-이 저장소는 DINOv2 캐리어 재식별 연구 코드와 연구 기록이다. 사용자 지시를 우선하며 현재 단계에서 Test 추론·평가와 Head 학습은 실행하지 않는다. Test 파일의 해시·소속을 읽는 무결성 검증은 모델 평가와 구분한다.
+이 저장소는 DINOv2 캐리어 재식별 연구 코드와 연구 기록이다. 사용자 지시를 우선한다. 2026-11-05 Phase 4 요청으로 Head-only 학습이 허용되었다. DINOv2 Backbone은 완전히 동결하고 Train 73 ID·378장의 기존 CLS 캐시로만 Head를 학습한다. Validation은 모델·threshold 선택에만 사용한다. Test 추론·평가는 별도 승인 전까지 실행하지 않는다. Test 파일의 해시·소속을 읽는 무결성 검증은 모델 평가와 구분한다.
 
 ## 작업 시작과 복원
 
@@ -21,6 +21,8 @@
 - 새 검수는 복구되지 않은 항목에 한정한다. 불확실한 실물 동일성이나 이미지 매핑은 임의로 승인하지 않는다. 기존 사용자 승인 근거를 재사용할 수 있으면 출처와 적용 범위를 연결한다.
 - Baseline은 공식 `facebook/dinov2-base` 가중치 SHA/revision을 검증해 재사용하고 Backbone을 동결한다. 기존 전처리와 MPO 규칙을 유지한다. Train 378장과 Validation 119장만 CLS 캐시에 넣으며 threshold와 지표는 Validation에서 결정한다. Proxy 성능을 공항 실물 Re-ID 정확도로 해석하지 않는다.
 - 원본·라벨·기존 결과를 덮어쓰지 않는다. 재실행은 새로운 버전의 출력·캐시 경로를 사용하며 합성 테스트와 실제 pretrained 추론 결과를 구분한다.
+- Phase 4는 Linear/MLP와 SupCon/Triplet을 여러 seed로 비교한다. 불확실 쌍을 SupCon 분모와 Positive에서 제외하고 Triplet mining 전에 차단한다. 유효 anchor가 없는 batch에서는 gradient·optimizer·scheduler update를 건너뛴다. 이미지 증강이나 AI 이미지를 추가하지 않는다.
+- Hard Negative Top 30은 Train의 허용된 Negative에서만 후보를 추출한다. 유사도 순위는 실물 관계의 증명이 아니므로 사용자 검증 전 기존 라벨·관계 계약에 반영하지 않는다. 유료 GPU나 RunPod 자원은 별도 승인 없이 생성하지 않는다.
 
 ## 기록과 백업
 

@@ -1,0 +1,33 @@
+{
+  "actual_pretrained_backbone_loaded": true,
+  "backbone_parameter_count": 86580480,
+  "backbone_training": false,
+  "backbone_requires_grad_parameters": 0,
+  "backbone_state_before": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "backbone_state_after": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "backbone_unchanged": true,
+  "head_probes": [
+    {
+      "architecture": "linear",
+      "loss_name": "supcon",
+      "loss": 2.4777650833129883,
+      "head_gradient_norm": 12.588983487910564,
+      "head_parameters_updated": true,
+      "backbone_gradients_absent": true,
+      "optimizer_backbone_overlap": 0,
+      "valid_anchors": 8
+    },
+    {
+      "architecture": "mlp",
+      "loss_name": "triplet",
+      "loss": 0.2118278592824936,
+      "head_gradient_norm": 0.23198834941364196,
+      "head_parameters_updated": true,
+      "backbone_gradients_absent": true,
+      "optimizer_backbone_overlap": 0,
+      "valid_anchors": 8
+    }
+  ],
+  "data_scope": "8 Train cached CLS,4 train IDs; no image forward, no validation/test optimization",
+  "test_evaluated": false
+}

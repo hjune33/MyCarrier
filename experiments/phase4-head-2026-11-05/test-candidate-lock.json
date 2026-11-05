@@ -1,0 +1,74 @@
+{
+  "schema": "carrier-phase4-test-candidate-lock-v1",
+  "selected_trial": {
+    "architecture": "linear",
+    "best_epoch": 55,
+    "directory": "linear-supcon-seed42",
+    "f1": 0.7659574468085106,
+    "fnir": 0.2894736842105263,
+    "fpir": 0.20833333333333334,
+    "loss": "supcon",
+    "mAP_known": 0.8585872576177284,
+    "precision": 0.8307692307692308,
+    "recall": 0.7105263157894737,
+    "seed": 42,
+    "threshold": 0.3986330161015996,
+    "top1_accuracy_known": 0.7894736842105263
+  },
+  "selection_rule": {
+    "primary": "mean_best_checkpoint_validation_mAP_across_three_seeds",
+    "representative_seed": "best_validation_checkpoint_within_selected_family; seed_ascending_final_tie",
+    "test_used": false,
+    "tie_break": [
+      "mean_top1",
+      "mean_identity_f1",
+      "lower_mean_fpir",
+      "lexical_family"
+    ]
+  },
+  "head_weights_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/selected/head.safetensors",
+  "head_weights_sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+  "head_config_sha256": "9d7255e6db1b26097a6230f18e68d2a77e608f851c4c9b3e1af7e7d598a6707c",
+  "threshold": 0.3986330161015996,
+  "threshold_sha256": "f0461fcb3baf10e533e834d71912f24cc4cfdcf36879ba0034b95e57688cb7d1",
+  "preprocessing": {
+    "augmentation": false,
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "resample": "PIL_BICUBIC",
+    "resize_rounding": "python_round",
+    "resize_short_edge": 256,
+    "scale": "divide_by_255",
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1"
+  },
+  "original_preprocessing_unchanged": true,
+  "source_cache_key": "0febbdba4c2204c6f3a77de1dfbcddc8bcf21e10bded926288f943ed13c2b285",
+  "protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "split_manifest_sha256": "358cbdb96b1ba317e827b27b5955bae1a32d3538275ba034f22d4a8a3d962529",
+  "engineering_ready_for_locked_test": true,
+  "validation_improvement_observed": true,
+  "validation_selection_is_not_independent_test_evidence": true,
+  "test_evaluated": false,
+  "test_embeddings_extracted": 0,
+  "user_instruction_holds_test": true,
+  "external_backup_verified": false,
+  "hard_negative_labels_updated": false,
+  "next_steps": [
+    "Confirm selected checkpoint/config/threshold on independent backup; remote Push status remains separate.",
+    "Run fixed Test evaluation only after explicit user instruction; do not retune on Test.",
+    "Hard Negative Top30 remain unverified candidates and are not required labels for this locked checkpoint."
+  ]
+}

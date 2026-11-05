@@ -1,2 +1,5 @@
 # Recovery evidence is authenticated by byte digests; preserve exact newlines.
 recovery/** -text
+experiments/** -text
+# Matplotlib SVG path wrapping is preserved as part of the hashed artifact.
+experiments/**/*.svg -whitespace

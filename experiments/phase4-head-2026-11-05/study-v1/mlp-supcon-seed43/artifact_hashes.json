@@ -1,0 +1,13 @@
+{
+  "config.json": "691cf9a0feaa2eb50de80846826e630b08a714c5b8cd2f3196449b4b6b729a8c",
+  "head.safetensors": "1198888f268535d37479309b637bacf601ab6007e4e83102d7ab9717a13c7625",
+  "history.json": "184ba1a7140a23fecd061f080b6e33e176cc1f4195da4ac2893383a823bd7720",
+  "metrics.json": "0335627f81bf6de97ecbc88e19081bbd948634dd1905dc750fec06dac53fc07d",
+  "ranking_results.csv": "301675793b867b2b289472e59865367bce6298d95d7c261cd6bcd2725c2fa7fd",
+  "retrieval_errors.csv": "e4ec73b09d1267f007dfe388e44742f22d4c4bdd8dc92d9553d1194fb16c788b",
+  "similarity_results.csv": "fe44096ae70bfb44d9637d0d71a19de396922d015e7fc248c5b475be8614484f",
+  "threshold.json": "9d205b19f95d3c7b0650156c101d4aa037472cc3c43dadb04e729501b813fced",
+  "threshold_metrics.csv": "fac66fb500e5dd7b57e34f44b69b1a4b5bedbb049d8c8849049fb247ef3efc29",
+  "training_counters.json": "30c0ad208b881d44285293d31ba3aebb1d008e98ac8ac050ca1cecad0a549261",
+  "untrained_epoch_zero_control.json": "c6be9249c23ba0463bdf0faaf3d287dc14cd4bc53f9731003b071678a8aa142a"
+}

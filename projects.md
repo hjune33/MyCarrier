@@ -429,3 +429,27 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 - AGENTS.md에연속성/독립백업규칙, scripts/에Drive재개·원본SHA검증·검수재연·checkpoint자동화를추가했다. recovery/2026-11-05에원본매핑·원래분할·실행계약·소형검수/지표·재개명령을보존해사라지는채팅ZIP의존을줄였다. 원격Push나새외부백업readback은미실행이며로컬checkpoint를외부백업완료로표시하지않는다.
 
 [복구와실측보고서](docs/recovery_results_2026-11-05.md) / [복원자동화](docs/RECOVERY.md). 실제결과는 `/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1`, 캐시는동일상위의phase3-cls-train-validation-v1이다. 이후에도사용자별도지시전Test/Head를실행하지않는다.
+
+
+## 2026-11-05 — Phase 4 오류 분석 및 Head-only 실험 준비
+
+- 사용자 요청으로 Head-only 학습을 허용하고 AGENTS.md를 갱신했다. Test 추론·평가는 계속 금지하며 유료 GPU/RunPod는 생성하지 않는다. 현재 장치는 CPU quota4코어·16GiB, CUDA/MPS 없음이다.
+- Validation119장/Query100장의 원본·pixel SHA 및 기존1900 similarity를 점검했다. known오답47건·unknown오수락12건의 실제 이미지와 Gallery19장을 검토했다. 부분뷰 Gallery/시점 차이·유사 리브/손잡이·배경 혼동을 관찰했으며 crop의 단독 원인성을 입증하지 않았다. 정답/오답의 면적 보존 중앙값은 모두57.48%다. 기존 전처리를 유지하고497장CLS캐시를 재사용한다. 분석 보고서는 docs/phase4_error_analysis_2026-11-05.md다.
+- 엄격한 cache/reference/dataset 검증 후 Baseline Top1/mAP/threshold/P/R/F1/FPIR/FNIR을 공통 평가기로 다시 계산해 모두 절대오차0을 확인했다. 실제86580480개 Backbone parameter를 동결한 Train8CLS gradient probe에서 Backbone 상태SHA 불변·grad없음, Head에만 유한한gradient/가중치update를 확인했다. 이 probe는 모델 비교 실험 결과가 아니다.
+- 사전 고정 비교는 Linear768→128/MLP768→256→128 × SupCon/Triplet × seed42/43/44, 각100epochs/12steps, PK16×2, AdamW lr1e-3/wd1e-4, temp0.07/margin0.2다. Train378장만loss에 사용한다. Validation5epoch마다mAP→Top1→F1→낮은FPIR→빠른epoch로 checkpoint를 선택하고, 모델군은3seed 평균mAP로 선택한다. Threshold는 기존Validation선택규칙 그대로 모델별 산출한다. 아직 이 준비 기록만으로 학습 완료를 주장하지 않는다.
+- GitHub 비공개 저장소와 remote 브랜치를 확인했다. Phase3 로컬874c908 복구 브랜치는 remote에 없으며, Drive의 원본 폴더는 접근 가능하나 확인한 복구ZIP 검색에서는 별도백업이 발견되지 않았다. 새 외부업로드/readback은 수행하지 않았다. 실제 확인 근거는 /workspace/carrier-runs/phase4-head-2026-11-05/remote-backup-status-before.json이다.
+
+
+## 2026-11-05 — Phase 4 Head-only 학습 및 Validation 비교 완료
+
+- Linear/MLP × SupCon/Triplet × seed42/43/44의 12개 실제 학습을 CPU4threads에서 완료했다. 각100epochs·12steps/epoch로 총14,400회 optimizer update를 실행했다. Train73ID·378장의 기존 normalized CLS만 loss에 넣고 Backbone parameter는 optimizer에 0개다. 일반 이미지 증강·AI 이미지·새 Backbone 추론·유료 GPU 생성은 없다.
+- 원래 검수·Negative/uncertainty 마스킹 계약을 그대로 사용했다. SupCon은 불확실 쌍을 분모/Positive에서 제외하고, Triplet은 mining 전에 차단한다. 실제 Head gradient와 가중치 변경, 무효 batch의 gradient/optimizer/weight-decay skip, CLS detach와 Train-only 입력을 테스트했다. Python368개 및16개 subtest, 별도 Node 복원 recipe 검사가 통과했다.
+- Validation mAP→Top1→F1→낮은 FPIR→이른 epoch로 checkpoint를 선택하고, 세 seed 평균mAP로 모델군을 정했다. 선택은 **Linear + SupCon, seed42, epoch55**다. 이 모델군의3seed 평균 Top1은 75.00%, 평균mAP 0.839265±0.018395(표본SD)다. Linear Triplet과의 평균mAP 차이0.00275는 seed변동보다 작아 일반적 손실함수 우열로 주장하지 않는다.
+- 같은 Validation19개 Gallery ID·knownQuery76/unknownQuery24, 동일한 중앙crop/CLS/공통평가를 사용했다. Baseline→선택Head: Top1 38.1579%→78.9474%, mAP0.552375→0.858587, 식별P40.9836%→83.0769%, R32.8947%→71.0526%, F10.364964→0.765957, FPIR50%→20.8333%, FNIR67.1053%→28.9474%. 모델별threshold를 Validation에서만 선택했으며 최종값은 0.3986330161015996다. 이 수치는 Validation 모델선택/calibration 결과로 독립Test·공항실물 정확도가 아니다.
+- Known Top1 정답29→60(34개선/3회귀), known정답수락25→54(29개선/기존손실0), unknown오수락12→5(8해소/1신규/4지속)다. 오류분석에서 손잡이·바퀴 근접뷰 Gallery와 시점차이, 비슷한 리브/손잡이·배경을 확인했다. crop의 단독 원인성을 입증하지 못해 전처리를 바꾸지 않았다. 향후 바꾸면 Baseline과캐시부터 새로 측정한다.
+- Train에서 허용된 다른ID쌍의 Head cosine 기준 Top30 후보를 CSV/JSON·5개검수시트로 저장했다. 모두 unverified_candidate이며 사용자 검증 전 기존 라벨·관계 배열을 변경하지 않았다. Validation/Test는 후보 추출에 쓰지 않았다.
+- 모든 저장checkpoint/state/지표/선택epoch/3seed 통계를 독립 검산했다. 선택safetensors를 다시 로딩해497개 Head출력과Validation지표를 재현했다. 원본·Phase2·기존Baseline·CLS·Backbone 가중치 등934개 보호파일 SHA는 전부 불변이다. 선택 가중치SHA는18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da다.
+- Test 후보의 가중치·전처리·분할·평가규칙·threshold를 고정해 기술적 진입 준비를 마쳤으나, 사용자 지시에 따라 Test 추론/평가/특징추출은0으로 유지했다. GitHub상태는 조회했으며 Phase3복구와Phase4변경의 원격Push·새 외부백업업로드/readback은 하지 않았다. 기존Drive원본 접근은 가능하지만 새결과의 독립 백업은 미확인이다. 같은Cloud의 로컬checkpoint는 외부백업으로 기록하지 않는다.
+
+[실제 학습 결과](docs/phase4_head_results_2026-11-05.md) · [실행/가중치 재로딩](docs/phase4_head_usage.md) · [오류 분석](docs/phase4_error_analysis_2026-11-05.md).
+실제 실행은 `/workspace/carrier-runs/phase4-head-2026-11-05/study-v1`, 선택 가중치는 그 안의 `selected/head.safetensors`, 후보는 `/workspace/carrier-runs/phase4-head-2026-11-05/hard-negative-top30`이다. 작은설정·지표·해시·후보 사본은 `experiments/phase4-head-2026-11-05`에 보존하며, Head가중치/배열/검수사진은 Git밖의 실행폴더와 로컬checkpoint에 둔다. 다음Test는 별도지시 전 실행하지 않고, 선택모델·threshold의 독립백업확인도 남아 있다.
