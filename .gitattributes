@@ -1,0 +1,2 @@
+# Recovery evidence is authenticated by byte digests; preserve exact newlines.
+recovery/** -text

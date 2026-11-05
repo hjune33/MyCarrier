@@ -1,0 +1,31 @@
+# MyCarrier 작업 연속성
+
+이 저장소는 DINOv2 캐리어 재식별 연구 코드와 연구 기록이다. 사용자 지시를 우선하며 현재 단계에서 Test 추론·평가와 Head 학습은 실행하지 않는다. Test 파일의 해시·소속을 읽는 무결성 검증은 모델 평가와 구분한다.
+
+## 작업 시작과 복원
+
+- `projects.md`, 최신 `docs/` 복구 보고서, 실제 Git 상태와 적용되는 하위 `AGENTS.md`를 먼저 읽는다. 채팅 요약·과거 완료 문구는 현재 파일의 존재와 무결성을 보장하지 않는다.
+- 현재 Cloud 환경·네트워크 정책과 실제 실행 장치를 확인한다. 새 작업이나 환경 변경이 Git 밖 파일을 자동 복사한다고 가정하지 않는다. 상속된 프록시·인증·TLS 검증을 보존하고 비밀 값은 출력하지 않는다.
+- 원본은 `/workspace/datasets/carrier-source`, 대형 산출물은 `/workspace/carrier-runs`, 모델은 검증된 별도 경로에 둔다. 폴더가 없으면 빈 폴더나 임의 샘플을 복원 성공으로 취급하지 않는다.
+- Drive의 기존 폴더·ID·원본 파일명·바이너리 바이트를 보존한다. Drive ID/부모/크기와 제공된 경우 provider MD5, 다운로드 후 로컬 SHA-256을 기록한다. provider checksum이 도구에서 빠지면 그 사실을 명시하고 로컬 digest를 provider digest로 표시하지 않는다. MPO는 원본을 유지하며 승인된 RGB frame 0 규칙을 별도로 적용한다. 원본 이미지를 재인코딩하지 않는다.
+- `scripts/recover_project.py restore`는 검증된 로컬 staging plan을 받아 독점적·원자적으로 복사하며 기존 파일은 일치 여부만 검사한다. 외부의 `file_uri`를 로컬 경로로 간주하거나 인증 다운로드 URL을 소스 파일에 저장하지 않는다.
+- 850장이라는 수량만으로 이전 데이터와 같다고 주장하지 않는다. 이전 `review_inventory.csv`의 원본 SHA/경로와 비교해야 과거 데이터의 바이트 동일성이 확인된다. 기존 174개 폴더와 C138 부재도 근거 없이 만들어 맞추지 않는다.
+- 역사적 Phase 1 `inventory.csv` SHA `e2ffe6364aa7d4c43fe60de79591ca440388d2b745c271d19041d69c2bcecda7`의 정확한 재현도 원본 바이트 검증 근거다. `recover_project.py restore/inventory --historical-inventory CSV`는 CSV pin과 전체 경로·파일 크기·raw SHA-256을 비교한 뒤에만 `historical_phase1_byte_identity_verified=true`를 남긴다. 이 증빙 CSV를 작은 Git 백업에도 포함하면 다음 환경에서는 contact sheet 전체를 다시 그리지 않고 동일 원본을 검증할 수 있다. 이 선택지가 없으면 해당 상태는 false로 유지한다.
+
+## Phase 2와 실험의 정체성
+
+- 최종 r08 protocol SHA는 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052fd`, contract SHA는 `98fe138351303fd752d9b31ccbf142a5e6933e252c54d333036b45ffeeb77a7f`, review inventory SHA는 `fe9aa83af3aecfe08a5c90dfcc9f94a6993899aedcbb73158b0da4614fe56a21`이다.
+- 과거 `proxy_ready=true`를 현재 입력에 복사하지 않는다. 해시·manifest·검수 입력·원본 연결을 기존 `baseline_data.load_phase2_dataset`으로 검증한다. `scripts/recover_project.py verify-phase2`는 이 검증을 통과해야 다음 단계 입력을 허용한다.
+- 위 gate는 과거 r08의 정확한 복원 경로다. 회수할 수 없는 메타데이터만 재구축한 새 버전은 `proxy_baseline.py --recovery-contract`의 별도 증거 경로를 사용한다. 고정 source map SHA·850개 Drive ID/이름/경로/크기·재연한 6개 검수 CSV·새 protocol/contract/inventory SHA·proof SHA를 검증하며 기본 r08 pin은 완화하지 않는다. 결과에는 `dataset_identity=reconstructed_recovery_version`, `historical_manifest_byte_equality_verified=false`를 남긴다. 새 버전을 과거 파일의 바이트 복원으로 기록하지 않는다.
+- 고정된 73/24/24 ID와 378/119/128장, seed 42/43/44만으로 과거 분할을 재생성하지 않는다. 검수·관계·경로 매핑이 누락되면 누락 항목으로 기록한다. 정확한 파일 복원과 과거 근거로 만든 새 버전의 재구축을 구분하며 새 버전을 과거 해시로 표시하지 않는다.
+- 새 검수는 복구되지 않은 항목에 한정한다. 불확실한 실물 동일성이나 이미지 매핑은 임의로 승인하지 않는다. 기존 사용자 승인 근거를 재사용할 수 있으면 출처와 적용 범위를 연결한다.
+- Baseline은 공식 `facebook/dinov2-base` 가중치 SHA/revision을 검증해 재사용하고 Backbone을 동결한다. 기존 전처리와 MPO 규칙을 유지한다. Train 378장과 Validation 119장만 CLS 캐시에 넣으며 threshold와 지표는 Validation에서 결정한다. Proxy 성능을 공항 실물 Re-ID 정확도로 해석하지 않는다.
+- 원본·라벨·기존 결과를 덮어쓰지 않는다. 재실행은 새로운 버전의 출력·캐시 경로를 사용하며 합성 테스트와 실제 pretrained 추론 결과를 구분한다.
+
+## 기록과 백업
+
+- 중요한 복원·검증·실험이 끝날 때 `projects.md`에 실제 수량, 입력/코드/모델 해시, 실행 명령, 검증 결과, 미해결 항목과 다음 명령을 추가한다. 이전 기록은 보존한다. 검증 실패·미실행을 성공으로 기록하지 않는다.
+- 코드·자동화·검수 규칙·작은 manifest/provenance는 비밀과 개인정보를 확인한 뒤 Git에 보존한다. 대형 원본·모델·캐시는 Git에 넣지 않는다. 미커밋 코드가 있는 상태로 원래 작업을 삭제하거나 초기화하지 않는다.
+- 환경 전환 전에 데이터·검수 CSV·protocol·분할·관계 배열·결과·재개 명령을 checkpoint로 묶고 파일별 SHA-256, 전체 ZIP SHA와 CRC를 검증한다. `scripts/recover_project.py backup`은 코드와 지정한 메타데이터를 보존하며 기본적으로 원본·모델을 제외한다. 원본 포함은 명시한 `--include-raw-model`과 해당 `--include` 경로가 필요하다.
+- **같은 Cloud 디스크의 ZIP은 외부 백업이 아니다.** 사용자에게 이미 허용된 별도 영속 저장소로 복사한 뒤 저장 위치·파일 ID/버전·해시·실제 readback을 기록해야 외부 백업 완료다. 원본 850장은 메타데이터 ZIP과 별도로 보존한다. 사용자 허용 없이 새 공유나 외부 업로드를 수행하지 않는다.
+- 환경을 지우기 전 코드 Git 이력과 독립 데이터 백업에서 복원이 검증되었는지 확인한다. 비밀 파일, 환경 변수 값, 토큰·서명 URL은 Git·보고서·백업에서 제외한다.

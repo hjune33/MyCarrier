@@ -1,0 +1,3 @@
+﻿relative_path,sha256,decision,reason,label_scope,reviewer,reviewed_at,evidence,provenance
+C05/session01/캐리어05_네이비_2사이즈_정면_01.jpg,e016f71f9ab9ddc92ae577e4818a68693af19cc6e113f10fb0ab5060edb90fb7,excluded,visually_confirmed_multiple_target_suitcases,unknown,Codex prior visual inspection,2026-11-02,docs/head_only_dataset_audit_2026-11-02.md:70; two suitcases of different sizes in the same full frame,
+C06/session01/캐리어05_그레이_2사이즈_정면_01.jpg,121e81a3dc1d3e1293b1560d0418e590b6f4391b0722bdf2b278fc23e7deed5f,excluded,visually_confirmed_multiple_target_suitcases,unknown,Codex prior visual inspection,2026-11-02,docs/head_only_dataset_audit_2026-11-02.md:70; two suitcases of different sizes in the same full frame,

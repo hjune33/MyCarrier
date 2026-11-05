@@ -1,0 +1,13 @@
+{
+  "status": "exact_historical_sha256_match",
+  "sha256": "32ff7097fb7f22c17d4c3558d9b5a5751f766b05ecf0c13d8ce5ab9b6d13e89e",
+  "delim": "__",
+  "length": null,
+  "where": "stem_suffix",
+  "which": "both",
+  "sort": "path",
+  "newline": "\n",
+  "entries": 850,
+  "expected_from_command": "exec-d9530793-341d-46c5-be80-0913071cb926",
+  "matches_16000_char_historical_prefix": true
+}

@@ -1,0 +1,14 @@
+{
+  "historical_source_bytes_all850_verified": true,
+  "historical_fixed_split_byte_equality_verified": true,
+  "proof_files": [
+    "historical-source-verification.json",
+    "historical-partition-verification.json"
+  ],
+  "active_protocol_is_new_metadata_version": true,
+  "active_protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "original_review_inventory_and_protocol_bytes_recovered": false,
+  "explanation": "Source inventory and all five fixed partition/graph/relationship artifacts match authenticated historical SHA. Original unapproved draft prose and time-dependent audit context are not byte-restored. Original run/proof files preserve their earlier knowledge snapshot; these later cryptographic checks are supplementary.",
+  "test_evaluated": false,
+  "head_training_executed": false
+}

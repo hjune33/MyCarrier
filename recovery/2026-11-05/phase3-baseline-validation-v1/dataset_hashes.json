@@ -1,0 +1,20 @@
+{
+  "graph_groups.json": "e13c7ca64933da05559e546d5510733933eb06982ce8bd70a06dcc7a8c9e9284",
+  "protocol.json": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "proxy_manifest.csv": "4aff8f3468306417f879b69478976e1539b8fd1f853c8ae53d988c56f284f86b",
+  "review_inputs/evaluation_reviews.csv": "eb6f0ec0a82bf826d110c49307b8cd080cdcc60f6011ca175dcadd6c1ab49795",
+  "review_inputs/frame_reviews.csv": "c8a463a24ddd96f9b5b90925590becc2f94f9c68b1d4340c4420b0cece971c76",
+  "review_inputs/holdouts.csv": "4ec998d67c9e024eafd819324bc9c27e32a35061a41e837627eb62305122c6c1",
+  "review_inputs/id_reviews.csv": "23030b87179ece274f97399d3a7e14867ecfa340450b2b075eeba86b35c759e5",
+  "review_inputs/image_reviews.csv": "652c32734d272547b9ebbb6d0fc32b0ee70e48ac1ab5722b42f2d73581930ffd",
+  "review_inputs/pair_reviews.csv": "fd431a6556c51695b2270588f3df6972fc4d420e087f2f11ee774ce5d716e4fc",
+  "review_inputs/review_context.json": "f9bd80352f59447e891b4a334d578b3d5021027f1363b75cf048538c55053620",
+  "review_inventory.csv": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483",
+  "source_membership_sha256": "5d88c3017113f07e261b22e2568f05372ecac524c54b20f77356682aee48b71f",
+  "split_manifest.csv": "358cbdb96b1ba317e827b27b5955bae1a32d3538275ba034f22d4a8a3d962529",
+  "summary.json": "2e68c771c516136b45d9c085c849bc7b66c8f8b856316bf9555dec9146cd831e",
+  "train_id_order.json": "f84250f3564699520cfa41874dc4fa6aec266acb859aaea04e4c02802c327c71",
+  "train_manifest.csv": "5c6df77bcd870dba289ac3422c77085d4000e6c7c77fc0b4b19d83b3d00a6546",
+  "train_relations.npz": "aea49e5d74b38ec78f734554661eb1901b4244f1e3ca61eb85e52ad5be48ffa3",
+  "training_contract.json": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805"
+}

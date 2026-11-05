@@ -1,0 +1,99 @@
+{
+  "augmentation": false,
+  "backbone_frozen": true,
+  "backbone_hash_verified_this_run": true,
+  "backbone_state_sha256_after": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "backbone_state_sha256_before": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "batch_size": 8,
+  "cache_directory": "/workspace/carrier-runs/recovery-2026-11-05/phase3-cls-train-validation-v1",
+  "cache_hit": false,
+  "code_sha256": {
+    "baseline_data.py": "5a82c206b4f688eafd64cca2bb78b2b3e8196f5dcbdf80d98d3c410368e055db",
+    "dinov2_features.py": "0f72c751e4217f717de1f62a66e7cd380f9137dc2da3e41a69b14debefd47e80",
+    "proxy_baseline.py": "42d8a59bf9835073a30846f3ab5daf65d0bcba10ff6b3e6ac9065fdf9f512fb6",
+    "retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90"
+  },
+  "created_utc": "2026-11-05T07:57:07.780851+00:00",
+  "dataset_identity": "reconstructed_recovery_version",
+  "device": "cpu",
+  "dtype": "float32",
+  "elapsed_seconds": 143.43544095600373,
+  "feature_dim": 768,
+  "historical_manifest_byte_equality_verified": false,
+  "historical_protocol_sha256": "51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052fd",
+  "model_id": "facebook/dinov2-base",
+  "model_metadata": {
+    "attention_implementation": "eager",
+    "config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "dtype": "float32",
+    "hidden_size": 768,
+    "library_versions": {
+      "Pillow": "12.3.0",
+      "huggingface-hub": "0.36.2",
+      "numpy": "2.5.4",
+      "pillow-heif": "1.8.1",
+      "safetensors": "0.8.0",
+      "torch": "2.7.1+cpu",
+      "transformers": "4.51.3"
+    },
+    "model_id": "facebook/dinov2-base",
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "torch_threading": {
+      "inter_op": 1,
+      "intra_op": 4
+    },
+    "weight_files": {
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    },
+    "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+  },
+  "model_provenance": {
+    "origin": "user_supplied_local_snapshot",
+    "remote_snapshot_download_invoked": false
+  },
+  "model_snapshot": "/workspace/scratch/cloud-access-20261103-h7r0czns/model/facebook--dinov2-base/f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "preprocessing": {
+    "augmentation": false,
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "resample": "PIL_BICUBIC",
+    "resize_rounding": "python_round",
+    "resize_short_edge": 256,
+    "scale": "divide_by_255",
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1"
+  },
+  "reconstruction_proof_sha256": "3afd2e98187a230a35b80d64ce7da1e584e9635c9384cc4abb0b30c3bd34a346",
+  "recovery_contract_sha256": "e4037d8ef3c1d5420b43154eeed877f24ea2c7515260442e7d009e42023a71cd",
+  "recovery_expected_sha256": {
+    "expected_contract_sha256": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805",
+    "expected_inventory_sha256": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483",
+    "expected_protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2"
+  },
+  "rows_by_split": {
+    "train": 378,
+    "validation": 119
+  },
+  "source_manifest_sha256": "32ff7097fb7f22c17d4c3558d9b5a5751f766b05ecf0c13d8ce5ab9b6d13e89e",
+  "source_map_and_reconstructed_source_sha256_validated": true,
+  "test_embeddings_extracted": 0,
+  "test_evaluated": false,
+  "threads": 4,
+  "torch_threading": {
+    "inter_op": 1,
+    "intra_op": 4
+  },
+  "trainable_parameters": 0
+}

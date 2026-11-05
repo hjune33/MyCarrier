@@ -1,0 +1,266 @@
+{
+  "awaiting_photo_auxiliary_count": 3,
+  "block_reasons": {
+    "physical_aux": [
+      "validated_independent_capture_manifest_missing"
+    ],
+    "physical_reid": [
+      "test_requires_at_least_five_known_and_five_unknown_ids",
+      "train_requires_at_least_two_targets",
+      "validation_requires_at_least_five_known_and_five_unknown_ids"
+    ],
+    "proxy": []
+  },
+  "expected_auxiliary_holdouts": 5,
+  "final_test_executed": false,
+  "largest_leakage_group_images": 10,
+  "leakage_group_count": 173,
+  "leakage_group_size_histogram": {
+    "2": 9,
+    "3": 27,
+    "4": 43,
+    "5": 38,
+    "6": 26,
+    "7": 18,
+    "8": 5,
+    "9": 3,
+    "10": 4
+  },
+  "loss_gradient_tested": false,
+  "physical_aux_ready": false,
+  "physical_reid_ready": false,
+  "protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "protocols": {
+    "physical_reid_v1": {
+      "block_reasons": [
+        "test_requires_at_least_five_known_and_five_unknown_ids",
+        "train_requires_at_least_two_targets",
+        "validation_requires_at_least_five_known_and_five_unknown_ids"
+      ],
+      "evaluation_held_labels": {},
+      "insufficient_view_labels": [],
+      "repeated_views_removed": 0,
+      "reservation_image_reasons": {},
+      "reserved_images": 0,
+      "splits": {
+        "test": {
+          "candidate_label_count": 0,
+          "evidence_tiers": {},
+          "known_label_count": 0,
+          "labels_before_evaluation_hold": 0,
+          "roles": {},
+          "source_types": {},
+          "unknown_label_count": 0
+        },
+        "train": {
+          "candidate_label_count": 0,
+          "evidence_tiers": {},
+          "known_label_count": 0,
+          "labels_before_evaluation_hold": 0,
+          "roles": {},
+          "source_types": {},
+          "unknown_label_count": 0
+        },
+        "validation": {
+          "candidate_label_count": 0,
+          "evidence_tiers": {},
+          "known_label_count": 0,
+          "labels_before_evaluation_hold": 0,
+          "roles": {},
+          "source_types": {},
+          "unknown_label_count": 0
+        }
+      },
+      "target_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    "proxy_listing_v1": {
+      "block_reasons": [],
+      "evaluation_held_labels": {},
+      "insufficient_view_labels": [],
+      "repeated_views_removed": 7,
+      "reservation_image_reasons": {},
+      "reserved_images": 0,
+      "splits": {
+        "test": {
+          "candidate_label_count": 24,
+          "evidence_tiers": {
+            "folder_reviewed": 128
+          },
+          "known_label_count": 19,
+          "labels_before_evaluation_hold": 24,
+          "roles": {
+            "gallery": 19,
+            "query": 83,
+            "unknown_query": 26
+          },
+          "source_types": {
+            "unknown": 128
+          },
+          "unknown_label_count": 5
+        },
+        "train": {
+          "candidate_label_count": 73,
+          "evidence_tiers": {
+            "folder_reviewed": 378
+          },
+          "known_label_count": 0,
+          "labels_before_evaluation_hold": 73,
+          "roles": {
+            "train": 378
+          },
+          "source_types": {
+            "unknown": 378
+          },
+          "unknown_label_count": 0
+        },
+        "validation": {
+          "candidate_label_count": 24,
+          "evidence_tiers": {
+            "folder_reviewed": 119
+          },
+          "known_label_count": 19,
+          "labels_before_evaluation_hold": 24,
+          "roles": {
+            "gallery": 19,
+            "query": 76,
+            "unknown_query": 24
+          },
+          "source_types": {
+            "unknown": 119
+          },
+          "unknown_label_count": 5
+        }
+      },
+      "target_counts": [
+        73,
+        24,
+        24
+      ]
+    }
+  },
+  "proxy_ready": true,
+  "relation_counts": {
+    "accepted_identity_pairs": {
+      "confirmed_distinct": 1,
+      "hard_negative": 0,
+      "proxy_assumed_distinct": 7259,
+      "same_target": 0,
+      "uncertain_excluded": 0,
+      "valid_negative": 7260
+    },
+    "counts_are_physical_proof": false,
+    "pair_count_scope": "unordered pairs among accepted canonical targets; zero accepted targets is not proof of distinct instances",
+    "reviewed_identity_relations": {
+      "confirmed_distinct": 2,
+      "confirmed_same": 1,
+      "unreviewed": 18
+    },
+    "reviewed_product_relations": {
+      "same": 1,
+      "unknown": 20
+    },
+    "train_pairs": {
+      "confirmed_distinct": 0,
+      "hard_negative": 0,
+      "proxy_assumed_distinct": 2628,
+      "same_target": 0,
+      "uncertain_excluded": 0,
+      "valid_negative": 2628
+    },
+    "unreviewed_candidate_pairs": 0
+  },
+  "reservation_complete": true,
+  "reservation_registry": [
+    {
+      "aux_id": "aux01",
+      "awaiting_photos": false,
+      "capture_status": "pending",
+      "matched_image_count": 7,
+      "reserved": true,
+      "reserved_image_count": 7,
+      "reserved_relative_paths": [
+        "C09/session01/캐리어08_그레이_등록사진_test1_정면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_등록사진_test1_측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_등록사진_test1_후면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_정면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_정면+측면+상단_02.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_후면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_후면+상단_01.jpg"
+      ],
+      "source_labels": [
+        "C09"
+      ],
+      "source_state": "existing",
+      "video_ids": []
+    },
+    {
+      "aux_id": "aux02",
+      "awaiting_photos": false,
+      "capture_status": "pending",
+      "matched_image_count": 3,
+      "reserved": true,
+      "reserved_image_count": 3,
+      "reserved_relative_paths": [
+        "C10/session01/캐리어09_네이비_정면+상단_01.jpg",
+        "C10/session01/캐리어09_네이비_측면+상단_01.jpg",
+        "C10/session01/캐리어09_네이비_후면+상단_01.jpg"
+      ],
+      "source_labels": [
+        "C10"
+      ],
+      "source_state": "existing",
+      "video_ids": []
+    },
+    {
+      "aux_id": "aux03",
+      "awaiting_photos": true,
+      "capture_status": "pending",
+      "matched_image_count": 0,
+      "reserved": true,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "source_labels": [],
+      "source_state": "awaiting_photos",
+      "video_ids": []
+    },
+    {
+      "aux_id": "aux04",
+      "awaiting_photos": true,
+      "capture_status": "pending",
+      "matched_image_count": 0,
+      "reserved": true,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "source_labels": [],
+      "source_state": "awaiting_photos",
+      "video_ids": []
+    },
+    {
+      "aux_id": "aux05",
+      "awaiting_photos": true,
+      "capture_status": "pending",
+      "matched_image_count": 0,
+      "reserved": true,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "source_labels": [],
+      "source_state": "awaiting_photos",
+      "video_ids": []
+    }
+  ],
+  "reserved_auxiliary_count": 5,
+  "schema_version": "carrier-phase2-protocol-v1",
+  "static_anchor_summary": {
+    "actual_batches_evaluated": false,
+    "potential_valid_anchors": 378,
+    "sample_count": 378,
+    "without_negative": 0,
+    "without_positive": 0
+  },
+  "training_contract_sha256": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805",
+  "training_executed": false
+}

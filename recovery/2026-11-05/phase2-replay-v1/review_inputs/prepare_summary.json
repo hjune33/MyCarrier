@@ -1,0 +1,15 @@
+{
+  "schema_version": "carrier-review-v2",
+  "id_count": 174,
+  "image_count": 850,
+  "pair_review_count": 12,
+  "frame_review_count": 22,
+  "human_decisions_created": 0,
+  "expected_auxiliary_holdouts": 5,
+  "proxy_ready": false,
+  "physical_reid_ready": false,
+  "physical_aux_ready": false,
+  "source_unchanged": true,
+  "phase1_unchanged": true,
+  "next_action": "Fill ID/image/pair/frame/reservation/evaluation CSVs with actual reviewer evidence; no decisions inferred."
+}

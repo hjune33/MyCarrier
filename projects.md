@@ -408,3 +408,24 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 - 사용자에게 현재 실행환경의 허용목록에 api.github.com/uploads.github.com을 추가·적용하도록 요청했다. 적용 전 Release가 존재하거나 원격데이터 검증이 완료되었다고 기록하지 않는다. 실제생성 후 저장소·태그·asset크기/서버digest/재다운로드SHA를 새 release_transfer_result.json에 기록할 예정이다. 현재는 로컬원본 보존과 원격코드보관만 확인됐다.
 
 [새 환경 다운로드·SHA·복원 명령](docs/github_release_restore_2026-11-03.md). 기존 복원ZIP 내부의 remote_push_completed=false는 패키지생성시점 기록으로 보존하며 현재 Git Push 결과와 구분한다. 모델 가중치·CLS cache·Validation 지표·threshold는 여전히 없고 Head/Test/RunPod는 실행하지 않았다.
+
+
+## 2026-11-05 — Cloud 재개: 코드 복구와 기존 가중치 검증
+
+- GitHub `codex/phase2-phase3-restore-20261103`의 `a0eaaa12b59d0d20296c6738ac9e8a1b2d8de5cf`를 확인하고 기존 작업 브랜치에 fast-forward했다. Phase 1/2/3 코드·보고서·테스트·기존 복원 도구를 가져왔으며 원격 Release 데이터 asset은 확인되지 않았다. 예비 실험 결과는 보존한다.
+- Drive `캐리어사진` 루트 `1ahliT3jK5Zlo6y09JAUC4pXM9VfGnPoW`의174 ID·175세션에서850파일/401,271,709 bytes를 열거했다. 수량과 용량은 과거기록과 일치하지만 다운로드·원본 SHA 대조는 진행 중이며 데이터 복원 완료로 기록하지 않는다. 루트 MOV4개는850이미지복원에 포함하지 않는다.
+- 기존 공식 DINOv2 revision `f9e44c814b77203eaa57a6bdbbd535f21ede1415`, weights SHA `d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841`를 재사용했다. 완전 checkpoint 로딩·동결·CPU 합성zero tensor forward에서 finite float32 CLS[1,768]을 확인했다. 실제 이미지 추론이나 Validation 측정 결과가 아니다.
+- 기존268개와 복원자동화18개를 포함한286테스트 passed, 실패/error/skip0. 실제 JUnit과 smoke 증빙은 `/workspace/carrier-runs/recovery-2026-11-05/tests.xml`, `model-smoke.json`이다.
+- AGENTS.md에 연속성·무결성·환경이관·독립백업규칙을 추가했다. 과거 protocol/contract/inventory pin을 완화하지 않는다. 수량·seed만으로 과거 고정분할을 복구했다고 주장하지 않으며 원문명령/검수CSV 복구를 조사 중이다. Test추론/평가·Head학습·유료GPU는 미실행이다.
+
+
+## 2026-11-05 — 원본·기존 고정분할 복구 검증 및 Phase 3 Validation 완료
+
+- Drive850파일/174ID·175세션/401,271,709bytes를 원래이름·원본바이트·0444로 복원했다. source manifest32ff…와초기제외CSV a49f… 전체SHA일치에 이어, Phase1 inventory e2ff…/contact_index cd18…/duplicate_candidates fb86…도 완전일치해850장전체의과거원본SHA를 인증했다.
+- 원문기록의121ID승인·10제외·22MPOframe0·19사진관계·실물관계·Holdout5개를 적용했다. 실제632채택/10제외/208보류, 반복대표미사용7장후625장. 과거training_contract98fe…를정확복구했고 분할·Trainmanifest·ID순서·graph·관계NPZ5파일이원래SHA와일치한다. Train73ID378장/Validation24ID119장/Test24ID128장의기존고정분할을보존했다.
+- 미채택8ID의AI초안설명과과거Audit생성시각/context는누락표시했다. 원래protocol51cd…/reviewinventoryfe9a…의완전복원으로기록하지않고, 새metadata protocol `84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2`를고정했다. 사용자판정은새로만들지않았다. 상세구분/후속해시인증은 recovery/2026-11-05/identity-addendum.json과historical-partition-verification.json에있다.
+- 기존DINOv2 revisionf9e44…/weightsd73036…를재사용해동결CPU4threads/batch8로Train+Validation497장CLS768 raw/L2캐시를생성했다. Test캐시행0. 실제Validationknown76장 Top1=38.15789474%, mAP=0.55237455; threshold=0.656487264606105, 식별P/R/F1=0.40983607/0.32894737/0.36496350, FPIR=0.50000000, FNIR=0.67105263. Validation에서만threshold선택; 독립Test/공항성능으로해석하지않는다.
+- Python고유313개테스트와JS6개통과. 원래loader를Git용소형metadata사본으로다시검증해497장선택과계약검사가통과했고, 두캐시배열[497,768]finite를확인했다. 기존회전영상CSV/히스토그램/보고서와원본·가중치를보존했다. Test추론/평가·Head학습은0이다.
+- AGENTS.md에연속성/독립백업규칙, scripts/에Drive재개·원본SHA검증·검수재연·checkpoint자동화를추가했다. recovery/2026-11-05에원본매핑·원래분할·실행계약·소형검수/지표·재개명령을보존해사라지는채팅ZIP의존을줄였다. 원격Push나새외부백업readback은미실행이며로컬checkpoint를외부백업완료로표시하지않는다.
+
+[복구와실측보고서](docs/recovery_results_2026-11-05.md) / [복원자동화](docs/RECOVERY.md). 실제결과는 `/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1`, 캐시는동일상위의phase3-cls-train-validation-v1이다. 이후에도사용자별도지시전Test/Head를실행하지않는다.

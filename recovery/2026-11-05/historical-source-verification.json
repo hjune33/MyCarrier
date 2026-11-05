@@ -1,0 +1,21 @@
+{
+  "evidence": "Historical command output exec-1f777ef6 from original Phase1 root chat",
+  "files": {
+    "inventory.csv": {
+      "sha256": "e2ffe6364aa7d4c43fe60de79591ca440388d2b745c271d19041d69c2bcecda7",
+      "historical_sha256": "e2ffe6364aa7d4c43fe60de79591ca440388d2b745c271d19041d69c2bcecda7",
+      "matches": true
+    },
+    "contact_index.csv": {
+      "sha256": "cd18be062ede23801b0fec8670633f3100a2bb806ad5014805a8a60954e777db",
+      "historical_sha256": "cd18be062ede23801b0fec8670633f3100a2bb806ad5014805a8a60954e777db",
+      "matches": true
+    },
+    "duplicate_candidates.csv": {
+      "sha256": "fb8654832972e1236cf1dc00f78cd6ed1aad5815a194caa86bc4c3f4b88836d6",
+      "historical_sha256": "fb8654832972e1236cf1dc00f78cd6ed1aad5815a194caa86bc4c3f4b88836d6",
+      "matches": true
+    }
+  },
+  "all_850_historical_source_bytes_authenticated": true
+}

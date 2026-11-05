@@ -1,0 +1,13 @@
+﻿left_path,right_path,left_id,right_id,match_types,phash_distance,cross_label,resolution
+C103/session01/442881320_2_1793343416.webp,C98/session01/443373071_2_1793013184.webp,C103,C98,perceptual_candidate,4,True,review_required
+C146/session01/282197075_1_1762836992.webp,C146/session01/282197075_4_1762836992.webp,C146,C146,perceptual_candidate,4,False,review_required
+C155/session01/377536969_1_1776522008 오후 3.19.14.webp,C155/session01/377536969_2_1776522008 오후 3.19.14.webp,C155,C155,perceptual_candidate,0,False,review_required
+C28/session01/CleanShot 2026-11-02 at 10.27.31@2x.png,C28/session01/CleanShot 2026-11-02 at 10.28.23@2x.png,C28,C28,perceptual_candidate,2,False,review_required
+C31/session01/CleanShot 2026-11-02 at 10.46.27@2x.png,C31/session01/CleanShot 2026-11-02 at 10.46.37@2x.png,C31,C31,perceptual_candidate,2,False,review_required
+C37/session01/CleanShot 2026-11-02 at 10.58.06@2x.png,C37/session01/CleanShot 2026-11-02 at 10.58.15@2x.png,C37,C37,perceptual_candidate,6,False,review_required
+C74/session01/428439576_1_1788416420.webp,C74/session01/428439576_3_1788416420.webp,C74,C74,perceptual_candidate,6,False,review_required
+C80/session01/415700671_1_1782701887.webp,C80/session01/415700671_4_1782701887.webp,C80,C80,perceptual_candidate,6,False,review_required
+C80/session01/415700671_2_1782701887.webp,C80/session01/415700671_4_1782701887.webp,C80,C80,perceptual_candidate,6,False,review_required
+C82/session01/394883783_2_1773378190.webp,C82/session01/394883783_4_1773378190.webp,C82,C82,perceptual_candidate,4,False,review_required
+C83/session01/394857630_2_1773367212.webp,C83/session01/394857630_4_1773367212.webp,C83,C83,perceptual_candidate,2,False,review_required
+C94/session01/443525218_1_1793078464.webp,C94/session01/443525218_2_1793078464.webp,C94,C94,perceptual_candidate,0,False,review_required
