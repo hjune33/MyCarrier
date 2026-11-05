@@ -1,0 +1,24 @@
+{
+  "repository": "wnsdn822/MyCarrier",
+  "visibility": "private",
+  "branch": "codex/phase4-head-20261105",
+  "verified_pushed_commit": "f8af60199b1a23f3ed4806c17a17351220e38e11",
+  "verification": [
+    "git ls-remote exact SHA",
+    "GitHub connector branch listing exact SHA"
+  ],
+  "github_push_completed": true,
+  "force_push_used": false,
+  "default_branch_merged": false,
+  "included_scope": [
+    "Phase3 recovery and validation code/metadata",
+    "Phase4 Head training and validation code/results",
+    "tests and reports",
+    "AGENTS.md and projects.md"
+  ],
+  "original_images_uploaded": false,
+  "model_weights_uploaded": false,
+  "cls_cache_uploaded": false,
+  "external_model_backup_verified": false,
+  "historical_status_files_preserved": true
+}

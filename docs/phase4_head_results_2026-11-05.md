@@ -110,3 +110,8 @@ GitHub Push와 외부 백업 상태는 조회만 했다. 조회 당시 원격에
 최종 원격 조회에는 별도 `codex/head-only-finetuning-20261105` 브랜치의 `f15a653` 인수인계 문서 커밋이 존재했다. 그 커밋은 기존 코드 브랜치 위의 문서·규칙 4개 변경이며, **이 작업의 `codex/phase4-head-20261105` 브랜치와 학습 가중치의 원격 보관을 증명하지 않는다.** 이 작업은 Push·외부 업로드를 수행하지 않았다. 같은 Cloud 디스크의 ZIP readback이므로 독립 외부 백업은 여전히 미확인이다.
 
 [로컬 ZIP 검증](../experiments/phase4-head-2026-11-05/local-checkpoint-verification.json) · [최종 원격 상태](../experiments/phase4-head-2026-11-05/remote-backup-status-final.json)
+
+
+## 후속 GitHub 반영
+
+사용자 요청 후 비공개 저장소의 `codex/phase4-head-20261105` 브랜치에 코드와 소형 결과 메타데이터를 Push하고, 최초 HEAD `f8af60199b1a23f3ed4806c17a17351220e38e11`의 원격 일치를 확인했다. 위의 미Push 기록은 실험 완료 당시의 상태다. [Push 확인 기록](../experiments/phase4-head-2026-11-05/git-push-verification.json)을 최신 상태로 따른다. 원본·가중치·CLS 캐시는 Git 밖에 있으며 모델/캐시의 독립 외부 백업은 여전히 별도 미검증이다.

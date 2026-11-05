@@ -455,3 +455,10 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 실제 실행은 `/workspace/carrier-runs/phase4-head-2026-11-05/study-v1`, 선택 가중치는 그 안의 `selected/head.safetensors`, 후보는 `/workspace/carrier-runs/phase4-head-2026-11-05/hard-negative-top30`이다. 작은설정·지표·해시·후보 사본은 `experiments/phase4-head-2026-11-05`에 보존하며, Head가중치/배열/검수사진은 Git밖의 실행폴더와 로컬checkpoint에 둔다. 다음Test는 별도지시 전 실행하지 않고, 선택모델·threshold의 독립백업확인도 남아 있다.
 
 Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로컬 ZIP `/workspace/checkpoints/mycarrier-phase4-head-20261105.zip` 25,091,597bytes, SHA `55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72`. Head가중치13개·기존CLS캐시3파일을 ZIP에서 readback해SHA일치를 확인했다. 별도 원격Head인수인계 문서브랜치 f15a653은 관찰했지만 이번학습 결과/가중치의 Push 또는 독립백업으로 간주하지 않는다. 외부백업검증은 계속false이며 Test는 보류한다.
+
+
+## 2026-11-05 — Phase 3/4 작업 GitHub 반영 완료
+
+사용자의 “지금 진행한 작업 git에 반영해” 요청으로 비공개 `wnsdn822/MyCarrier` 저장소의 `codex/phase4-head-20261105` 브랜치에 Phase3 복구/Baseline과 Phase4 Head 학습 코드·실험 설정·검수 및 지표 메타데이터·테스트·보고서를 Push했다. 최초 반영 HEAD `f8af60199b1a23f3ed4806c17a17351220e38e11`은 git ls-remote와 GitHub 연결 도구에서 모두 일치했다. 기존 브랜치·main을 덮어쓰거나 병합하지 않았다.
+
+원본 이미지·DINOv2 및 Head 가중치·CLS 캐시·대형 ZIP은 Git 전송에 포함하지 않았다. 이 코드/메타데이터 Push 성공을 모델 가중치의 외부 백업 완료로 표시하지 않는다. 기존 상태 JSON은 각 기록 시점의 스냅샷으로 보존하고, 새 확인 결과는 experiments/phase4-head-2026-11-05/git-push-verification.json에 추가했다. Test 추론·평가는 계속 미실행이다.
