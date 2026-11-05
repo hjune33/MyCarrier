@@ -473,3 +473,10 @@ Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로�
 사용자의 “지금 진행한 작업 git에 반영해” 요청으로 비공개 `wnsdn822/MyCarrier` 저장소의 `codex/phase4-head-20261105` 브랜치에 Phase3 복구/Baseline과 Phase4 Head 학습 코드·실험 설정·검수 및 지표 메타데이터·테스트·보고서를 Push했다. 최초 반영 HEAD `f8af60199b1a23f3ed4806c17a17351220e38e11`은 git ls-remote와 GitHub 연결 도구에서 모두 일치했다. 기존 브랜치·main을 덮어쓰거나 병합하지 않았다.
 
 원본 이미지·DINOv2 및 Head 가중치·CLS 캐시·대형 ZIP은 Git 전송에 포함하지 않았다. 이 코드/메타데이터 Push 성공을 모델 가중치의 외부 백업 완료로 표시하지 않는다. 기존 상태 JSON은 각 기록 시점의 스냅샷으로 보존하고, 새 확인 결과는 experiments/phase4-head-2026-11-05/git-push-verification.json에 추가했다. Test 추론·평가는 계속 미실행이다.
+
+
+## 2026-11-05 — 요청한 Head-only 브랜치로 Git 반영 정정 완료
+
+사용자가 지정한 대상은 기존 `codex/head-only-finetuning-20261105`였고, 최초 Push한 `codex/phase4-head-20261105`에는 잘못 반영되어 있었다. 대상의 기존 f15a653 인수인계 이력과 실제 작업 260c10b를 merge commit `1ce069dbfe2646e4f24bfd848dee77357c7ab7f4`로 통합하고 해당 대상 브랜치의 원격 SHA 일치를 확인했다. 기존 AGENTS 지침, handoff 본문, 양쪽 projects.md 기록 및 Baseline 보고서를 보존했다. 통합문서 외 이전 작업379파일의 바이트·모드 동일성과 원본/가중치/캐시/기존결과934파일SHA 불변을 독립 확인했다.
+
+대상 반영 검증 후 오반영한 `codex/phase4-head-20261105` 원격 브랜치를 예상 tip 260c10b 조건부 삭제했고 원격 부재를 확인했다. 같은 이름의 로컬 브랜치도 완전히 merge된 것을 확인한 뒤 정리했다. 작업 커밋은 요청한 대상 브랜치의 이력에 남아 있으며 main·원본·모델·실험 결과는 변경하지 않았다. 이후 작업은 `codex/head-only-finetuning-20261105`에서 이어간다. Test 미실행 및 가중치/CLS의 독립 외부 백업 미확인 상태는 그대로다. 자세한 확인은 experiments/phase4-head-2026-11-05/branch-retarget-verification.json에 남겼다.

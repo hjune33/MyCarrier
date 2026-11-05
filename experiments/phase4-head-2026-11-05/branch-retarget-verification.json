@@ -1,0 +1,23 @@
+{
+  "date_seoul": "2026-11-05",
+  "repository": "wnsdn822/MyCarrier",
+  "requested_branch": "codex/head-only-finetuning-20261105",
+  "target_original_tip": "f15a6536a4f7e0c279c557d51ab7e58627a7fc69",
+  "integrated_work_tip": "260c10bf73204a47f330d5115038ff37a1f4d520",
+  "verified_remote_merge_tip": "1ce069dbfe2646e4f24bfd848dee77357c7ab7f4",
+  "previous_wrong_branch": "codex/phase4-head-20261105",
+  "wrong_remote_branch_deleted": true,
+  "wrong_local_branch_deleted": true,
+  "source_commits_reachable_from_requested_branch": true,
+  "target_previous_history_preserved": true,
+  "merge_resolution": "Both AGENTS rule sets and both complete projects.md suffixes preserved; target Baseline report is an exact prefix of retained report; handoff original body retained with a dated current-status note.",
+  "verification": {
+    "prior_work_files_byte_identical_before_status_updates": 379,
+    "target_agent_bullets_retained": 8,
+    "original_protected_files_sha_unchanged": 934,
+    "training_or_test_rerun": false
+  },
+  "model_weights_or_raw_data_moved": false,
+  "default_branch_changed": false,
+  "historical_wrong_branch_status_files_preserved": true
+}

@@ -115,3 +115,8 @@ GitHub Push와 외부 백업 상태는 조회만 했다. 조회 당시 원격에
 ## 후속 GitHub 반영
 
 사용자 요청 후 비공개 저장소의 `codex/phase4-head-20261105` 브랜치에 코드와 소형 결과 메타데이터를 Push하고, 최초 HEAD `f8af60199b1a23f3ed4806c17a17351220e38e11`의 원격 일치를 확인했다. 위의 미Push 기록은 실험 완료 당시의 상태다. [Push 확인 기록](../experiments/phase4-head-2026-11-05/git-push-verification.json)을 최신 상태로 따른다. 원본·가중치·CLS 캐시는 Git 밖에 있으며 모델/캐시의 독립 외부 백업은 여전히 별도 미검증이다.
+
+
+## 후속 브랜치 정정
+
+사용자가 지정한 기존 `codex/head-only-finetuning-20261105` 브랜치로 실제 작업을 통합하고 원격 반영을 확인했다. 앞서 잘못 만든 `codex/phase4-head-20261105` 브랜치는 통합 검증 후 삭제했다. 기존 인수인계 문서와 모든 작업 커밋·실험 결과를 보존했으며 모델 재학습·Test 평가·원본 변경은 없다. [브랜치 정정 확인](../experiments/phase4-head-2026-11-05/branch-retarget-verification.json)을 최신 위치 기록으로 따른다.
