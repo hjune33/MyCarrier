@@ -408,3 +408,14 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 - 사용자에게 현재 실행환경의 허용목록에 api.github.com/uploads.github.com을 추가·적용하도록 요청했다. 적용 전 Release가 존재하거나 원격데이터 검증이 완료되었다고 기록하지 않는다. 실제생성 후 저장소·태그·asset크기/서버digest/재다운로드SHA를 새 release_transfer_result.json에 기록할 예정이다. 현재는 로컬원본 보존과 원격코드보관만 확인됐다.
 
 [새 환경 다운로드·SHA·복원 명령](docs/github_release_restore_2026-11-03.md). 기존 복원ZIP 내부의 remote_push_completed=false는 패키지생성시점 기록으로 보존하며 현재 Git Push 결과와 구분한다. 모델 가중치·CLS cache·Validation 지표·threshold는 여전히 없고 Head/Test/RunPod는 실행하지 않았다.
+
+
+## 2026-11-05 — Head-only 파인튜닝 전용 Git 브랜치 생성·인계
+
+**상태: 별도 브랜치 생성 및 학습 인계 문서 추가. Head 코드 학습·실제 Test는 미수행.**
+
+- 비공개 저장소 `wnsdn822/MyCarrier`의 기존 `codex/phase2-phase3-restore-20261103` 커밋 `a0eaaa12b59d0d20296c6738ac9e8a1b2d8de5cf`를 기준으로 `codex/head-only-finetuning-20261105` 브랜치를 분리한다. `main` 및 기존 브랜치는 보존한다.
+- 기존 `docs/head_only_finetuning_plan.md` 및 Phase 1~3 구현을 상속하고, Codex 보고서 `docs/recovery_results_2026-11-05.md`와 `docs/phase4_head_only_handoff_2026-11-05.md`를 추가한다. `AGENTS.md`에는 프로젝트 진행 확인·고정 평가·원본 보존·영구 저장소 복원 규칙을 명시한다.
+- 2026-11-05 Baseline Validation 결과는 첨부 Codex 보고서에서 옮긴 값이다: known Top-1 29/76(38.1579%), mAP 0.55237455, 식별 F1 0.36496350, FPIR 12/24=0.5, FNIR 51/76=0.67105263. 121 Proxy ID/625 사용 이미지, Train 73/Validation 24/Test 24 ID가 보고됐다. 이번 Git 작업에서 모델을 재실행하거나 신규 Head 가중치를 생성하지 않았다.
+- 2026-11-05 Cloud의 원본 이미지·CLS 캐시·가중치·새 미커밋 코드 및 `recovery/` 관련 파일은 현재 Git 브랜치에 자동으로 복사되지 않는다. 최신 코드·데이터의 실제 복원 확인이 Head 학습 선행조건이다.
+- 다음 작업: 최신 실행 자료 확인 → 공통 전처리/Validation 오류 점검 → frozen DINOv2 CLS 기반 Head 구현·학습 → Validation 비교 및 후보 Hard Negative 검수 → 설정 고정 후 Test.
