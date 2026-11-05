@@ -1,0 +1,6 @@
+﻿aux_id,source_labels,video_ids,product_model_ids,source_group_ids,source_state,reservation_status,capture_status,reviewer,reviewed_at,evidence
+aux01,C09,,,,existing,reserved,pending,사용자(현재 대화 확인),2026-11-02,"실제 캐리어는 총 5개. C09, C10은 기존 Drive에 있으며 보조 평가용으로 예약. 나머지 3개는 아직 사진이 없으므로 별도 ID로 등록하고 촬영 대기 처리. 5개 모두 Proxy 학습/검증/테스트에서 제외."
+aux02,C10,,,,existing,reserved,pending,사용자(현재 대화 확인),2026-11-02,"실제 캐리어는 총 5개. C09, C10은 기존 Drive에 있으며 보조 평가용으로 예약. 나머지 3개는 아직 사진이 없으므로 별도 ID로 등록하고 촬영 대기 처리. 5개 모두 Proxy 학습/검증/테스트에서 제외."
+aux03,,,,,awaiting_photos,reserved,pending,사용자(현재 대화 확인),2026-11-02,"실제 캐리어는 총 5개. C09, C10은 기존 Drive에 있으며 보조 평가용으로 예약. 나머지 3개는 아직 사진이 없으므로 별도 ID로 등록하고 촬영 대기 처리. 5개 모두 Proxy 학습/검증/테스트에서 제외."
+aux04,,,,,awaiting_photos,reserved,pending,사용자(현재 대화 확인),2026-11-02,"실제 캐리어는 총 5개. C09, C10은 기존 Drive에 있으며 보조 평가용으로 예약. 나머지 3개는 아직 사진이 없으므로 별도 ID로 등록하고 촬영 대기 처리. 5개 모두 Proxy 학습/검증/테스트에서 제외."
+aux05,,,,,awaiting_photos,reserved,pending,사용자(현재 대화 확인),2026-11-02,"실제 캐리어는 총 5개. C09, C10은 기존 Drive에 있으며 보조 평가용으로 예약. 나머지 3개는 아직 사진이 없으므로 별도 ID로 등록하고 촬영 대기 처리. 5개 모두 Proxy 학습/검증/테스트에서 제외."

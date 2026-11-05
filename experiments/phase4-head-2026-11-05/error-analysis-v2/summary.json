@@ -1,0 +1,511 @@
+{
+  "scope": "Validation images only; no Test images opened, features extracted or evaluation",
+  "validation_images": 119,
+  "query_images": 100,
+  "preprocessing_changed": false,
+  "alternative_preprocessing_evaluated": false,
+  "raw_and_pixel_sha_verified_images": 119,
+  "cache_score_max_abs_difference": 1.1102230246251565e-15,
+  "original_geometry": {
+    "gallery": {
+      "n": 19,
+      "min": 0.5240641711229946,
+      "median": 0.5747800586510264,
+      "mean": 0.6054075303719012,
+      "max": 0.765625
+    },
+    "query": {
+      "n": 76,
+      "min": 0.44545454545454544,
+      "median": 0.5747800586510264,
+      "mean": 0.5930151873856918,
+      "max": 0.765625
+    },
+    "unknown_query": {
+      "n": 24,
+      "min": 0.4307692307692308,
+      "median": 0.765625,
+      "mean": 0.6554195655605464,
+      "max": 0.765625
+    }
+  },
+  "group_stats": {
+    "known_correct": {
+      "top1_similarity": {
+        "n": 29,
+        "min": 0.19149220444398468,
+        "median": 0.797488987966847,
+        "mean": 0.748594233884218,
+        "max": 0.954667417038052
+      },
+      "top1_top2_margin": {
+        "n": 29,
+        "min": 0.0029521629479837275,
+        "median": 0.0934624630108637,
+        "mean": 0.1064952535031452,
+        "max": 0.29442820776260037
+      },
+      "retained_area_fraction": {
+        "n": 29,
+        "min": 0.49,
+        "median": 0.5747800586510264,
+        "mean": 0.6025279914362461,
+        "max": 0.765625
+      }
+    },
+    "known_wrong": {
+      "top1_similarity": {
+        "n": 47,
+        "min": 0.20842236065274458,
+        "median": 0.6748780876761762,
+        "mean": 0.6237026632340221,
+        "max": 0.8263307123915288
+      },
+      "top1_top2_margin": {
+        "n": 47,
+        "min": 0.0013160345432806642,
+        "median": 0.024263096771485193,
+        "mean": 0.029492541564109524,
+        "max": 0.09170492086923665
+      },
+      "retained_area_fraction": {
+        "n": 47,
+        "min": 0.44545454545454544,
+        "median": 0.5747800586510264,
+        "mean": 0.5871455848864137,
+        "max": 0.765625
+      }
+    },
+    "unknown_false_accept": {
+      "top1_similarity": {
+        "n": 12,
+        "min": 0.6655611547845721,
+        "median": 0.7240408140651539,
+        "mean": 0.7322744321224045,
+        "max": 0.8414342801500436
+      },
+      "top1_top2_margin": {
+        "n": 12,
+        "min": 0.002987055005900463,
+        "median": 0.025923585470233768,
+        "mean": 0.05074772263036464,
+        "max": 0.14270475524006443
+      },
+      "retained_area_fraction": {
+        "n": 12,
+        "min": 0.4307692307692308,
+        "median": 0.765625,
+        "mean": 0.6939119600157907,
+        "max": 0.765625
+      }
+    },
+    "unknown_reject": {
+      "top1_similarity": {
+        "n": 12,
+        "min": 0.3893146332640979,
+        "median": 0.6118983861893483,
+        "mean": 0.5759165061139911,
+        "max": 0.6491231313342734
+      },
+      "top1_top2_margin": {
+        "n": 12,
+        "min": 0.0014412563738879225,
+        "median": 0.034241176609099144,
+        "mean": 0.04497269190841635,
+        "max": 0.11837775860508709
+      },
+      "retained_area_fraction": {
+        "n": 12,
+        "min": 0.4307692307692308,
+        "median": 0.5747800586510264,
+        "mean": 0.616927171105302,
+        "max": 0.765625
+      }
+    }
+  },
+  "crop_severity_known": [
+    {
+      "cutoff_retained_area": 0.4,
+      "correct_known_count": 0,
+      "wrong_known_count": 0
+    },
+    {
+      "cutoff_retained_area": 0.5,
+      "correct_known_count": 1,
+      "wrong_known_count": 1
+    },
+    {
+      "cutoff_retained_area": 0.6,
+      "correct_known_count": 24,
+      "wrong_known_count": 42
+    }
+  ],
+  "known_wrong_true_rank": {
+    "n": 47,
+    "min": 2.0,
+    "median": 4.0,
+    "mean": 5.48936170212766,
+    "max": 17.0
+  },
+  "known_wrong_top2_true_count": 12,
+  "known_wrong_predicted_gallery_counts": {
+    "proxy:C140": 8,
+    "proxy:C51": 7,
+    "proxy:C18": 6,
+    "proxy:C160": 5,
+    "proxy:C75": 5,
+    "proxy:C113": 4,
+    "proxy:C44": 2,
+    "proxy:C39": 2,
+    "proxy:C124": 2,
+    "proxy:C29": 1,
+    "proxy:C74": 1,
+    "proxy:C34": 1,
+    "proxy:C142": 1,
+    "proxy:C107": 1,
+    "proxy:C98": 1
+  },
+  "confusion_pairs": [
+    {
+      "true_id": "proxy:C113",
+      "predicted_id": "proxy:C140",
+      "queries": 3
+    },
+    {
+      "true_id": "proxy:C34",
+      "predicted_id": "proxy:C51",
+      "queries": 3
+    },
+    {
+      "true_id": "proxy:C53",
+      "predicted_id": "proxy:C113",
+      "queries": 3
+    },
+    {
+      "true_id": "proxy:C107",
+      "predicted_id": "proxy:C160",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C140",
+      "predicted_id": "proxy:C39",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C142",
+      "predicted_id": "proxy:C124",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C38",
+      "predicted_id": "proxy:C18",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C53",
+      "predicted_id": "proxy:C140",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C61",
+      "predicted_id": "proxy:C75",
+      "queries": 2
+    },
+    {
+      "true_id": "proxy:C107",
+      "predicted_id": "proxy:C51",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C107",
+      "predicted_id": "proxy:C29",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C107",
+      "predicted_id": "proxy:C74",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C140",
+      "predicted_id": "proxy:C44",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C140",
+      "predicted_id": "proxy:C18",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C140",
+      "predicted_id": "proxy:C160",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C142",
+      "predicted_id": "proxy:C34",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C160",
+      "predicted_id": "proxy:C51",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C160",
+      "predicted_id": "proxy:C140",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C160",
+      "predicted_id": "proxy:C18",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C160",
+      "predicted_id": "proxy:C142",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C18",
+      "predicted_id": "proxy:C160",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C29",
+      "predicted_id": "proxy:C18",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C29",
+      "predicted_id": "proxy:C51",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C29",
+      "predicted_id": "proxy:C160",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C34",
+      "predicted_id": "proxy:C75",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C35",
+      "predicted_id": "proxy:C140",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C35",
+      "predicted_id": "proxy:C75",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C35",
+      "predicted_id": "proxy:C107",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C39",
+      "predicted_id": "proxy:C18",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C39",
+      "predicted_id": "proxy:C51",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C44",
+      "predicted_id": "proxy:C140",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C53",
+      "predicted_id": "proxy:C98",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C74",
+      "predicted_id": "proxy:C75",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C98",
+      "predicted_id": "proxy:C113",
+      "queries": 1
+    },
+    {
+      "true_id": "proxy:C98",
+      "predicted_id": "proxy:C44",
+      "queries": 1
+    }
+  ],
+  "decision_counts": {
+    "unknown_rejected": 12,
+    "unknown_false_accept": 12,
+    "known_rejected": 27,
+    "known_misidentified": 24,
+    "known_correct": 25
+  },
+  "input_sha256": {
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-cls-train-validation-v1/index.csv": "a5bb8de2d05ea021e6d2bc3ab81025f2555ef0edbb9be2515b0381911481a215",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-cls-train-validation-v1/embeddings.npz": "b65ee4c6cc9ab93387521bd3416216f93c13a6a0cfc5503602ca24757dfbe9ad",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1/ranking_results.csv": "a646a07cb92ceaa4de7df96960c0f70be1b99554074af042cfe6181f91edce04",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1/similarity_results.csv": "6fc174af40f0fd2393e9805d1484888de009ff125a46de1ef956de35b9844348",
+    "/workspace/carrier-runs/recovery-2026-11-05/phase2-replay-v1/phase2/review_inventory.csv": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483"
+  },
+  "script_sha256": "ad965084a9aca1cd8a09c7e1aa558cc551a0cd9d8f50c2ecf0d89636d0fc03b8",
+  "contact_sheets": [
+    {
+      "file": "known_wrong-01.jpg",
+      "query_paths": [
+        "C140/session01/444793854_4_1793500097.webp",
+        "C38/session01/439937268_3_1791944701.webp",
+        "C29/session01/CleanShot 2026-11-02 at 10.35.20@2x.png",
+        "C140/session01/444793854_1_1793500097.webp",
+        "C160/session01/414877734_1_1786245471.webp",
+        "C160/session01/414877734_3_1786245471.webp"
+      ]
+    },
+    {
+      "file": "known_wrong-02.jpg",
+      "query_paths": [
+        "C39/session01/439448984_2_1791782318.webp",
+        "C38/session01/439937268_1_1791944701.webp",
+        "C142/session01/432561173_2_1789911516.webp",
+        "C142/session01/432561173_3_1789911516.webp",
+        "C44/session01/CleanShot 2026-11-02 at 11.07.02@2x.png",
+        "C74/session01/428439576_2_1788416420.webp"
+      ]
+    },
+    {
+      "file": "known_wrong-03.jpg",
+      "query_paths": [
+        "C98/session01/443373071_2_1793013184.webp",
+        "C61/session01/443285340_4_1793166735.webp",
+        "C140/session01/444793854_2_1793500097.webp",
+        "C18/session01/캐리어18_다크그레이_영상크롭_test8_측면+상단_01.jpg",
+        "C107/session01/441843028_2_1792556291.webp",
+        "C61/session01/443285340_2_1793166735.webp"
+      ]
+    },
+    {
+      "file": "known_wrong-04.jpg",
+      "query_paths": [
+        "C160/session01/414877734_2_1786245471.webp",
+        "C98/session01/443373071_5_1793013184.webp",
+        "C140/session01/444793854_3_1793500097.webp",
+        "C34/session01/CleanShot 2026-11-02 at 10.52.30@2x.png",
+        "C35/session01/CleanShot 2026-11-02 at 10.54.23@2x.png",
+        "C142/session01/432561173_6_1789911516.webp"
+      ]
+    },
+    {
+      "file": "known_wrong-05.jpg",
+      "query_paths": [
+        "C140/session01/444793854_7_1793500097.webp",
+        "C53/session01/423992461_5_1790508901.webp",
+        "C113/session01/443658144_3_1793104091.webp",
+        "C107/session01/441843028_4_1792556291.webp",
+        "C107/session01/441843028_1_1792556291.webp",
+        "C160/session01/414877734_4_1786245471.webp"
+      ]
+    },
+    {
+      "file": "known_wrong-06.jpg",
+      "query_paths": [
+        "C107/session01/441843028_5_1792556291.webp",
+        "C53/session01/423992461_2_1790508901.webp",
+        "C107/session01/441843028_8_1792556291.webp",
+        "C113/session01/443658144_4_1793104091.webp",
+        "C53/session01/423992461_4_1790508901.webp",
+        "C29/session01/CleanShot 2026-11-02 at 10.35.25@2x.png"
+      ]
+    },
+    {
+      "file": "known_wrong-07.jpg",
+      "query_paths": [
+        "C53/session01/423992461_1_1790508901.webp",
+        "C34/session01/CleanShot 2026-11-02 at 10.53.19@2x.png",
+        "C53/session01/423992461_6_1790508901.webp",
+        "C113/session01/443658144_2_1793104091.webp",
+        "C39/session01/439448984_3_1791782318.webp",
+        "C29/session01/CleanShot 2026-11-02 at 10.35.31@2x.png"
+      ]
+    },
+    {
+      "file": "known_wrong-08.jpg",
+      "query_paths": [
+        "C34/session01/CleanShot 2026-11-02 at 10.52.47@2x.png",
+        "C34/session01/CleanShot 2026-11-02 at 10.52.58@2x.png",
+        "C53/session01/423992461_7_1790508901.webp",
+        "C35/session01/CleanShot 2026-11-02 at 10.54.38@2x.png",
+        "C35/session01/CleanShot 2026-11-02 at 10.54.45@2x.png"
+      ]
+    },
+    {
+      "file": "unknown_false_accept-01.jpg",
+      "query_paths": [
+        "C77/session01/439681622_2_1792128637.webp",
+        "C77/session01/439681622_4_1792128637.webp",
+        "C70/session01/435463345_2_1791867255.webp",
+        "C78/session01/417082586_2_1782804150.webp",
+        "C70/session01/435463345_3_1791867255.webp",
+        "C78/session01/417082586_4_1782804150.webp"
+      ]
+    },
+    {
+      "file": "unknown_false_accept-02.jpg",
+      "query_paths": [
+        "C77/session01/439681622_1_1792128637.webp",
+        "C04/session01/캐리어04_블랙_측면_01.jpg",
+        "C04/session01/캐리어04_블랙_정면_01.jpg",
+        "C77/session01/439681622_3_1792128637.webp",
+        "C70/session01/435463345_4_1791867255.webp",
+        "C156/session01/431089377_5_1792440730.webp"
+      ]
+    },
+    {
+      "file": "known_correct-controls.jpg",
+      "query_paths": [
+        "C140/session01/444793854_9_1793500097.webp",
+        "C160/session01/414877734_6_1786245471.webp",
+        "C74/session01/428439576_1_1788416420.webp",
+        "C140/session01/444793854_6_1793500097.webp",
+        "C39/session01/439448984_1_1791782318.webp",
+        "C142/session01/432561173_4_1789911516.webp"
+      ]
+    },
+    {
+      "file": "fixed-gallery-crops-01.jpg",
+      "gallery_paths": [
+        "C107/session01/441843028_7_1792556291.webp",
+        "C113/session01/443658144_5_1793104091.webp",
+        "C124/session01/440588200_4_1792908076.webp",
+        "C140/session01/444793854_5_1793500097.webp",
+        "C142/session01/432561173_5_1789911516.webp",
+        "C160/session01/414877734_5_1786245471.webp",
+        "C18/session01/캐리어18_다크그레이_영상크롭_test8_정면+상단_01.jpg",
+        "C29/session01/CleanShot 2026-11-02 at 10.35.39@2x.png",
+        "C34/session01/CleanShot 2026-11-02 at 10.52.37@2x.png",
+        "C35/session01/CleanShot 2026-11-02 at 10.54.15@2x.png"
+      ]
+    },
+    {
+      "file": "fixed-gallery-crops-02.jpg",
+      "gallery_paths": [
+        "C38/session01/439937268_5_1791944701.webp",
+        "C39/session01/439448984_4_1791782318.webp",
+        "C44/session01/CleanShot 2026-11-02 at 11.06.50@2x.png",
+        "C51/session01/441657984_5_1792488871.webp",
+        "C53/session01/423992461_3_1790508901.webp",
+        "C61/session01/443285340_1_1793166735.webp",
+        "C74/session01/428439576_3_1788416420.webp",
+        "C75/session01/426135851_2_1787803458.webp",
+        "C98/session01/443373071_6_1793013184.webp"
+      ]
+    }
+  ]
+}

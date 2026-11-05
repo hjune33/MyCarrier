@@ -1,0 +1,13 @@
+{
+  "cache_reference.json": "d126c297b5a4a027409bb16cb44588c75214ec59e76d7fddf121f4f5dec02081",
+  "dataset_hashes.json": "ddaf7de99960dc907b52192f7ec63e8799cb8d5b968991b8a7d812a4c2d730c3",
+  "head_preparation.json": "828e825b85ec8e35a19cdb16e89aa10b52bb81e56da16bfb9a87c0e992fcd3c2",
+  "metrics.json": "419dc4b4e6bbb4b2541bd9c12abf3f478afae2a1dec38af02b7ee6bba8128fad",
+  "ranking_results.csv": "a646a07cb92ceaa4de7df96960c0f70be1b99554074af042cfe6181f91edce04",
+  "report.md": "961f7d54f2e449ccb406d774d4b9549da6e80488c1621b038c6edcdcf4555c05",
+  "retrieval_errors.csv": "4584dad5def1d37520e407b00ba4c6522e84cce195e7ce99ea7f0b8c477336b1",
+  "run_config.json": "35df24eb03e376fe31e0ed5d044e1c079140e4ecfb9f18dc70c43a6df2e99560",
+  "similarity_results.csv": "6fc174af40f0fd2393e9805d1484888de009ff125a46de1ef956de35b9844348",
+  "threshold.json": "241e38c38cb5c23e99673937746301b3f7bd31308ad4de369e952cb6587e84f1",
+  "threshold_metrics.csv": "d11098b87e74fbc8fb063dcf7efc271cd34686d2235931b20edc6b8e726c78ef"
+}

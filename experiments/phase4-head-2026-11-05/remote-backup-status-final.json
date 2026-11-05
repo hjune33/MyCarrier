@@ -1,0 +1,51 @@
+{
+  "observed_date_seoul": "2026-11-05",
+  "this_work_local_branch": "codex/phase4-head-20261105",
+  "this_work_snapshot_commit": "b245c6f",
+  "this_work_branch_seen_remote": false,
+  "github_push_executed_by_this_work": false,
+  "remote_branches": [
+    {
+      "name": "codex/head-only-finetuning-20261105",
+      "sha": "f15a6536a4f7e0c279c557d51ab7e58627a7fc69"
+    },
+    {
+      "name": "codex/phase2-phase3-restore-20261103",
+      "sha": "a0eaaa12b59d0d20296c6738ac9e8a1b2d8de5cf"
+    },
+    {
+      "name": "experiment/ai-augmentation-20261029",
+      "sha": "edd1ac67e9972b49a5b13d6cfa43f23a1a46cef3"
+    },
+    {
+      "name": "experiment/ai-regeneration-15x3-20261022",
+      "sha": "2b300952fa74d6a78505c7298cd818ccd59cab64"
+    },
+    {
+      "name": "experiment/finetuning-necessity-study",
+      "sha": "3ec1893791f9fbcebf57c6b057d1987ea7db3932"
+    },
+    {
+      "name": "main",
+      "sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4"
+    },
+    {
+      "name": "phase2/co3dv2-reid-dataset",
+      "sha": "4fd0292fbbd5a3f3b962b1a42ecebfeeb11dc45c"
+    }
+  ],
+  "separate_remote_head_handoff": {
+    "branch": "codex/head-only-finetuning-20261105",
+    "sha": "f15a6536a4f7e0c279c557d51ab7e58627a7fc69",
+    "parent": "a0eaaa12b59d0d20296c6738ac9e8a1b2d8de5cf",
+    "commit_message": "docs: prepare isolated DINOv2 head-only finetuning branch with verified baseline report",
+    "changed_files": [
+      "AGENTS.md",
+      "docs/phase4_head_only_handoff_2026-11-05.md",
+      "docs/recovery_results_2026-11-05.md",
+      "projects.md"
+    ],
+    "scope": "A separate handoff documentation commit observed during final read-only status check; it does not establish upload/readback of this task's trained checkpoints."
+  },
+  "external_model_result_backup_verified": false
+}

@@ -1,0 +1,13 @@
+{
+  "arrays_sha256": "0d973e94d1972da4c49108e023ad2fffdaa6026003b354e7efe78d9fbe228a39",
+  "feature_dim": 128,
+  "head_weights_sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+  "index_sha256": "a5bb8de2d05ea021e6d2bc3ab81025f2555ef0edbb9be2515b0381911481a215",
+  "sample_count": 497,
+  "source_cache_key": "0febbdba4c2204c6f3a77de1dfbcddc8bcf21e10bded926288f943ed13c2b285",
+  "splits": {
+    "train": 378,
+    "validation": 119
+  },
+  "test_rows": 0
+}

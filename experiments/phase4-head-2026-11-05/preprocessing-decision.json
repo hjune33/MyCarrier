@@ -1,0 +1,8 @@
+{
+  "preprocessing_changed": false,
+  "feature_cache_reused": true,
+  "reason": "Observed view/partial-gallery ambiguity; retained crop area median equal for known correct/wrong. No measured improvement from a preprocessing change; keep frozen protocol for controlled Head comparison.",
+  "error_audit": "/workspace/carrier-runs/phase4-head-2026-11-05/error-analysis-v2/summary.json",
+  "error_audit_sha256": "b98d320f739a2a4de80af34c7d9a5ca74da77c5ae5ffcb6b6ead556da8676472",
+  "baseline_required_rerun_if_preprocessing_changes": true
+}

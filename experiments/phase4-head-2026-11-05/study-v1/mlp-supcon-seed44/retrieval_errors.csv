@@ -1,0 +1,39 @@
+﻿query_path,source_label,true_bag_id,role,top1_predicted_bag_id,top1_similarity,correct,is_known,true_identity_rank,average_precision,threshold,accepted,decision
+C107/session01/441843028_1_1792556291.webp,C107,proxy:C107,query,proxy:C39,0.3568413598158795,False,True,2,0.5,0.611203395716143,False,known_rejected
+C107/session01/441843028_2_1792556291.webp,C107,proxy:C107,query,proxy:C39,0.46094172844470893,False,True,5,0.2,0.611203395716143,False,known_rejected
+C107/session01/441843028_3_1792556291.webp,C107,proxy:C107,query,proxy:C124,0.3358861120713504,False,True,4,0.25,0.611203395716143,False,known_rejected
+C107/session01/441843028_4_1792556291.webp,C107,proxy:C107,query,proxy:C160,0.36814701404425976,False,True,16,0.0625,0.611203395716143,False,known_rejected
+C107/session01/441843028_5_1792556291.webp,C107,proxy:C107,query,proxy:C107,0.41602086787022347,True,True,1,1.0,0.611203395716143,False,known_rejected
+C107/session01/441843028_8_1792556291.webp,C107,proxy:C107,query,proxy:C39,0.44808602531665803,False,True,9,0.1111111111111111,0.611203395716143,False,known_rejected
+C113/session01/443658144_1_1793104091.webp,C113,proxy:C113,query,proxy:C53,0.47796139547660343,False,True,2,0.5,0.611203395716143,False,known_rejected
+C113/session01/443658144_2_1793104091.webp,C113,proxy:C113,query,proxy:C113,0.37301984971209995,True,True,1,1.0,0.611203395716143,False,known_rejected
+C113/session01/443658144_3_1793104091.webp,C113,proxy:C113,query,proxy:C113,0.336676113465275,True,True,1,1.0,0.611203395716143,False,known_rejected
+C113/session01/443658144_4_1793104091.webp,C113,proxy:C113,query,proxy:C113,0.4645601181984603,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_1_1793500097.webp,C140,proxy:C140,query,proxy:C140,0.5723664563967892,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_3_1793500097.webp,C140,proxy:C140,query,proxy:C140,0.4362192295339953,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_4_1793500097.webp,C140,proxy:C140,query,proxy:C140,0.43076064121486635,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_7_1793500097.webp,C140,proxy:C140,query,proxy:C140,0.4987786204070635,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_8_1793500097.webp,C140,proxy:C140,query,proxy:C140,0.512245045646586,True,True,1,1.0,0.611203395716143,False,known_rejected
+C140/session01/444793854_9_1793500097.webp,C140,proxy:C140,query,proxy:C29,0.5181182790550805,False,True,16,0.0625,0.611203395716143,False,known_rejected
+C160/session01/414877734_1_1786245471.webp,C160,proxy:C160,query,proxy:C160,0.5117864568532882,True,True,1,1.0,0.611203395716143,False,known_rejected
+C160/session01/414877734_2_1786245471.webp,C160,proxy:C160,query,proxy:C124,0.6043005808234027,False,True,2,0.5,0.611203395716143,False,known_rejected
+C160/session01/414877734_3_1786245471.webp,C160,proxy:C160,query,proxy:C124,0.5713273999554501,False,True,4,0.25,0.611203395716143,False,known_rejected
+C160/session01/414877734_4_1786245471.webp,C160,proxy:C160,query,proxy:C142,0.48755503104379355,False,True,3,0.3333333333333333,0.611203395716143,False,known_rejected
+C160/session01/414877734_6_1786245471.webp,C160,proxy:C160,query,proxy:C124,0.42944180624701267,False,True,2,0.5,0.611203395716143,False,known_rejected
+C18/session01/캐리어18_다크그레이_영상크롭_test8_측면+상단_01.jpg,C18,proxy:C18,query,proxy:C124,0.5591084600918041,False,True,4,0.25,0.611203395716143,False,known_rejected
+C29/session01/CleanShot 2026-11-02 at 10.35.20@2x.png,C29,proxy:C29,query,proxy:C18,0.6584972163502607,False,True,2,0.5,0.611203395716143,True,known_misidentified
+C29/session01/CleanShot 2026-11-02 at 10.35.25@2x.png,C29,proxy:C29,query,proxy:C38,0.6563903414758832,False,True,3,0.3333333333333333,0.611203395716143,True,known_misidentified
+C29/session01/CleanShot 2026-11-02 at 10.35.31@2x.png,C29,proxy:C29,query,proxy:C29,0.579969163976751,True,True,1,1.0,0.611203395716143,False,known_rejected
+C34/session01/CleanShot 2026-11-02 at 10.52.30@2x.png,C34,proxy:C34,query,proxy:C51,0.5202840871939085,False,True,3,0.3333333333333333,0.611203395716143,False,known_rejected
+C34/session01/CleanShot 2026-11-02 at 10.52.47@2x.png,C34,proxy:C34,query,proxy:C142,0.46553484607567347,False,True,10,0.1,0.611203395716143,False,known_rejected
+C34/session01/CleanShot 2026-11-02 at 10.52.58@2x.png,C34,proxy:C34,query,proxy:C160,0.5760555682938823,False,True,5,0.2,0.611203395716143,False,known_rejected
+C34/session01/CleanShot 2026-11-02 at 10.53.19@2x.png,C34,proxy:C34,query,proxy:C124,0.6685959025256811,False,True,2,0.5,0.611203395716143,True,known_misidentified
+C35/session01/CleanShot 2026-11-02 at 10.54.38@2x.png,C35,proxy:C35,query,proxy:C107,0.3406790774763296,False,True,8,0.125,0.611203395716143,False,known_rejected
+C35/session01/CleanShot 2026-11-02 at 10.54.45@2x.png,C35,proxy:C35,query,proxy:C107,0.5466682906374007,False,True,3,0.3333333333333333,0.611203395716143,False,known_rejected
+C39/session01/439448984_3_1791782318.webp,C39,proxy:C39,query,proxy:C39,0.4665306315459766,True,True,1,1.0,0.611203395716143,False,known_rejected
+C53/session01/423992461_1_1790508901.webp,C53,proxy:C53,query,proxy:C113,0.4722209652638629,False,True,2,0.5,0.611203395716143,False,known_rejected
+C53/session01/423992461_2_1790508901.webp,C53,proxy:C53,query,proxy:C53,0.5303441551075114,True,True,1,1.0,0.611203395716143,False,known_rejected
+C53/session01/423992461_4_1790508901.webp,C53,proxy:C53,query,proxy:C113,0.5834768060715956,False,True,2,0.5,0.611203395716143,False,known_rejected
+C53/session01/423992461_5_1790508901.webp,C53,proxy:C53,query,proxy:C113,0.6032020402967085,False,True,2,0.5,0.611203395716143,False,known_rejected
+C53/session01/423992461_6_1790508901.webp,C53,proxy:C53,query,proxy:C113,0.6550841984215783,False,True,2,0.5,0.611203395716143,True,known_misidentified
+C53/session01/423992461_7_1790508901.webp,C53,proxy:C53,query,proxy:C39,0.44820073303892205,False,True,11,0.09090909090909091,0.611203395716143,False,known_rejected

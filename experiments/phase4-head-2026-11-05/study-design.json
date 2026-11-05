@@ -1,0 +1,50 @@
+{
+  "grid": {
+    "architecture": [
+      "linear",
+      "mlp"
+    ],
+    "loss": [
+      "supcon",
+      "triplet"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "linear_dimensions": [
+    768,
+    128
+  ],
+  "mlp_dimensions": [
+    768,
+    256,
+    128
+  ],
+  "input": "normalized frozen CLS",
+  "epochs": 100,
+  "steps_per_epoch": 12,
+  "batch_p": 16,
+  "batch_k": 2,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "temperature": 0.07,
+  "triplet_margin": 0.2,
+  "eval_interval": 5,
+  "checkpoint_selection": [
+    "max_mAP_known",
+    "max_top1_known",
+    "max_identity_f1",
+    "min_fpir",
+    "earliest_epoch"
+  ],
+  "family_selection": "max_mean_mAP_of_3_seeds_best_validation_checkpoints",
+  "selected_seed": "best_validation_checkpoint_within_winning_family",
+  "threshold_policy": "unchanged Phase3 validation identity F1 max, FPIR min, threshold max",
+  "test_evaluated": false,
+  "paid_gpu_allowed": false,
+  "preprocessing_decision": "pending error audit; no changes yet"
+}

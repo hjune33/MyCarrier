@@ -1,0 +1,41 @@
+{
+  "gallery_ids": 19,
+  "known_query_images": 76,
+  "mAP_known": 0.5424708021167,
+  "open_set_identification": {
+    "accuracy": 0.38,
+    "detection_f1": 0.6923076923076923,
+    "detection_precision": 0.8333333333333334,
+    "detection_recall": 0.5921052631578947,
+    "f1": 0.35384615384615387,
+    "fn": 53,
+    "fnir": 0.6973684210526315,
+    "fp": 31,
+    "fpir": 0.375,
+    "known_correct_accepted": 23,
+    "known_misidentification_rate": 0.2894736842105263,
+    "known_misidentified": 22,
+    "known_query_count": 76,
+    "known_rejected": 31,
+    "known_rejection_rate": 0.40789473684210525,
+    "precision": 0.42592592592592593,
+    "query_count": 100,
+    "recall": 0.3026315789473684,
+    "threshold": 0.8709935151955747,
+    "tn": 15,
+    "tp": 23,
+    "unknown_accepted": 9,
+    "unknown_query_count": 24,
+    "unknown_rejected": 15
+  },
+  "selection_score": [
+    0.5424708021167,
+    0.3815789473684211,
+    0.35384615384615387,
+    -0.375,
+    0
+  ],
+  "threshold": 0.8709935151955747,
+  "top1_accuracy_known": 0.3815789473684211,
+  "unknown_query_images": 24
+}

@@ -1,0 +1,102 @@
+{
+  "head_weights_in_git": false,
+  "head_weights_stored_and_verified_locally": true,
+  "head_weight_files": [
+    {
+      "artifact": "linear-supcon-seed42",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-supcon-seed42/head.safetensors",
+      "sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+      "bytes": 394024
+    },
+    {
+      "artifact": "linear-supcon-seed43",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-supcon-seed43/head.safetensors",
+      "sha256": "70148d093155ca0c194183f5a375b1c95d24a7506a064535a27d35f37aae9f85",
+      "bytes": 394024
+    },
+    {
+      "artifact": "linear-supcon-seed44",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-supcon-seed44/head.safetensors",
+      "sha256": "8eaa2996a54ff88cbecb1178103bef117dea3b52a78ed47150ff4cfbda45a1a2",
+      "bytes": 394024
+    },
+    {
+      "artifact": "linear-triplet-seed42",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-triplet-seed42/head.safetensors",
+      "sha256": "abfb18c553fb4184f71cf7acd0d55f1d8c0d25041b961d92e5912aa275d5faef",
+      "bytes": 394024
+    },
+    {
+      "artifact": "linear-triplet-seed43",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-triplet-seed43/head.safetensors",
+      "sha256": "7a80cb1a433877cb1c0a93f18b75b76eef5df2327cc1d0a64a54184b34419605",
+      "bytes": 394024
+    },
+    {
+      "artifact": "linear-triplet-seed44",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/linear-triplet-seed44/head.safetensors",
+      "sha256": "07e58bfa23e9c8224403f5884ab54516a8738116ad2ac767e86ed2b7057d4b99",
+      "bytes": 394024
+    },
+    {
+      "artifact": "mlp-supcon-seed42",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-supcon-seed42/head.safetensors",
+      "sha256": "11424144b61565ac3b5ea6f24af53cf0ce7eefb99970610432b5b4592ac6dfbc",
+      "bytes": 919504
+    },
+    {
+      "artifact": "mlp-supcon-seed43",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-supcon-seed43/head.safetensors",
+      "sha256": "1198888f268535d37479309b637bacf601ab6007e4e83102d7ab9717a13c7625",
+      "bytes": 919504
+    },
+    {
+      "artifact": "mlp-supcon-seed44",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-supcon-seed44/head.safetensors",
+      "sha256": "20b065e288f6438fd88ae9ad8078a0aad6be3c0060db607f3fb1001b65fed346",
+      "bytes": 919504
+    },
+    {
+      "artifact": "mlp-triplet-seed42",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-triplet-seed42/head.safetensors",
+      "sha256": "340e1de8da61a30698c4385ba7eb740b878e06870947f6bcbdefe8a8da3f23af",
+      "bytes": 919504
+    },
+    {
+      "artifact": "mlp-triplet-seed43",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-triplet-seed43/head.safetensors",
+      "sha256": "1fbb388d82019dfb4a4c6fb2984a9951e57c6f3fd58afa747e04bbb256eb0cf1",
+      "bytes": 919504
+    },
+    {
+      "artifact": "mlp-triplet-seed44",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/mlp-triplet-seed44/head.safetensors",
+      "sha256": "b9f7ba8431b9d02a6b73aadbf870c3f3c23ebc8a6f432662e6abb6df90bd6b8f",
+      "bytes": 919504
+    },
+    {
+      "artifact": "selected",
+      "local_path": "/workspace/carrier-runs/phase4-head-2026-11-05/study-v1/selected/head.safetensors",
+      "sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+      "bytes": 394024
+    }
+  ],
+  "source_cls_cache": "/workspace/carrier-runs/recovery-2026-11-05/phase3-cls-train-validation-v1",
+  "full_run_directory": "/workspace/carrier-runs/phase4-head-2026-11-05",
+  "local_checkpoint_planned": "/workspace/checkpoints/mycarrier-phase4-head-20261105.zip",
+  "external_backup_verified": false,
+  "raw_images_in_git": false,
+  "note": "Git stores code, configs, score/history tables, checksums and vector plots. Head weights, source CLS arrays, projected arrays and image contact sheets remain in the full run and local checkpoint; no external upload or remote Push is claimed. Copied artifact_hashes.json files describe the FULL run, including binaries that are deliberately outside this metadata-only Git copy.",
+  "local_checkpoint_verification": {
+    "status": "local_checkpoint_verified",
+    "archive": "/workspace/checkpoints/mycarrier-phase4-head-20261105.zip",
+    "bytes": 25091597,
+    "sha256": "55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72",
+    "head_weight_files_verified": 13,
+    "original_cls_cache_all_three_files_readback_verified": true,
+    "selected_weight_archive_readback_sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+    "snapshot_code_commit": "b245c6f",
+    "external_backup_verified": false,
+    "note": "ZIP readback verified on this Cloud disk, not an independently stored external copy."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "local_checkpoint_verified",
+  "archive": "/workspace/checkpoints/mycarrier-phase4-head-20261105.zip",
+  "bytes": 25091597,
+  "sha256": "55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72",
+  "head_weight_files_verified": 13,
+  "original_cls_cache_all_three_files_readback_verified": true,
+  "selected_weight_archive_readback_sha256": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+  "snapshot_code_commit": "b245c6f",
+  "external_backup_verified": false,
+  "note": "ZIP readback verified on this Cloud disk, not an independently stored external copy."
+}

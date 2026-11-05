@@ -1,0 +1,64 @@
+{
+  "schema": "mycarrier-local-model-smoke-v1",
+  "started_seoul": "2026-11-05T16:38:37.625259+09:00",
+  "success": true,
+  "model_directory": "/workspace/scratch/cloud-access-20261103-h7r0czns/model/facebook--dinov2-base/f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "synthetic_tensor_input": true,
+  "real_pretrained_weights": true,
+  "official_weight_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "expected_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "device": "cpu",
+  "dataset_images_read": 0,
+  "dataset_embeddings_created": 0,
+  "validation_evaluated": false,
+  "test_inference_executed": false,
+  "test_evaluated": false,
+  "head_training_executed": false,
+  "network_or_model_download_requested": false,
+  "versions": {
+    "python": "3.12.14",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.51.3",
+    "numpy": "2.5.4",
+    "Pillow": "12.3.0",
+    "pillow_heif": "1.8.1"
+  },
+  "loader_sha256": "0f72c751e4217f717de1f62a66e7cd380f9137dc2da3e41a69b14debefd47e80",
+  "artifact": {
+    "model_id": "facebook/dinov2-base",
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "weight_files": {
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    },
+    "config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "hidden_size": 768,
+    "attention_implementation": "eager",
+    "dtype": "float32"
+  },
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "complete_checkpoint_match": true,
+  "backbone_frozen": true,
+  "parameter_count": 86580480,
+  "actual_model_forward_performed": true,
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "cls_shape": [
+    1,
+    768
+  ],
+  "finite": true,
+  "cls_dtype": "torch.float32",
+  "gradients_enabled_for_output": false,
+  "elapsed_seconds": 3.133,
+  "finished_seoul": "2026-11-05T16:38:40.758451+09:00"
+}

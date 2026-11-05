@@ -18,6 +18,7 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+from pathlib import PurePosixPath
 
 import numpy as np
 
@@ -29,6 +30,129 @@ from dinov2_features import (DEFAULT_MODEL, Dinov2ImageProcessor, choose_device,
 from retrieval_metrics import (THRESHOLD_SELECTION_POLICY, open_set_metrics,
                                pairwise_threshold_metrics, rank_embeddings,
                                select_validation_threshold)
+from review_dataset import SCHEMAS as REVIEW_INPUT_SCHEMAS
+
+RECOVERED_SOURCE_MANIFEST_SHA256 = "32ff7097fb7f22c17d4c3558d9b5a5751f766b05ecf0c13d8ce5ab9b6d13e89e"
+
+
+def _recovery_json(path: Path) -> dict:
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError("Duplicate recovery JSON key")
+            result[key] = value
+        return result
+    if not path.is_file() or any(p.is_symlink() for p in (path, *path.parents)):
+        raise ValueError("Recovery evidence must be an existing regular file without symlinks")
+    value = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique)
+    if not isinstance(value, dict):
+        raise ValueError("Recovery evidence must be a JSON object")
+    return value
+
+
+def _recovery_digest(value, description: str) -> str:
+    if not isinstance(value, str) or not re.fullmatch(r"[0-9a-f]{64}", value):
+        raise ValueError("Invalid recovery SHA-256: " + description)
+    return value
+
+
+def load_run_dataset(args):
+    """Keep historical pins by default; a new reconstruction needs explicit proof."""
+    recovery_path = getattr(args, "recovery_contract", None)
+    if recovery_path is None:
+        if getattr(args, "recovery_contract_sha256", None):
+            raise ValueError("A recovery-contract digest needs its contract file")
+        return load_phase2_dataset(args.phase2_dir, args.data_root), {
+            "dataset_identity": "historical_phase2_r08_verified",
+            "historical_manifest_byte_equality_verified": True,
+        }
+    recovery_path = Path(recovery_path).expanduser().absolute()
+    contract = _recovery_json(recovery_path)
+    contract_digest = sha256_file(recovery_path)
+    expected_document = getattr(args, "recovery_contract_sha256", None)
+    if expected_document is not None and contract_digest != _recovery_digest(expected_document, "recovery contract"):
+        raise ValueError("Recovery contract document SHA-256 mismatch")
+    if contract.get("schema") != "mycarrier-recovery-contract-v1":
+        raise ValueError("Unsupported recovery contract schema")
+    if contract.get("model_input_splits") != ["train", "validation"]:
+        raise ValueError("Recovery model inputs must be Train and Validation only")
+    if contract.get("historical_protocol_sha256") != FROZEN_PROTOCOL_SHA256:
+        raise ValueError("Historical protocol identity differs from the known r08 protocol")
+    if contract.get("source_manifest_sha256") != RECOVERED_SOURCE_MANIFEST_SHA256:
+        raise ValueError("Recovery must use the authenticated historical Drive source map")
+    pins = {key: _recovery_digest(contract.get(key), key) for key in (
+        "expected_protocol_sha256", "expected_contract_sha256", "expected_inventory_sha256")}
+    if pins["expected_protocol_sha256"] == FROZEN_PROTOCOL_SHA256:
+        raise ValueError("Exact historical data uses default pins; reconstruction needs a distinct protocol")
+    def evidence_path(key):
+        value = contract.get(key)
+        if not isinstance(value, str) or not value:
+            raise ValueError("Missing recovery evidence path: " + key)
+        path = Path(value).expanduser()
+        return path if path.is_absolute() else recovery_path.parent / path
+    source_path = evidence_path("source_manifest_path")
+    source = _recovery_json(source_path)
+    if sha256_file(source_path) != RECOVERED_SOURCE_MANIFEST_SHA256:
+        raise ValueError("Historical source map bytes do not match their pinned SHA-256")
+    proof_path = evidence_path("reconstruction_proof_path")
+    proof = _recovery_json(proof_path)
+    proof_digest = _recovery_digest(contract.get("reconstruction_proof_sha256"), "reconstruction proof")
+    if sha256_file(proof_path) != proof_digest:
+        raise ValueError("Reconstruction proof SHA-256 mismatch")
+    if proof.get("schema") != "carrier-phase2-recovery-v1":
+        raise ValueError("Unsupported reconstruction proof schema")
+    if any(proof.get(key) is not True for key in (
+        "source_map_historical_sha_verified", "human_decisions_replayed", "no_unrecorded_human_approval")):
+        raise ValueError("Recovery proof must verify source map and recorded human decisions")
+    if proof.get("historical_manifest_byte_equality_verified") is not False:
+        raise ValueError("A reconstruction must explicitly disclaim historical manifest byte equality")
+    if proof.get("source_manifest_sha256") != RECOVERED_SOURCE_MANIFEST_SHA256:
+        raise ValueError("Proof is not bound to the authenticated source map")
+    proof_pins = proof.get("reconstructed_file_sha256", {})
+    for filename, key in (("protocol.json", "expected_protocol_sha256"),
+                          ("training_contract.json", "expected_contract_sha256"),
+                          ("review_inventory.csv", "expected_inventory_sha256")):
+        if proof_pins.get(filename) != pins[key]:
+            raise ValueError("Proof does not authenticate reconstructed file: " + filename)
+    reviewed_csv_pins = proof.get("current_review_inputs_sha256", {})
+    if not isinstance(reviewed_csv_pins, dict) or set(reviewed_csv_pins) != set(REVIEW_INPUT_SCHEMAS):
+        raise ValueError("Recovery proof must bind all six replayed human-review CSVs")
+    for name, digest in reviewed_csv_pins.items():
+        _recovery_digest(digest, "human-review input " + name)
+    dataset = load_phase2_dataset(args.phase2_dir, args.data_root, **pins)
+    if any(dataset.hashes.get("review_inputs/" + name) != digest for name, digest in reviewed_csv_pins.items()):
+        raise ValueError("Actual review inputs differ from the replayed human-decision proof")
+    originals = source.get("files")
+    if not isinstance(originals, list) or len(originals) != 850:
+        raise ValueError("Authenticated source map must contain all 850 original files")
+    indexed = {}
+    for row in originals:
+        relative = row.get("relative_path", "")
+        path = PurePosixPath(relative)
+        if (not relative or path.is_absolute() or ".." in path.parts or "\\" in relative
+                or len(path.parts) != 3 or relative in indexed):
+            raise ValueError("Invalid source-map membership")
+        indexed[relative] = row
+    if len(dataset.inventory_rows) != 850 or {r["relative_path"] for r in dataset.inventory_rows} != set(indexed):
+        raise ValueError("Reconstructed inventory differs from authenticated original membership")
+    for row in dataset.inventory_rows:
+        original = indexed[row["relative_path"]]
+        if any(str(row.get(field)) != str(original.get(old_field)) for field, old_field in (
+            ("drive_file_id", "id"), ("original_name", "name"), ("bytes", "bytes"),
+            ("source_label", "source_label"), ("session", "session"))):
+            raise ValueError("Reconstructed inventory changed original Drive identity/name/size/session")
+    selected = dataset.rows_for("train", "validation")
+    if Counter(row["split"] for row in selected) != {"train": 378, "validation": 119}:
+        raise ValueError("Recovery must retain 378 Train and 119 Validation image inputs")
+    return dataset, {"dataset_identity": "reconstructed_recovery_version",
+        "historical_manifest_byte_equality_verified": False,
+        "historical_protocol_sha256": FROZEN_PROTOCOL_SHA256,
+        "recovery_contract_sha256": contract_digest,
+        "reconstruction_proof_sha256": proof_digest,
+        "source_manifest_sha256": RECOVERED_SOURCE_MANIFEST_SHA256,
+        "source_map_and_reconstructed_source_sha256_validated": True,
+        "recovery_expected_sha256": pins}
 
 
 def sha256_file(path: Path) -> str:
@@ -200,6 +324,8 @@ def save_validation_results(output: Path, dataset, cache, evaluation: dict, run_
         ranking, selection = evaluation["ranking"], evaluation["selection"]
         metrics = {"schema": "carrier-proxy-baseline-v1", "status": "completed",
                    "scope": "validation_only_proxy_labels", "model_id": DEFAULT_MODEL,
+                   "dataset_identity": run_config.get("dataset_identity", "unspecified"),
+                   "historical_manifest_byte_equality_verified": run_config.get("historical_manifest_byte_equality_verified", False),
                    "protocol_sha256": dataset.protocol_sha256,
                    "cache_key": cache.metadata["cache_key"],
                    "gallery_ids": len(evaluation["gallery"]),
@@ -225,6 +351,7 @@ def save_validation_results(output: Path, dataset, cache, evaluation: dict, run_
         _json(temporary / "metrics.json", metrics)
         _json(temporary / "threshold.json", {
             "threshold": selection["selected_threshold"], "split": "validation",
+            "dataset_identity": run_config.get("dataset_identity", "unspecified"),
             "selection_policy": selection["selection_policy"],
             "protocol_sha256": dataset.protocol_sha256, "cache_key": cache.metadata["cache_key"],
             "model_metadata": cache.metadata["binding"]["model"],
@@ -252,6 +379,8 @@ def save_validation_results(output: Path, dataset, cache, evaluation: dict, run_
         })
         report = ["# DINOv2 Proxy Validation Baseline", "",
                   f"- Model: {DEFAULT_MODEL}; frozen Backbone; no Head training.",
+                  f"- Dataset identity: {run_config.get('dataset_identity', 'unspecified')}.",
+                  f"- Historical manifest byte equality verified: {run_config.get('historical_manifest_byte_equality_verified', False)}.",
                   f"- Known Top-1: {ranking['top1_accuracy']:.6f}; mAP: {ranking['mAP']:.6f}.",
                   f"- Validation threshold: {selection['selected_threshold']!r}.",
                   "- Threshold fitted/evaluated on Validation; Test was not used.",
@@ -279,7 +408,7 @@ def run(args) -> dict:
         raise ValueError("batch-size and threads must be positive")
     threading = configure_torch_threads(args.threads)
     started = time.monotonic()
-    dataset = load_phase2_dataset(args.phase2_dir, args.data_root)
+    dataset, dataset_identity = load_run_dataset(args)
     historical = [p for p in dataset.phase2_dir.parent.iterdir()
                   if p.is_dir() and p.name.startswith(("phase1-", "phase2-"))]
     output = ensure_output_directory(args.output_dir, dataset, *historical)
@@ -306,6 +435,7 @@ def run(args) -> dict:
                           "split_manifest_sha256": dataset.hashes["split_manifest.csv"],
                           "extractor_code_sha256": sha256_file(Path(__file__).with_name("dinov2_features.py")),
                           "image_loader_code_sha256": sha256_file(Path(__file__).with_name("baseline_data.py")),
+                          **dataset_identity,
                           "selection": ["train", "validation"]},
         progress_callback=lambda current, total: print(f"CLS {current}/{total}", flush=True),
     )
@@ -315,10 +445,11 @@ def run(args) -> dict:
         raise ValueError("Backbone state/gradient changed during inference")
     evaluation = evaluate_validation(dataset, cache)
     # Revalidate pinned data and every original SHA before publishing results.
-    checked = load_phase2_dataset(args.phase2_dir, args.data_root)
-    if checked.hashes != dataset.hashes:
+    checked, checked_identity = load_run_dataset(args)
+    if checked.hashes != dataset.hashes or checked_identity != dataset_identity:
         raise ValueError("Dataset changed during feature extraction")
     config = {"created_utc": datetime.now(timezone.utc).isoformat(),
+              **dataset_identity,
               "model_id": DEFAULT_MODEL, "model_snapshot": str(snapshot),
               "model_provenance": provenance, "model_metadata": model_metadata,
               "device": str(device), "threads": args.threads, "torch_threading": threading,
@@ -340,6 +471,10 @@ def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--phase2-dir", type=Path, required=True)
     parser.add_argument("--data-root", type=Path, required=True)
+    parser.add_argument("--recovery-contract", type=Path,
+                        help="Explicit evidence-bound NEW recovery protocol; default historical pins are unchanged")
+    parser.add_argument("--recovery-contract-sha256",
+                        help="Optional independently recorded SHA-256 of the recovery contract document")
     parser.add_argument("--cache-dir", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
     parser.add_argument("--model-cache-dir", type=Path, default=Path("/workspace/model-cache/huggingface"))

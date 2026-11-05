@@ -1,0 +1,70 @@
+{
+  "architecture": "mlp",
+  "backbone_training_executed": false,
+  "best_epoch": 85,
+  "gallery_ids": 19,
+  "head_training_executed": true,
+  "known_query_images": 76,
+  "loss": "supcon",
+  "mAP_known": 0.8190580618212198,
+  "open_set_identification": {
+    "accuracy": 0.61,
+    "detection_f1": 0.7049180327868853,
+    "detection_precision": 0.9347826086956522,
+    "detection_recall": 0.5657894736842105,
+    "f1": 0.6557377049180327,
+    "fn": 36,
+    "fnir": 0.47368421052631576,
+    "fp": 6,
+    "fpir": 0.125,
+    "known_correct_accepted": 40,
+    "known_misidentification_rate": 0.039473684210526314,
+    "known_misidentified": 3,
+    "known_query_count": 76,
+    "known_rejected": 33,
+    "known_rejection_rate": 0.4342105263157895,
+    "precision": 0.8695652173913043,
+    "query_count": 100,
+    "recall": 0.5263157894736842,
+    "threshold": 0.5867433302355473,
+    "tn": 21,
+    "tp": 40,
+    "unknown_accepted": 3,
+    "unknown_query_count": 24,
+    "unknown_rejected": 21
+  },
+  "protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "proxy_is_physical_reid_accuracy": false,
+  "schema": "carrier-head-validation-v1",
+  "scope": "validation_only_proxy_labels",
+  "seed": 43,
+  "source_cache_key": "0febbdba4c2204c6f3a77de1dfbcddc8bcf21e10bded926288f943ed13c2b285",
+  "status": "completed",
+  "test_embeddings_extracted": 0,
+  "test_evaluated": false,
+  "threshold": 0.5867433302355473,
+  "threshold_fitted_on": "validation",
+  "threshold_selection_policy": {
+    "acceptance_rule": "top1_cosine >= threshold",
+    "candidate_rule": "unique_validation_top1_scores_plus_-1_and_nextafter_1",
+    "objective": "max_identity_f1",
+    "split": "validation",
+    "tie_break": [
+      "min_fpir",
+      "max_threshold"
+    ]
+  },
+  "top1_accuracy_known": 0.7236842105263158,
+  "unknown_query_images": 24,
+  "validation_checkpoint_selection": {
+    "epoch_zero_eligible": false,
+    "primary": "mAP_known",
+    "split": "validation",
+    "tie_break": [
+      "top1_accuracy_known",
+      "identity_f1",
+      "lower_fpir",
+      "earlier_epoch"
+    ]
+  }
+}

@@ -1,5 +1,7 @@
 # Phase 4 — DINOv2 Head-only 파인튜닝 작업 인계
 
+> 후속 통합 상태 — 2026-11-05: 사용자 요청에 따라 기존 Head-only 브랜치에 Phase 3 복구 및 Phase 4 실제 학습 코드를 통합한다. 실제 12개 학습과 Validation 비교, 선택 모델·threshold 고정, 검증 결과는 [최신 결과](phase4_head_results_2026-11-05.md)와 [실행 방법](phase4_head_usage.md)을 따른다. Test는 미실행이다. 아래 본문은 f15a653 당시의 초기 인계 기록으로 보존하며, 원격 Push/기존 오반영 브랜치 정리 여부는 projects.md의 후속 확인 기록을 따른다.
+
 기준일: 2026-11-05  
 상태: **Phase 3 Validation Baseline 보고서 확보 / Head 학습 코드·학습 결과는 아직 원격 브랜치에서 검증되지 않음**
 

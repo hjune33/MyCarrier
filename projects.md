@@ -419,3 +419,57 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 - 2026-11-05 Baseline Validation 결과는 첨부 Codex 보고서에서 옮긴 값이다: known Top-1 29/76(38.1579%), mAP 0.55237455, 식별 F1 0.36496350, FPIR 12/24=0.5, FNIR 51/76=0.67105263. 121 Proxy ID/625 사용 이미지, Train 73/Validation 24/Test 24 ID가 보고됐다. 이번 Git 작업에서 모델을 재실행하거나 신규 Head 가중치를 생성하지 않았다.
 - 2026-11-05 Cloud의 원본 이미지·CLS 캐시·가중치·새 미커밋 코드 및 `recovery/` 관련 파일은 현재 Git 브랜치에 자동으로 복사되지 않는다. 최신 코드·데이터의 실제 복원 확인이 Head 학습 선행조건이다.
 - 다음 작업: 최신 실행 자료 확인 → 공통 전처리/Validation 오류 점검 → frozen DINOv2 CLS 기반 Head 구현·학습 → Validation 비교 및 후보 Hard Negative 검수 → 설정 고정 후 Test.
+
+
+## 2026-11-05 — Cloud 재개: 코드 복구와 기존 가중치 검증
+
+- GitHub `codex/phase2-phase3-restore-20261103`의 `a0eaaa12b59d0d20296c6738ac9e8a1b2d8de5cf`를 확인하고 기존 작업 브랜치에 fast-forward했다. Phase 1/2/3 코드·보고서·테스트·기존 복원 도구를 가져왔으며 원격 Release 데이터 asset은 확인되지 않았다. 예비 실험 결과는 보존한다.
+- Drive `캐리어사진` 루트 `1ahliT3jK5Zlo6y09JAUC4pXM9VfGnPoW`의174 ID·175세션에서850파일/401,271,709 bytes를 열거했다. 수량과 용량은 과거기록과 일치하지만 다운로드·원본 SHA 대조는 진행 중이며 데이터 복원 완료로 기록하지 않는다. 루트 MOV4개는850이미지복원에 포함하지 않는다.
+- 기존 공식 DINOv2 revision `f9e44c814b77203eaa57a6bdbbd535f21ede1415`, weights SHA `d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841`를 재사용했다. 완전 checkpoint 로딩·동결·CPU 합성zero tensor forward에서 finite float32 CLS[1,768]을 확인했다. 실제 이미지 추론이나 Validation 측정 결과가 아니다.
+- 기존268개와 복원자동화18개를 포함한286테스트 passed, 실패/error/skip0. 실제 JUnit과 smoke 증빙은 `/workspace/carrier-runs/recovery-2026-11-05/tests.xml`, `model-smoke.json`이다.
+- AGENTS.md에 연속성·무결성·환경이관·독립백업규칙을 추가했다. 과거 protocol/contract/inventory pin을 완화하지 않는다. 수량·seed만으로 과거 고정분할을 복구했다고 주장하지 않으며 원문명령/검수CSV 복구를 조사 중이다. Test추론/평가·Head학습·유료GPU는 미실행이다.
+
+
+## 2026-11-05 — 원본·기존 고정분할 복구 검증 및 Phase 3 Validation 완료
+
+- Drive850파일/174ID·175세션/401,271,709bytes를 원래이름·원본바이트·0444로 복원했다. source manifest32ff…와초기제외CSV a49f… 전체SHA일치에 이어, Phase1 inventory e2ff…/contact_index cd18…/duplicate_candidates fb86…도 완전일치해850장전체의과거원본SHA를 인증했다.
+- 원문기록의121ID승인·10제외·22MPOframe0·19사진관계·실물관계·Holdout5개를 적용했다. 실제632채택/10제외/208보류, 반복대표미사용7장후625장. 과거training_contract98fe…를정확복구했고 분할·Trainmanifest·ID순서·graph·관계NPZ5파일이원래SHA와일치한다. Train73ID378장/Validation24ID119장/Test24ID128장의기존고정분할을보존했다.
+- 미채택8ID의AI초안설명과과거Audit생성시각/context는누락표시했다. 원래protocol51cd…/reviewinventoryfe9a…의완전복원으로기록하지않고, 새metadata protocol `84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2`를고정했다. 사용자판정은새로만들지않았다. 상세구분/후속해시인증은 recovery/2026-11-05/identity-addendum.json과historical-partition-verification.json에있다.
+- 기존DINOv2 revisionf9e44…/weightsd73036…를재사용해동결CPU4threads/batch8로Train+Validation497장CLS768 raw/L2캐시를생성했다. Test캐시행0. 실제Validationknown76장 Top1=38.15789474%, mAP=0.55237455; threshold=0.656487264606105, 식별P/R/F1=0.40983607/0.32894737/0.36496350, FPIR=0.50000000, FNIR=0.67105263. Validation에서만threshold선택; 독립Test/공항성능으로해석하지않는다.
+- Python고유313개테스트와JS6개통과. 원래loader를Git용소형metadata사본으로다시검증해497장선택과계약검사가통과했고, 두캐시배열[497,768]finite를확인했다. 기존회전영상CSV/히스토그램/보고서와원본·가중치를보존했다. Test추론/평가·Head학습은0이다.
+- AGENTS.md에연속성/독립백업규칙, scripts/에Drive재개·원본SHA검증·검수재연·checkpoint자동화를추가했다. recovery/2026-11-05에원본매핑·원래분할·실행계약·소형검수/지표·재개명령을보존해사라지는채팅ZIP의존을줄였다. 원격Push나새외부백업readback은미실행이며로컬checkpoint를외부백업완료로표시하지않는다.
+
+[복구와실측보고서](docs/recovery_results_2026-11-05.md) / [복원자동화](docs/RECOVERY.md). 실제결과는 `/workspace/carrier-runs/recovery-2026-11-05/phase3-baseline-validation-v1`, 캐시는동일상위의phase3-cls-train-validation-v1이다. 이후에도사용자별도지시전Test/Head를실행하지않는다.
+
+
+## 2026-11-05 — Phase 4 오류 분석 및 Head-only 실험 준비
+
+- 사용자 요청으로 Head-only 학습을 허용하고 AGENTS.md를 갱신했다. Test 추론·평가는 계속 금지하며 유료 GPU/RunPod는 생성하지 않는다. 현재 장치는 CPU quota4코어·16GiB, CUDA/MPS 없음이다.
+- Validation119장/Query100장의 원본·pixel SHA 및 기존1900 similarity를 점검했다. known오답47건·unknown오수락12건의 실제 이미지와 Gallery19장을 검토했다. 부분뷰 Gallery/시점 차이·유사 리브/손잡이·배경 혼동을 관찰했으며 crop의 단독 원인성을 입증하지 않았다. 정답/오답의 면적 보존 중앙값은 모두57.48%다. 기존 전처리를 유지하고497장CLS캐시를 재사용한다. 분석 보고서는 docs/phase4_error_analysis_2026-11-05.md다.
+- 엄격한 cache/reference/dataset 검증 후 Baseline Top1/mAP/threshold/P/R/F1/FPIR/FNIR을 공통 평가기로 다시 계산해 모두 절대오차0을 확인했다. 실제86580480개 Backbone parameter를 동결한 Train8CLS gradient probe에서 Backbone 상태SHA 불변·grad없음, Head에만 유한한gradient/가중치update를 확인했다. 이 probe는 모델 비교 실험 결과가 아니다.
+- 사전 고정 비교는 Linear768→128/MLP768→256→128 × SupCon/Triplet × seed42/43/44, 각100epochs/12steps, PK16×2, AdamW lr1e-3/wd1e-4, temp0.07/margin0.2다. Train378장만loss에 사용한다. Validation5epoch마다mAP→Top1→F1→낮은FPIR→빠른epoch로 checkpoint를 선택하고, 모델군은3seed 평균mAP로 선택한다. Threshold는 기존Validation선택규칙 그대로 모델별 산출한다. 아직 이 준비 기록만으로 학습 완료를 주장하지 않는다.
+- GitHub 비공개 저장소와 remote 브랜치를 확인했다. Phase3 로컬874c908 복구 브랜치는 remote에 없으며, Drive의 원본 폴더는 접근 가능하나 확인한 복구ZIP 검색에서는 별도백업이 발견되지 않았다. 새 외부업로드/readback은 수행하지 않았다. 실제 확인 근거는 /workspace/carrier-runs/phase4-head-2026-11-05/remote-backup-status-before.json이다.
+
+
+## 2026-11-05 — Phase 4 Head-only 학습 및 Validation 비교 완료
+
+- Linear/MLP × SupCon/Triplet × seed42/43/44의 12개 실제 학습을 CPU4threads에서 완료했다. 각100epochs·12steps/epoch로 총14,400회 optimizer update를 실행했다. Train73ID·378장의 기존 normalized CLS만 loss에 넣고 Backbone parameter는 optimizer에 0개다. 일반 이미지 증강·AI 이미지·새 Backbone 추론·유료 GPU 생성은 없다.
+- 원래 검수·Negative/uncertainty 마스킹 계약을 그대로 사용했다. SupCon은 불확실 쌍을 분모/Positive에서 제외하고, Triplet은 mining 전에 차단한다. 실제 Head gradient와 가중치 변경, 무효 batch의 gradient/optimizer/weight-decay skip, CLS detach와 Train-only 입력을 테스트했다. Python368개 및16개 subtest, 별도 Node 복원 recipe 검사가 통과했다.
+- Validation mAP→Top1→F1→낮은 FPIR→이른 epoch로 checkpoint를 선택하고, 세 seed 평균mAP로 모델군을 정했다. 선택은 **Linear + SupCon, seed42, epoch55**다. 이 모델군의3seed 평균 Top1은 75.00%, 평균mAP 0.839265±0.018395(표본SD)다. Linear Triplet과의 평균mAP 차이0.00275는 seed변동보다 작아 일반적 손실함수 우열로 주장하지 않는다.
+- 같은 Validation19개 Gallery ID·knownQuery76/unknownQuery24, 동일한 중앙crop/CLS/공통평가를 사용했다. Baseline→선택Head: Top1 38.1579%→78.9474%, mAP0.552375→0.858587, 식별P40.9836%→83.0769%, R32.8947%→71.0526%, F10.364964→0.765957, FPIR50%→20.8333%, FNIR67.1053%→28.9474%. 모델별threshold를 Validation에서만 선택했으며 최종값은 0.3986330161015996다. 이 수치는 Validation 모델선택/calibration 결과로 독립Test·공항실물 정확도가 아니다.
+- Known Top1 정답29→60(34개선/3회귀), known정답수락25→54(29개선/기존손실0), unknown오수락12→5(8해소/1신규/4지속)다. 오류분석에서 손잡이·바퀴 근접뷰 Gallery와 시점차이, 비슷한 리브/손잡이·배경을 확인했다. crop의 단독 원인성을 입증하지 못해 전처리를 바꾸지 않았다. 향후 바꾸면 Baseline과캐시부터 새로 측정한다.
+- Train에서 허용된 다른ID쌍의 Head cosine 기준 Top30 후보를 CSV/JSON·5개검수시트로 저장했다. 모두 unverified_candidate이며 사용자 검증 전 기존 라벨·관계 배열을 변경하지 않았다. Validation/Test는 후보 추출에 쓰지 않았다.
+- 모든 저장checkpoint/state/지표/선택epoch/3seed 통계를 독립 검산했다. 선택safetensors를 다시 로딩해497개 Head출력과Validation지표를 재현했다. 원본·Phase2·기존Baseline·CLS·Backbone 가중치 등934개 보호파일 SHA는 전부 불변이다. 선택 가중치SHA는18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da다.
+- Test 후보의 가중치·전처리·분할·평가규칙·threshold를 고정해 기술적 진입 준비를 마쳤으나, 사용자 지시에 따라 Test 추론/평가/특징추출은0으로 유지했다. GitHub상태는 조회했으며 Phase3복구와Phase4변경의 원격Push·새 외부백업업로드/readback은 하지 않았다. 기존Drive원본 접근은 가능하지만 새결과의 독립 백업은 미확인이다. 같은Cloud의 로컬checkpoint는 외부백업으로 기록하지 않는다.
+
+[실제 학습 결과](docs/phase4_head_results_2026-11-05.md) · [실행/가중치 재로딩](docs/phase4_head_usage.md) · [오류 분석](docs/phase4_error_analysis_2026-11-05.md).
+실제 실행은 `/workspace/carrier-runs/phase4-head-2026-11-05/study-v1`, 선택 가중치는 그 안의 `selected/head.safetensors`, 후보는 `/workspace/carrier-runs/phase4-head-2026-11-05/hard-negative-top30`이다. 작은설정·지표·해시·후보 사본은 `experiments/phase4-head-2026-11-05`에 보존하며, Head가중치/배열/검수사진은 Git밖의 실행폴더와 로컬checkpoint에 둔다. 다음Test는 별도지시 전 실행하지 않고, 선택모델·threshold의 독립백업확인도 남아 있다.
+
+Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로컬 ZIP `/workspace/checkpoints/mycarrier-phase4-head-20261105.zip` 25,091,597bytes, SHA `55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72`. Head가중치13개·기존CLS캐시3파일을 ZIP에서 readback해SHA일치를 확인했다. 별도 원격Head인수인계 문서브랜치 f15a653은 관찰했지만 이번학습 결과/가중치의 Push 또는 독립백업으로 간주하지 않는다. 외부백업검증은 계속false이며 Test는 보류한다.
+
+
+## 2026-11-05 — Phase 3/4 작업 GitHub 반영 완료
+
+사용자의 “지금 진행한 작업 git에 반영해” 요청으로 비공개 `wnsdn822/MyCarrier` 저장소의 `codex/phase4-head-20261105` 브랜치에 Phase3 복구/Baseline과 Phase4 Head 학습 코드·실험 설정·검수 및 지표 메타데이터·테스트·보고서를 Push했다. 최초 반영 HEAD `f8af60199b1a23f3ed4806c17a17351220e38e11`은 git ls-remote와 GitHub 연결 도구에서 모두 일치했다. 기존 브랜치·main을 덮어쓰거나 병합하지 않았다.
+
+원본 이미지·DINOv2 및 Head 가중치·CLS 캐시·대형 ZIP은 Git 전송에 포함하지 않았다. 이 코드/메타데이터 Push 성공을 모델 가중치의 외부 백업 완료로 표시하지 않는다. 기존 상태 JSON은 각 기록 시점의 스냅샷으로 보존하고, 새 확인 결과는 experiments/phase4-head-2026-11-05/git-push-verification.json에 추가했다. Test 추론·평가는 계속 미실행이다.

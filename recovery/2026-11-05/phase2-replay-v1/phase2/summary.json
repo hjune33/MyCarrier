@@ -1,0 +1,299 @@
+{
+  "schema_version": "carrier-review-v2",
+  "proxy_ready": true,
+  "physical_reid_ready": false,
+  "physical_aux_ready": false,
+  "reservation_complete": true,
+  "expected_auxiliary_holdouts": 5,
+  "reservation_registry": [
+    {
+      "aux_id": "aux01",
+      "source_state": "existing",
+      "source_labels": [
+        "C09"
+      ],
+      "video_ids": [],
+      "capture_status": "pending",
+      "reserved": true,
+      "matched_image_count": 7,
+      "reserved_image_count": 7,
+      "reserved_relative_paths": [
+        "C09/session01/캐리어08_그레이_등록사진_test1_정면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_등록사진_test1_측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_등록사진_test1_후면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_정면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_정면+측면+상단_02.jpg",
+        "C09/session01/캐리어08_그레이_영상크롭_test1_후면+측면+상단_01.jpg",
+        "C09/session01/캐리어08_그레이_후면+상단_01.jpg"
+      ],
+      "awaiting_photos": false
+    },
+    {
+      "aux_id": "aux02",
+      "source_state": "existing",
+      "source_labels": [
+        "C10"
+      ],
+      "video_ids": [],
+      "capture_status": "pending",
+      "reserved": true,
+      "matched_image_count": 3,
+      "reserved_image_count": 3,
+      "reserved_relative_paths": [
+        "C10/session01/캐리어09_네이비_정면+상단_01.jpg",
+        "C10/session01/캐리어09_네이비_측면+상단_01.jpg",
+        "C10/session01/캐리어09_네이비_후면+상단_01.jpg"
+      ],
+      "awaiting_photos": false
+    },
+    {
+      "aux_id": "aux03",
+      "source_state": "awaiting_photos",
+      "source_labels": [],
+      "video_ids": [],
+      "capture_status": "pending",
+      "reserved": true,
+      "matched_image_count": 0,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "awaiting_photos": true
+    },
+    {
+      "aux_id": "aux04",
+      "source_state": "awaiting_photos",
+      "source_labels": [],
+      "video_ids": [],
+      "capture_status": "pending",
+      "reserved": true,
+      "matched_image_count": 0,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "awaiting_photos": true
+    },
+    {
+      "aux_id": "aux05",
+      "source_state": "awaiting_photos",
+      "source_labels": [],
+      "video_ids": [],
+      "capture_status": "pending",
+      "reserved": true,
+      "matched_image_count": 0,
+      "reserved_image_count": 0,
+      "reserved_relative_paths": [],
+      "awaiting_photos": true
+    }
+  ],
+  "reserved_auxiliary_count": 5,
+  "awaiting_photo_auxiliary_count": 3,
+  "block_reasons": {
+    "proxy": [],
+    "physical_reid": [
+      "test_requires_at_least_five_known_and_five_unknown_ids",
+      "train_requires_at_least_two_targets",
+      "validation_requires_at_least_five_known_and_five_unknown_ids"
+    ],
+    "physical_aux": [
+      "validated_independent_capture_manifest_missing"
+    ]
+  },
+  "protocols": {
+    "proxy_listing_v1": {
+      "block_reasons": [],
+      "target_counts": [
+        73,
+        24,
+        24
+      ],
+      "splits": {
+        "train": {
+          "evidence_tiers": {
+            "folder_reviewed": 378
+          },
+          "source_types": {
+            "unknown": 378
+          },
+          "labels_before_evaluation_hold": 73,
+          "candidate_label_count": 73,
+          "known_label_count": 0,
+          "unknown_label_count": 0,
+          "roles": {
+            "train": 378
+          }
+        },
+        "validation": {
+          "evidence_tiers": {
+            "folder_reviewed": 119
+          },
+          "source_types": {
+            "unknown": 119
+          },
+          "labels_before_evaluation_hold": 24,
+          "candidate_label_count": 24,
+          "known_label_count": 19,
+          "unknown_label_count": 5,
+          "roles": {
+            "unknown_query": 24,
+            "query": 76,
+            "gallery": 19
+          }
+        },
+        "test": {
+          "evidence_tiers": {
+            "folder_reviewed": 128
+          },
+          "source_types": {
+            "unknown": 128
+          },
+          "labels_before_evaluation_hold": 24,
+          "candidate_label_count": 24,
+          "known_label_count": 19,
+          "unknown_label_count": 5,
+          "roles": {
+            "query": 83,
+            "gallery": 19,
+            "unknown_query": 26
+          }
+        }
+      },
+      "insufficient_view_labels": [],
+      "evaluation_held_labels": {},
+      "repeated_views_removed": 7,
+      "reserved_images": 0,
+      "reservation_image_reasons": {}
+    },
+    "physical_reid_v1": {
+      "block_reasons": [
+        "test_requires_at_least_five_known_and_five_unknown_ids",
+        "train_requires_at_least_two_targets",
+        "validation_requires_at_least_five_known_and_five_unknown_ids"
+      ],
+      "target_counts": [
+        0,
+        0,
+        0
+      ],
+      "splits": {
+        "train": {
+          "evidence_tiers": {},
+          "source_types": {},
+          "labels_before_evaluation_hold": 0,
+          "candidate_label_count": 0,
+          "known_label_count": 0,
+          "unknown_label_count": 0,
+          "roles": {}
+        },
+        "validation": {
+          "evidence_tiers": {},
+          "source_types": {},
+          "labels_before_evaluation_hold": 0,
+          "candidate_label_count": 0,
+          "known_label_count": 0,
+          "unknown_label_count": 0,
+          "roles": {}
+        },
+        "test": {
+          "evidence_tiers": {},
+          "source_types": {},
+          "labels_before_evaluation_hold": 0,
+          "candidate_label_count": 0,
+          "known_label_count": 0,
+          "unknown_label_count": 0,
+          "roles": {}
+        }
+      },
+      "insufficient_view_labels": [],
+      "evaluation_held_labels": {},
+      "repeated_views_removed": 0,
+      "reserved_images": 0,
+      "reservation_image_reasons": {}
+    }
+  },
+  "relation_counts": {
+    "accepted_identity_pairs": {
+      "same_target": 0,
+      "confirmed_distinct": 1,
+      "proxy_assumed_distinct": 7259,
+      "uncertain_excluded": 0,
+      "hard_negative": 0,
+      "valid_negative": 7260
+    },
+    "train_pairs": {
+      "same_target": 0,
+      "confirmed_distinct": 0,
+      "proxy_assumed_distinct": 2628,
+      "uncertain_excluded": 0,
+      "hard_negative": 0,
+      "valid_negative": 2628
+    },
+    "unreviewed_candidate_pairs": 0,
+    "counts_are_physical_proof": false,
+    "reviewed_identity_relations": {
+      "confirmed_distinct": 2,
+      "unreviewed": 18,
+      "confirmed_same": 1
+    },
+    "reviewed_product_relations": {
+      "unknown": 20,
+      "same": 1
+    },
+    "pair_count_scope": "unordered pairs among accepted canonical targets; zero accepted targets is not proof of distinct instances"
+  },
+  "static_anchor_summary": {
+    "sample_count": 378,
+    "without_positive": 0,
+    "without_negative": 0,
+    "potential_valid_anchors": 378,
+    "actual_batches_evaluated": false
+  },
+  "leakage_group_count": 173,
+  "leakage_group_size_histogram": {
+    "2": 9,
+    "3": 27,
+    "4": 43,
+    "5": 38,
+    "6": 26,
+    "7": 18,
+    "8": 5,
+    "9": 3,
+    "10": 4
+  },
+  "largest_leakage_group_images": 10,
+  "protocol_sha256": "84c78077213da01b7f7b23c9d715540a4c0aef4cf04368f5a2007031bf97c4d2",
+  "training_contract_sha256": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805",
+  "training_executed": false,
+  "loss_gradient_tested": false,
+  "final_test_executed": false,
+  "id_count": 174,
+  "image_count": 850,
+  "review_counts": {
+    "excluded": 10,
+    "provisional_listing": 632,
+    "review_required": 208,
+    "verified_physical": 0
+  },
+  "accepted_images": 632,
+  "source_unchanged": true,
+  "phase1_unchanged": true,
+  "phase1_next_stage_ready": false,
+  "phase1_artifact_sha256": "231eb8776ffcae66f28154b1f199d1b0ba71259c26e750fe07f5fd03132030a6",
+  "input_hashes": {
+    "id_reviews.csv": "23030b87179ece274f97399d3a7e14867ecfa340450b2b075eeba86b35c759e5",
+    "image_reviews.csv": "652c32734d272547b9ebbb6d0fc32b0ee70e48ac1ab5722b42f2d73581930ffd",
+    "pair_reviews.csv": "fd431a6556c51695b2270588f3df6972fc4d420e087f2f11ee774ce5d716e4fc",
+    "frame_reviews.csv": "c8a463a24ddd96f9b5b90925590becc2f94f9c68b1d4340c4420b0cece971c76",
+    "holdouts.csv": "4ec998d67c9e024eafd819324bc9c27e32a35061a41e837627eb62305122c6c1",
+    "evaluation_reviews.csv": "eb6f0ec0a82bf826d110c49307b8cd080cdcc60f6011ca175dcadd6c1ab49795",
+    "review_context.json": "f9bd80352f59447e891b4a334d578b3d5021027f1363b75cf048538c55053620"
+  },
+  "reviewed_pair_count": 21,
+  "pending_pair_count": 0,
+  "multi_frame_file_count": 22,
+  "pending_frame_count": 0,
+  "label_confidence_counts": {
+    "folder_reviewed": 632,
+    "unreviewed": 218
+  },
+  "inference_executed": false,
+  "loss_gradient_tests_executed": false,
+  "code_sha256": "9b0b1c5f5807341a3afc7792ada6d633cc2ad37c97222a35b981912596514e3a"
+}
