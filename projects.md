@@ -453,3 +453,5 @@ Protocol SHA-256 `51cd60d0ba57138054597724b8d54351c5e77934f96e43a4c16dfa6bfba052
 
 [실제 학습 결과](docs/phase4_head_results_2026-11-05.md) · [실행/가중치 재로딩](docs/phase4_head_usage.md) · [오류 분석](docs/phase4_error_analysis_2026-11-05.md).
 실제 실행은 `/workspace/carrier-runs/phase4-head-2026-11-05/study-v1`, 선택 가중치는 그 안의 `selected/head.safetensors`, 후보는 `/workspace/carrier-runs/phase4-head-2026-11-05/hard-negative-top30`이다. 작은설정·지표·해시·후보 사본은 `experiments/phase4-head-2026-11-05`에 보존하며, Head가중치/배열/검수사진은 Git밖의 실행폴더와 로컬checkpoint에 둔다. 다음Test는 별도지시 전 실행하지 않고, 선택모델·threshold의 독립백업확인도 남아 있다.
+
+Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로컬 ZIP `/workspace/checkpoints/mycarrier-phase4-head-20261105.zip` 25,091,597bytes, SHA `55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72`. Head가중치13개·기존CLS캐시3파일을 ZIP에서 readback해SHA일치를 확인했다. 별도 원격Head인수인계 문서브랜치 f15a653은 관찰했지만 이번학습 결과/가중치의 Push 또는 독립백업으로 간주하지 않는다. 외부백업검증은 계속false이며 Test는 보류한다.

@@ -1,5 +1,5 @@
 {
-  "artifact-storage.json": "f150f6ccbfab09c74f95d336acee8879e01494aba292f1aae815a5ae6b534f42",
+  "artifact-storage.json": "cfb0157547bc261041e2b9b4501a9f1b9493457095df374690e60c4e28da0035",
   "backbone-gradient-probe.json": "ad424140463a9d9aa6228eb6be4dd5f3c604b08fbccb5a0eff8b1723044985e2",
   "comparison-analysis-v2/comparison_metrics.csv": "d0e3d70f9a6c18c823cd487f5ff91d30f39b49f512517415ce509032e912f850",
   "comparison-analysis-v2/comparison_summary.json": "2dee9e9debc6f9030d2552f93b9fe14c57bdc93ef89ce9e8a3379600b816ccc1",
@@ -20,9 +20,11 @@
   "hard-negative-top30/sha256.json": "5f7ac5b96660382f2085014c121608cb792e0f26b01aeb9b3bd5f818192cf5d4",
   "independent-preflight.json": "d984cfe166f7452829b116cfb616c0b89222ef2cd9e66e7bf9ec4715cb9c9d11",
   "independent-verification-report.json": "dfc90b13ef6dcd1747059645a9f5e2d239f13669a54055ce558d5e7c1d1a4cd3",
+  "local-checkpoint-verification.json": "a91682cab50798cafbf10fd43975f06e822106265716df6c7d6b1dc7066ca3d3",
   "preflight.json": "8f55325b6a5f789d9cbc54e8f3e23f0c1b2d6548efeccefd1051ce0a61bcf191",
   "preprocessing-decision.json": "6f5706da3b6baef58133a092005d264bc23b144b7f1a853e68789f450947978f",
   "remote-backup-status-before.json": "a8c2b0915991e5d718b0aeee55661fd6f6b15896818ed98ee75907a67913bd21",
+  "remote-backup-status-final.json": "fcf2dd7aef574d98287d8aca3603a9fc5b4168bc3db2708e52c8ceda0aa6d574",
   "study-design.json": "43dca56aa1afb007301347cb2de5a434035876352458caed01459702a9f8635c",
   "study-v1/artifact_hashes.json": "a938d60f70210709a8f18b44663a5549d7e916f51d5eec117f8968f8ec55f4a0",
   "study-v1/baseline_reproduction.json": "eedeafc0f8a1b32cabf1a6c5e7f6d47a0fbc9db97cb4557d4032a41aca04c105",

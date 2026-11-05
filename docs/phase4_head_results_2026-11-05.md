@@ -101,3 +101,12 @@ Python 테스트 **368개와 하위 검증 16개**가 통과했으며 JUnit의 t
 다음 Test 단계에 필요한 선택 가중치·전처리·분할·평가 규칙·threshold를 고정했고, 저장 가중치의 재로딩까지 검증했다. **공학적 준비는 완료했지만, 사용자 지시에 따라 Test는 계속 보류**한다. Test 전용 실행·Test 성능·현장 일반화는 미검증이다. 추후 승인되면 고정된 모델과 threshold로 한 번 평가하고 Test를 보고 다시 조정하지 않는다. Hard Negative 후보 검수는 후속 라벨 연구이며 이번 고정 후보의 검증된 라벨로 소급 적용하지 않는다.
 
 GitHub Push와 외부 백업 상태는 조회만 했다. 조회 당시 원격에는 이전 Phase 3 로컬 복구 브랜치/커밋의 반영을 확인하지 못했고, 이번 Head 가중치·결과의 Push·업로드·readback은 수행하지 않았다. **외부 백업 검증은 미완료**다. Drive의 기존 원본 폴더 접근 성공이나 제한된 키워드 검색 결과를 새 실험 백업 완료의 근거로 사용하지 않는다. 선택 가중치·설정·threshold의 독립 보관과 readback 확인이 남아 있다.
+
+
+## 최종 로컬 보존 및 원격 상태
+
+실측·코드 스냅샷은 로컬 커밋 `b245c6f`로 보존했다. 코드·작은 결과 메타데이터와 전체 실행 산출물, 기존 CLS 캐시를 묶은 `/workspace/checkpoints/mycarrier-phase4-head-20261105.zip`은 **25,091,597 bytes**다. ZIP CRC·파일별 SHA 검사에 이어 **Head 가중치 13개와 원래 CLS 캐시 3개 파일을 ZIP에서 다시 읽어 전부 SHA 일치**를 확인했다. 전체 ZIP SHA-256은 `55aa147a5139e75f844d2a2ceeda3cf2d68acf80ab8f6c9bafb80e25f9402c72`다. 이 ZIP의 코드 스냅샷은 `b245c6f`이며 이후의 이 보존 상태 문구와 원격 조회 기록은 후속 메타데이터다.
+
+최종 원격 조회에는 별도 `codex/head-only-finetuning-20261105` 브랜치의 `f15a653` 인수인계 문서 커밋이 존재했다. 그 커밋은 기존 코드 브랜치 위의 문서·규칙 4개 변경이며, **이 작업의 `codex/phase4-head-20261105` 브랜치와 학습 가중치의 원격 보관을 증명하지 않는다.** 이 작업은 Push·외부 업로드를 수행하지 않았다. 같은 Cloud 디스크의 ZIP readback이므로 독립 외부 백업은 여전히 미확인이다.
+
+[로컬 ZIP 검증](../experiments/phase4-head-2026-11-05/local-checkpoint-verification.json) · [최종 원격 상태](../experiments/phase4-head-2026-11-05/remote-backup-status-final.json)
