@@ -1,0 +1,15 @@
+{
+  "schema": "carrier-phase5-artifact-storage-v1",
+  "run_root": "/workspace/carrier-runs/phase5-test-2026-11-07",
+  "git_metadata_root": "/workspace/MyCarrier/experiments/phase5-test-2026-11-07",
+  "candidate_external_backup_receipt": "external-backup-verification.json",
+  "test_npz_and_contact_sheets_in_git": false,
+  "test_cls_dir": "/workspace/carrier-runs/phase5-test-2026-11-07/test-v1/test-cls-cache",
+  "test_head_projection": "/workspace/carrier-runs/phase5-test-2026-11-07/test-v1/head-test-projections.npz",
+  "error_image_html": "/workspace/carrier-runs/phase5-test-2026-11-07/error-analysis-v1/index.html",
+  "raw_image_root": "/workspace/datasets/carrier-source",
+  "test_result_and_image_external_backup_verified": false,
+  "candidate_weight_config_threshold_external_backup_verified": true,
+  "metadata_copy_rule": "All Test non-cache JSON/CSV and completion records copied byte-for-byte; original artifact_hashes include separately stored NPZ/cache files. Analysis JSON/CSV copied, PNG/HTML remain outside Git.",
+  "future_work": "Restore saved results and one-shot ledger. Do not rerun Test to select models or thresholds. Full model/raw/cache backup is distinct from selected candidate backup."
+}

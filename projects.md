@@ -480,3 +480,20 @@ Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로�
 사용자가 지정한 대상은 기존 `codex/head-only-finetuning-20261105`였고, 최초 Push한 `codex/phase4-head-20261105`에는 잘못 반영되어 있었다. 대상의 기존 f15a653 인수인계 이력과 실제 작업 260c10b를 merge commit `1ce069dbfe2646e4f24bfd848dee77357c7ab7f4`로 통합하고 해당 대상 브랜치의 원격 SHA 일치를 확인했다. 기존 AGENTS 지침, handoff 본문, 양쪽 projects.md 기록 및 Baseline 보고서를 보존했다. 통합문서 외 이전 작업379파일의 바이트·모드 동일성과 원본/가중치/캐시/기존결과934파일SHA 불변을 독립 확인했다.
 
 대상 반영 검증 후 오반영한 `codex/phase4-head-20261105` 원격 브랜치를 예상 tip 260c10b 조건부 삭제했고 원격 부재를 확인했다. 같은 이름의 로컬 브랜치도 완전히 merge된 것을 확인한 뒤 정리했다. 작업 커밋은 요청한 대상 브랜치의 이력에 남아 있으며 main·원본·모델·실험 결과는 변경하지 않았다. 이후 작업은 `codex/head-only-finetuning-20261105`에서 이어간다. Test 미실행 및 가중치/CLS의 독립 외부 백업 미확인 상태는 그대로다. 자세한 확인은 experiments/phase4-head-2026-11-05/branch-retarget-verification.json에 남겼다.
+
+
+## 2026-11-07 — Phase 5 고정 Head 최종 Test 완료
+
+사용자의 최종 Test 요청으로 projects.md·Phase4 결과·test-candidate-lock.json을 먼저 확인했다. 선택 Head(Linear+SupCon, seed42, epoch55) 가중치·설정·Threshold, 후보 lock, Baseline Threshold의 5개 파일을 사용자 소유 비공유 Drive에 백업했다. ZIP 371,944bytes, Drive file `1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz`, SHA `1bf2cb39027d59196e83f7861226b62bab8d21722db727deccc1adfe049281fd`. 실제 Drive raw fetch→별도 다운로드 후 ZIP SHA/CRC와 5파일 SHA readback 일치를 검증했다. 최초 복구 트리 전체 업로드는 자동 검토에서 범위/소유권 사유로 거절됐으며 업로드되지 않았다. 소유권/비공유를 확인하고 명시된 후보 파일만 포함한 백업으로 해결했다. 선택 후보 외부 백업과 모든 원본/Backbone/CLS/이미지 증거의 전체 외부 백업을 구분한다.
+
+고정 Test24 ID·128장(Gallery19, known Query83, unknown5 ID·26)을 기존 전처리와 모델별 Validation Threshold로 **한 번** 평가했다. 기존 DINOv2 revision f9e44c8/weightSHA d73036b5, Head weightSHA18549f53, 기존 splitSHA358cbdb9, protocolSHA84c78077 및 공유6코드·기존CLS3파일·라이브러리/전처리 해시를 검증했다. CPU float32/4threads/배치8, 실제51.18초로 Test CLS128개를1회 추출해 두 모델이 공유했다. Backbone·Head 모두 동결, gradient0, 상태SHA불변. Head 재학습·Threshold 재조정·Test 모델 선택·augmentation·유료GPU는 수행하지 않았다.
+
+- Baseline Test: Top-1 **38.55%(32/83)**, mAP **0.55120319**, Precision **40.74%**, Recall **26.51%**, F1 **0.32116788**, FPIR **57.69%(15/26)**, FNIR **73.49%(61/83)**. Threshold `0.656487264606105`.
+- 선택 Head Test: Top-1 **79.52%(66/83)**, mAP **0.87389558**, Precision **68.49%**, Recall **60.24%**, F1 **0.64102564**, FPIR **50.00%(13/26)**, FNIR **39.76%(33/83)**. Threshold `0.3986330161015996`.
+- Head known 정답 수락50·오식별 수락10·거절23, unknown오수락13·거절13. Head의 rank1정답66 중16개는 고정Threshold미달이다. Val→Test Top-1 78.95→79.52%, mAP0.8586→0.8739로 순위 개선은 유지됐지만 F1 0.7660→0.6410, FPIR20.83→50.00%로 수락/거절 일반화가 악화됐다. 현장 저오탐 운영 준비 완료로 해석하지 않는다.
+
+실행 전 Python346개(새 고정Test 합성23개 포함) 통과. 별도 독립 검산에서 모델별 ranking109행·similarity2071행·지표와 잠긴Threshold·artifact18개·외부readback을 확인했고, 원본850·모델·기존실험·repo증거 **1,666개 파일 SHA가 전부 불변**이었다. 두 모델 중 어느 하나의 최종 오류85Query와 Gallery19장을 19시트(오류17+Gallery2)로 저장해 모두 시각 확인했다. 원본·라벨·분할·기존Phase4 lock/결과를 덮어쓰지 않았다.
+
+결과는 `/workspace/carrier-runs/phase5-test-2026-11-07/test-v1`, 이미지 분석은 동폴더 `error-analysis-v1/index.html`, 가중치/NPZ/사진은 계속 Git밖에 있다. 코드·CSV·지표·해시·외부백업검증·독립검산·보존검증·onceledger의 작은사본은 `experiments/phase5-test-2026-11-07`에 저장했다. 원래 cache부모 `.locked-test-907c9757af4f280bfcbc5af8.json`과 완료marker를 보존하고 다음환경에도 복원한다. Test 배열/시각화의 별도 외부백업은 수행하지 않았다. 기존 사용자 미커밋 Phase4 문서변경은 손대지 않았다.
+
+[최종 Test 보고서](docs/phase5_test_results_2026-11-07.md) · [이미지 오류 분석](docs/phase5_test_error_analysis_2026-11-07.md) · [복원/결과 재사용 절차](docs/phase5_test_usage.md). 다음은 다양한 unknown·같은 제품의 다른 실물·독립 촬영 자료로 별도 개발/평가를 설계하고, Train/Validation에서만 다중시점등록·전처리·거절규칙을 연구하는 것이다. Train Hard Negative30은 사용자 검증 전 후보 그대로다. 이번 Test를 보고 모델/Threshold를 바꾸거나 독립Test로 다시 보고하지 않는다. GitHub Push 확인은 후속 실제 원격SHA 기록을 따른다.

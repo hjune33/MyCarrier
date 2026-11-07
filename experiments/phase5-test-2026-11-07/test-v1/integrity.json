@@ -1,0 +1,18 @@
+{
+  "backbone_frozen": true,
+  "backbone_gradient_count": 0,
+  "backbone_state_sha256_after": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "backbone_state_sha256_before": "b27ca8a772b016d4313e1e480e6316213ac24ceb89d785d00e445460bf22926c",
+  "elapsed_seconds": 51.18035963200964,
+  "head_frozen": true,
+  "head_gradient_count": 0,
+  "head_state_sha256_after": "c930df364b7af3aa4271c5ab47f91bbb1612124e13538ea3d36515afffef26a6",
+  "head_state_sha256_before": "c930df364b7af3aa4271c5ab47f91bbb1612124e13538ea3d36515afffef26a6",
+  "head_training_executed": false,
+  "original_inputs_unchanged": true,
+  "original_phase2_hashes_unchanged": true,
+  "shared_cls_between_models": true,
+  "test_embeddings_extracted": 128,
+  "test_feature_extraction_count": 1,
+  "threshold_tuning_executed": false
+}

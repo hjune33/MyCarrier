@@ -47,3 +47,11 @@
 - Codex Cloud 작업 공간 간 파일 공유를 가정하지 않는다. 새 작업에서는 Git 최신 코드와 외부 데이터의 실제 복원을 검증한다.
 - 중요한 단계가 끝나면 이전 내용을 지우지 말고 날짜와 근거를 붙여 `projects.md`를 갱신한다. Push·외부 백업은 실제 검증 후에만 완료로 기록한다.
 - GPU/RunPod 등 비용이 드는 자원을 임의로 생성하지 않는다.
+
+## Phase 5 이후 Test 연속성
+
+- 2026-11-07 사용자 요청으로 고정 Baseline과 선택 Head의 최종 Test를 한 번 실행했다. 최신 근거는 `docs/phase5_test_results_2026-11-07.md`, `experiments/phase5-test-2026-11-07`의 완료 marker·외부 백업 검증·보존 검증이다. 이전 Phase 4 lock의 `test_evaluated=false`는 당시 상태로 보존한다.
+- Head 재학습·Threshold 재조정·Test 결과를 이용한 모델 선택은 허용하지 않았다. 기존 후보의 결과를 보고 다른 seed/checkpoint로 바꾸거나 Test를 다시 평가하지 않는다. 후속 개선에는 별도 연구 버전과 새로운 미사용 평가 자료가 필요하다.
+- 기존 cache 부모의 `.locked-test-907c9757af4f280bfcbc5af8.json`과 Git에 보존한 `one-shot-ledger.json`을 다음 환경에도 함께 복원한다. CLI가 새 환경에서 실행 가능하다는 이유로 미평가 상태라고 판단하지 않는다. ledger·완료 marker·원래 산출물을 삭제하거나 초기화하지 않는다.
+- Test 재개는 저장 CSV·NPZ·이미지 증거의 SHA 검증과 결과 분석이다. 기존 CLS를 다시 추출하거나 frozen 모델을 다시 실행하는 재평가로 대체하지 않는다. 새 오류 분석은 저장 결과만 읽고 원본·라벨·분할·전처리를 바꾸지 않는다.
+- 선택 Head 가중치·설정·Threshold의 Drive 백업 검증과 원본/DINOv2/CLS/모든 실험의 전체 외부 백업 여부를 구분한다. Git Push나 선택 후보 ZIP 성공을 전체 데이터/실험 백업 완료로 확대하지 않는다.

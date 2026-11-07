@@ -1,0 +1,103 @@
+{
+  "all_original_protected_files_unchanged": true,
+  "audit_method": "Independent scalar recomputation from saved CSV, with cosine readback from already stored arrays; no shared evaluation function called.",
+  "auditor_ran_model_inference": false,
+  "auditor_selected_threshold": false,
+  "auditor_trained_head": false,
+  "backbone_state_unchanged": true,
+  "created_utc": "2026-11-07T07:45:33.539520+00:00",
+  "external_backup_file_id": "1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz",
+  "external_backup_sha256": "1bf2cb39027d59196e83f7861226b62bab8d21722db727deccc1adfe049281fd",
+  "external_readback_archive_and_five_locked_entries_verified": true,
+  "fixed_test_rows": 128,
+  "gallery_ids": 19,
+  "head_state_unchanged": true,
+  "known_query_count": 83,
+  "limitations": [
+    "One-shot count is verified from recorded completion/ledger and run code, not an independent trace of every historical process.",
+    "Proxy labels and five unknown identities do not establish operational airport physical Re-ID performance."
+  ],
+  "model_source_preprocessing_and_split_hashes_verified": true,
+  "models": {
+    "baseline": {
+      "decisions": {
+        "known_correct": 22,
+        "known_misidentified": 17,
+        "known_rejected": 44,
+        "unknown_false_accept": 15,
+        "unknown_rejected": 11
+      },
+      "known_top1_correct": 32,
+      "max_saved_array_cosine_vs_csv_absolute_error": 7.771561172376096e-16,
+      "metrics": {
+        "f1": 0.32116788321167883,
+        "fn": 61,
+        "fnir": 0.7349397590361446,
+        "fp": 32,
+        "fpir": 0.5769230769230769,
+        "known_correct_accepted": 22,
+        "known_misidentified": 17,
+        "known_rejected": 44,
+        "mAP_known": 0.5512031915804902,
+        "macro_mAP_known": 0.5766704999114971,
+        "macro_top1_known": 0.40730994152046784,
+        "precision": 0.4074074074074074,
+        "recall": 0.26506024096385544,
+        "threshold": 0.656487264606105,
+        "tn": 11,
+        "top1_accuracy_known": 0.3855421686746988,
+        "tp": 22,
+        "unknown_accepted": 15,
+        "unknown_rejected": 11
+      },
+      "rankings_verified": 109,
+      "similarities_verified": 2071
+    },
+    "head": {
+      "decisions": {
+        "known_correct": 50,
+        "known_misidentified": 10,
+        "known_rejected": 23,
+        "unknown_false_accept": 13,
+        "unknown_rejected": 13
+      },
+      "known_top1_correct": 66,
+      "max_saved_array_cosine_vs_csv_absolute_error": 3.3306690738754696e-16,
+      "metrics": {
+        "f1": 0.6410256410256411,
+        "fn": 33,
+        "fnir": 0.39759036144578314,
+        "fp": 23,
+        "fpir": 0.5,
+        "known_correct_accepted": 50,
+        "known_misidentified": 10,
+        "known_rejected": 23,
+        "mAP_known": 0.8738955823293173,
+        "macro_mAP_known": 0.874655388471178,
+        "macro_top1_known": 0.793734335839599,
+        "precision": 0.684931506849315,
+        "recall": 0.6024096385542169,
+        "threshold": 0.3986330161015996,
+        "tn": 13,
+        "top1_accuracy_known": 0.7951807228915663,
+        "tp": 50,
+        "unknown_accepted": 13,
+        "unknown_rejected": 13
+      },
+      "rankings_verified": 109,
+      "similarities_verified": 2071
+    }
+  },
+  "one_shot_ledger_completed_and_identical_to_completion": true,
+  "one_shot_ledger_path": "/workspace/carrier-runs/recovery-2026-11-05/.locked-test-907c9757af4f280bfcbc5af8.json",
+  "original_protected_files_verified": 1666,
+  "preservation_after_sha256": "1c33ff9fc3bd99f8d2e4ae76eda800af4d28879cbeadd944f68632a5ce03cb43",
+  "preservation_before_sha256": "c8331299858bd7be9fe694d46f5457ff3624569f181c99192ea13723e4c00e96",
+  "recorded_model_gradients": 0,
+  "saved_artifacts_verified": 18,
+  "schema": "mycarrier-phase5-independent-verification-v1",
+  "status": "passed",
+  "test_feature_extraction_count": 1,
+  "unknown_identity_count": 5,
+  "unknown_query_count": 26
+}

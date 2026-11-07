@@ -1,0 +1,23 @@
+{
+  "schema": "carrier-phase5-external-storage-evidence-v1",
+  "verified_date_seoul": "2026-11-07",
+  "provider": "Google Drive",
+  "folder_id": "1Nr37j6GIALmETyWUMVFxFZ0P5xvO_vU6",
+  "folder_url": "https://drive.google.com/drive/folders/1Nr37j6GIALmETyWUMVFxFZ0P5xvO_vU6",
+  "destination_is_owned_by_current_user": true,
+  "ownership_evidence": "Connector search with name and me-in-owners returned exact folder ID; metadata confirms shared=false and only owner permission",
+  "file_id": "1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz",
+  "file_url": "https://drive.google.com/file/d/1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz/view",
+  "bytes": 371944,
+  "archive_sha256": "1bf2cb39027d59196e83f7861226b62bab8d21722db727deccc1adfe049281fd",
+  "provider_checksum_returned": false,
+  "sha_source": "local uploaded archive and independently fetched Drive file bytes; not a provider checksum",
+  "external_backup_verified": true,
+  "initial_broad_upload_rejected": true,
+  "initial_rejection": "Automatic approval review rejected recovery-tree scope and unverified destination ownership. No file was uploaded by that rejected action.",
+  "resolved_by": "Verified private user ownership and reduced upload to exactly five authorized locked candidate files plus SHA manifest",
+  "raw_images_included": false,
+  "recovery_tree_included": false,
+  "backbone_weights_included": false,
+  "sharing_changed": false
+}

@@ -1,0 +1,713 @@
+{
+  "scope": "Post-hoc description of immutable completed Test outputs; no model inference, fitting or label changes",
+  "test_query_count": 109,
+  "known_queries": 83,
+  "unknown_queries": 26,
+  "raw_and_pixel_sha_verified_images": 128,
+  "union_error_images": 85,
+  "baseline_saved_csv_audit": {
+    "metrics_recomputed_from_saved_csv": {
+      "top1_accuracy_known": 0.3855421686746988,
+      "mAP_known": 0.5512031915804902,
+      "precision": 0.4074074074074074,
+      "recall": 0.26506024096385544,
+      "f1": 0.32116788321167883,
+      "fpir": 0.5769230769230769,
+      "fnir": 0.7349397590361446
+    },
+    "max_absolute_metric_difference": 0.0,
+    "decision_counts": {
+      "known_rejected": 44,
+      "known_correct": 22,
+      "known_misidentified": 17,
+      "unknown_false_accept": 15,
+      "unknown_rejected": 11
+    }
+  },
+  "head_saved_csv_audit": {
+    "metrics_recomputed_from_saved_csv": {
+      "top1_accuracy_known": 0.7951807228915663,
+      "mAP_known": 0.8738955823293173,
+      "precision": 0.684931506849315,
+      "recall": 0.6024096385542169,
+      "f1": 0.6410256410256411,
+      "fpir": 0.5,
+      "fnir": 0.39759036144578314
+    },
+    "max_absolute_metric_difference": 0.0,
+    "decision_counts": {
+      "known_rejected": 23,
+      "known_misidentified": 10,
+      "known_correct": 50,
+      "unknown_rejected": 13,
+      "unknown_false_accept": 13
+    }
+  },
+  "known_top1_changes": {
+    "improved": 37,
+    "regressed": 3,
+    "unchanged_correct": 29,
+    "unchanged_wrong": 14
+  },
+  "unknown_acceptance_changes": {
+    "resolved_false_accept": 9,
+    "unchanged_false_accept": 6,
+    "new_false_accept": 7,
+    "unchanged_rejected": 4
+  },
+  "known_successful_identification_gained": 30,
+  "known_successful_identification_lost": 2,
+  "crop_area_statistics": {
+    "gallery": {
+      "n": 19,
+      "min": 0.4307692307692308,
+      "median": 0.5747800586510264,
+      "mean": 0.5925666468014404,
+      "max": 0.765625
+    },
+    "query": {
+      "n": 83,
+      "min": 0.4307692307692308,
+      "median": 0.5747800586510264,
+      "mean": 0.5935044428160436,
+      "max": 0.765625
+    },
+    "unknown_query": {
+      "n": 26,
+      "min": 0.35766423357664234,
+      "median": 0.5697674418604651,
+      "mean": 0.5350986798611427,
+      "max": 0.6490066225165563
+    }
+  },
+  "model_groups": {
+    "baseline": {
+      "known_top1_wrong": 51,
+      "known_final_failure": 61,
+      "unknown_false_accept": 15,
+      "known_failure_crop_area": {
+        "n": 61,
+        "min": 0.4307692307692308,
+        "median": 0.5747800586510264,
+        "mean": 0.5898266661991872,
+        "max": 0.765625
+      },
+      "known_success_crop_area": {
+        "n": 22,
+        "min": 0.4307692307692308,
+        "median": 0.5747800586510264,
+        "mean": 0.6037019143446005,
+        "max": 0.765625
+      },
+      "known_wrong_true_rank": {
+        "n": 51,
+        "min": 2.0,
+        "median": 4.0,
+        "mean": 5.254901960784314,
+        "max": 19.0
+      },
+      "confusion_pairs": [
+        {
+          "true_id": "proxy:C162",
+          "predicted_id": "proxy:C89",
+          "queries": 4
+        },
+        {
+          "true_id": "proxy:C150",
+          "predicted_id": "proxy:C153",
+          "queries": 3
+        },
+        {
+          "true_id": "proxy:C26",
+          "predicted_id": "proxy:C23",
+          "queries": 3
+        },
+        {
+          "true_id": "proxy:C132",
+          "predicted_id": "proxy:C141",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C147",
+          "predicted_id": "proxy:C153",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C153",
+          "predicted_id": "proxy:C72",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C162",
+          "predicted_id": "proxy:C150",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C165",
+          "predicted_id": "proxy:C72",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C72",
+          "predicted_id": "proxy:C153",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C84",
+          "predicted_id": "proxy:C72",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C89",
+          "predicted_id": "proxy:C141",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C72",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C150",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C02",
+          "predicted_id": "proxy:C79",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C112",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C132",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C84",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C150",
+          "predicted_id": "proxy:C84",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C150",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C150",
+          "predicted_id": "proxy:C112",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C153",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C153",
+          "predicted_id": "proxy:C165",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C153",
+          "predicted_id": "proxy:C147",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C172",
+          "predicted_id": "proxy:C97",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C172",
+          "predicted_id": "proxy:C141",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C26",
+          "predicted_id": "proxy:C16",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C79",
+          "predicted_id": "proxy:C72",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C79",
+          "predicted_id": "proxy:C153",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C153",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C84",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C79",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C97",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C97",
+          "predicted_id": "proxy:C89",
+          "queries": 1
+        }
+      ],
+      "unknown_false_accept_pairs": [
+        {
+          "true_id": "proxy:C37",
+          "predicted_id": "proxy:C02",
+          "queries": 3
+        },
+        {
+          "true_id": "proxy:C37",
+          "predicted_id": "proxy:C153",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C45",
+          "predicted_id": "proxy:C172",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C149",
+          "predicted_id": "proxy:C153",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C149",
+          "predicted_id": "proxy:C165",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C149",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C165",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C37",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C40",
+          "predicted_id": "proxy:C141",
+          "queries": 1
+        }
+      ]
+    },
+    "head": {
+      "known_top1_wrong": 17,
+      "known_final_failure": 33,
+      "unknown_false_accept": 13,
+      "known_failure_crop_area": {
+        "n": 33,
+        "min": 0.4307692307692308,
+        "median": 0.5747800586510264,
+        "mean": 0.5911569216031294,
+        "max": 0.765625
+      },
+      "known_success_crop_area": {
+        "n": 50,
+        "min": 0.4307692307692308,
+        "median": 0.5747800586510264,
+        "mean": 0.595053806816567,
+        "max": 0.765625
+      },
+      "known_wrong_true_rank": {
+        "n": 17,
+        "min": 2.0,
+        "median": 2.0,
+        "mean": 3.0,
+        "max": 6.0
+      },
+      "confusion_pairs": [
+        {
+          "true_id": "proxy:C132",
+          "predicted_id": "proxy:C141",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C89",
+          "predicted_id": "proxy:C141",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C02",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C112",
+          "predicted_id": "proxy:C97",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C132",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C97",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C141",
+          "predicted_id": "proxy:C172",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C150",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C153",
+          "predicted_id": "proxy:C95",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C162",
+          "predicted_id": "proxy:C165",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C172",
+          "predicted_id": "proxy:C132",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C89",
+          "predicted_id": "proxy:C97",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C147",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C95",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C97",
+          "predicted_id": "proxy:C141",
+          "queries": 1
+        }
+      ],
+      "unknown_false_accept_pairs": [
+        {
+          "true_id": "proxy:C149",
+          "predicted_id": "proxy:C150",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C165",
+          "queries": 2
+        },
+        {
+          "true_id": "proxy:C149",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C30",
+          "predicted_id": "proxy:C16",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C37",
+          "predicted_id": "proxy:C02",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C37",
+          "predicted_id": "proxy:C150",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C40",
+          "predicted_id": "proxy:C141",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C40",
+          "predicted_id": "proxy:C172",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C45",
+          "predicted_id": "proxy:C89",
+          "queries": 1
+        },
+        {
+          "true_id": "proxy:C45",
+          "predicted_id": "proxy:C172",
+          "queries": 1
+        }
+      ]
+    }
+  },
+  "contact_sheets": [
+    {
+      "file": "all-errors-01.jpg",
+      "query_paths": [
+        "C02/session01/캐리어02_실버_상단_01.jpg",
+        "C02/session01/캐리어02_실버_정면_01.jpg",
+        "C112/session01/444131116_1_1793268665.webp",
+        "C112/session01/444131116_3_1793268665.webp",
+        "C112/session01/444131116_6_1793268665.webp"
+      ]
+    },
+    {
+      "file": "all-errors-02.jpg",
+      "query_paths": [
+        "C112/session01/444131116_7_1793268665.webp",
+        "C112/session01/444131116_9_1793268665.webp",
+        "C132/session01/439922439_1_1793533486.webp",
+        "C132/session01/439922439_3_1793533486.webp",
+        "C132/session01/439922439_4_1793533486.webp"
+      ]
+    },
+    {
+      "file": "all-errors-03.jpg",
+      "query_paths": [
+        "C141/session01/442996317_3_1793527530.webp",
+        "C141/session01/442996317_4_1793527530.webp",
+        "C141/session01/442996317_5_1793527530.webp",
+        "C147/session01/435443633_1_1793357918.webp",
+        "C147/session01/435443633_2_1793357918.webp"
+      ]
+    },
+    {
+      "file": "all-errors-04.jpg",
+      "query_paths": [
+        "C149/session01/419005512_1_1784344858.webp",
+        "C149/session01/419005512_2_1784344858.webp",
+        "C149/session01/419005512_3_1784344858.webp",
+        "C149/session01/419005512_4_1784344858.webp",
+        "C150/session01/416901087_1_1790511910.webp"
+      ]
+    },
+    {
+      "file": "all-errors-05.jpg",
+      "query_paths": [
+        "C150/session01/416901087_4_1790511910.webp",
+        "C150/session01/416901087_5_1790511910.webp",
+        "C150/session01/416901087_6_1790511910.webp",
+        "C150/session01/416901087_7_1790511910.webp",
+        "C150/session01/416901087_8_1790511910.webp"
+      ]
+    },
+    {
+      "file": "all-errors-06.jpg",
+      "query_paths": [
+        "C153/session01/412111259_2_1780480654.webp",
+        "C153/session01/412111259_3_1780480654.webp",
+        "C153/session01/412111259_4_1780480654.webp",
+        "C153/session01/412111259_8_1780480654.webp",
+        "C153/session01/412111259_9_1780480654.webp"
+      ]
+    },
+    {
+      "file": "all-errors-07.jpg",
+      "query_paths": [
+        "C162/session01/354734198_10_1757218621.webp",
+        "C162/session01/354734198_3_1757218621.webp",
+        "C162/session01/354734198_4_1757218621.webp",
+        "C162/session01/354734198_5_1757218621.webp",
+        "C162/session01/354734198_6_1757218621.webp"
+      ]
+    },
+    {
+      "file": "all-errors-08.jpg",
+      "query_paths": [
+        "C162/session01/354734198_8_1757218621.webp",
+        "C162/session01/354734198_9_1757218621.webp",
+        "C165/session01/389719687_2_1774893341.webp",
+        "C165/session01/389719687_4_1774893341.webp",
+        "C172/session01/293013111_1_1728298142.webp"
+      ]
+    },
+    {
+      "file": "all-errors-09.jpg",
+      "query_paths": [
+        "C172/session01/293013111_4_1728298142.webp",
+        "C26/session01/캐리어26_그린_정면+상단_01.HEIC",
+        "C26/session01/캐리어26_그린_측면+상단_01.HEIC",
+        "C26/session01/캐리어26_그린_측면+상단_02.HEIC",
+        "C26/session01/캐리어26_그린_후면+상단_01.HEIC"
+      ]
+    },
+    {
+      "file": "all-errors-10.jpg",
+      "query_paths": [
+        "C30/session01/CleanShot 2026-11-02 at 10.36.26@2x.png",
+        "C30/session01/CleanShot 2026-11-02 at 10.36.30@2x.png",
+        "C30/session01/CleanShot 2026-11-02 at 10.36.41@2x.png",
+        "C30/session01/CleanShot 2026-11-02 at 10.36.51@2x.png",
+        "C30/session01/CleanShot 2026-11-02 at 10.37.32@2x.png"
+      ]
+    },
+    {
+      "file": "all-errors-11.jpg",
+      "query_paths": [
+        "C37/session01/CleanShot 2026-11-02 at 10.58.01@2x.png",
+        "C37/session01/CleanShot 2026-11-02 at 10.58.06@2x.png",
+        "C37/session01/CleanShot 2026-11-02 at 10.58.09@2x.png",
+        "C37/session01/CleanShot 2026-11-02 at 10.58.15@2x.png",
+        "C37/session01/CleanShot 2026-11-02 at 10.58.19@2x.png"
+      ]
+    },
+    {
+      "file": "all-errors-12.jpg",
+      "query_paths": [
+        "C37/session01/CleanShot 2026-11-02 at 10.58.42@2x.png",
+        "C40/session01/CleanShot 2026-11-02 at 11.01.13@2x.png",
+        "C40/session01/CleanShot 2026-11-02 at 11.01.49@2x.png",
+        "C40/session01/CleanShot 2026-11-02 at 11.02.23@2x.png",
+        "C45/session01/CleanShot 2026-11-02 at 11.08.22@2x.png"
+      ]
+    },
+    {
+      "file": "all-errors-13.jpg",
+      "query_paths": [
+        "C45/session01/CleanShot 2026-11-02 at 11.11.38@2x.png",
+        "C45/session01/CleanShot 2026-11-02 at 11.11.42@2x.png",
+        "C45/session01/CleanShot 2026-11-02 at 11.11.56@2x.png",
+        "C72/session01/432479345_1_1793077063.webp",
+        "C72/session01/432479345_3_1793077063.webp"
+      ]
+    },
+    {
+      "file": "all-errors-14.jpg",
+      "query_paths": [
+        "C79/session01/417066170_2_1782798669.webp",
+        "C79/session01/417066170_3_1782798669.webp",
+        "C84/session01/445087749_2_1793587587.webp",
+        "C84/session01/445087749_4_1793587587.webp",
+        "C89/session01/444878154_1_1793518500.webp"
+      ]
+    },
+    {
+      "file": "all-errors-15.jpg",
+      "query_paths": [
+        "C89/session01/444878154_2_1793518500.webp",
+        "C89/session01/444878154_5_1793518500.webp",
+        "C89/session01/444878154_6_1793518500.webp",
+        "C89/session01/444878154_7_1793518500.webp",
+        "C95/session01/443669165_1_1793106165.webp"
+      ]
+    },
+    {
+      "file": "all-errors-16.jpg",
+      "query_paths": [
+        "C95/session01/443669165_2_1793106165.webp",
+        "C95/session01/443669165_3_1793106165.webp",
+        "C95/session01/443669165_4_1793106165.webp",
+        "C95/session01/443669165_5_1793106165.webp",
+        "C95/session01/443669165_6_1793106165.webp"
+      ]
+    },
+    {
+      "file": "all-errors-17.jpg",
+      "query_paths": [
+        "C95/session01/443669165_7_1793106165.webp",
+        "C95/session01/443669165_8_1793106165.webp",
+        "C95/session01/443669165_9_1793106165.webp",
+        "C97/session01/444363295_2_1793352475.webp",
+        "C97/session01/444363295_5_1793352475.webp"
+      ]
+    },
+    {
+      "file": "fixed-gallery-01.jpg",
+      "gallery_paths": [
+        "C02/session01/캐리어02_실버_정면+측면_01.jpg",
+        "C112/session01/444131116_4_1793268665.webp",
+        "C132/session01/439922439_2_1793533486.webp",
+        "C141/session01/442996317_2_1793527530.webp",
+        "C147/session01/435443633_4_1793357918.webp",
+        "C150/session01/416901087_3_1790511910.webp",
+        "C153/session01/412111259_1_1780480654.webp",
+        "C16/session01/캐리어16_라벤더_영상크롭_test6_측면+상단_01.jpg",
+        "C162/session01/354734198_1_1757218621.webp",
+        "C165/session01/389719687_3_1774893341.webp"
+      ]
+    },
+    {
+      "file": "fixed-gallery-02.jpg",
+      "gallery_paths": [
+        "C172/session01/293013111_3_1728298142.webp",
+        "C23/session01/캐리어23_화이트_후면+측면+상단_01.HEIC",
+        "C26/session01/캐리어26_그린_상단_01.HEIC",
+        "C72/session01/432479345_2_1793077063.webp",
+        "C79/session01/417066170_1_1782798669.webp",
+        "C84/session01/445087749_3_1793587587.webp",
+        "C89/session01/444878154_4_1793518500.webp",
+        "C95/session01/443669165_10_1793106165.webp",
+        "C97/session01/444363295_4_1793352475.webp"
+      ]
+    }
+  ],
+  "input_sha256": {
+    "/workspace/carrier-runs/phase5-test-2026-11-07/test-v1/COMPLETED.json": "ca938c7a717cb2378f068f7288a03a9a525c4d9f21544a79b9073c1a87374a98",
+    "/workspace/carrier-runs/phase5-test-2026-11-07/test-v1/artifact_hashes.json": "7a69124da703de1d34e9ab9449ffcd53beea159ea54093472d4fd1b4fa57476d",
+    "/workspace/MyCarrier/recovery/2026-11-05/phase2-replay-v1/phase2/review_inventory.csv": "48a04089bb0961978d196fe7769d5554fbd67469f14eda4ad06770f3935c8483",
+    "/workspace/MyCarrier/recovery/2026-11-05/phase2-replay-v1/phase2/split_manifest.csv": "358cbdb96b1ba317e827b27b5955bae1a32d3538275ba034f22d4a8a3d962529"
+  },
+  "script_sha256": "5f4780a42e41833483f5316792ee94a650519f242b9a36a8726df8281b8f3f80",
+  "crop_helper_sha256": "ad965084a9aca1cd8a09c7e1aa558cc551a0cd9d8f50c2ecf0d89636d0fc03b8",
+  "preprocessing_changed": false,
+  "models_rerun": false,
+  "labels_changed": false,
+  "contact_sheets_are_all_errors_visual_review_is_separate": true
+}

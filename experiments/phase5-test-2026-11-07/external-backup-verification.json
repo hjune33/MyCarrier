@@ -1,0 +1,19 @@
+{
+  "schema": "carrier-external-backup-verification-v1",
+  "external_backup_verified": true,
+  "external_file_id": "1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz",
+  "location": "https://drive.google.com/file/d/1aQeWvWlZ6l-mjNqlJNV6aJPt1w9g6Poz/view",
+  "archive_sha256": "1bf2cb39027d59196e83f7861226b62bab8d21722db727deccc1adfe049281fd",
+  "readback_sha256": "1bf2cb39027d59196e83f7861226b62bab8d21722db727deccc1adfe049281fd",
+  "readback_local_path": "/workspace/attachments/69dd9c22-a69a-4774-9ef0-3306128c9cd8/mycarrier-phase5-locked-candidate-20261107.zip",
+  "verified_files": {
+    "baseline/threshold.json": "241e38c38cb5c23e99673937746301b3f7bd31308ad4de369e952cb6587e84f1",
+    "selected/config.json": "9d7255e6db1b26097a6230f18e68d2a77e608f851c4c9b3e1af7e7d598a6707c",
+    "selected/head.safetensors": "18549f53ec4de43eedf42f1f8df91458eaf2b9c9d2838fdf1af4d04c939754da",
+    "selected/threshold.json": "f0461fcb3baf10e533e834d71912f24cc4cfdcf36879ba0034b95e57688cb7d1",
+    "test-candidate-lock.json": "46eb5178852170e1dbab613fd488ceb7f68ebff676469fb3c5eee23f13b5baeb"
+  },
+  "verified_file_count": 5,
+  "all_entries_sha256_verified": true,
+  "archive_crc_verified": true
+}

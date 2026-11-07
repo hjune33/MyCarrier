@@ -1,0 +1,20 @@
+{
+  "baseline/metrics.json": "0827d44e2e41b3d8b1ec8ccbb5b274f92bebf7e53d0f1230afec76dfc41bb0f9",
+  "baseline/per_identity.csv": "97849da9564d848b78c2c54044ba733b004a90761814f35d859e88ad3a9f5672",
+  "baseline/ranking_results.csv": "9d07c6797b191b9a6559dc6a6a3ef4f33a511038858baf4e9ecda7e0bb006bb2",
+  "baseline/retrieval_errors.csv": "0d3c208f7d483af79cd66d44f59574dbe5ea3619af2fddad9f77ba72bbeb29e4",
+  "baseline/similarity_results.csv": "398c9b1d0cda1fc3e40589fe9f17a4350992b11d418788fa30c0776924383509",
+  "comparison.csv": "557708d3bb09f0f4f5d9f75a5fd07f2c525da74b6ab42b7e50d2710756192e49",
+  "head-test-projections.npz": "128b586f24f6d7e34bf87428fdad43adde9fc5980a9705d13e13a93e42b7d460",
+  "head/metrics.json": "c908ef7aa08b64d19e9af6b362b4c8364542a0d84f1db27cfe0849ec594e18c6",
+  "head/per_identity.csv": "2a58e5309b302a25b1a6ef4bb0d9acd9de2cb587179d59bb20b86946e093421a",
+  "head/ranking_results.csv": "6898b0a3232f35603e3cf5a4e3e566826dc8b8054f26cf83fd15368f51b0550f",
+  "head/retrieval_errors.csv": "15d7d3cf89fe0aab42a73f74e8ec39ff26f96cb2ccbe8f85e8dfb704d48c7194",
+  "head/similarity_results.csv": "e198b9e389f89794ed9e9924be4262d8fe6a420809a57724ccf46556d1fa5a03",
+  "integrity.json": "7b999cd84667376d80de8eb7138bf7ae2a8d58f02a5c52fb5f27c643f24852ea",
+  "preconditions.json": "dd4a65be27fc8da5a66a25360f66896fc4f564f8ad44dfa4e9fd1f5afd84a66a",
+  "summary.json": "5de626a2e2c3e9b551ef56f624c96c95a3cb621d9fc254d82764e9b0780affcb",
+  "test-cls-cache/embeddings.npz": "549af6e6650387d549b271413804914cb3075e9a6b505a4bfe2237c021c18726",
+  "test-cls-cache/index.csv": "1aaed6e5f11a61849dfb38a3e53f0592c56a0e1c8445d64d35e767c0814c32ba",
+  "test-cls-cache/metadata.json": "7bdd61a8dfe9d480b51c8bc34e336acc4de25fbf422ca63a90425c4b261ff3fa"
+}
