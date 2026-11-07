@@ -6,6 +6,7 @@
   "error-analysis-v1/test_crop_geometry.csv": "77bad29cee7e31bcfc19dfdead1a61a8c0e5ae5ab90d65379ad9cc1086077038",
   "external-backup-storage.json": "cca841fd7e8a5e036c56665a803db5d8a07fb854df04ca3080d644311acb54d8",
   "external-backup-verification.json": "28c5ea1d901eaeabdd48ffc2144aba1f5a30fcd48f93fab1bf847022b992dd8f",
+  "git-push-verification.json": "37d838e0c44f8ec2953f41ffaef889222a5fcd5c2e3821de7f0770ace31e9fb6",
   "independent-verification-report.json": "544b2251cd88ac6d37f47b9d4d9d12900993f039c445405f9c6ce3629c1362f7",
   "one-shot-ledger.json": "ca938c7a717cb2378f068f7288a03a9a525c4d9f21544a79b9073c1a87374a98",
   "preservation-after.json": "1c33ff9fc3bd99f8d2e4ae76eda800af4d28879cbeadd944f68632a5ce03cb43",

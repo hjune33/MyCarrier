@@ -157,3 +157,7 @@ GitHub Push는 후속 `git-push-verification.json`의 실제 원격 SHA 확인�
 현재 결론은 **연구 Proxy 검색 개선 확인 / 저오탐 자동 운영은 추가 검증 필요**다.
 이번 고정 Test는 완료됐으며, 이후 이 결과를 보고 후보·Threshold를 바꾸는 추가
 실험은 수행하지 않았다.
+
+GitHub 반영 확인: 실험 commit `6664fbb057fe5974bd371ce7e310c2575f2addc2`를
+`codex/head-only-finetuning-20261105`에 Push하고 git ls-remote와 GitHub connector의
+SHA 일치를 확인했다. [Push 검증 기록](../experiments/phase5-test-2026-11-07/git-push-verification.json).

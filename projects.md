@@ -497,3 +497,5 @@ Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로�
 결과는 `/workspace/carrier-runs/phase5-test-2026-11-07/test-v1`, 이미지 분석은 동폴더 `error-analysis-v1/index.html`, 가중치/NPZ/사진은 계속 Git밖에 있다. 코드·CSV·지표·해시·외부백업검증·독립검산·보존검증·onceledger의 작은사본은 `experiments/phase5-test-2026-11-07`에 저장했다. 원래 cache부모 `.locked-test-907c9757af4f280bfcbc5af8.json`과 완료marker를 보존하고 다음환경에도 복원한다. Test 배열/시각화의 별도 외부백업은 수행하지 않았다. 기존 사용자 미커밋 Phase4 문서변경은 손대지 않았다.
 
 [최종 Test 보고서](docs/phase5_test_results_2026-11-07.md) · [이미지 오류 분석](docs/phase5_test_error_analysis_2026-11-07.md) · [복원/결과 재사용 절차](docs/phase5_test_usage.md). 다음은 다양한 unknown·같은 제품의 다른 실물·독립 촬영 자료로 별도 개발/평가를 설계하고, Train/Validation에서만 다중시점등록·전처리·거절규칙을 연구하는 것이다. Train Hard Negative30은 사용자 검증 전 후보 그대로다. 이번 Test를 보고 모델/Threshold를 바꾸거나 독립Test로 다시 보고하지 않는다. GitHub Push 확인은 후속 실제 원격SHA 기록을 따른다.
+
+Phase 5 GitHub 반영 확인: 실험·보고서 commit `6664fbb057fe5974bd371ce7e310c2575f2addc2`를 기존 `codex/head-only-finetuning-20261105`에 Push했고, git ls-remote 및 GitHub connector의 branch SHA가 모두 일치했다. main은 변경하지 않았다. 원본/가중치/배열/사진은 Git에 추가하지 않았으며, 선택 후보 외부 백업은 별도 Drive readback 증빙을 따른다. 후속 상태 기록 커밋은 실측 결과를 바꾸지 않는다.

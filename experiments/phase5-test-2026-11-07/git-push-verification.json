@@ -1,0 +1,22 @@
+{
+  "schema": "carrier-phase5-git-push-verification-v1",
+  "verified_date_seoul": "2026-11-07",
+  "repository": "wnsdn822/MyCarrier",
+  "branch": "codex/head-only-finetuning-20261105",
+  "experiment_commit": "6664fbb057fe5974bd371ce7e310c2575f2addc2",
+  "remote_git_ls_remote_sha": "6664fbb057fe5974bd371ce7e310c2575f2addc2",
+  "github_connector_branch_sha": "6664fbb057fe5974bd371ce7e310c2575f2addc2",
+  "push_verified": true,
+  "method": [
+    "git push origin HEAD:refs/heads/codex/head-only-finetuning-20261105",
+    "git ls-remote --heads origin refs/heads/codex/head-only-finetuning-20261105",
+    "GitHub connector GET /repos/wnsdn822/MyCarrier/branches?per_page=100"
+  ],
+  "default_branch_changed": false,
+  "training_or_test_repeated_for_push": false,
+  "large_arrays_weights_raw_images_in_git": false,
+  "existing_uncommitted_phase4_report_change_preserved_and_excluded": true,
+  "selected_candidate_external_backup_verified": true,
+  "all_dataset_or_all_experiment_external_backup_claimed": false,
+  "note": "Experiment commit verified before this follow-up status commit; status commit does not change scientific results."
+}
