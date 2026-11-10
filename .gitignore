@@ -219,3 +219,5 @@ __marimo__/
 
 # 프로젝트 DB
 carriers.db
+
+secret.py
