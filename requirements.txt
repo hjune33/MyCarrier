@@ -1,3 +1,9 @@
 fastapi
 uvicorn
 requests
+numpy
+opencv-python
+pillow
+python-multipart
+torch
+torchvision
