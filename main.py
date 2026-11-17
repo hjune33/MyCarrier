@@ -12,6 +12,7 @@ import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"   # 맥 OpenMP 충돌(torch+cv2) 회피
 os.environ["OMP_NUM_THREADS"] = "1"           # OpenMP 스레드 1개 → 충돌로 멈추는 것 방지
 
+import tempfile
 from typing import List
 import numpy as np
 import cv2
@@ -19,7 +20,7 @@ import requests
 from fastapi import FastAPI, UploadFile, File, Form
 
 import db
-from register import register_carrier
+from register import register_carrier, extract_frames
 
 # 공공데이터 인증키 (secret.py 에서 불러옴 — 깃에 안 올라감)
 try:
@@ -56,6 +57,30 @@ async def register(
         return {"success": False, "message": "유효한 이미지가 없습니다."}
 
     return register_carrier(flight_no, images)
+
+
+# ---------- ①-2 등록 (영상) ----------
+@app.post("/register_video")
+async def register_video(
+    flight_no: str = Form(...),
+    file: UploadFile = File(...),
+):
+    """캐리어 영상 업로드 → 프레임 추출 → 품질 선별 → 벡터 → DB 저장"""
+    data = await file.read()
+    # cv2.VideoCapture는 파일 경로가 필요해서 임시 파일로 저장
+    suffix = os.path.splitext(file.filename or "")[1] or ".mp4"
+    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False) as tmp:
+        tmp.write(data)
+        tmp_path = tmp.name
+    try:
+        frames = extract_frames(tmp_path, every_n=10, max_frames=30)
+    finally:
+        os.remove(tmp_path)
+
+    if not frames:
+        return {"success": False, "message": "영상에서 프레임을 읽지 못했습니다."}
+
+    return register_carrier(flight_no, frames)
 
 
 # ---------- ② 갤러리 ----------
