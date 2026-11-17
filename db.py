@@ -1,7 +1,7 @@
 """
 db.py — SQLite 데이터베이스 (users, carriers)
-- 임베딩(768차원 float)은 JSON 문자열로 저장 (json.dumps) → 꺼낼 때 json.loads로 복원
-- 나중에 PostgreSQL로 옮길 땐 이 파일만 바꾸면 됨 (호출부는 그대로)
+- 임베딩(float 배열)은 JSON 문자열로 저장
+- thumbnail: 등록 캐리어 대표 이미지(작게) base64 data URL → 앱에서 색/모양 확인용
 """
 import sqlite3
 import json
@@ -12,12 +12,11 @@ DB_PATH = "carriers.db"
 
 def get_conn():
     conn = sqlite3.connect(DB_PATH)
-    conn.row_factory = sqlite3.Row  # 결과를 dict처럼 쓰기
+    conn.row_factory = sqlite3.Row
     return conn
 
 
 def init_db():
-    """테이블 생성 (앱 시작 시 1회 호출)"""
     conn = get_conn()
     cur = conn.cursor()
     cur.execute("""
@@ -32,66 +31,93 @@ def init_db():
             carrier_id INTEGER PRIMARY KEY AUTOINCREMENT,
             user_id    INTEGER,
             embedding  TEXT,
+            thumbnail  TEXT,
             created_at TEXT,
             FOREIGN KEY (user_id) REFERENCES users(user_id)
         )
     """)
+    # 기존 DB 마이그레이션: 없는 컬럼 자동 추가 (데이터 유지)
+    cols = [r[1] for r in cur.execute("PRAGMA table_info(carriers)").fetchall()]
+    for col in ["thumbnail", "color_name", "color_hex"]:
+        if col not in cols:
+            cur.execute(f"ALTER TABLE carriers ADD COLUMN {col} TEXT")
     conn.commit()
     conn.close()
 
 
 def save_user(flight_no):
-    """사용자 등록 → user_id 반환"""
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute("INSERT INTO users (flight_no, created_at) VALUES (?, ?)",
+                (flight_no, datetime.now().isoformat()))
+    conn.commit()
+    uid = cur.lastrowid
+    conn.close()
+    return uid
+
+
+def save_carrier(user_id, embedding, thumbnail=None, color_name=None, color_hex=None):
+    emb_list = list(map(float, embedding))
     conn = get_conn()
     cur = conn.cursor()
     cur.execute(
-        "INSERT INTO users (flight_no, created_at) VALUES (?, ?)",
-        (flight_no, datetime.now().isoformat()),
-    )
+        "INSERT INTO carriers (user_id, embedding, thumbnail, color_name, color_hex, created_at) "
+        "VALUES (?, ?, ?, ?, ?, ?)",
+        (user_id, json.dumps(emb_list), thumbnail, color_name, color_hex,
+         datetime.now().isoformat()))
     conn.commit()
-    user_id = cur.lastrowid
+    cid = cur.lastrowid
     conn.close()
-    return user_id
-
-
-def save_carrier(user_id, embedding):
-    """캐리어 등록 → carrier_id 반환
-    embedding: 길이 768짜리 float 리스트(또는 numpy 배열)
-    """
-    emb_list = list(map(float, embedding))        # numpy여도 안전하게 float 리스트로
-    conn = get_conn()
-    cur = conn.cursor()
-    cur.execute(
-        "INSERT INTO carriers (user_id, embedding, created_at) VALUES (?, ?, ?)",
-        (user_id, json.dumps(emb_list), datetime.now().isoformat()),
-    )
-    conn.commit()
-    carrier_id = cur.lastrowid
-    conn.close()
-    return carrier_id
+    return cid
 
 
 def get_carriers():
-    """등록된 모든 캐리어 반환 (매칭용 갤러리)
-    반환: [{carrier_id, user_id, embedding(768 float 리스트)}, ...]
-    """
+    """등록된 캐리어 목록 (매칭/표시용). 썸네일·색상 포함."""
     conn = get_conn()
     cur = conn.cursor()
-    cur.execute("SELECT carrier_id, user_id, embedding FROM carriers")
+    cur.execute(
+        "SELECT carrier_id, user_id, embedding, thumbnail, color_name, color_hex, created_at "
+        "FROM carriers ORDER BY carrier_id DESC")
     rows = cur.fetchall()
     conn.close()
-    return [
-        {
-            "carrier_id": r["carrier_id"],
-            "user_id": r["user_id"],
-            "embedding": json.loads(r["embedding"]),
-        }
-        for r in rows
-    ]
+    return [{
+        "carrier_id": r["carrier_id"],
+        "user_id": r["user_id"],
+        "embedding": json.loads(r["embedding"]),
+        "thumbnail": r["thumbnail"],
+        "color_name": r["color_name"],
+        "color_hex": r["color_hex"],
+        "created_at": r["created_at"],
+    } for r in rows]
+
+
+def delete_carrier(carrier_id):
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute("DELETE FROM carriers WHERE carrier_id = ?", (carrier_id,))
+    conn.commit()
+    n = cur.rowcount
+    conn.close()
+    return n
+
+
+def delete_all_carriers():
+    conn = get_conn()
+    cur = conn.cursor()
+    cur.execute("DELETE FROM carriers")
+    conn.commit()
+    conn.close()
+
+
+def count_carriers():
+    conn = get_conn()
+    cur = conn.cursor()
+    n = cur.execute("SELECT COUNT(*) FROM carriers").fetchone()[0]
+    conn.close()
+    return n
 
 
 def get_user(user_id):
-    """user_id로 사용자 정보 조회 (알림 발송 시 편명 등 확인용)"""
     conn = get_conn()
     cur = conn.cursor()
     cur.execute("SELECT user_id, flight_no, created_at FROM users WHERE user_id = ?", (user_id,))
@@ -101,7 +127,6 @@ def get_user(user_id):
 
 
 def get_user_by_carrier(carrier_id):
-    """carrier_id로 주인(user) 조회 (알림 발송용)"""
     conn = get_conn()
     cur = conn.cursor()
     cur.execute("""

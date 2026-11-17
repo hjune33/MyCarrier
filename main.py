@@ -53,7 +53,7 @@ def home():
 # ---------- ① 등록 ----------
 @app.post("/register")
 async def register(
-    flight_no: str = Form(...),
+    flight_no: str = Form(""),          # 편명 선택 (없어도 등록 가능)
     files: List[UploadFile] = File(...),
 ):
     """캐리어 사진들 업로드 → 품질 선별 → 벡터 → DB 저장"""
@@ -74,7 +74,7 @@ async def register(
 # ---------- ①-2 등록 (영상) ----------
 @app.post("/register_video")
 async def register_video(
-    flight_no: str = Form(...),
+    flight_no: str = Form(""),          # 편명 선택 (없어도 등록 가능)
     file: UploadFile = File(...),
 ):
     """캐리어 영상 업로드 → 프레임 추출 → 품질 선별 → 벡터 → DB 저장"""
@@ -102,6 +102,20 @@ def carriers():
     return db.get_carriers()
 
 
+@app.delete("/carriers/{carrier_id}")
+def delete_carrier(carrier_id: int):
+    """캐리어 1개 삭제"""
+    n = db.delete_carrier(carrier_id)
+    return {"success": n > 0, "remaining": db.count_carriers()}
+
+
+@app.delete("/carriers")
+def delete_all_carriers():
+    """전체 삭제 (테스트 정리용)"""
+    db.delete_all_carriers()
+    return {"success": True, "remaining": 0}
+
+
 # ---------- ③ 알림 ----------
 @app.post("/notify")
 def notify(carrier_id: int = Form(...),
@@ -126,9 +140,47 @@ def _fmt_time(t):   # "202611100032" → "00:32"
     return f"{t[8:10]}:{t[10:12]}" if t and len(t) >= 12 else None
 
 
+@app.get("/arrivals")
+def arrivals():
+    """현재 인천공항 도착 편명 목록 (앱에서 편명 몰라도 골라서 조회)"""
+    params = {"serviceKey": SERVICE_KEY, "type": "json", "numOfRows": 30, "pageNo": 1}
+    res = requests.get(FLIGHT_URL, params=params, timeout=5)
+    items = res.json()["response"]["body"]["items"] or []
+    out, seen = [], set()
+    for it in items:
+        fid = it.get("flightId")
+        if not fid or fid in seen:
+            continue
+        seen.add(fid)
+        out.append({
+            "flight_no": fid,
+            "belt_no": it.get("bagCarouselId"),
+            "origin": it.get("airport"),
+            "bag_first_time": _fmt_time(it.get("bagFirstTime")),
+        })
+    return out
+
+
+_TERMINAL = {"P01": "제1터미널", "P02": "탑승동", "P03": "제2터미널"}
+
+
+def _bag_status(belt, bag_remark, first, estimated, scheduled):
+    """수하물이 지금 나오는 중인지 / 곧 나올지 / 예정 시각 안내 문구"""
+    if bag_remark == "FBG":
+        return "지금 수하물 나오는 중"
+    if bag_remark == "LBG":
+        return "수하물 배출 완료"
+    if first:
+        return "수하물 나오는 중"
+    if belt:
+        return "곧 수하물 나올 예정"
+    t = estimated or scheduled
+    return f"수취대 미배정 · 도착예정 {t}" if t else "수취대 아직 미배정"
+
+
 @app.get("/flight")
 def get_flight(flight_no: str):
-    """편명 → 수취대 번호 + 수하물 도착시간 (인천공항공사 공공데이터)"""
+    """편명 → 수취대·수하물·항공편 상세 (인천공항공사 공공데이터)"""
     params = {"serviceKey": SERVICE_KEY, "flightId": flight_no.upper(),
               "type": "json", "numOfRows": 10, "pageNo": 1}
     res = requests.get(FLIGHT_URL, params=params, timeout=5)
@@ -138,12 +190,25 @@ def get_flight(flight_no: str):
         return {"success": False, "message": "항공편 정보 없음"}
 
     item = items[0]
+    tid = item.get("terminalId")
+    belt = item.get("bagCarouselId")
+    sched = _fmt_time(item.get("scheduleDatetime"))
+    est = _fmt_time(item.get("estimatedDatetime"))
+    first = _fmt_time(item.get("bagFirstTime"))
     return {
         "success": True,
         "flight_no": item.get("flightId"),
-        "belt_no": item.get("bagCarouselId"),
-        "bag_first_time": _fmt_time(item.get("bagFirstTime")),
-        "terminal": item.get("terminalId"),
-        "arrival_gate": item.get("gateNo"),
-        "origin": item.get("airport"),
+        "airline": item.get("airline"),              # 항공사명
+        "status": item.get("remark"),                # 도착/지연/착륙/결항
+        "origin": item.get("airport"),               # 출발지
+        "belt_no": belt,                             # 수취대
+        "bag_status": _bag_status(belt, item.get("bagRemark"), first, est, sched),
+        "scheduled": sched,                          # 예정 시각
+        "estimated": est,                            # 변경(예상)
+        "landing": _fmt_time(item.get("landingDatetime")),      # 착륙 시각
+        "bag_first_time": first,                     # 수하물 처음
+        "bag_last_time": _fmt_time(item.get("bagLastTime")),    # 수하물 마지막
+        "terminal": _TERMINAL.get(tid, tid),         # 제1터미널 등
+        "arrival_gate": item.get("gateNo"),          # 게이트
+        "exit": item.get("exit"),                    # 출구
     }
