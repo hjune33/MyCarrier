@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내캐리어 · MyCarrier</title>
+<style>
+  :root{
+    --bg:#0f1b2d; --card:#17263d; --line:#24374f; --fg:#eaf1fb; --muted:#8aa0bd;
+    --accent:#3b9eff; --accent2:#1f6fd0; --ok:#2fcf8f; --bad:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo",sans-serif;
+       background:linear-gradient(180deg,#0c1626,#0f1b2d 40%);color:var(--fg);min-height:100vh}
+  .wrap{max-width:460px;margin:0 auto;padding:16px}
+  header{display:flex;align-items:center;gap:10px;padding:14px 4px 20px}
+  header .logo{font-size:28px}
+  header h1{font-size:20px;margin:0;font-weight:700;letter-spacing:-.3px}
+  header p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
+  .card h2{font-size:15px;margin:0 0 14px;font-weight:600;display:flex;align-items:center;gap:8px}
+  label{display:block;font-size:12px;color:var(--muted);margin:0 0 6px}
+  input[type=text],input[type=file]{width:100%;background:#0f1d30;border:1px solid var(--line);
+       color:var(--fg);border-radius:10px;padding:11px 12px;font-size:14px;margin-bottom:14px}
+  input[type=file]{padding:9px 12px}
+  button{width:100%;background:linear-gradient(180deg,var(--accent),var(--accent2));color:#fff;border:0;
+       border-radius:10px;padding:12px;font-size:15px;font-weight:600;cursor:pointer}
+  button:active{transform:translateY(1px)}
+  button:disabled{opacity:.55;cursor:default}
+  .result{margin-top:14px;font-size:13px;line-height:1.5}
+  .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .pill.ok{background:rgba(47,207,143,.15);color:var(--ok)}
+  .pill.bad{background:rgba(255,107,107,.15);color:var(--bad)}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:12px;
+      background:#0f1d30;border:1px solid var(--line);border-radius:12px;padding:14px}
+  .kv .k{color:var(--muted);font-size:12px}
+  .kv .v{font-size:14px;font-weight:600;text-align:right}
+  .belt{font-size:30px;font-weight:800;color:var(--accent)}
+  .muted{color:var(--muted);font-size:12px}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid #ffffff55;border-top-color:#fff;
+        border-radius:50%;animation:s .7s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes s{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">🧳</div>
+    <div>
+      <h1>내캐리어</h1>
+      <p>MyCarrier · 캐리어 등록 &amp; 수취대 안내</p>
+    </div>
+  </header>
+
+  <!-- 등록 -->
+  <div class="card">
+    <h2>📷 캐리어 등록</h2>
+    <label>편명</label>
+    <input id="reg_flight" type="text" placeholder="예: KE123">
+    <label>캐리어 사진 또는 영상 (여러 장 가능)</label>
+    <input id="reg_files" type="file" accept="image/*,video/*" multiple>
+    <button id="reg_btn" onclick="register()">등록하기</button>
+    <div class="result" id="reg_result"></div>
+  </div>
+
+  <!-- 항공편 조회 -->
+  <div class="card">
+    <h2>🛬 수취대 조회</h2>
+    <label>편명</label>
+    <input id="fl_flight" type="text" placeholder="예: TW250">
+    <button onclick="flight()">조회하기</button>
+    <div class="result" id="fl_result"></div>
+  </div>
+
+  <!-- 등록 목록 -->
+  <div class="card">
+    <h2>📋 등록된 캐리어</h2>
+    <button onclick="carriers()" style="background:#1e3350">목록 보기</button>
+    <div class="result" id="ca_result"></div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+async function register(){
+  const flight = $('reg_flight').value.trim();
+  const files = $('reg_files').files;
+  const out = $('reg_result');
+  if(!flight){ out.innerHTML = '<span class="pill bad">편명을 입력하세요</span>'; return; }
+  if(!files.length){ out.innerHTML = '<span class="pill bad">사진/영상을 선택하세요</span>'; return; }
+
+  const btn = $('reg_btn'); btn.disabled = true;
+  out.innerHTML = '<span class="spin"></span>등록 중... (첫 실행은 조금 걸려요)';
+
+  try{
+    const isVideo = files[0].type.startsWith('video');
+    const fd = new FormData();
+    fd.append('flight_no', flight);
+    let url;
+    if(isVideo){ url = '/register_video'; fd.append('file', files[0]); }
+    else { url = '/register'; for(const f of files) fd.append('files', f); }
+
+    const r = await fetch(url, { method:'POST', body: fd });
+    const d = await r.json();
+    if(d.success){
+      out.innerHTML = `<span class="pill ok">등록 완료</span>
+        <div class="kv">
+          <div class="k">캐리어 ID</div><div class="v">#${d.carrier_id}</div>
+          <div class="k">사용 프레임</div><div class="v">${d.used_frames ?? '-'}장</div>
+          <div class="k">반려(흐림)</div><div class="v">${d.rejected_frames ?? 0}장</div>
+        </div>`;
+    } else {
+      out.innerHTML = `<span class="pill bad">${d.reason || '등록 실패'}</span>
+        <div class="muted" style="margin-top:8px">${d.message || ''}</div>`;
+    }
+  }catch(e){
+    out.innerHTML = '<span class="pill bad">오류</span> <span class="muted">'+e+'</span>';
+  }finally{ btn.disabled = false; }
+}
+
+async function flight(){
+  const flight = $('fl_flight').value.trim();
+  const out = $('fl_result');
+  if(!flight){ out.innerHTML = '<span class="pill bad">편명을 입력하세요</span>'; return; }
+  out.innerHTML = '<span class="spin"></span>조회 중...';
+  try{
+    const r = await fetch('/flight?flight_no=' + encodeURIComponent(flight));
+    const d = await r.json();
+    if(d.success){
+      out.innerHTML = `
+        <div style="text-align:center;margin:6px 0 10px">
+          <div class="muted">수취대</div>
+          <div class="belt">${d.belt_no ?? '—'}</div>
+        </div>
+        <div class="kv">
+          <div class="k">편명</div><div class="v">${d.flight_no}</div>
+          <div class="k">출발지</div><div class="v">${d.origin ?? '-'}</div>
+          <div class="k">수하물 도착</div><div class="v">${d.bag_first_time ?? '아직'}</div>
+          <div class="k">터미널</div><div class="v">${d.terminal ?? '-'}</div>
+          <div class="k">게이트</div><div class="v">${d.arrival_gate ?? '-'}</div>
+        </div>`;
+    } else {
+      out.innerHTML = `<span class="pill bad">정보 없음</span>
+        <div class="muted" style="margin-top:8px">도착 중인 실제 편명으로 조회해보세요.</div>`;
+    }
+  }catch(e){
+    out.innerHTML = '<span class="pill bad">오류</span> <span class="muted">'+e+'</span>';
+  }
+}
+
+async function carriers(){
+  const out = $('ca_result');
+  out.innerHTML = '<span class="spin"></span>불러오는 중...';
+  try{
+    const r = await fetch('/carriers');
+    const d = await r.json();
+    if(!d.length){ out.innerHTML = '<div class="muted">아직 등록된 캐리어가 없어요.</div>'; return; }
+    let rows = d.map(c => `<div class="k">#${c.carrier_id}</div><div class="v">user ${c.user_id} · 벡터 ${c.embedding.length}차원</div>`).join('');
+    out.innerHTML = `<span class="pill ok">${d.length}개 등록됨</span><div class="kv">${rows}</div>`;
+  }catch(e){
+    out.innerHTML = '<span class="pill bad">오류</span> <span class="muted">'+e+'</span>';
+  }
+}
+</script>
+</body>
+</html>

@@ -18,6 +18,8 @@ import numpy as np
 import cv2
 import requests
 from fastapi import FastAPI, UploadFile, File, Form
+from fastapi.responses import FileResponse
+from fastapi.middleware.cors import CORSMiddleware
 
 import db
 from register import register_carrier, extract_frames
@@ -30,12 +32,22 @@ except ImportError:
 
 app = FastAPI(title="MyCarrier API")
 
+# 개발용 CORS (어느 출처에서든 호출 허용). 배포 땐 출처 제한 권장.
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
+
 FLIGHT_URL = "http://apis.data.go.kr/B551177/statusOfBaggageClaimDesk/getFltArrivalsBaggageClaimDesk"
 
 
 @app.on_event("startup")
 def _startup():
     db.init_db()   # 서버 뜰 때 테이블 보장
+
+
+# ---------- 앱 화면 (프론트) ----------
+@app.get("/")
+def home():
+    """http://127.0.0.1:8000/ 열면 앱 화면이 뜸"""
+    return FileResponse("index.html")
 
 
 # ---------- ① 등록 ----------
