@@ -1,5 +1,5 @@
 {
-  "completion.json": "ece7f073e792cd3a36067ed2d1accae0cec54a15b4e6187676ed3fd545558882",
+  "completion.json": "1751c14ebf2e29d2560163988453be013f3b96fd1b1a620fca54ece93eb94e27",
   "curation-summary.json": "232e25c02101d6eba1ea10d249bb58d041170276c35636a7aaeec3ca2167e8aa",
   "curation-user-clarifications.json": "6186be0571ebf50eb30f318d6f37884da58286e3081e540ec693a955ab871d41",
   "curation-view-review-test.json": "3b2ea0b52280359f304945df751c4e30051dff3f2487d244ff759106839463d4",
@@ -9,6 +9,7 @@
   "dataset-lock.json": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
   "dataset.csv": "65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c",
   "exclusions.csv": "2d17eead7860db38d328a4e14ff7cfc26b3554209e3d9d033a567377c1db64b8",
+  "git-push-verification.json": "97d61abe3dd198def089aa8f85bf98e33a762d7462bc6554375ac91066757633",
   "independent-final-lock-review.json": "d10bdf993c3612b599724cdbd4926e9e5fc0717aab0cac5d31493f59f71adc10",
   "independent-git-index-review.json": "54a8dd55587957bcda9db5429fac3853ac669751acb0838fafc60452d70bf0b2",
   "media-environment.json": "70c57cad4924f569482ab93af3304e2c39f17a2ca6d6b29ddc0e5becc53dd44c",

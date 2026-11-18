@@ -556,3 +556,5 @@ Drive목록2539장/516ID/780449685bytes를 모두별도읽기전용미러로수�
 CSV SHA `65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c`, protocol `ca75f36df24e52e53bdb6dd1a4e69308602e302bc28de55d998d6d7d3b4d0a21`, **lock `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`**. [최종보고서](docs/v2_dataset_finalization_2026-11-18.md), [판정정정](docs/v2_dataset_review_remaining_2026-11-18.md), [고정manifest/증거](audits/2026-11-18/v2-finalization). 재개는보고서의명시적lockSHA로 `scripts/build_v2_dataset.py --verify`를실행한다. 기존lock은덮어쓰지않는다.
 
 데이터준비후별도승인작업으로LoRA/부분Backbone구현에진입가능하다. 기존cachedCLS Head실행기는이미지기반Backbone학습runner가아니므로즉시실학습명령을실행할준비완료로표시하지않는다. 공식가중치복원/SHA·이미지sampler·gradient/동결검증·실행장치메모리점검이필요하다. 이번Mac실측은기존사용자제외범위를유지했고유료GPU생성/학습/Threshold/새Test모델추론은없다. Git은작은metadata보관이며새로운독립원본·모델백업완료를주장하지않는다.
+
+후속 GitHub 반영 확인: payload commit `25b6b8c595bb51c10a9c8efa093b24dcb513d9b1`를 기존 `codex/head-only-finetuning-20261105`에 정상 Push했고 `git ls-remote`의 원격 SHA와 일치했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 원본·모델·시트는 업로드하지 않았다. `git-push-verification.json`과 completion의 실제 원격 상태를 후속 기록으로 보존하며, 데이터 lock·코드·분할은 그대로다.

@@ -154,3 +154,9 @@ Git에는 코드·라벨·분할·작은 검증 증거만 넣는다. 원본·시
 원본은 기존 Drive와 Cloud 읽기 전용 미러에 있으며 새로운 독립 원본/모델 백업의
 완료를 주장하지 않는다. GitHub Push는 실제 원격 SHA 확인 후 projects와
 `git-push-verification.json`에 후속 기록한다.
+
+
+후속 GitHub 확인: 코드·데이터 판정·고정 분할 payload commit `25b6b8c595bb51c10a9c8efa093b24dcb513d9b1`를
+`codex/head-only-finetuning-20261105`에 Push했고 원격 ref SHA가 일치했다.
+main은 `d8f1ab5`로 유지했다. [Push 검증 영수증](../audits/2026-11-18/v2-finalization/git-push-verification.json)을
+후속 기록으로 보존한다. 원본·모델 업로드나 전체 외부 백업 완료로 확대하지 않는다.

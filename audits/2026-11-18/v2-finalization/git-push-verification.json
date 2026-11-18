@@ -1,0 +1,16 @@
+{
+  "schema": "carrier-v2-github-push-verification-v1",
+  "date_seoul": "2026-11-18",
+  "repository": "https://github.com/wnsdn822/MyCarrier",
+  "branch": "codex/head-only-finetuning-20261105",
+  "payload_commit": "25b6b8c595bb51c10a9c8efa093b24dcb513d9b1",
+  "push_exit_code": 0,
+  "remote_ls_remote_commit": "25b6b8c595bb51c10a9c8efa093b24dcb513d9b1",
+  "remote_payload_commit_verified": true,
+  "main_remote_commit": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "main_unchanged": true,
+  "force_push_used": false,
+  "raw_images_or_model_weights_uploaded": false,
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "scope": "Code, reviewed labels/splits and small verification metadata. This receipt is a follow-up commit and does not claim a full raw/model backup."
+}
