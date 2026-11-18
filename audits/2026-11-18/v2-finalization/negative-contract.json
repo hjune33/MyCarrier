@@ -1,0 +1,160 @@
+{
+  "confirmed_distinct_id_pairs": [
+    [
+      "C246",
+      "C268"
+    ],
+    [
+      "C291",
+      "C292"
+    ],
+    [
+      "C36",
+      "C381"
+    ],
+    [
+      "C421",
+      "C422"
+    ],
+    [
+      "C421",
+      "C430"
+    ],
+    [
+      "C421",
+      "C431"
+    ],
+    [
+      "C421",
+      "C432"
+    ],
+    [
+      "C421",
+      "C433"
+    ],
+    [
+      "C422",
+      "C430"
+    ],
+    [
+      "C422",
+      "C431"
+    ],
+    [
+      "C422",
+      "C432"
+    ],
+    [
+      "C422",
+      "C433"
+    ],
+    [
+      "C430",
+      "C431"
+    ],
+    [
+      "C430",
+      "C432"
+    ],
+    [
+      "C430",
+      "C433"
+    ],
+    [
+      "C431",
+      "C432"
+    ],
+    [
+      "C431",
+      "C433"
+    ],
+    [
+      "C432",
+      "C433"
+    ],
+    [
+      "C446",
+      "C447"
+    ],
+    [
+      "C448",
+      "C452"
+    ],
+    [
+      "C448",
+      "C453"
+    ],
+    [
+      "C448",
+      "C454"
+    ],
+    [
+      "C448",
+      "C459"
+    ],
+    [
+      "C452",
+      "C453"
+    ],
+    [
+      "C452",
+      "C454"
+    ],
+    [
+      "C452",
+      "C459"
+    ],
+    [
+      "C453",
+      "C454"
+    ],
+    [
+      "C453",
+      "C459"
+    ],
+    [
+      "C454",
+      "C459"
+    ],
+    [
+      "C62",
+      "C421"
+    ],
+    [
+      "C62",
+      "C422"
+    ],
+    [
+      "C62",
+      "C430"
+    ],
+    [
+      "C62",
+      "C431"
+    ],
+    [
+      "C62",
+      "C432"
+    ],
+    [
+      "C62",
+      "C433"
+    ],
+    [
+      "C98",
+      "C103"
+    ]
+  ],
+  "empty_batch": "skip backward, optimizer update and update-based scheduler when no valid anchors",
+  "historical_contract_sha256": "ff1d0f9ac713c1ba8a07837d297fd6dcc45fd1cdddba9dcc46c382707d337805",
+  "historical_graph_sha256": "e13c7ca64933da05559e546d5510733933eb06982ce8bd70a06dcc7a8c9e9284",
+  "invalid_anchor": "skip anchor lacking a distinct-view positive or valid negative",
+  "negative_policy": "mask_uncertain",
+  "positive": "same proxy ID and different view_group; source grouping never creates a positive",
+  "same_source_group_is_not_positive_identity": true,
+  "schema_version": "carrier-v2-negative-contract-v1",
+  "supcon": "exclude sample self-pairs and uncertain identity pairs from positive mask AND contrastive denominator",
+  "training_executed": false,
+  "triplet": "exclude uncertain and same-target pairs BEFORE negative mining",
+  "uncertain_id_pairs": []
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "carrier-v2-independent-git-index-review-v1",
+  "lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "pinned_git_blobs_checked": 35,
+  "mismatches": [],
+  "passed": true,
+  "scope": "Git index bytes for final lock18 members+16 external inputs+lock itself; not a remote push verification",
+  "remote_push_verified_by_this_receipt": false
+}

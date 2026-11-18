@@ -1,0 +1,38 @@
+{
+  "schema": "carrier-v2-completion-v1",
+  "date_seoul": "2026-11-18",
+  "status": "dataset_verified_pending_remote_push",
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "final_ids": 416,
+  "final_images": 1825,
+  "train": {
+    "ids": 254,
+    "images": 1254
+  },
+  "validation": {
+    "ids": 81,
+    "images": 282,
+    "known_ids": 64,
+    "unknown_ids": 17
+  },
+  "test": {
+    "ids": 81,
+    "images": 289,
+    "known_ids": 64,
+    "unknown_ids": 17
+  },
+  "synthetic_contract_tests_passed": 77,
+  "actual_selected_raw_and_rgb_verified": 1825,
+  "original_raw_files_preserved": 2539,
+  "pending_physical_relation_user_requests": 0,
+  "source_independence_globally_verified": false,
+  "new_test_locked_before_model_selection": true,
+  "training_executed": false,
+  "threshold_tuning_executed": false,
+  "new_test_model_inference_executed": false,
+  "paid_gpu_created": false,
+  "github_push_verified": false,
+  "new_independent_full_raw_and_model_backup_verified": false,
+  "lora_or_partial_backbone_runner_implemented": false,
+  "resume_command": "python scripts/build_v2_dataset.py --verify --source-root /workspace/datasets/carrier-audit-2026-11-18 --expected-lock-sha256 519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3"
+}

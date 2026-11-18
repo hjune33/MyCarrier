@@ -1,0 +1,2877 @@
+{
+  "confirmed_distinct_pairs": [
+    {
+      "evidence": "사용자 확인 결과: C246/C268: 서로 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "d97556bacfe88539b83c8b9fda634fb034e0e1c6e090403ad6c253d61293aa2d",
+          "relative_path": "C246/session01/s-l1600 (1).webp",
+          "source_label": "C246"
+        },
+        {
+          "raw_sha256": "55bbde7695c93b7781079e01ccbc20f3e83d94268a4640a323e21c240c3a6b7a",
+          "relative_path": "C246/session01/s-l1600 (2).webp",
+          "source_label": "C246"
+        },
+        {
+          "raw_sha256": "7ca0f6b1b29aab7a5728cd907f2a9477ca2fb67eb741a787568fe2ba011d95eb",
+          "relative_path": "C246/session01/s-l1600 (3).webp",
+          "source_label": "C246"
+        },
+        {
+          "raw_sha256": "60f4586a1a9d299f7f85a7c815645619525f5871a2ad5a5e46ab1c50ac8472d2",
+          "relative_path": "C246/session01/s-l1600.webp",
+          "source_label": "C246"
+        },
+        {
+          "raw_sha256": "ea1c1d22f6b01056aa884ddba8ee08b44e9ce9acf716e7e8d40538c2b37020e2",
+          "relative_path": "C268/session01/s-l1600 (1).webp",
+          "source_label": "C268"
+        },
+        {
+          "raw_sha256": "ccc35adc946af9eb56e371197168e9a783029d1e3ec799f90df452cf790c703a",
+          "relative_path": "C268/session01/s-l1600 (2).webp",
+          "source_label": "C268"
+        },
+        {
+          "raw_sha256": "7162e54693b59cfd24224c61409e02ab7b241c5f4c3dc479a3f0dd38d0890441",
+          "relative_path": "C268/session01/s-l1600 (3).webp",
+          "source_label": "C268"
+        },
+        {
+          "raw_sha256": "9861827a7fd38a096743857b3a9f086f3a6ded0e2c70f8afcdef6a71fb7ff129",
+          "relative_path": "C268/session01/s-l1600 (4).webp",
+          "source_label": "C268"
+        },
+        {
+          "raw_sha256": "cf007429e3f49ed3e034cc79e7a195f39f4adde3b6b306341df8f65b6d69d8ce",
+          "relative_path": "C268/session01/s-l1600 (5).webp",
+          "source_label": "C268"
+        },
+        {
+          "raw_sha256": "7b6b96b13ad70b14ab2ea436dae2998662038e29da24295ee0f46284984dcd82",
+          "relative_path": "C268/session01/s-l1600.webp",
+          "source_label": "C268"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": false,
+      "source_labels": [
+        "C246",
+        "C268"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 확인 결과: C291/C292: 서로 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "853c48d816a91c85b08d4888646b1dae60a0f8273fa1c4fa7d6203cc30cb9742",
+          "relative_path": "C291/session01/1e21b76a-151e-4142-b2fb-e2458b46057b.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "f23be4f8ec096d47d2d248602826e365f5149bb5046bce10ae54ccdda3fc7174",
+          "relative_path": "C291/session01/40ac52cf-f11f-45f3-8d9d-c6dcd53ebb9d.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "ccefb8fa73639810e1cd75ca94da70eec747b067900d15675e10795b40e3b6c3",
+          "relative_path": "C291/session01/7f240ef3-a2b7-40ab-84e0-d24bbe406546.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "be73807e965d37b6448fdb80eba62e05c17b0861962bdce115a10640cce3cda5",
+          "relative_path": "C291/session01/7fd3a549-ec3f-48b3-ba86-ccc806b54214.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "246bc12dac39397c1d35dd7d6c24301b76af3f2c82002da85189915a19acea0c",
+          "relative_path": "C291/session01/82b38065-0e3e-4084-b12a-6f8cb899622e.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "bce33370698f601f31275ec95209aea833fc05852032976199403b2bc6bc0786",
+          "relative_path": "C291/session01/b83bd599-9df0-4b54-a1ae-63fba77ce044.webp",
+          "source_label": "C291"
+        },
+        {
+          "raw_sha256": "8c8e125877cf4a38c3e36266c0adeff5fc24d78893325d5e6b7701dbe4db54a1",
+          "relative_path": "C292/session01/02ebdbae-fd54-4082-86ad-754c215200b7.webp",
+          "source_label": "C292"
+        },
+        {
+          "raw_sha256": "a5766285f1779b6caf3435baf897b880f0cf854e40ccab6cc39ada084a8c34b9",
+          "relative_path": "C292/session01/4e957202-0f83-42ab-9be0-b87c659e94c8.webp",
+          "source_label": "C292"
+        },
+        {
+          "raw_sha256": "48795c676e3c49c9613d83c8bf90d00cafce853e37463de7b3a973efd254a838",
+          "relative_path": "C292/session01/5f8aa17c-b029-436d-afa2-8b7fabfa202f.webp",
+          "source_label": "C292"
+        },
+        {
+          "raw_sha256": "bdcad572da02679d658cfe649a103a34f52dd07c50a38e44cf4f853b9f4e133e",
+          "relative_path": "C292/session01/884209d3-95df-4820-826d-217d112d8e95.webp",
+          "source_label": "C292"
+        },
+        {
+          "raw_sha256": "d05112f26087f700e8640f855ec5866c6ec995aacd40ce04b818cee1a9940a51",
+          "relative_path": "C292/session01/b4a2d8b3-598a-46f9-8cd8-831ff7597e38.webp",
+          "source_label": "C292"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": false,
+      "source_labels": [
+        "C291",
+        "C292"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 확인 결과: C446/C447: 서로 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "d86a11fa48141b22b37f9acf754d31ee7d683edd6d745a70e6709cb8c6d46b4e",
+          "relative_path": "C446/session01/428496836_1_1792368151.webp",
+          "source_label": "C446"
+        },
+        {
+          "raw_sha256": "230b5e81cfb0afdc50db3e92b37d9f81d0767d34876d628e4bd15698da6eb168",
+          "relative_path": "C446/session01/428496836_2_1792368151.webp",
+          "source_label": "C446"
+        },
+        {
+          "raw_sha256": "4b9a4735f358f10e55427bfc087e0f2c4a95312be18e9975639cef3b64e9d1c2",
+          "relative_path": "C446/session01/428496836_3_1792368151.webp",
+          "source_label": "C446"
+        },
+        {
+          "raw_sha256": "38447223941f608154b52de1b713205f2ecc0d866742c572f7ddbae866859c31",
+          "relative_path": "C446/session01/428496836_8_1792368151.webp",
+          "source_label": "C446"
+        },
+        {
+          "raw_sha256": "e259a5514049023d57111b824b34807f265bc5d427d8a63925a3825090b37cc8",
+          "relative_path": "C447/session01/428496836_11_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "5b16453303b499df8c71256288831f30a9e8fb4f84ed326ecaa9567fe601fcb2",
+          "relative_path": "C447/session01/428496836_12_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "a2683e7d7e3a52bc2c8beeca78f1a8f596e2e67a84d3bdcc0a2d393ca068828b",
+          "relative_path": "C447/session01/428496836_4_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "fd6f1aabffbe663a433417841ed7a7a9fa2a6fe048e4afd04b3098fc58c662f5",
+          "relative_path": "C447/session01/428496836_5_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "07ce3de87f764ae2db4d90990c99270bf922204a1dc09bcb4f282d1ae3f9f7b0",
+          "relative_path": "C447/session01/428496836_6_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "4abcc79634be9876431fe5ab3d3a473041ba3275dcd88aaa9aab8e238e119c48",
+          "relative_path": "C447/session01/428496836_7_1792368151.webp",
+          "source_label": "C447"
+        },
+        {
+          "raw_sha256": "012ac4ccad3e762f1254da3aee667b9880af1ff46d4ebbf3c315b808c49a697c",
+          "relative_path": "C447/session01/428496836_9_1792368151.webp",
+          "source_label": "C447"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": false,
+      "source_labels": [
+        "C446",
+        "C447"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "1번 다른캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "9f67514cf8401cea023a2427becac31e877833c21864db3989ee1bda5fa7860f",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.44@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "75dd18b27bcf1ad55579965992f04ff92098b452671cfea25c3199795b90357e",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.49@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "2dacc70cc6a5dafaa859e4a4896f47bd6124cc0b9b48ab06288c37ef5c87cd77",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.57@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "5936994725baba1f29786ac3949516bdffe735eabb975e60b78834c697e352fa",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.01@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "71ec3ea9e8a9d63213b82a48812147301b3e2abc3239b26bedce0c6da3205882",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.25@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "85e12ad7eb8b15a679347bc3aede98d33b47c0788b88c906d28069a7d195ddde",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.34@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "ee4ddf9ae3dd7c105e794f23186e1a91a1445d91b56865d993c92157cd5586cd",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.41@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "7ce36aa2d8fefc8ee01e0a6d844d828118b2dba27a1b29a08e5f4dfec2e4cbb7",
+          "relative_path": "C381/session01/1790849210316IFO_YUzSe.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "972ca57fe0ccfbea592e3c842b86d86e8c2070425080048337c2c280a9857dcd",
+          "relative_path": "C381/session01/17908492104774br_CIUCj.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "98b7e78fbc1425a03dfb4ac93051ed37e7d5870d5362a5f69109c00fdc98519d",
+          "relative_path": "C381/session01/1790849210563mKd_2oEHv.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "13acc9961a5badbc6a1a01e4b04ff5250497df28f4adc9621bd30ce0960d47f5",
+          "relative_path": "C381/session01/1790849210674uge_pyuVE.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "035dd11646b56b07c89a98da0bf623c4d039259b1374ac0658184c6ed07bf3c9",
+          "relative_path": "C381/session01/1790849210782T47_KToNn.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "2cfc2f3ce8ecf80b68554b34ee7f3b54feac1f49525d1d67729d9400d3d2c249",
+          "relative_path": "C381/session01/1790849210990SEY_gZShx.webp",
+          "source_label": "C381"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": false,
+      "source_labels": [
+        "C36",
+        "C381"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C421"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C422"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C430"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C431"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C432"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C62",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C421",
+        "C422"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C421",
+        "C430"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C421",
+        "C431"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C421",
+        "C432"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C421",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C422",
+        "C430"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C422",
+        "C431"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C422",
+        "C432"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C422",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C430",
+        "C431"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C430",
+        "C432"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C430",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C431",
+        "C432"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C431",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C432",
+        "C433"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "1b1d259f16ee70a03ab8456f639e3bd749f4ee5d39114bdf365141b20449a0fb",
+          "relative_path": "C448/session01/418618495_1_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cca2247b030583f246a8ffab251235eb07ca2808ea05c035b4f7aba17911fa94",
+          "relative_path": "C448/session01/418618495_2_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c13ed3d452352797229ffb42cc288f46d732a8405527a83777e272ea507ac32",
+          "relative_path": "C448/session01/418618495_3_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "86b5c8138500a03c4213dcd8f455b7455bcd432302c51f7f38a73308f6620734",
+          "relative_path": "C448/session01/418618495_4_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "540597fa458038a5c9e1c986770fad31bcb7e6db4fc626b413a6e46d58925e69",
+          "relative_path": "C448/session01/418618495_5_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c036b6233483d21a41363b04503090c02c16812cb74d10be377b3420afd96c7",
+          "relative_path": "C448/session01/418618495_6_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "d78aab49b607e62c2a89131fa4b8fab0feec901f4096db413fe184c0388ddaeb",
+          "relative_path": "C448/session01/418618495_9_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cea98f32b250112219d099c067ce241e4af1f52275a9292b69b1593ebb06a45c",
+          "relative_path": "C452/session01/418619061_10_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c7e81e984a4d39f26a95c7ab725639577e9acbbfee4ca085e3cd390c5506440b",
+          "relative_path": "C452/session01/418619061_1_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "88b01bd8a45d594ed7ae875df61b25923ce51db612a193507bbbdaaa010aeca7",
+          "relative_path": "C452/session01/418619061_2_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "32f45e5a714838b3b85f1ac7861bad6ad17b2fb30740d646d639284e91209cd2",
+          "relative_path": "C452/session01/418619061_3_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "800e9e89914b9dee4b6a92950ffbd82f21b360c7a7fe33f39b1f76f166936ed4",
+          "relative_path": "C452/session01/418619061_4_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "78f12dbcd6bd84c60b09dbd0a1e418d074ab3943f40f64d28977ecae85dd6c39",
+          "relative_path": "C452/session01/418619061_5_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "1c5f50ff1ad85501d5edff3da3b212a47d80f5a9b020e57a2872d8bbf6e757ce",
+          "relative_path": "C452/session01/418619061_6_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "a931da64f74b04fb6726d4c202264513927146f738f438921a4f60ea8aadb6d7",
+          "relative_path": "C452/session01/418619061_8_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "31789e9a5c6104ec331d1c32d72480e12071b94dd100b0623313afe0ebadd5e3",
+          "relative_path": "C452/session01/418619061_9_1783474985.webp",
+          "source_label": "C452"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C448",
+        "C452"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "1b1d259f16ee70a03ab8456f639e3bd749f4ee5d39114bdf365141b20449a0fb",
+          "relative_path": "C448/session01/418618495_1_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cca2247b030583f246a8ffab251235eb07ca2808ea05c035b4f7aba17911fa94",
+          "relative_path": "C448/session01/418618495_2_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c13ed3d452352797229ffb42cc288f46d732a8405527a83777e272ea507ac32",
+          "relative_path": "C448/session01/418618495_3_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "86b5c8138500a03c4213dcd8f455b7455bcd432302c51f7f38a73308f6620734",
+          "relative_path": "C448/session01/418618495_4_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "540597fa458038a5c9e1c986770fad31bcb7e6db4fc626b413a6e46d58925e69",
+          "relative_path": "C448/session01/418618495_5_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c036b6233483d21a41363b04503090c02c16812cb74d10be377b3420afd96c7",
+          "relative_path": "C448/session01/418618495_6_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "d78aab49b607e62c2a89131fa4b8fab0feec901f4096db413fe184c0388ddaeb",
+          "relative_path": "C448/session01/418618495_9_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "7f7002ec3c49494a97b2713b47541c64f4041e21bfebe287bd96a39397683991",
+          "relative_path": "C453/session01/418618779_1_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "90e7837d3de1fe3de8203b30404614a0dd2963fa565a46de63ed422187b0c732",
+          "relative_path": "C453/session01/418618779_2_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4735981c7971eecd80383a44ebe7bd12d77a5ad2c1dd3ae9ff5dd8a29d118b66",
+          "relative_path": "C453/session01/418618779_3_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4925ed264c57f5e0ba0f52c40f6383e743d3fd2be3e6cf0be116ee0128cca36f",
+          "relative_path": "C453/session01/418618779_4_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0313486afa0b42ed7411f119599adcf2b5337032dcc06f633fc0c4afdb700061",
+          "relative_path": "C453/session01/418618779_5_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "8fd47b1ee029fa01009b87d36b69627af250704629db1529895e0076f9afb263",
+          "relative_path": "C453/session01/418618779_6_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "dae5e8e6c9207fad5098a5a6e8e15fb8fdc27e99f13d361255336a24acfb5801",
+          "relative_path": "C453/session01/418618779_7_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "50fed50e390a610aba685f185d60c73c1076fdfe96f2097e24f57841cb854e0d",
+          "relative_path": "C453/session01/418618779_8_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4fb4cd0ccdc9dad28a5dfec0b964d17b00e18d21bfe7b066153e64ffc448a347",
+          "relative_path": "C453/session01/418618779_9_1783474861.webp",
+          "source_label": "C453"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C448",
+        "C453"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "1b1d259f16ee70a03ab8456f639e3bd749f4ee5d39114bdf365141b20449a0fb",
+          "relative_path": "C448/session01/418618495_1_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cca2247b030583f246a8ffab251235eb07ca2808ea05c035b4f7aba17911fa94",
+          "relative_path": "C448/session01/418618495_2_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c13ed3d452352797229ffb42cc288f46d732a8405527a83777e272ea507ac32",
+          "relative_path": "C448/session01/418618495_3_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "86b5c8138500a03c4213dcd8f455b7455bcd432302c51f7f38a73308f6620734",
+          "relative_path": "C448/session01/418618495_4_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "540597fa458038a5c9e1c986770fad31bcb7e6db4fc626b413a6e46d58925e69",
+          "relative_path": "C448/session01/418618495_5_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c036b6233483d21a41363b04503090c02c16812cb74d10be377b3420afd96c7",
+          "relative_path": "C448/session01/418618495_6_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "d78aab49b607e62c2a89131fa4b8fab0feec901f4096db413fe184c0388ddaeb",
+          "relative_path": "C448/session01/418618495_9_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "c2e5b449b1a7694fee67bce5ec8f9e3f7e6a540cfa9d3a9cb342128dbbd12234",
+          "relative_path": "C454/session01/418618110_1_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d55e4d88cded68f192ca6a64501cb289b453500252feaa33d7aabee3ad532bb7",
+          "relative_path": "C454/session01/418618110_2_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "3b40435c18a1b631a6fbad9d9e34aa5347f0499c1e488f8280c9b2120ff0ecf9",
+          "relative_path": "C454/session01/418618110_3_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d72d374e54ea77066330fd46ee42d5d52820f54f61a595b776833f0c74001d6a",
+          "relative_path": "C454/session01/418618110_4_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0974cb2e3de35fcc5db1df2bca7ba55deda35faf2d828e58791db3eb05d9fc23",
+          "relative_path": "C454/session01/418618110_5_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "69ee93fc08a6d202fa7a4ac23c95c8711cd462abbc938b60f654af1716c65740",
+          "relative_path": "C454/session01/418618110_6_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "1d77d2c0d01b90c4af36293f1e5b951b316a171beaefa40120a17e13005ffb35",
+          "relative_path": "C454/session01/418618110_9_1783474563.webp",
+          "source_label": "C454"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C448",
+        "C454"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "1b1d259f16ee70a03ab8456f639e3bd749f4ee5d39114bdf365141b20449a0fb",
+          "relative_path": "C448/session01/418618495_1_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cca2247b030583f246a8ffab251235eb07ca2808ea05c035b4f7aba17911fa94",
+          "relative_path": "C448/session01/418618495_2_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c13ed3d452352797229ffb42cc288f46d732a8405527a83777e272ea507ac32",
+          "relative_path": "C448/session01/418618495_3_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "86b5c8138500a03c4213dcd8f455b7455bcd432302c51f7f38a73308f6620734",
+          "relative_path": "C448/session01/418618495_4_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "540597fa458038a5c9e1c986770fad31bcb7e6db4fc626b413a6e46d58925e69",
+          "relative_path": "C448/session01/418618495_5_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c036b6233483d21a41363b04503090c02c16812cb74d10be377b3420afd96c7",
+          "relative_path": "C448/session01/418618495_6_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "d78aab49b607e62c2a89131fa4b8fab0feec901f4096db413fe184c0388ddaeb",
+          "relative_path": "C448/session01/418618495_9_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "0306694e871db5c6c973765d5e8368ef6526ebf57f4707de112b9d34d2f7acd5",
+          "relative_path": "C459/session01/418617471_10_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "336bc6ae836050dd445e8e90b06a928455eaead8c3850e6f00d6a132aa2b7711",
+          "relative_path": "C459/session01/418617471_11_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "792a7eee819ef0eaa8578e721bddaf618bf9b3483e08bf2ec7ba72b375a3e4df",
+          "relative_path": "C459/session01/418617471_1_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "4ba794f92f43b45db2c0b44c4deb47f69c79a4fed01a0a1be7b0d5a7cf991d91",
+          "relative_path": "C459/session01/418617471_2_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "51a12f44ecfe800dcbf7a166d592c68a58fe73a75b787171806da51000c2ca0a",
+          "relative_path": "C459/session01/418617471_3_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "432e291d4e6fa591d964ba2f537a2466c1589bbc92119057f2fa4296244ec9f6",
+          "relative_path": "C459/session01/418617471_4_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "54007d171c3e47ef621673a859e24d3f423860a193fb7ef8dd7833fec5c98095",
+          "relative_path": "C459/session01/418617471_5_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "ad04c7dc517b6beef8232d441dd63c9d85f1df5eb09a8439c997b55f0ac5b07b",
+          "relative_path": "C459/session01/418617471_6_1783474303.webp",
+          "source_label": "C459"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C448",
+        "C459"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cea98f32b250112219d099c067ce241e4af1f52275a9292b69b1593ebb06a45c",
+          "relative_path": "C452/session01/418619061_10_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c7e81e984a4d39f26a95c7ab725639577e9acbbfee4ca085e3cd390c5506440b",
+          "relative_path": "C452/session01/418619061_1_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "88b01bd8a45d594ed7ae875df61b25923ce51db612a193507bbbdaaa010aeca7",
+          "relative_path": "C452/session01/418619061_2_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "32f45e5a714838b3b85f1ac7861bad6ad17b2fb30740d646d639284e91209cd2",
+          "relative_path": "C452/session01/418619061_3_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "800e9e89914b9dee4b6a92950ffbd82f21b360c7a7fe33f39b1f76f166936ed4",
+          "relative_path": "C452/session01/418619061_4_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "78f12dbcd6bd84c60b09dbd0a1e418d074ab3943f40f64d28977ecae85dd6c39",
+          "relative_path": "C452/session01/418619061_5_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "1c5f50ff1ad85501d5edff3da3b212a47d80f5a9b020e57a2872d8bbf6e757ce",
+          "relative_path": "C452/session01/418619061_6_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "a931da64f74b04fb6726d4c202264513927146f738f438921a4f60ea8aadb6d7",
+          "relative_path": "C452/session01/418619061_8_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "31789e9a5c6104ec331d1c32d72480e12071b94dd100b0623313afe0ebadd5e3",
+          "relative_path": "C452/session01/418619061_9_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "7f7002ec3c49494a97b2713b47541c64f4041e21bfebe287bd96a39397683991",
+          "relative_path": "C453/session01/418618779_1_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "90e7837d3de1fe3de8203b30404614a0dd2963fa565a46de63ed422187b0c732",
+          "relative_path": "C453/session01/418618779_2_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4735981c7971eecd80383a44ebe7bd12d77a5ad2c1dd3ae9ff5dd8a29d118b66",
+          "relative_path": "C453/session01/418618779_3_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4925ed264c57f5e0ba0f52c40f6383e743d3fd2be3e6cf0be116ee0128cca36f",
+          "relative_path": "C453/session01/418618779_4_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0313486afa0b42ed7411f119599adcf2b5337032dcc06f633fc0c4afdb700061",
+          "relative_path": "C453/session01/418618779_5_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "8fd47b1ee029fa01009b87d36b69627af250704629db1529895e0076f9afb263",
+          "relative_path": "C453/session01/418618779_6_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "dae5e8e6c9207fad5098a5a6e8e15fb8fdc27e99f13d361255336a24acfb5801",
+          "relative_path": "C453/session01/418618779_7_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "50fed50e390a610aba685f185d60c73c1076fdfe96f2097e24f57841cb854e0d",
+          "relative_path": "C453/session01/418618779_8_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4fb4cd0ccdc9dad28a5dfec0b964d17b00e18d21bfe7b066153e64ffc448a347",
+          "relative_path": "C453/session01/418618779_9_1783474861.webp",
+          "source_label": "C453"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C452",
+        "C453"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cea98f32b250112219d099c067ce241e4af1f52275a9292b69b1593ebb06a45c",
+          "relative_path": "C452/session01/418619061_10_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c7e81e984a4d39f26a95c7ab725639577e9acbbfee4ca085e3cd390c5506440b",
+          "relative_path": "C452/session01/418619061_1_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "88b01bd8a45d594ed7ae875df61b25923ce51db612a193507bbbdaaa010aeca7",
+          "relative_path": "C452/session01/418619061_2_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "32f45e5a714838b3b85f1ac7861bad6ad17b2fb30740d646d639284e91209cd2",
+          "relative_path": "C452/session01/418619061_3_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "800e9e89914b9dee4b6a92950ffbd82f21b360c7a7fe33f39b1f76f166936ed4",
+          "relative_path": "C452/session01/418619061_4_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "78f12dbcd6bd84c60b09dbd0a1e418d074ab3943f40f64d28977ecae85dd6c39",
+          "relative_path": "C452/session01/418619061_5_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "1c5f50ff1ad85501d5edff3da3b212a47d80f5a9b020e57a2872d8bbf6e757ce",
+          "relative_path": "C452/session01/418619061_6_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "a931da64f74b04fb6726d4c202264513927146f738f438921a4f60ea8aadb6d7",
+          "relative_path": "C452/session01/418619061_8_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "31789e9a5c6104ec331d1c32d72480e12071b94dd100b0623313afe0ebadd5e3",
+          "relative_path": "C452/session01/418619061_9_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c2e5b449b1a7694fee67bce5ec8f9e3f7e6a540cfa9d3a9cb342128dbbd12234",
+          "relative_path": "C454/session01/418618110_1_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d55e4d88cded68f192ca6a64501cb289b453500252feaa33d7aabee3ad532bb7",
+          "relative_path": "C454/session01/418618110_2_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "3b40435c18a1b631a6fbad9d9e34aa5347f0499c1e488f8280c9b2120ff0ecf9",
+          "relative_path": "C454/session01/418618110_3_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d72d374e54ea77066330fd46ee42d5d52820f54f61a595b776833f0c74001d6a",
+          "relative_path": "C454/session01/418618110_4_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0974cb2e3de35fcc5db1df2bca7ba55deda35faf2d828e58791db3eb05d9fc23",
+          "relative_path": "C454/session01/418618110_5_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "69ee93fc08a6d202fa7a4ac23c95c8711cd462abbc938b60f654af1716c65740",
+          "relative_path": "C454/session01/418618110_6_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "1d77d2c0d01b90c4af36293f1e5b951b316a171beaefa40120a17e13005ffb35",
+          "relative_path": "C454/session01/418618110_9_1783474563.webp",
+          "source_label": "C454"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C452",
+        "C454"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "cea98f32b250112219d099c067ce241e4af1f52275a9292b69b1593ebb06a45c",
+          "relative_path": "C452/session01/418619061_10_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c7e81e984a4d39f26a95c7ab725639577e9acbbfee4ca085e3cd390c5506440b",
+          "relative_path": "C452/session01/418619061_1_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "88b01bd8a45d594ed7ae875df61b25923ce51db612a193507bbbdaaa010aeca7",
+          "relative_path": "C452/session01/418619061_2_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "32f45e5a714838b3b85f1ac7861bad6ad17b2fb30740d646d639284e91209cd2",
+          "relative_path": "C452/session01/418619061_3_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "800e9e89914b9dee4b6a92950ffbd82f21b360c7a7fe33f39b1f76f166936ed4",
+          "relative_path": "C452/session01/418619061_4_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "78f12dbcd6bd84c60b09dbd0a1e418d074ab3943f40f64d28977ecae85dd6c39",
+          "relative_path": "C452/session01/418619061_5_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "1c5f50ff1ad85501d5edff3da3b212a47d80f5a9b020e57a2872d8bbf6e757ce",
+          "relative_path": "C452/session01/418619061_6_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "a931da64f74b04fb6726d4c202264513927146f738f438921a4f60ea8aadb6d7",
+          "relative_path": "C452/session01/418619061_8_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "31789e9a5c6104ec331d1c32d72480e12071b94dd100b0623313afe0ebadd5e3",
+          "relative_path": "C452/session01/418619061_9_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "0306694e871db5c6c973765d5e8368ef6526ebf57f4707de112b9d34d2f7acd5",
+          "relative_path": "C459/session01/418617471_10_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "336bc6ae836050dd445e8e90b06a928455eaead8c3850e6f00d6a132aa2b7711",
+          "relative_path": "C459/session01/418617471_11_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "792a7eee819ef0eaa8578e721bddaf618bf9b3483e08bf2ec7ba72b375a3e4df",
+          "relative_path": "C459/session01/418617471_1_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "4ba794f92f43b45db2c0b44c4deb47f69c79a4fed01a0a1be7b0d5a7cf991d91",
+          "relative_path": "C459/session01/418617471_2_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "51a12f44ecfe800dcbf7a166d592c68a58fe73a75b787171806da51000c2ca0a",
+          "relative_path": "C459/session01/418617471_3_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "432e291d4e6fa591d964ba2f537a2466c1589bbc92119057f2fa4296244ec9f6",
+          "relative_path": "C459/session01/418617471_4_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "54007d171c3e47ef621673a859e24d3f423860a193fb7ef8dd7833fec5c98095",
+          "relative_path": "C459/session01/418617471_5_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "ad04c7dc517b6beef8232d441dd63c9d85f1df5eb09a8439c997b55f0ac5b07b",
+          "relative_path": "C459/session01/418617471_6_1783474303.webp",
+          "source_label": "C459"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C452",
+        "C459"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "7f7002ec3c49494a97b2713b47541c64f4041e21bfebe287bd96a39397683991",
+          "relative_path": "C453/session01/418618779_1_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "90e7837d3de1fe3de8203b30404614a0dd2963fa565a46de63ed422187b0c732",
+          "relative_path": "C453/session01/418618779_2_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4735981c7971eecd80383a44ebe7bd12d77a5ad2c1dd3ae9ff5dd8a29d118b66",
+          "relative_path": "C453/session01/418618779_3_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4925ed264c57f5e0ba0f52c40f6383e743d3fd2be3e6cf0be116ee0128cca36f",
+          "relative_path": "C453/session01/418618779_4_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0313486afa0b42ed7411f119599adcf2b5337032dcc06f633fc0c4afdb700061",
+          "relative_path": "C453/session01/418618779_5_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "8fd47b1ee029fa01009b87d36b69627af250704629db1529895e0076f9afb263",
+          "relative_path": "C453/session01/418618779_6_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "dae5e8e6c9207fad5098a5a6e8e15fb8fdc27e99f13d361255336a24acfb5801",
+          "relative_path": "C453/session01/418618779_7_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "50fed50e390a610aba685f185d60c73c1076fdfe96f2097e24f57841cb854e0d",
+          "relative_path": "C453/session01/418618779_8_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4fb4cd0ccdc9dad28a5dfec0b964d17b00e18d21bfe7b066153e64ffc448a347",
+          "relative_path": "C453/session01/418618779_9_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "c2e5b449b1a7694fee67bce5ec8f9e3f7e6a540cfa9d3a9cb342128dbbd12234",
+          "relative_path": "C454/session01/418618110_1_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d55e4d88cded68f192ca6a64501cb289b453500252feaa33d7aabee3ad532bb7",
+          "relative_path": "C454/session01/418618110_2_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "3b40435c18a1b631a6fbad9d9e34aa5347f0499c1e488f8280c9b2120ff0ecf9",
+          "relative_path": "C454/session01/418618110_3_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d72d374e54ea77066330fd46ee42d5d52820f54f61a595b776833f0c74001d6a",
+          "relative_path": "C454/session01/418618110_4_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0974cb2e3de35fcc5db1df2bca7ba55deda35faf2d828e58791db3eb05d9fc23",
+          "relative_path": "C454/session01/418618110_5_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "69ee93fc08a6d202fa7a4ac23c95c8711cd462abbc938b60f654af1716c65740",
+          "relative_path": "C454/session01/418618110_6_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "1d77d2c0d01b90c4af36293f1e5b951b316a171beaefa40120a17e13005ffb35",
+          "relative_path": "C454/session01/418618110_9_1783474563.webp",
+          "source_label": "C454"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C453",
+        "C454"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "7f7002ec3c49494a97b2713b47541c64f4041e21bfebe287bd96a39397683991",
+          "relative_path": "C453/session01/418618779_1_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "90e7837d3de1fe3de8203b30404614a0dd2963fa565a46de63ed422187b0c732",
+          "relative_path": "C453/session01/418618779_2_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4735981c7971eecd80383a44ebe7bd12d77a5ad2c1dd3ae9ff5dd8a29d118b66",
+          "relative_path": "C453/session01/418618779_3_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4925ed264c57f5e0ba0f52c40f6383e743d3fd2be3e6cf0be116ee0128cca36f",
+          "relative_path": "C453/session01/418618779_4_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0313486afa0b42ed7411f119599adcf2b5337032dcc06f633fc0c4afdb700061",
+          "relative_path": "C453/session01/418618779_5_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "8fd47b1ee029fa01009b87d36b69627af250704629db1529895e0076f9afb263",
+          "relative_path": "C453/session01/418618779_6_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "dae5e8e6c9207fad5098a5a6e8e15fb8fdc27e99f13d361255336a24acfb5801",
+          "relative_path": "C453/session01/418618779_7_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "50fed50e390a610aba685f185d60c73c1076fdfe96f2097e24f57841cb854e0d",
+          "relative_path": "C453/session01/418618779_8_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4fb4cd0ccdc9dad28a5dfec0b964d17b00e18d21bfe7b066153e64ffc448a347",
+          "relative_path": "C453/session01/418618779_9_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0306694e871db5c6c973765d5e8368ef6526ebf57f4707de112b9d34d2f7acd5",
+          "relative_path": "C459/session01/418617471_10_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "336bc6ae836050dd445e8e90b06a928455eaead8c3850e6f00d6a132aa2b7711",
+          "relative_path": "C459/session01/418617471_11_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "792a7eee819ef0eaa8578e721bddaf618bf9b3483e08bf2ec7ba72b375a3e4df",
+          "relative_path": "C459/session01/418617471_1_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "4ba794f92f43b45db2c0b44c4deb47f69c79a4fed01a0a1be7b0d5a7cf991d91",
+          "relative_path": "C459/session01/418617471_2_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "51a12f44ecfe800dcbf7a166d592c68a58fe73a75b787171806da51000c2ca0a",
+          "relative_path": "C459/session01/418617471_3_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "432e291d4e6fa591d964ba2f537a2466c1589bbc92119057f2fa4296244ec9f6",
+          "relative_path": "C459/session01/418617471_4_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "54007d171c3e47ef621673a859e24d3f423860a193fb7ef8dd7833fec5c98095",
+          "relative_path": "C459/session01/418617471_5_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "ad04c7dc517b6beef8232d441dd63c9d85f1df5eb09a8439c997b55f0ac5b07b",
+          "relative_path": "C459/session01/418617471_6_1783474303.webp",
+          "source_label": "C459"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C453",
+        "C459"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "3번도 2번과 마찬가지로 배경만 같은것",
+      "identity_relation": "confirmed_distinct",
+      "members": [
+        {
+          "raw_sha256": "c2e5b449b1a7694fee67bce5ec8f9e3f7e6a540cfa9d3a9cb342128dbbd12234",
+          "relative_path": "C454/session01/418618110_1_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d55e4d88cded68f192ca6a64501cb289b453500252feaa33d7aabee3ad532bb7",
+          "relative_path": "C454/session01/418618110_2_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "3b40435c18a1b631a6fbad9d9e34aa5347f0499c1e488f8280c9b2120ff0ecf9",
+          "relative_path": "C454/session01/418618110_3_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d72d374e54ea77066330fd46ee42d5d52820f54f61a595b776833f0c74001d6a",
+          "relative_path": "C454/session01/418618110_4_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0974cb2e3de35fcc5db1df2bca7ba55deda35faf2d828e58791db3eb05d9fc23",
+          "relative_path": "C454/session01/418618110_5_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "69ee93fc08a6d202fa7a4ac23c95c8711cd462abbc938b60f654af1716c65740",
+          "relative_path": "C454/session01/418618110_6_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "1d77d2c0d01b90c4af36293f1e5b951b316a171beaefa40120a17e13005ffb35",
+          "relative_path": "C454/session01/418618110_9_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0306694e871db5c6c973765d5e8368ef6526ebf57f4707de112b9d34d2f7acd5",
+          "relative_path": "C459/session01/418617471_10_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "336bc6ae836050dd445e8e90b06a928455eaead8c3850e6f00d6a132aa2b7711",
+          "relative_path": "C459/session01/418617471_11_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "792a7eee819ef0eaa8578e721bddaf618bf9b3483e08bf2ec7ba72b375a3e4df",
+          "relative_path": "C459/session01/418617471_1_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "4ba794f92f43b45db2c0b44c4deb47f69c79a4fed01a0a1be7b0d5a7cf991d91",
+          "relative_path": "C459/session01/418617471_2_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "51a12f44ecfe800dcbf7a166d592c68a58fe73a75b787171806da51000c2ca0a",
+          "relative_path": "C459/session01/418617471_3_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "432e291d4e6fa591d964ba2f537a2466c1589bbc92119057f2fa4296244ec9f6",
+          "relative_path": "C459/session01/418617471_4_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "54007d171c3e47ef621673a859e24d3f423860a193fb7ef8dd7833fec5c98095",
+          "relative_path": "C459/session01/418617471_5_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "ad04c7dc517b6beef8232d441dd63c9d85f1df5eb09a8439c997b55f0ac5b07b",
+          "relative_path": "C459/session01/418617471_6_1783474303.webp",
+          "source_label": "C459"
+        }
+      ],
+      "product_relation": "unknown",
+      "reviewed_date_seoul": "2026-11-18",
+      "reviewer": "user",
+      "scope": "different_physical_items_only_not_source_independence_or_AI_status",
+      "shared_background_user_confirmed": true,
+      "source_labels": [
+        "C454",
+        "C459"
+      ],
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "recovery/2026-11-05/phase2-replay-v1/phase2/review_inputs/pair_reviews.csv",
+      "identity_relation": "confirmed_distinct",
+      "source_labels": [
+        "C103",
+        "C98"
+      ],
+      "source_relation": "unknown"
+    }
+  ],
+  "historical_pair_reviews_preserved": [
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: not_duplicate. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기. | 별도 실물 관계 답변 사용자 원문: 서로 다른 실물로 확인. C98/C103은 서로 다른 물리적 캐리어로 확인. 제품 모델/출처 유형/verified_physical 상태로 자동 승격하지 않음. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684.",
+      "identity_relation": "confirmed_distinct",
+      "image_relation": "not_duplicate",
+      "left_path": "C103/session01/442881320_2_1793343416.webp",
+      "left_sha256": "a9b7f46a2427817f887c209d61b3a21a3214e0893649a0290bdbb152bcfda9cd",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C98/session01/443373071_2_1793013184.webp",
+      "right_sha256": "4ad7f4b23c14aa8a69189b66c61f1e883376c120171aa1eaeff6a99a23a81f42",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C146/session01/282197075_1_1762836992.webp",
+      "left_sha256": "50f5eb872b1ef36fafecbf0b4d73af4471bbc8a107e69131e30217ca63da1881",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C146/session01/282197075_4_1762836992.webp",
+      "right_sha256": "e8e1f90c4d95e60397092bd7a1e7ea084e256278ca22c02965ee68e6b7e13cbb",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C155/session01/377536969_1_1776522008 오후 3.19.14.webp",
+      "left_sha256": "7e2a2f1f1a8924013348eaeae854894cdfa061d6c5ae89c574391493152a0687",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C155/session01/377536969_2_1776522008 오후 3.19.14.webp",
+      "right_sha256": "7163c3e3a24be1a815cc6a1279d3f02019b0572e1bb3ee3d0e7f75e08dd91792",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C28/session01/CleanShot 2026-11-02 at 10.27.31@2x.png",
+      "left_sha256": "9d97266618e7a447ff37161a346448686623aa2219e9de64aebd8bbc9377766b",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C28/session01/CleanShot 2026-11-02 at 10.28.23@2x.png",
+      "right_sha256": "83bbc166013ecfab4b55c745e39238b03fcbc5e084b89fa8f658b2f012945dd7",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C31/session01/CleanShot 2026-11-02 at 10.46.27@2x.png",
+      "left_sha256": "c0a488424af1df8d6ed52e4125474688ff75b1e3af8c0b40d1e9be1d0d2430bc",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C31/session01/CleanShot 2026-11-02 at 10.46.37@2x.png",
+      "right_sha256": "5f540c7289a0eaee03a818591c4af5609fbe82c5cc3fad1c3fcae35e53829e17",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C37/session01/CleanShot 2026-11-02 at 10.58.06@2x.png",
+      "left_sha256": "7623f43b3f3e45ec01ffcf6bac7187620f770a512ecfd5a9c1db00c692a0ba64",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C37/session01/CleanShot 2026-11-02 at 10.58.15@2x.png",
+      "right_sha256": "32a7286ab0016e48a1e0d6befb8b675fa68e3b68cadad01b8c0bd593a6c5f90a",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C74/session01/428439576_1_1788416420.webp",
+      "left_sha256": "f31a4fa0d5804c6d32f5946163862b9c48e6ca4ab8223ac884d42fb054ddad3f",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C74/session01/428439576_3_1788416420.webp",
+      "right_sha256": "8334fa0051beec5ca5fd619cc5055ee77814d63e4bde69312b577a847440b661",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C80/session01/415700671_1_1782701887.webp",
+      "left_sha256": "29dc27983bdc618514fc7caaf4b9b9c08a5d33937b7dd8b63b818840c139c83a",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C80/session01/415700671_4_1782701887.webp",
+      "right_sha256": "f680cdfab1b2933723646f884d1061696d1ae9cc944b55f60973462830b04ce9",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C80/session01/415700671_2_1782701887.webp",
+      "left_sha256": "836aa13419b839abe0a069c8ce112536a1c47d9ade5814c694e75299265c04ab",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C80/session01/415700671_4_1782701887.webp",
+      "right_sha256": "f680cdfab1b2933723646f884d1061696d1ae9cc944b55f60973462830b04ce9",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C82/session01/394883783_2_1773378190.webp",
+      "left_sha256": "fe738a3cc0640a59d3833c56c6131e7d82e35c99c28699e3d7256c42d7838b45",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C82/session01/394883783_4_1773378190.webp",
+      "right_sha256": "b70ccb1ed3cac867b1af1aa9e5d82bc9b7fecdb74884ec6115b2b1e7e95de9a5",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: different_view. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "different_view",
+      "left_path": "C83/session01/394857630_2_1773367212.webp",
+      "left_sha256": "ced20cc8aa1f205ed811b88664cd563eaa454b513e1a666e0a5021491424ae49",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C83/session01/394857630_4_1773367212.webp",
+      "right_sha256": "ccac409da49faebddb5c4d199c444d53d2be8633a71e85b935c63db085c6fdcb",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C94/session01/443525218_1_1793078464.webp",
+      "left_sha256": "e205b0008cb2b2b8ddd7f783083774a3028d247896f99ff65f26405a99e1d366",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C94/session01/443525218_2_1793078464.webp",
+      "right_sha256": "cac6207f1098f84b74cf4c948cd15ad39cc0383b59378ed1e57aee61b11e408f",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 확인: C15의 두 세션은 같은 물리적 캐리어. 출처 및 실사 여부 승인은 아님.",
+      "identity_relation": "confirmed_same",
+      "image_relation": "unreviewed",
+      "left_path": "C15/session01/캐리어14_블랙_영상크롭_test4_정면+측면+상단_01.jpg",
+      "left_sha256": "5cb2800a920339c1b0165e3970920eec0d7c3329b208e3bf455a2f03ca552fe7",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C15/session02/캐리어15_블랙_영상크롭_test5_정면+측면_01.jpg",
+      "right_sha256": "7c17900a591f7e81485316ddf59306a4f0a59ec5aa29dff676387fabca92ad9f",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 같은제조사의 같은모델인데 실사용자가 달라. 다른 사용자의 동종 모델 실물 관계로 기록; 실사 출처 승인은 아님.",
+      "identity_relation": "confirmed_distinct",
+      "image_relation": "unreviewed",
+      "left_path": "C170/session01/439662173_1_1791852043.webp",
+      "left_sha256": "bf48f6b89fb2a192524d4a675e4a503ddeea672a1fa314ea2781dc1950af969e",
+      "product_relation": "same",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C171/session01/360238468_1_1792380122.webp",
+      "right_sha256": "27b9291bf1488bdac9b2094410fa59d42367fd3528fcdf80c735dbf7ab8f880a",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C40/session01/CleanShot 2026-11-02 at 11.01.13@2x.png",
+      "left_sha256": "de29d3553d3accc22f42f7c831d73c8d2a4779c9dafceaf01af25be88b08baf7",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C40/session01/CleanShot 2026-11-02 at 11.01.17@2x.png",
+      "right_sha256": "8a5becc363d5db531edf41e7d71c8d58c342165eee9e4614d16a1bb06acfbf58",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C46/session01/CleanShot 2026-11-02 at 11.13.08@2x.png",
+      "left_sha256": "e728c71eb156a89858ef1f4b7a97233c0355e66e728bc2f32464bf9a110a33f4",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C46/session01/CleanShot 2026-11-02 at 11.13.17@2x.png",
+      "right_sha256": "0a8a8ba03855ff2977710fddcd83342600d249e752f2aa857c6f539149fdc1fd",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C81/session01/402879620_1_1776666453.webp",
+      "left_sha256": "216446c94c0dcba79eec1e0f6e6750ad68469aeeb46b5dca4b67c4d945da75c3",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C81/session01/402879620_5_1776666453.webp",
+      "right_sha256": "c24cb79c151ed5dcf1674653aa0bbe2328b88c6bc7ce1e93be23b9af0a56bf1e",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C99/session01/443035886_1_1793536760.webp",
+      "left_sha256": "ed9daf6df609dbd68c75e1be900435f68a805e0f7d3d349636f4d4547e8823a7",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C99/session01/443035886_7_1793536760.webp",
+      "right_sha256": "409d705f5921f528da5469be7d66697bc289b0f82a168737ce9b18731d20e261",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C99/session01/443035886_1_1793536760.webp",
+      "left_sha256": "ed9daf6df609dbd68c75e1be900435f68a805e0f7d3d349636f4d4547e8823a7",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C99/session01/443035886_8_1793536760.webp",
+      "right_sha256": "ba49fd3bb2d219da313af7257f3b368825861987a1ba4d97faaf945b69e045be",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C99/session01/443035886_7_1793536760.webp",
+      "left_sha256": "409d705f5921f528da5469be7d66697bc289b0f82a168737ce9b18731d20e261",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C99/session01/443035886_8_1793536760.webp",
+      "right_sha256": "ba49fd3bb2d219da313af7257f3b368825861987a1ba4d97faaf945b69e045be",
+      "source_relation": "unknown"
+    },
+    {
+      "evidence": "사용자 원문: 권고안 전체 적용. 권고안 SHA 2df26fccb9708d9d91c001c20ae29a5288188657a4e3767984295ca00c9cd684. 사진 관계만 승인: repeated. 반복 확정 그룹은 기존 코드의 경로 사전순 첫 사진만 대표로 사용. 의미 있는 시점/표현 차이는 유지. C98/C103 실물 관계는 별도 응답 대기.",
+      "identity_relation": "unreviewed",
+      "image_relation": "repeated",
+      "left_path": "C156/session01/431089377_1_1792440730.webp",
+      "left_sha256": "75f0815ac67e6e332822e855e259a5366fbb2ce48b24692baf9ad92aebc1f0e5",
+      "product_relation": "unknown",
+      "reviewed_at": "2026-11-02",
+      "reviewer": "사용자(현재 대화 확인)",
+      "right_path": "C156/session01/431089377_2_1792440730.webp",
+      "right_sha256": "6f20f8f615be659976b9945a1acdd0aa7d8d2e4e7ff5800971a7a0740ed34535",
+      "source_relation": "unknown"
+    }
+  ],
+  "historical_pair_reviews_sha256": "fd431a6556c51695b2270588f3df6972fc4d420e087f2f11ee774ce5d716e4fc",
+  "leakage_groups": [
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "confirmed-distinct-source-guard-C246-C268",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C246",
+        "C268"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "confirmed-distinct-source-guard-C291-C292",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C291",
+        "C292"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "shared-listing-prefix-C446-C447",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C446",
+        "C447"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "historical-development-background-C36-C381",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C36",
+        "C381"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "pastel-display-family",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C62",
+        "C421",
+        "C422",
+        "C430",
+        "C431",
+        "C432",
+        "C433"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/cross-id-similarity-review.json+visual-a.json+visual-b.json",
+      "group_id": "tumi-retail-red-mat",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_product_candidate",
+      "source_labels": [
+        "C448",
+        "C452",
+        "C453",
+        "C454",
+        "C459"
+      ],
+      "source_relation": "unknown_not_confirmed_independent_or_shared"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/visual-a.json+visual-b.json",
+      "evidence_paths": [
+        "C291/session01/1e21b76a-151e-4142-b2fb-e2458b46057b.webp",
+        "C291/session01/40ac52cf-f11f-45f3-8d9d-c6dcd53ebb9d.webp",
+        "C291/session01/7f240ef3-a2b7-40ab-84e0-d24bbe406546.webp",
+        "C291/session01/7fd3a549-ec3f-48b3-ba86-ccc806b54214.webp",
+        "C291/session01/82b38065-0e3e-4084-b12a-6f8cb899622e.webp",
+        "C291/session01/b83bd599-9df0-4b54-a1ae-63fba77ce044.webp",
+        "C292/session01/02ebdbae-fd54-4082-86ad-754c215200b7.webp",
+        "C292/session01/4e957202-0f83-42ab-9be0-b87c659e94c8.webp",
+        "C292/session01/5f8aa17c-b029-436d-afa2-8b7fabfa202f.webp",
+        "C292/session01/884209d3-95df-4820-826d-217d112d8e95.webp",
+        "C292/session01/b4a2d8b3-598a-46f9-8cd8-831ff7597e38.webp"
+      ],
+      "group_id": "explicit-visual:C291:C292",
+      "identity_relation": "confirmed_distinct",
+      "kind": "explicit_visual_related_labels",
+      "source_labels": [
+        "C291",
+        "C292"
+      ],
+      "source_relation": "unverified_conservative_guard"
+    },
+    {
+      "disposition": "same_partition_and_same_eval_known_unknown_status",
+      "evidence": "audits/2026-11-18/visual-a.json+visual-b.json",
+      "evidence_paths": [
+        "C421/session01/1791867138984mne_XKrhi.webp",
+        "C421/session01/1791867139096gVy_mlx26.webp",
+        "C421/session01/1791867139190Xfr_Bmled.webp",
+        "C421/session01/1791867139294Gfx_oGEVi.webp",
+        "C422/session01/1790139581254YNX_dyGFl.webp",
+        "C422/session01/1790139581344PmF_EfFk5.webp",
+        "C422/session01/1790139581444mq7_Rcz8h.webp",
+        "C422/session01/1790139581553oVJ_3CAnv.webp"
+      ],
+      "group_id": "explicit-visual:C421:C422:C432:C433",
+      "identity_relation": "confirmed_distinct",
+      "kind": "explicit_visual_related_labels",
+      "source_labels": [
+        "C421",
+        "C422",
+        "C432",
+        "C433"
+      ],
+      "source_relation": "unverified_conservative_guard"
+    },
+    {
+      "disposition": "same_partition",
+      "evidence": "recovery/2026-11-05/phase2-replay-v1/phase2/graph_groups.json",
+      "group_id": "historical:leakage:a42f767f65d49d95",
+      "identity_relation": "historical_contract",
+      "kind": "historical_leakage_component",
+      "source_labels": [
+        "C170",
+        "C171"
+      ],
+      "source_relation": "historical_contract"
+    },
+    {
+      "disposition": "same_partition",
+      "evidence": "recovery/2026-11-05/phase2-replay-v1/phase2/review_inputs/pair_reviews.csv",
+      "group_id": "historical-distinct-source-guard-C98-C103",
+      "identity_relation": "confirmed_distinct",
+      "kind": "conservative_source_guard",
+      "source_labels": [
+        "C98",
+        "C103"
+      ],
+      "source_relation": "unknown"
+    }
+  ],
+  "physical_identity_merges": [],
+  "proxy_positive_semantics": "same curated folder and distinct conservative view groups; not verified physical same-instance",
+  "same_source_group_does_not_mean_same_identity_or_positive": true,
+  "schema": "carrier-v2-curation-relations-v1",
+  "source_guard_scope": "all_known_filename_visual_phash_and_historical_candidate_relations; unknown internet provenance is not verified",
+  "source_independence_verified": false,
+  "uncertain_identity_pairs": [],
+  "unresolved_physical_relation_groups_train_only": []
+}

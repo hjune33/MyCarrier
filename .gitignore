@@ -53,6 +53,8 @@ secrets/
 *.[wW][eE][bB][pP]
 *.[hH][eE][iI][cC]
 *.[hH][eE][iI][fF]
+*.[aA][vV][iI][fF]
+*.[mM][pP][oO]
 *.[cC][kK][pP][tT]
 *.bin
 *.onnx

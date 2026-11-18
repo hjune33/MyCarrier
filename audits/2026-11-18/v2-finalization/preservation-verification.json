@@ -1,0 +1,20 @@
+{
+  "schema": "carrier-v2-final-preservation-v1",
+  "base_commit": "c47b00fd17ff47ab8c8ec4cf5915a1b59cb21257",
+  "previously_tracked_files": 501,
+  "previously_tracked_byte_identical_files": 498,
+  "intentional_changed_files": [
+    ".gitignore",
+    "AGENTS.md",
+    "projects.md"
+  ],
+  "projects_original_prefix_unchanged": true,
+  "agents_original_prefix_unchanged": true,
+  "old_training_evaluation_protocol_or_result_files_changed": [],
+  "original_image_count": 2539,
+  "original_raw_sha256_mismatches": [],
+  "all_original_images_remain_read_only": true,
+  "original_inventory_sha256": "c3c9eaf62748cb98f6d96e8eb5ed565b854e00d16d2bb7b9f900693ba9f7c864",
+  "training_executed": false,
+  "new_test_inference_executed": false
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "carrier-v2-independent-final-lock-review-v1",
+  "lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "bundle_file_count": 18,
+  "external_file_count": 16,
+  "dataset_sha256": "65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c",
+  "protocol_sha256": "ca75f36df24e52e53bdb6dd1a4e69308602e302bc28de55d998d6d7d3b4d0a21",
+  "loader_metadata_validation": {
+    "partition_counts": {
+      "train": {
+        "ids": 254,
+        "images": 1254,
+        "known_ids": 0,
+        "unknown_ids": 0,
+        "gallery": 0,
+        "query_known": 0,
+        "query_unknown": 0,
+        "train": 1254
+      },
+      "validation": {
+        "ids": 81,
+        "images": 282,
+        "known_ids": 64,
+        "unknown_ids": 17,
+        "gallery": 64,
+        "query_known": 158,
+        "query_unknown": 60,
+        "train": 0
+      },
+      "test": {
+        "ids": 81,
+        "images": 289,
+        "known_ids": 64,
+        "unknown_ids": 17,
+        "gallery": 64,
+        "query_known": 166,
+        "query_unknown": 59,
+        "train": 0
+      }
+    },
+    "images": 1825,
+    "ids": 416,
+    "uncertain_pair_count": 0,
+    "new_test_inference_executed": false
+  },
+  "independent_candidate_membership_unchanged": true,
+  "all_bundle_and_external_hashes_match": true,
+  "raw_bytes2539_independently_verified_in_candidate_review": true,
+  "errors": [],
+  "passed": true,
+  "model_inference_executed": false,
+  "training_executed": false,
+  "new_test_inference_executed": false,
+  "actual_decoder_verification_performed_by_this_review": false,
+  "actual_decoder_verification_status": "root runs and records full decoder readback separately; this receipt validates locked metadata only"
+}

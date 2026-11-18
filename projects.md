@@ -537,3 +537,22 @@ Drive목록2539장/516ID/780449685bytes를 모두별도읽기전용미러로수�
 결과: [검수/준비보고서](docs/dataset_audit_and_local_preparation_2026-11-18.md), [사용자검수CSV](audits/2026-11-18/user-review-queue.csv), [v2분할안](docs/v2_split_proposal_2026-11-18.md), [자원이론비교](docs/local_finetuning_feasibility_2026-11-18.md). 큰원본·516contactsheet·신규시각증거는Git밖의검수mirror/run폴더에있고작은증거/해시/CSV만Git에반영한다. 전체원본앨범의기대업로드파일명세는없어현재Drive목록전수확인과원래업로드의도완전성은구분한다. 다음은검수표의라벨·출처·관계와실물3개매핑확인후v2프로토콜을승인하는것이며, 실제학습은별도작업이다.
 
 검수결과GitHub반영확인: payload commit `febf2b77cdc530a3b485e114c2a858fc6b83be16`를 기존 `codex/head-only-finetuning-20261105`에 Push했다. git ls-remote와GitHub connector branch조회SHA가모두일치했고main은d8f1ab5그대로다. 원본/가중치/배열/시트사진은Git에포함하지않았으며7번실측제외·실제학습미실행상태를보존했다. 후속상태기록커밋은과학적결과를변경하지않는다.
+
+
+## 2026-11-18 — Proxy v2 데이터셋 확정·사용자 관계 정정
+
+**상태: 별도 v2 고정 분할·로더·실제 미디어 검증 완료. 모델 학습·Threshold 튜닝·새 Test 추론 미실행. GitHub Push는 아래 후속 원격 검증 전까지 미확인이다.**
+
+사용자 확인으로 C246/C268, C291/C292, C446/C447과 C36/C381, pastel7개 중앙 대상, TUMI5개 중앙 대상이 각각 서로 다른 실물임을 반영했다. 신규35쌍+과거C98/C103 1쌍이고 미해결 관계 질문0/기존32쌍 마스크해제다. 같은 배경 확인을 촬영자·판매자·원출처 독립성으로 확대하지 않았다. C435는 “흰색이없어 / 전부 같은 캐리어사진 / 케이스를 씌운것도 없어”라는 사용자 정정을 적용해 이전 흰색 별도 실물·커버 추정을 철회했다. 콜라주2장 제외는 유지하고7장만Train에복구했다. 기존시각검수원문은보존했다.
+
+원본516ID·2539장에서 별도 Proxy v2 **416ID·1825장**을고정했다. **Train254ID·1254장 / Validation81ID·282장 / Test81ID·289장**이다. Train은기존개발97ID·497채택사진+신규157ID·757장이다. 두평가분할은모두신규ID이고 각각Known64/Unknown17이다. Validation G64/KQ158/UQ60, Test G64/KQ166/UQ59다. 기존Phase5Test24ID전체130장+C09/C10 10장=26ID·140장과그raw/pixel/source연결성분을v2전체에서차단했다. 실물총5개예약중나머지3개sourceID미매핑은그대로두었다.
+
+기존A/B검수flag부재를전체대상뷰로간주한초안문제를추가시각검수에서발견해수정했다. 원래평가후보654장을전수실제열람·SHA검증해580적합/74부적합으로정리했다. 새검수명시적적합사진만평가에허용하고C190/C308반복뷰를보수적으로묶었다. 평가에2뷰가부족한C372/C413/C506,C392/C443/C490은ID전체제외했다. 원래배정·Known/Unknown상태는유지하고새평가사진으로재충원하지않았다. 최종평가571장모두실제검수true이며Gallery/Query는서로다른raw/pixel·viewgroup이다. 독립촬영세션이나전체인터넷원출처독립성을증명한것은아니다.
+
+전체정산은1825사용+714미사용=2539다. 미사용은명시적제외381(예약140/과거미채택214/콜라주7/UI20),보류45(대상범위20/전경불명18/catalogue출처6/부품불명1),분할선택미사용288(평가뷰259/부족평가6ID21장/학습뷰부족5장/반복대표3장)이다. 추가검수탈락74장은이미포함되므로별도가산하지않는다. 원본은삭제/재인코딩하지않았다.
+
+새v2_data는JPG/PNG/WebP/HEIC/AVIF를지원하며기존승인MPO frame0,raw/RGB SHA,예약/출처/ID/Unknown/실제GalleryQuery검수gate를확인한다. 기존학습·평가코드와전처리short256/center224를유지했다. Loader51+Builder19+Curation7=**77테스트passed**,선택1825장실제raw/대표RGB검증성공,전체원본2539SHA불변,다른경로Gitindex사본에서curation/builder동일lock재생성성공이다. 기존Phase4/5성능이나oldTestledger를새실험결과로재생성하지않았다.
+
+CSV SHA `65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c`, protocol `ca75f36df24e52e53bdb6dd1a4e69308602e302bc28de55d998d6d7d3b4d0a21`, **lock `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`**. [최종보고서](docs/v2_dataset_finalization_2026-11-18.md), [판정정정](docs/v2_dataset_review_remaining_2026-11-18.md), [고정manifest/증거](audits/2026-11-18/v2-finalization). 재개는보고서의명시적lockSHA로 `scripts/build_v2_dataset.py --verify`를실행한다. 기존lock은덮어쓰지않는다.
+
+데이터준비후별도승인작업으로LoRA/부분Backbone구현에진입가능하다. 기존cachedCLS Head실행기는이미지기반Backbone학습runner가아니므로즉시실학습명령을실행할준비완료로표시하지않는다. 공식가중치복원/SHA·이미지sampler·gradient/동결검증·실행장치메모리점검이필요하다. 이번Mac실측은기존사용자제외범위를유지했고유료GPU생성/학습/Threshold/새Test모델추론은없다. Git은작은metadata보관이며새로운독립원본·모델백업완료를주장하지않는다.

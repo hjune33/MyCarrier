@@ -1,0 +1,545 @@
+{
+  "excluded_scope_items_are_not_declared_label_errors": true,
+  "not_a_request_to_reapprove_all_new_images": true,
+  "optional_scope_exclusions": [
+    "C331",
+    "C335",
+    "C481",
+    "C483"
+  ],
+  "requests": [],
+  "resolved_requests": [
+    {
+      "contact_sheets": [
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C435.png"
+      ],
+      "current_disposition": "same_Proxy_ID_user_confirmed; two_collages_excluded; other_images_training_only",
+      "exact_user_reply": "435는 흰색이없어\n전부 같은 캐리어사진이야.\n케이스를 씌운것도 없어",
+      "members": [
+        {
+          "raw_sha256": "a0c7b26f0d7300ef550692e8324eaf49e69ea72076662ca468696cb1cc914e1f",
+          "relative_path": "C435/session01/371392214_10_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "54ac96f7d9ceca407a2ce77a57550167f393cbe7669dcb6c8fe6084bec4d8f82",
+          "relative_path": "C435/session01/371392214_1_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "5792210418aa07f234de2e80ec4bb628c479c79e354d743333cee25f86c3c793",
+          "relative_path": "C435/session01/371392214_2_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "eee6ab206a31522b728e76401a3f45250b77a18971818059853344c23e9fe56c",
+          "relative_path": "C435/session01/371392214_3_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "213ed6470f87ee3d314692dee7f72108cb6af19c211477ce7be357bddec421c3",
+          "relative_path": "C435/session01/371392214_4_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "300012df56f1192f0f031974cb9365211c62a790d7856e665bcb53a581b5296b",
+          "relative_path": "C435/session01/371392214_5_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "e7fa35639f5b31f3944987a163adfca9d2f3145a59ab2cc0a5e9caaed5dd9102",
+          "relative_path": "C435/session01/371392214_6_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "16da809974e89db17051f111a41ae4c21e81bd3b3fc528f2098405e6f9f24257",
+          "relative_path": "C435/session01/371392214_7_1769703487.webp",
+          "source_label": "C435"
+        },
+        {
+          "raw_sha256": "b45cc5be30d1f5dcb7eb6f238eab52f5db3b75d5cc41f60d95dde5aee7099cc4",
+          "relative_path": "C435/session01/371392214_9_1769703487.webp",
+          "source_label": "C435"
+        }
+      ],
+      "question_ko": "회색 천/스트랩 외피와 흰 모노그램 본체는 같은 캐리어의 커버 착탈 사진인가요, 서로 다른 대상인가요?",
+      "review_id": "within-ID-C435",
+      "source_labels": [
+        "C435"
+      ],
+      "status": "resolved_by_explicit_user_reply"
+    },
+    {
+      "contact_sheets": [
+        "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C36-C381.jpg"
+      ],
+      "current_disposition": "distinct_physical_IDs; source_guard_preserved; uncertain_negative_mask_removed",
+      "exact_user_reply": "1번 다른캐리어",
+      "members": [
+        {
+          "raw_sha256": "9f67514cf8401cea023a2427becac31e877833c21864db3989ee1bda5fa7860f",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.44@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "75dd18b27bcf1ad55579965992f04ff92098b452671cfea25c3199795b90357e",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.49@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "2dacc70cc6a5dafaa859e4a4896f47bd6124cc0b9b48ab06288c37ef5c87cd77",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.57@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "5936994725baba1f29786ac3949516bdffe735eabb975e60b78834c697e352fa",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.01@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "71ec3ea9e8a9d63213b82a48812147301b3e2abc3239b26bedce0c6da3205882",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.25@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "85e12ad7eb8b15a679347bc3aede98d33b47c0788b88c906d28069a7d195ddde",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.34@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "ee4ddf9ae3dd7c105e794f23186e1a91a1445d91b56865d993c92157cd5586cd",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.56.41@2x.png",
+          "source_label": "C36"
+        },
+        {
+          "raw_sha256": "7ce36aa2d8fefc8ee01e0a6d844d828118b2dba27a1b29a08e5f4dfec2e4cbb7",
+          "relative_path": "C381/session01/1790849210316IFO_YUzSe.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "972ca57fe0ccfbea592e3c842b86d86e8c2070425080048337c2c280a9857dcd",
+          "relative_path": "C381/session01/17908492104774br_CIUCj.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "98b7e78fbc1425a03dfb4ac93051ed37e7d5870d5362a5f69109c00fdc98519d",
+          "relative_path": "C381/session01/1790849210563mKd_2oEHv.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "13acc9961a5badbc6a1a01e4b04ff5250497df28f4adc9621bd30ce0960d47f5",
+          "relative_path": "C381/session01/1790849210674uge_pyuVE.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "035dd11646b56b07c89a98da0bf623c4d039259b1374ac0658184c6ed07bf3c9",
+          "relative_path": "C381/session01/1790849210782T47_KToNn.webp",
+          "source_label": "C381"
+        },
+        {
+          "raw_sha256": "2cfc2f3ce8ecf80b68554b34ee7f3b54feac1f49525d1d67729d9400d3d2c249",
+          "relative_path": "C381/session01/1790849210990SEY_gZShx.webp",
+          "source_label": "C381"
+        }
+      ],
+      "question_ko": "C36/C381은 서로 다른 실물인가요? 비슷한 벽·바닥 출처 관계는 별도로 미확인으로 유지합니다.",
+      "review_id": "C36-C381",
+      "source_labels": [
+        "C36",
+        "C381"
+      ],
+      "status": "resolved_by_explicit_user_reply"
+    },
+    {
+      "contact_sheets": [
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C62.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C421.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C422.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C430.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C431.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C432.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C433.png"
+      ],
+      "current_disposition": "distinct_physical_IDs; source_guard_preserved; uncertain_negative_mask_removed",
+      "exact_user_reply": "2번도 배경이 같은곳에서 찍었지만 가운데 위치한 캐리어는 다 다른 캐리어",
+      "members": [
+        {
+          "raw_sha256": "a0358a12877c4d32ec3c0c859e8db48354ca1e8711d64db781864adb455efccd",
+          "relative_path": "C421/session01/1791867138984mne_XKrhi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "140a4d72598fbb453af56d3be6d3ac5aac69c381c07ff277bf2e9e263c269c4d",
+          "relative_path": "C421/session01/1791867139096gVy_mlx26.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "f284f4c74854e6ba3139d95275c2822f932e8959c66c9928275d50aa25371269",
+          "relative_path": "C421/session01/1791867139190Xfr_Bmled.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "245daaff097e1492fd868b948b83de70d640be4baa6e42331b9b88c2e3a86a3c",
+          "relative_path": "C421/session01/1791867139294Gfx_oGEVi.webp",
+          "source_label": "C421"
+        },
+        {
+          "raw_sha256": "fccf35b913f87626e0945bbb0339954a7b60330c420542caa36a978d592b39d8",
+          "relative_path": "C422/session01/1790139581254YNX_dyGFl.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "8618a5b68a159dae9b0d705b2e57e084e0a3e80428e816332485b58ef1fcc018",
+          "relative_path": "C422/session01/1790139581344PmF_EfFk5.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "14fb2a00941f6f5c3091fd87dd7381172cdf118006c29aca2e749eb390fc01a2",
+          "relative_path": "C422/session01/1790139581444mq7_Rcz8h.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "82c8868be00374551f997c6cb72245e8d283df07265e3f758abec641a6286b3a",
+          "relative_path": "C422/session01/1790139581553oVJ_3CAnv.webp",
+          "source_label": "C422"
+        },
+        {
+          "raw_sha256": "cab87ab000c3a25d403056290264e2a383cf49060fa0a1943fb0cb6bc891d959",
+          "relative_path": "C430/session01/1782887437108O8n_NQVaH.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "7edae617d0762369380ff7e198b826442200fd54e4d252001ca2261f9cc7b6e8",
+          "relative_path": "C430/session01/1782887437409H6X_BSxBQ.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "eb020b969983ee35fad5a72af83d142156792c924c8dc42eccdaad49d677ce23",
+          "relative_path": "C430/session01/1782887437542uqZ_G2wyx.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "32378b07494a3e071541b5b67940d100b214fb6d97564bf15ff4140c56e105d5",
+          "relative_path": "C430/session01/1782887437681n7o_qChG8.webp",
+          "source_label": "C430"
+        },
+        {
+          "raw_sha256": "351be150c9b348775353052e758ae5ce897a6489e074d13b2320ee586aa758c1",
+          "relative_path": "C431/session01/1782887658170CQP_nJD7e.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "2fefb3482979a28c1674d7fe03166d8943a2a7303340f0f62b2ea99d402eda24",
+          "relative_path": "C431/session01/1782887658344TyO_N3Gik.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "fb07da13e727b638a56b99d402b6c097cb9670b44b60315bb282d7c84e336310",
+          "relative_path": "C431/session01/1782887658480UNN_NjIdz.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "c507c4b12a4f4f69f6184d897ebc23c27731afdc37ee07be8dd57c34f6c2cdf8",
+          "relative_path": "C431/session01/1782887658683vv0_V60bX.webp",
+          "source_label": "C431"
+        },
+        {
+          "raw_sha256": "dfd6568ce47137e66f82fb905f7c7d8b4404fc90f01140dc32000244e168de33",
+          "relative_path": "C432/session01/1791866575542xg8_EXLvK.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "368e54fb8f317b438486ce178f8edca62f355b52341041c8106fab403549dbe9",
+          "relative_path": "C432/session01/1791866575778qCy_aM3K7.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "8d05217ac76f9d350af069431f15d064296af94cb4049290ccf30e9840bacbd3",
+          "relative_path": "C432/session01/1791866575879LfA_dN9aR.webp",
+          "source_label": "C432"
+        },
+        {
+          "raw_sha256": "6ce8672f2e11ff18b5b2366da94f61ee03c061f8b303150f6ec7a0de6218c064",
+          "relative_path": "C433/session01/1791866411784cuD_0h64Y.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "cd83043c751265a7b5bbd234891a675d00e09d4b94468d43d64e2aeb27194112",
+          "relative_path": "C433/session01/1791866411911sos_oce37.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "ca91ad904a7c82156f616db1f1f5f26e2dde1b8834e02b37f304399beb4279d0",
+          "relative_path": "C433/session01/1791866411993Zkb_S2Dpx.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "bbb51168b6cd4697ff6630c3440e54d06cae4c60d73ae7095b5eec57859b50eb",
+          "relative_path": "C433/session01/17918664120866F4_P99ql.webp",
+          "source_label": "C433"
+        },
+        {
+          "raw_sha256": "26187920bebf42f14333c08d950dcef3270815a1409649b85a7052e317a8d472",
+          "relative_path": "C62/session01/442364601_1_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "e970b3b42c01bead572a36be4f648449e5e741c088514cee34ebcf65f22c0316",
+          "relative_path": "C62/session01/442364601_3_1793166746.webp",
+          "source_label": "C62"
+        },
+        {
+          "raw_sha256": "35710dce1f9b657ad1fdcc41ef57e15812de2be0f2b8f16824790e8a66315854",
+          "relative_path": "C62/session01/442364601_4_1793166746.webp",
+          "source_label": "C62"
+        }
+      ],
+      "question_ko": "C62/C421/C422/C430/C431/C432/C433 안에서 같은 실물을 나눈 ID가 있나요? 색·크기 차이와 출처 독립성은 별도입니다.",
+      "review_id": "pastel-display-family",
+      "source_labels": [
+        "C62",
+        "C421",
+        "C422",
+        "C430",
+        "C431",
+        "C432",
+        "C433"
+      ],
+      "status": "resolved_by_explicit_user_reply"
+    },
+    {
+      "contact_sheets": [
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C448.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C452.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C453.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C454.png",
+        "/workspace/carrier-runs/audit-2026-11-18/media-v1/contact_sheets/C459.png"
+      ],
+      "current_disposition": "distinct_physical_IDs; source_guard_preserved; uncertain_negative_mask_removed",
+      "exact_user_reply": "3번도 2번과 마찬가지로 배경만 같은것",
+      "members": [
+        {
+          "raw_sha256": "1b1d259f16ee70a03ab8456f639e3bd749f4ee5d39114bdf365141b20449a0fb",
+          "relative_path": "C448/session01/418618495_1_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cca2247b030583f246a8ffab251235eb07ca2808ea05c035b4f7aba17911fa94",
+          "relative_path": "C448/session01/418618495_2_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c13ed3d452352797229ffb42cc288f46d732a8405527a83777e272ea507ac32",
+          "relative_path": "C448/session01/418618495_3_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "86b5c8138500a03c4213dcd8f455b7455bcd432302c51f7f38a73308f6620734",
+          "relative_path": "C448/session01/418618495_4_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "540597fa458038a5c9e1c986770fad31bcb7e6db4fc626b413a6e46d58925e69",
+          "relative_path": "C448/session01/418618495_5_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "6c036b6233483d21a41363b04503090c02c16812cb74d10be377b3420afd96c7",
+          "relative_path": "C448/session01/418618495_6_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "d78aab49b607e62c2a89131fa4b8fab0feec901f4096db413fe184c0388ddaeb",
+          "relative_path": "C448/session01/418618495_9_1783474732.webp",
+          "source_label": "C448"
+        },
+        {
+          "raw_sha256": "cea98f32b250112219d099c067ce241e4af1f52275a9292b69b1593ebb06a45c",
+          "relative_path": "C452/session01/418619061_10_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "c7e81e984a4d39f26a95c7ab725639577e9acbbfee4ca085e3cd390c5506440b",
+          "relative_path": "C452/session01/418619061_1_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "88b01bd8a45d594ed7ae875df61b25923ce51db612a193507bbbdaaa010aeca7",
+          "relative_path": "C452/session01/418619061_2_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "32f45e5a714838b3b85f1ac7861bad6ad17b2fb30740d646d639284e91209cd2",
+          "relative_path": "C452/session01/418619061_3_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "800e9e89914b9dee4b6a92950ffbd82f21b360c7a7fe33f39b1f76f166936ed4",
+          "relative_path": "C452/session01/418619061_4_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "78f12dbcd6bd84c60b09dbd0a1e418d074ab3943f40f64d28977ecae85dd6c39",
+          "relative_path": "C452/session01/418619061_5_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "1c5f50ff1ad85501d5edff3da3b212a47d80f5a9b020e57a2872d8bbf6e757ce",
+          "relative_path": "C452/session01/418619061_6_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "a931da64f74b04fb6726d4c202264513927146f738f438921a4f60ea8aadb6d7",
+          "relative_path": "C452/session01/418619061_8_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "31789e9a5c6104ec331d1c32d72480e12071b94dd100b0623313afe0ebadd5e3",
+          "relative_path": "C452/session01/418619061_9_1783474985.webp",
+          "source_label": "C452"
+        },
+        {
+          "raw_sha256": "7f7002ec3c49494a97b2713b47541c64f4041e21bfebe287bd96a39397683991",
+          "relative_path": "C453/session01/418618779_1_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "90e7837d3de1fe3de8203b30404614a0dd2963fa565a46de63ed422187b0c732",
+          "relative_path": "C453/session01/418618779_2_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4735981c7971eecd80383a44ebe7bd12d77a5ad2c1dd3ae9ff5dd8a29d118b66",
+          "relative_path": "C453/session01/418618779_3_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4925ed264c57f5e0ba0f52c40f6383e743d3fd2be3e6cf0be116ee0128cca36f",
+          "relative_path": "C453/session01/418618779_4_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "0313486afa0b42ed7411f119599adcf2b5337032dcc06f633fc0c4afdb700061",
+          "relative_path": "C453/session01/418618779_5_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "8fd47b1ee029fa01009b87d36b69627af250704629db1529895e0076f9afb263",
+          "relative_path": "C453/session01/418618779_6_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "dae5e8e6c9207fad5098a5a6e8e15fb8fdc27e99f13d361255336a24acfb5801",
+          "relative_path": "C453/session01/418618779_7_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "50fed50e390a610aba685f185d60c73c1076fdfe96f2097e24f57841cb854e0d",
+          "relative_path": "C453/session01/418618779_8_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "4fb4cd0ccdc9dad28a5dfec0b964d17b00e18d21bfe7b066153e64ffc448a347",
+          "relative_path": "C453/session01/418618779_9_1783474861.webp",
+          "source_label": "C453"
+        },
+        {
+          "raw_sha256": "c2e5b449b1a7694fee67bce5ec8f9e3f7e6a540cfa9d3a9cb342128dbbd12234",
+          "relative_path": "C454/session01/418618110_1_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d55e4d88cded68f192ca6a64501cb289b453500252feaa33d7aabee3ad532bb7",
+          "relative_path": "C454/session01/418618110_2_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "3b40435c18a1b631a6fbad9d9e34aa5347f0499c1e488f8280c9b2120ff0ecf9",
+          "relative_path": "C454/session01/418618110_3_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "d72d374e54ea77066330fd46ee42d5d52820f54f61a595b776833f0c74001d6a",
+          "relative_path": "C454/session01/418618110_4_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0974cb2e3de35fcc5db1df2bca7ba55deda35faf2d828e58791db3eb05d9fc23",
+          "relative_path": "C454/session01/418618110_5_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "69ee93fc08a6d202fa7a4ac23c95c8711cd462abbc938b60f654af1716c65740",
+          "relative_path": "C454/session01/418618110_6_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "1d77d2c0d01b90c4af36293f1e5b951b316a171beaefa40120a17e13005ffb35",
+          "relative_path": "C454/session01/418618110_9_1783474563.webp",
+          "source_label": "C454"
+        },
+        {
+          "raw_sha256": "0306694e871db5c6c973765d5e8368ef6526ebf57f4707de112b9d34d2f7acd5",
+          "relative_path": "C459/session01/418617471_10_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "336bc6ae836050dd445e8e90b06a928455eaead8c3850e6f00d6a132aa2b7711",
+          "relative_path": "C459/session01/418617471_11_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "792a7eee819ef0eaa8578e721bddaf618bf9b3483e08bf2ec7ba72b375a3e4df",
+          "relative_path": "C459/session01/418617471_1_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "4ba794f92f43b45db2c0b44c4deb47f69c79a4fed01a0a1be7b0d5a7cf991d91",
+          "relative_path": "C459/session01/418617471_2_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "51a12f44ecfe800dcbf7a166d592c68a58fe73a75b787171806da51000c2ca0a",
+          "relative_path": "C459/session01/418617471_3_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "432e291d4e6fa591d964ba2f537a2466c1589bbc92119057f2fa4296244ec9f6",
+          "relative_path": "C459/session01/418617471_4_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "54007d171c3e47ef621673a859e24d3f423860a193fb7ef8dd7833fec5c98095",
+          "relative_path": "C459/session01/418617471_5_1783474303.webp",
+          "source_label": "C459"
+        },
+        {
+          "raw_sha256": "ad04c7dc517b6beef8232d441dd63c9d85f1df5eb09a8439c997b55f0ac5b07b",
+          "relative_path": "C459/session01/418617471_6_1783474303.webp",
+          "source_label": "C459"
+        }
+      ],
+      "question_ko": "C448/C452/C453/C454/C459 안에서 같은 실물을 나눈 ID가 있나요? 같은 매장처럼 보이는 출처는 별도 검증 대상입니다.",
+      "review_id": "tumi-retail-red-mat",
+      "source_labels": [
+        "C448",
+        "C452",
+        "C453",
+        "C454",
+        "C459"
+      ],
+      "status": "resolved_by_explicit_user_reply"
+    }
+  ],
+  "schema": "carrier-v2-focused-user-review-v1"
+}

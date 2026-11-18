@@ -1,0 +1,17 @@
+{
+  "approved_new_train_source_labels": [
+    "C435"
+  ],
+  "assignment_csv_sha256": "e0cb75afa744c3eae2cf379592b8c4ac12ea9c6f259687395cfb0e33c71cfc24",
+  "date_seoul": "2026-11-18",
+  "final_dataset_lock_created": false,
+  "model_inference_or_selection_used": false,
+  "revision_policy": "Preserve original partition and known/unknown status. Remove visually invalid images or IDs with fewer than two reviewed views. Do not refill or move evaluation IDs.",
+  "schema_version": "carrier-v2-pre-model-selection-assignment-v1",
+  "source_draft_curation_sha256": "6366a4bed4c3f39f7174cbd0dd7cccf504c604a7f17bff53bbdb97930bdb0637",
+  "source_draft_dataset_sha256": "e0cb75afa744c3eae2cf379592b8c4ac12ea9c6f259687395cfb0e33c71cfc24",
+  "source_draft_protocol_sha256": "7ccfe07b8dc3f511e7067a9320dfea0fba160b98809b0ad6928e45b1da3ac672",
+  "threshold_tuning_used": false,
+  "train_addition_physical_confirmation_sha256": "3efd67af7bb95e434d5072955ae522f899841906d73d4da331ad7578104cf2fd",
+  "train_addition_reason": "Current user confirms all C435 photos show the same suitcase, with neither white suitcase nor a cover; seven non-collage photos may enter Train only."
+}

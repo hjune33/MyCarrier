@@ -1,0 +1,21 @@
+{
+  "schema": "carrier-v2-portable-metadata-replay-v1",
+  "replay_root": "/workspace/scratch/mycarrier-v2-replay-3xfs75w5",
+  "outside_git_raw_data_present": false,
+  "replay_commands": [
+    {
+      "script": "scripts/curate_v2_dataset.py",
+      "exit_code": 0,
+      "log": "/workspace/scratch/mycarrier-v2-replay-3xfs75w5/curate_v2_dataset-replay.log"
+    },
+    {
+      "script": "scripts/build_v2_dataset.py",
+      "exit_code": 0,
+      "log": "/workspace/scratch/mycarrier-v2-replay-3xfs75w5/build_v2_dataset-replay.log"
+    }
+  ],
+  "final_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "lock_byte_identity_verified": true,
+  "training_executed": false,
+  "model_inference_executed": false
+}

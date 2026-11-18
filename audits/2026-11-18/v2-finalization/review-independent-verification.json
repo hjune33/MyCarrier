@@ -1,0 +1,71 @@
+{
+  "schema": "carrier-v2-independent-candidate-review-v1",
+  "reviewed_candidate": "DRAFT004 final-candidate membership; final immutable lock still requires hash/readback verification",
+  "dataset_sha256": "65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c",
+  "protocol_sha256": "ca75f36df24e52e53bdb6dd1a4e69308602e302bc28de55d998d6d7d3b4d0a21",
+  "counts": {
+    "train": {
+      "ids": 254,
+      "images": 1254,
+      "roles": {
+        "train": 1254
+      }
+    },
+    "validation": {
+      "ids": 81,
+      "images": 282,
+      "roles": {
+        "query_unknown": 60,
+        "query_known": 158,
+        "gallery": 64
+      }
+    },
+    "test": {
+      "ids": 81,
+      "images": 289,
+      "roles": {
+        "query_known": 166,
+        "gallery": 64,
+        "query_unknown": 59
+      }
+    }
+  },
+  "total_ids": 416,
+  "total_images": 1825,
+  "source_inventory_count": 2539,
+  "raw_sha_verified_count": 2539,
+  "raw_sha_mismatches": [],
+  "old_development_selected_images": 497,
+  "old_development_selected_ids": 97,
+  "original_train_images": 1247,
+  "added_train_images": 7,
+  "added_train_source_labels": [
+    "C435"
+  ],
+  "dropped_eval_source_labels": [
+    "C372",
+    "C392",
+    "C413",
+    "C443",
+    "C490",
+    "C506"
+  ],
+  "canonical_actual_eval_review_count": 654,
+  "final_eval_actual_review_true_count": 571,
+  "unchanged_old_tracked_files": 499,
+  "intentional_changed_old_metadata": [
+    ".gitignore",
+    "AGENTS.md"
+  ],
+  "errors": [],
+  "passed": true,
+  "model_inference_executed": false,
+  "new_test_inference_executed": false,
+  "training_executed": false,
+  "limitations": [
+    "Source-component isolation covers known/reviewed candidate links, not all unknown original listing/seller/capture provenance.",
+    "Distinct proxy IDs/images and view groups do not universally verify physical identities or independent capture sessions.",
+    "Independent pair review covered134knownIDs and34unknownIDs in draft002; final per-photo eligibility relies on complete654-image validation/test review overlays.",
+    "Actual LoRA/partial-backbone trainer and its training-time gates remain future work."
+  ]
+}

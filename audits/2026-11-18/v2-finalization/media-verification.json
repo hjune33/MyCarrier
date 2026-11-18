@@ -1,0 +1,25 @@
+{
+  "schema": "carrier-v2-full-media-verification-v1",
+  "date_seoul": "2026-11-18",
+  "command": "python scripts/build_v2_dataset.py --verify --source-root /workspace/datasets/carrier-audit-2026-11-18 --expected-lock-sha256 519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "exit_code": 0,
+  "cli_result": {
+    "verified": true,
+    "lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+    "model_inference_executed": false
+  },
+  "verified_image_count": 1825,
+  "verification": "All selected originals checked for raw SHA, size, representative RGB pixel SHA, container/frame policy and pinned metadata; no model or embeddings.",
+  "extensions": {
+    ".jpg": 255,
+    ".heic": 11,
+    ".png": 42,
+    ".webp": 1366,
+    ".avif": 151
+  },
+  "synthetic_contract_tests_passed": 77,
+  "test_failures_and_errors": 0,
+  "training_executed": false,
+  "threshold_tuning_executed": false,
+  "new_test_inference_executed": false
+}
