@@ -1,0 +1,16 @@
+{
+  "schema": "phase9-execution-commands-v1",
+  "working_directory": "/Users/junu/MyCarrier",
+  "commands_executed": [
+    ".venv-phase7/bin/python -m pytest scripts/tests/test_phase9_multigallery.py scripts/tests/test_phase9_unknown_analysis.py -q",
+    ".venv-phase7/bin/python scripts/phase9_multigallery.py --source-root /Users/junu/MyCarrier/datasets/phase7-v2-source --run-dir /Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/last2-v1 --output /Users/junu/MyCarrier/experiments/phase9-multigallery-2026-11-18/results-v1",
+    ".venv-phase7/bin/python experiments/phase9-multigallery-2026-11-18/summarize-results.py",
+    ".venv-phase7/bin/python -m pytest scripts/tests/test_phase9_multigallery.py scripts/tests/test_phase9_unknown_analysis.py scripts/tests/test_phase9_independent.py scripts/tests/test_phase8_open_set.py dinov2-carrier-baseline/tests/test_retrieval_metrics.py dinov2-carrier-baseline/tests/test_v2_data.py --junitxml=experiments/phase9-multigallery-2026-11-18/final-tests.xml -q",
+    ".venv-phase7/bin/python -m pytest scripts/tests/test_phase9_multigallery.py scripts/tests/test_phase9_unknown_analysis.py scripts/tests/test_phase9_independent.py scripts/tests/test_phase8_open_set.py dinov2-carrier-baseline/tests/test_retrieval_metrics.py dinov2-carrier-baseline/tests/test_v2_data.py --junitxml=experiments/phase9-multigallery-2026-11-18/final-tests-v2.xml -q"
+  ],
+  "notes": [
+    "All research metrics use prior actual model-restored Validation vectors. No new image/model inference or training.",
+    "Matplotlib cache permissions caused temporary cache fallback; figure generation completed and PNG visually checked.",
+    "Current independent preparation command/status is documented separately; exit2 means intentionally blocked, not an evaluated Test."
+  ]
+}

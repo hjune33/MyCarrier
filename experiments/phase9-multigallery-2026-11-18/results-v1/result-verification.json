@@ -1,0 +1,23 @@
+{
+  "locked_single": {
+    "query_count": 218,
+    "known_count": 158,
+    "cosine_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "matches_phase8_preserved_result": true
+  },
+  "reduced_single": {
+    "query_count": 154,
+    "known_count": 94,
+    "cosine_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "matches_phase8_preserved_result": true
+  },
+  "reduced_mean2": {
+    "query_count": 154,
+    "known_count": 94,
+    "cosine_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "matches_phase8_preserved_result": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "certified_new_independent_manifest_found": false,
+  "certified_new_independent_media_admitted": 0,
+  "claim_scope": "No verified new independent evaluation set identified in inspected metadata. This is not an exhaustive filesystem, Drive, or physical-photo audit.",
+  "date_seoul": "2026-11-18",
+  "independent_inference_executed": false,
+  "local_dataset_top_level": [
+    "datasets/phase7-model-base",
+    "datasets/phase7-v2-source"
+  ],
+  "remaining_source_id_unmapped_physical_reservations": 3,
+  "review_method": "Repository manifest/document filenames, two datasets top-level folder names, iCloud project top-level folder names only; no media reads or Test result reads.",
+  "schema": "carrier-phase9-independent-discovery-scope-v1",
+  "unreviewed_icloud_folders": "Existing photos/test folders are not a newly approved independent dataset; contents were not read."
+}

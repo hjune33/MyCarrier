@@ -1,0 +1,51 @@
+{
+  "blocking_reasons": [
+    "calibration_known_unknown_enrollment_invalid",
+    "evaluation_known_unknown_enrollment_invalid",
+    "independent_media_readback_and_review_unverified",
+    "no_independent_media_manifest",
+    "physical_reservation_mapping_incomplete",
+    "preprocessing_pin_missing",
+    "protected_registry_coverage_unverified",
+    "protected_registry_missing_or_empty_exclusion_dimensions"
+  ],
+  "counts": {
+    "calibration": {
+      "gallery_photos": 0,
+      "gallery_physical_ids": 0,
+      "known_queries": 0,
+      "unknown_physical_ids": 0,
+      "unknown_queries": 0
+    },
+    "evaluation": {
+      "gallery_photos": 0,
+      "gallery_physical_ids": 0,
+      "known_queries": 0,
+      "unknown_physical_ids": 0,
+      "unknown_queries": 0
+    }
+  },
+  "holdout_mapping_sha256": "52ef50ecc13ce64f1c11e5283e36effc017e0a851b79a8c4b4c162f232e80320",
+  "independent_test_executed": false,
+  "inference_authorized": false,
+  "manifest_sha256": "c2cd9379b9d5c48564f1f2b9f0f284c7a5a853e4fa392fc1c9403aca343313f0",
+  "media_bytes_verified_by_this_gate": false,
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "paired_cohorts": {
+    "calibration": {
+      "enrollment_selection_uses_scores": false,
+      "mean2_query_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "single_query_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "evaluation": {
+      "enrollment_selection_uses_scores": false,
+      "mean2_query_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "single_query_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "preparation_gate_passed": false,
+  "protected_registry_sha256": "6e5b9be824f67b2a443626eed6f9b881c1e479f810bedb30acda58b317591090",
+  "schema": "carrier-phase9-independent-preparation-result-v1",
+  "status": "blocked",
+  "truth_of_review_statements_verified_by_this_gate": false
+}

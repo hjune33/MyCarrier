@@ -1,0 +1,30 @@
+{
+  "holdout_mapping_sha256": "52ef50ecc13ce64f1c11e5283e36effc017e0a851b79a8c4b4c162f232e80320",
+  "media_review": {
+    "review_sha256": null,
+    "rows_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "verified": false
+  },
+  "model": {
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "epoch": 3,
+    "frozen": true,
+    "seed": 42
+  },
+  "note": "No new independent media admitted. Do not copy Validation or either existing Test into this manifest.",
+  "policy": {
+    "control": "score_and_margin",
+    "evaluation_threshold_retuning": false,
+    "fpir_limits": [
+      0.05,
+      0.1
+    ],
+    "primary": "score_only",
+    "threshold_fit_split": "calibration"
+  },
+  "preprocessing_sha256": null,
+  "protected_registry_sha256": "6e5b9be824f67b2a443626eed6f9b881c1e479f810bedb30acda58b317591090",
+  "rows": [],
+  "schema": "carrier-phase9-independent-preparation-v1",
+  "stage": "preparation_only"
+}

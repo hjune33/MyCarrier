@@ -1,0 +1,68 @@
+{
+  "schema": "mycarrier-phase9-analysis-plan-v1",
+  "fixed_model": {
+    "family": "last2",
+    "seed": 42,
+    "epoch": 3,
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "vectors_sha256": "18df68cf87a8d57f8aa8348588568fe6f752eb4baf5e096f93756f56eafdfeac"
+  },
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "registered_before_phase9_recomputation": true,
+  "phase8_metrics_already_known": true,
+  "primary_gallery_comparison": [
+    "reduced_single",
+    "reduced_mean2"
+  ],
+  "matched_query_counts": {
+    "known": 94,
+    "unknown": 60
+  },
+  "main_locked_single_for_context_only": {
+    "known": 158,
+    "unknown": 60
+  },
+  "gallery_selection": "existing Phase8 min rawSHA Known Query per ID, excluded from both Query cohorts incl repeated viewgroup",
+  "primary_rejection": "score_only",
+  "control_rejection": "score_and_margin",
+  "fpir_limits": [
+    0.05,
+    0.1
+  ],
+  "selection_ties": [
+    "min_fnir",
+    "max_identity_f1",
+    "min_fpir",
+    "max_score_threshold",
+    "max_margin_threshold"
+  ],
+  "frozen_threshold_transfer": "apply matched single score-only thresholds to mean2 as sensitivity only; separately recalibrate primary mean2 on Validation",
+  "calibration_sensitivity": "same fixed source/leakagegroup5fold OOF asPhase8, not independentmodelTest",
+  "unknown_analysis": [
+    "60images/17proxyIDs/16lockedsourcegroups",
+    "microFPIR",
+    "macroID/sourcegroupFPIR",
+    "pairedacceptancetransitions",
+    "scorequantiles",
+    "predictionconcentration"
+  ],
+  "independent_data": "only verified new authorized physically/session/source independent records; otherwise preparation_only",
+  "prohibited": [
+    "modeltraining",
+    "modelweightchanges",
+    "v2lockchanges",
+    "Phase5Testimages/features/results",
+    "v2Testimages/features/results",
+    "paidGPU"
+  ],
+  "physical_reservations": {
+    "total": 5,
+    "mapped": [
+      "C09",
+      "C10"
+    ],
+    "unmapped": 3
+  },
+  "model_inference_calls": 0,
+  "new_independent_test_authorized": false
+}

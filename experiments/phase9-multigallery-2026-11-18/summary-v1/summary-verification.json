@@ -1,0 +1,35 @@
+{
+  "schema": "phase9-compact-summary-v1",
+  "script_sha256": "d53170922420f29b007c0be944f4f6ada43f82687d9676e8ae49e919521b4e3e",
+  "inputs_sha256": {
+    "reduced_single-oof-calibration.json": "620801b5c5108094a03832e0429aba5da3227ceee3c1ba81ee1974e05ca95f43",
+    "reduced_mean2-margin-frontier.csv": "f114bd5b986795fc23b2cb51b0e0023a7334b273ee63d83bf632f0ab11cc88b1",
+    "locked_single-margin-frontier.csv": "af181eb8bfa3510fdf208f6a800f94e0a6c6705b508990f8b9e5b48a71bb377f",
+    "paired-unknown-transitions.json": "eac066a89b9cf007fc3085a1168b53f6eb84714aca528d94a7cd105ab5e9aed1",
+    "reduced_single-threshold-sweep.csv": "241596b012888899cf435f9e810aa98b8ea9c2e40b4fd1954bde62a316e78f35",
+    "locked_single-threshold-sweep.csv": "ff744fb07699e67024ecac4c9fe2fd8962dd2e37b41d130ebd2d26a9fce8c361",
+    "operating-points.csv": "a66e8b3128ab6930aaa4166caf8a10fa1f0cf7b0904234497e52dee66f00845d",
+    "reduced_mean2-threshold-sweep.csv": "20f67c972fe580d221913d50161f163d00c15628233b8a9f00fe62bee0e3ef5f",
+    "reduced_single-margin-frontier.csv": "298c28e044fd7b80a4f90620a2bb1404358f2ed50323154a6c64d2142f681c20",
+    "gallery-overlays.json": "4f2f17603bacb6251652cf37fad62d190ba6da5b5d4adbc464cf1f9afcfdadb3",
+    "unknown-analysis.json": "e6d60ba4da759f6e02bab34566a123bb70e0695fa54f99f508a81711c993bac5",
+    "query-predictions.csv": "8f685e76062156fa6e56c99961e0c0c14bf817120a149abea406a619181c8aae",
+    "reduced_mean2-oof-calibration.json": "a75a29dbe1dee7fe518a9df2b42f149c089af0b1f7e863bf6eff5e21a807163d",
+    "locked_single-oof-calibration.json": "f38bb7f9f8b0a456030af8fa87e0d7961ee22b70afb093a5ad23e1d05d98d092",
+    "analysis-context.json": "3cd5126ed41d57e4104e805e0a58f0a6900def8ae24c76301d17c49c850eb2e6",
+    "result-verification.json": "c8cd3f325450f7120af82201605496430b13dae297fcd635e4328bf315acf937",
+    "single-threshold-transfer.csv": "584be1a59323a004b04c39c4bfe97cb6a3f04d2043edf59fcafff409b4dc93bb",
+    "oof-operating-points.csv": "d41113097a2a7554a4b35ce87b19878318534999a6ae3708b6e3a4facb246b0f"
+  },
+  "outputs_sha256": {
+    "score-only-fpir-fnir.svg": "14017d0fdb50b29c8d30811577d2b6324ca322b770fe47bebd3a9bb5aa71173f",
+    "unknown-by-source-group.csv": "4e55af573e115a96e8cdea6c4253e466faccc8f6cb8458beb8ee6b967f322ae3",
+    "score-only-fpir-fnir.png": "e41cadadf938046835fc1de072b530e02b123829c4e3a5d26348e402e631b983",
+    "unknown-by-id.csv": "8fc900fcced3f5fc2fd05a8c4a579c11abf18874f66988a93e8993bfde2155d1",
+    "paired-unknown-transitions.csv": "f80bc3cb590ad3fb2b62ac897be2baedc574ff31a1bbe840dde9a8a18933be65",
+    "unknown-summary.csv": "a7630f0409d9937f12f6b7ac64e8c17500fe058fcfbd58bc5e1739cc9c50b5ff",
+    "unknown-score-distributions.csv": "34c3a72295c20e8565c2380f025a2b93bbc73e2ab7e1aee3197f91b609b45b56"
+  },
+  "matplotlib_version": "3.10.7",
+  "independent_test": false
+}

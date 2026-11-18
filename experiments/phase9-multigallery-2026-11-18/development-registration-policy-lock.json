@@ -1,0 +1,57 @@
+{
+  "schema": "phase9-development-registration-policy-v1",
+  "status": "VALIDATION_DEVELOPMENT_ONLY",
+  "model": {
+    "family": "last2",
+    "seed": 42,
+    "epoch": 3,
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973"
+  },
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "next_independent_validation_candidate": "reduced_mean2",
+  "selection_scope": "Lower constrained FNIR and higher Known Top1/mAP/F1 among the two fixed registration modes on exactly the same preserved Validation Query cohort only",
+  "primary_rejection": "score_only",
+  "margin_use": "control_only",
+  "prototype": "L2-normalized mean of per-image L2-normalized Gallery vectors,64 identity prototypes",
+  "matched_known_queries": 94,
+  "matched_unknown_queries": 60,
+  "query_cohort_sha256": "cc392d2233636634442b1502a539140df905a0fafd288edb9c0a96bf80eac751",
+  "development_operating_points": [
+    {
+      "fpir_limit": 0.05,
+      "score_threshold": 0.7254211227258719,
+      "margin_threshold": 0.0,
+      "f1": 0.7564102564102564,
+      "fpir": 0.05,
+      "fnir": 0.3723404255319149
+    },
+    {
+      "fpir_limit": 0.1,
+      "score_threshold": 0.7070059653125683,
+      "margin_threshold": 0.0,
+      "f1": 0.7607361963190185,
+      "fpir": 0.1,
+      "fnir": 0.3404255319148936
+    }
+  ],
+  "operating_point_selection": [
+    "min_fnir",
+    "max_identity_f1",
+    "min_fpir",
+    "max_score_threshold"
+  ],
+  "model_inference_or_training_performed": false,
+  "independent_test_completed": false,
+  "production_recommended": false,
+  "unknown_fpir_reduction_demonstrated_at_equal_cap": false,
+  "threshold_transfer_allowed": false,
+  "threshold_transfer_warning": "Single thresholds applied to mean2 exceeded FPIR5/10% with8.33/15%; rebind every threshold to model, preprocessing, exact Gallery and calibration population.",
+  "oof_warning": "WholeValidation selected checkpoint; Query OOF is not independent modelTest. Mean2 score-only FPIR at5% target was6.67%.",
+  "input_file_sha256": {
+    "analysis-plan.json": "9b9a3a9d733061510dc0a87ae628e56765c0bcc311045dc3c610571c622787db",
+    "results-v1/analysis-context.json": "3cd5126ed41d57e4104e805e0a58f0a6900def8ae24c76301d17c49c850eb2e6",
+    "results-v1/operating-points.csv": "a66e8b3128ab6930aaa4166caf8a10fa1f0cf7b0904234497e52dee66f00845d",
+    "results-v1/gallery-overlays.json": "4f2f17603bacb6251652cf37fad62d190ba6da5b5d4adbc464cf1f9afcfdadb3",
+    "results-v1/oof-operating-points.csv": "d41113097a2a7554a4b35ce87b19878318534999a6ae3708b6e3a4facb246b0f"
+  }
+}

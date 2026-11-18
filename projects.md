@@ -618,3 +618,31 @@ Last2의 full218 Query에서 FPIR5% 상한 FNIR 평균은 score47.89%→score+ma
 [최종보고서](docs/phase8_last2_validation_2026-11-18.md) · [seed통계](experiments/phase8-local-2026-11-18/stability-v1/family-statistics.csv) · [운영점비교](experiments/phase8-local-2026-11-18/operating-summary-v1/family-operating-summary.csv) · [개발후보Lock](experiments/phase8-local-2026-11-18/development-candidate-lock.json) · [전체외부모델백업](experiments/phase8-local-2026-11-18/external-backup/all-selected-models-external-backup-verified.json). 다음은margin채택보류·score-only대조군유지,별도등록2장/독립촬영/다양한Unknown평가설계와실물3개매핑이다. 두Test는계속별도승인전사용하지않는다. GitHub반영상태는후속실제원격SHA확인을따른다.
 
 Phase 8 GitHub 반영 확인: payload commit `31d856fbf84b76cc6762705a6e010d2838506052`를 기존 비공개 `codex/head-only-finetuning-20261105`에 Push했고, GitHub connector의 branch SHA가 일치했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 코드·요약 결과·후보/백업 SHA만 Git에 반영했고 원본·모델 바이너리·NPZ·ZIP·조각은 전송하지 않았다. 선택9모델의 외부 Drive readback 검증은 별도 영수증을 따른다. 후속 영수증 커밋은 실측 결과를 변경하지 않는다.
+
+
+## 2026-11-18 — Phase 9 다중 등록·미등록 거절 검증 및 독립 평가 준비
+
+**고정 Last2 seed42·epoch3의 검증된 복원 Validation 임베딩으로 1장/2장 등록을 동일 Known94·Unknown60에서 재계산했다. 추가 학습·새 모델 추론·독립 Test는 실행하지 않았다.** 모델SHA `97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973`, NPZ SHA `18df68cf87a8d57f8aa8348588568fe6f752eb4baf5e096f93756f56eafdfeac`, 기존 v2 Lock `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`를 확인했다. 원본·기존 모델/결과·Lock은 보존하고 두 Test와 실물 예약5개는 사용하지 않았다. 실물3개 source ID 미매핑과 전체5개 제외 입증 한계는 유지한다. 유료 GPU는 사용하지 않았다.
+
+Phase 8의 점수와 무관한 rawSHA 등록 overlay를 유지하고 promoted 사진·반복 view를 양쪽 Query에서 제외했다. ID64개, 등록사진64/128장, 같은 Query cohort SHA `cc392d2233636634442b1502a539140df905a0fafd288edb9c0a96bf80eac751`다. 남은 Known은50 ID이고14 Gallery ID는 잔여Known Query가 없다. 원래Known158 결과와 축소Known94 차이를 Gallery 효과로 해석하지 않는다.
+
+| 등록 | Top-1 | mAP | FPIR5% F1 / FNIR | FPIR10% F1 / FNIR |
+| --- | ---: | ---: | ---: | ---: |
+| 1장 |85.11%|0.893662|0.662069 / 48.94%|0.675325 / 44.68%|
+| 2장 평균 |87.23%|0.906669|0.756410 / 37.23%|0.760736 / 34.04%|
+
+Score-only가 주 기준이다. 각Gallery에 같은 FPIR 제약/최소FNIR·동률규칙으로 별도threshold를 맞췄고 두 방식의 실제FPIR은5/10%로같다. 따라서2장등록의FNIR11.70/10.64%p 이득은 관찰됐지만 **미등록오수락감소는관찰되지않았다**. 기존 Phase8 seed42 결과와 일치한 동일Validation 재계산이며 새 독립 증거가 아니다.
+
+Unknown은60장·17 Proxy ID·16 leakage group이다. cap5/10에서 양쪽수락은3/6건으로같지만 기존오수락1/2건을거절하는대신새1/2건이생겼다. Unknown25/60의Top1 Gallery ID가달라졌고 mean2오수락은C222에집중됐다(5%3/4장,10%4/4장). macro값·점수분포·sourcegroup별값을별도로보존했고실물/색/브랜드/촬영자다양성을검증했다고하지않는다.
+
+같은 sourcegroup5fold QueryOOF에서score-only FPIR5%의실제FPIR은둘다6.67%,FNIR50.00→39.36%였다. 10%는FPIR8.33→10.00%,FNIR46.81→35.11%다. 전체Validation에서checkpoint를선택했으므로OOF도독립Test가아니다. mean2 Margin대조는개발FNIR을소폭낮췄지만OOF FPIR11.67/16.67%로목표를초과해채택하지않았다. singlethreshold를mean2에그대로이전하면FPIR8.33/15.00%여서threshold복사를금지했다.
+
+다음독립검증후보는기존Last2seed42epoch3+2장normalizedmean+Score-only다. 개발threshold5% `0.7254211227258719`,10% `0.7070059653125683`; production_recommended=false/independent_test_completed=false다. 등록정책LockSHA `397a909a41d71bdf4c347f033d27a9b1796090a6a218c590d84480eed96499ba`, 후속분석계획SHA `9b9a3a9d733061510dc0a87ae628e56765c0bcc311045dc3c610571c622787db`에묶었다. Phase8 결과를알고작성한계획을새독립사전등록이라고하지않는다.
+
+독립평가프로토콜·수집양식·metadata-only gate와알려진보호registry를구현했다. sourceID516/sourcecomponent524/raw·pixel각1965/view1943 제외목록과검증된전처리설정은준비했으나신규사진0장·실물3미매핑·physicalcoverage미완료로실제gate는blocked다. gate통과도추론승인이아니다. 독립촬영자료확보/실물매핑/새Calibration·sealedEvaluation설계가다음단계다.
+
+자동테스트200개통과. 합성테스트외에실제벡터의cosine·ID순위·reciprocalrank mAP·이벤트수·Score-only전threshold선택을별도구현으로검산했고,Phase8의세Gallery모드저장값과재계산이일치했다. 이미지0/새추론0/학습0으로수행했으며실물·독립Test성능을검증한것으로표시하지않는다. 이전selectedmodel외부백업은그대로이며새모델백업을만들지않았다. GitHub반영은후속원격SHA확인기록을따른다.
+
+[최종보고서](docs/phase9_multigallery_validation_2026-11-18.md) · [독립평가프로토콜](docs/phase9_independent_evaluation_protocol.md) · [운영점](experiments/phase9-multigallery-2026-11-18/results-v1/operating-points.csv) · [등록정책Lock](experiments/phase9-multigallery-2026-11-18/development-registration-policy-lock.json) · [준비상태](experiments/phase9-multigallery-2026-11-18/independent-preparation/operational-readiness.json). 재현명령은보고서와execution-commands.json을따르며,기존출력을덮어쓰지않고새경로를사용한다.
+
+Phase9 보존 최종검증: 기존2,073파일SHA일치,AGENTS.md/projects.md/.gitignore원래본문prefix보존,보호파일누락/변경0건이다. raw이미지는이번에다시읽지않았으며과거raw/pixel검증과이번metadata/복원벡터검증을구분한다.

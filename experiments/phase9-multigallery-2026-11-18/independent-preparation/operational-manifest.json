@@ -1,0 +1,60 @@
+{
+  "holdout_mapping_sha256": "52ef50ecc13ce64f1c11e5283e36effc017e0a851b79a8c4b4c162f232e80320",
+  "media_review": {
+    "review_sha256": null,
+    "rows_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "verified": false
+  },
+  "model": {
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "epoch": 3,
+    "frozen": true,
+    "seed": 42
+  },
+  "note": "Operational preparation manifest with known metadata protection and verified preprocessing; no new independent media admitted and physical3 still unmapped.",
+  "policy": {
+    "control": "score_and_margin",
+    "evaluation_threshold_retuning": false,
+    "fpir_limits": [
+      0.05,
+      0.1
+    ],
+    "primary": "score_only",
+    "threshold_fit_split": "calibration"
+  },
+  "preprocessing": {
+    "augmentation": false,
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "resample": "PIL_BICUBIC",
+    "resize_rounding": "python_round",
+    "resize_short_edge": 256,
+    "scale": "divide_by_255",
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1"
+  },
+  "preprocessing_evidence": {
+    "config_file_sha256": "2defcc0370d8d07cc5a3d7b8884c472c1351947bd679682ac8f194d4312a147e",
+    "config_path": "carrier-runs/phase7-local-2026-11-18/last2-v1/config.json",
+    "phase8_audit_file_sha256": "db058df8217e9f4e3a98131a60dc7d2462c19ce295bda3e2444b6117f074fedb",
+    "phase8_audit_path": "experiments/phase8-local-2026-11-18/stability-v1/run-audits.json",
+    "v2_locked_protocol_preprocessing_matches": true
+  },
+  "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+  "protected_registry_sha256": "6482780488b06225ba994efc82414aa69c20209339d58d413687b630ff6cfc36",
+  "rows": [],
+  "schema": "carrier-phase9-independent-preparation-v1",
+  "stage": "preparation_only"
+}

@@ -87,3 +87,12 @@
 - margin과 threshold의 같은 Validation 최적화와 Query OOF calibration 검증을 구분한다. checkpoint 자체가 전체 Validation에서 선택됐으므로 OOF도 독립 모델 Test가 아니다. 효과가 확인되지 않은 규칙을 개선으로 보고하지 않는다. 최종 후보는 development-only이며 실사용 검증 완료로 표시하지 않는다.
 - Phase 5 Test·v2 Test의 이미지/특징/결과는 Phase 8 학습·선택에 사용하지 않는다. 실물5개 예약과 미매핑3개 상태를 유지한다. 원본·고정 v2 Lock·기존 모델/실험을 바꾸지 않는다.
 - 외부 모델 백업은 사용자 소유 비공유 Drive 폴더에 원본 이미지·인증정보 없이 보존한다. 도구의100MiB 파일 한도는64MiB 조각+index로 처리하고, 원격 조각·index readback SHA와 재조립 ZIP SHA/CRC/member SHA를 확인해야 완료다. 인증 URL은 임시 파일로만 쓰고 영구 증빙/Git에 넣지 않는다. ZIP의 로컬 복사와 외부 백업을 구분한다.
+
+## Phase 9 다중 등록·독립 평가 준비 연속성 — 2026-11-18
+
+- 기존 Last2 seed42·epoch3와 검증된 복원 Validation 임베딩을 고정해 사용한다. 모델 추가 학습·가중치 변경·유료 GPU·Phase 5/v2 Test 실행은 금지한다. 이번 수치 재계산은 이미지/모델 추론 없이 진행했다.
+- 메인 Gallery 비교는 기존 Phase 8 overlay의 동일 Known94/Unknown60이다. 1장/2장 모두 promoted 사진과 반복 view를 Query에서 제외한다. 원래 Known158 결과와 차이를 Gallery 이득으로 해석하지 않는다. 원본과 v2 Lock/역할을 바꾸지 않는다.
+- Score-only가 주 기준이고 Margin은 대조군이다. Gallery별 threshold를 Validation에서 FPIR5/10% 제약 아래 최소 FNIR로 맞춘다. 이전 Gallery threshold를 새 Gallery에 그대로 복사하지 않는다. Query OOF는 독립 모델 Test가 아니다.
+- 2장 등록의 FNIR 이득과 Unknown 오수락 감소를 구분한다. 현재 Unknown60/17 Proxy ID/16 leakage group을 독립 실물·촬영자 다양성으로 확대하지 않는다. 다음 독립 검증 후보와 production 추천을 구분한다.
+- `scripts/phase9_independent.py`는 후속 독립 촬영을 위한 metadata-only 준비 gate다. 새 자료0장·실물3개 미매핑·보호 registry 미완성을 성공으로 표시하지 않는다. gate 통과도 추론 승인이 아니며, 기존 Test나 예약 실물을 새 독립 자료로 자동 편입하지 않는다.
+- 재개는 `docs/phase9_multigallery_validation_2026-11-18.md`와 `docs/phase9_independent_evaluation_protocol.md`를 먼저 읽는다. 새 계산/준비 영수증은 새 경로로 보존한다.

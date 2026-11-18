@@ -1,0 +1,43 @@
+{
+  "schema": "mycarrier-phase9-fixed-model-validation-v1",
+  "model": {
+    "family": "last2",
+    "seed": 42,
+    "epoch": 3,
+    "artifact_sha256": {
+      "epoch-003.pt": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+      "restored-validation.npz": "18df68cf87a8d57f8aa8348588568fe6f752eb4baf5e096f93756f56eafdfeac",
+      "config.json": "2defcc0370d8d07cc5a3d7b8884c472c1351947bd679682ac8f194d4312a147e",
+      "completed.json": "d96614c8f05c56e7cb3bdc0e8c08b35d2b170d3e78092724d21110405770953c"
+    }
+  },
+  "vectors": {
+    "path": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/last2-v1/restored-validation.npz",
+    "sha256": "18df68cf87a8d57f8aa8348588568fe6f752eb4baf5e096f93756f56eafdfeac",
+    "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+    "validation_images": 282
+  },
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "analysis_plan_sha256": "9b9a3a9d733061510dc0a87ae628e56765c0bcc311045dc3c610571c622787db",
+  "primary_method": "score_only",
+  "margin": "control_only",
+  "source_image_reads": 0,
+  "training_calls": 0,
+  "model_inference_calls": 0,
+  "phase5_test_used": false,
+  "v2_test_used": false,
+  "paid_gpu_used": false,
+  "independent_data_evaluated": false,
+  "production_recommended": false,
+  "physical_carriers_reserved": 5,
+  "unmapped_physical_slots": 3,
+  "warning": "Recomputed same preserved Validation vectors; checkpoint selected on whole Validation; Query OOF is calibration sensitivity, not independent Test.",
+  "numpy_version": "2.3.5",
+  "code_sha256": {
+    "scripts/phase9_multigallery.py": "32032aa7338c8171e148d58162494ae4dbdd38f94a463a973835579c7b50e6a3",
+    "scripts/phase8_open_set.py": "abed80b8b80c5f05b87faaaa39029fa67dde9a21640f430ad028933868766dd5",
+    "scripts/phase9_unknown_analysis.py": "c14e5aad80643f2554058892a56d034bf37687794457e5baacba9a8e0cbb7813",
+    "dinov2-carrier-baseline/retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90",
+    "dinov2-carrier-baseline/v2_data.py": "8d3b303da28a567a33efd177ae81b59a0f507a4dffc1285bf52b88b915a62c8e"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "phase9-preservation-verification-v1",
+  "baseline_git_commit": "dd27fc8412e6d8610fd2ae541bed4b31c3d30d99",
+  "baseline_file_count": 2076,
+  "byte_identical_files": 2073,
+  "existing_document_prefixes_preserved": {
+    ".gitignore": true,
+    "AGENTS.md": true,
+    "projects.md": true
+  },
+  "changed_or_missing_protected_files": [],
+  "includes": [
+    "all preexisting trackedfiles",
+    "all Phase7/8 runfiles",
+    "all original checkpoint archives/backup parts under checkpoints"
+  ],
+  "original_model_archive_sha256": {
+    "checkpoints/mycarrier-phase7-local-20261118-selected-v1.zip": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360",
+    "checkpoints/mycarrier-phase8-local-20261118-repeats-v1.zip": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+  },
+  "original_image_bytes_rehashed_in_phase9": false,
+  "raw_source_image_reads_in_phase9": 0,
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "phase5_test_or_v2_test_model_execution": false,
+  "scope_note": "Known metadata checked by pinned loader. Original image raw/pixel integrity was verified inPhase8; no fresh image readback or inference inPhase9.",
+  "preexisting_code_and_dataset_metadata_unchanged": true
+}

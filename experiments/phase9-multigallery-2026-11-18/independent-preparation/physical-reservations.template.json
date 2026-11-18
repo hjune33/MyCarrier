@@ -1,0 +1,43 @@
+{
+  "reservation_confirmation_file": "audits/2026-11-18/physical-holdout-confirmation.json",
+  "reservation_confirmation_file_sha256": "b630fc3402ed1c31e6383739de390b35d804ddd78dc3c981566a607e66c2df96",
+  "reservations": [
+    {
+      "mapping_review_sha256": "b630fc3402ed1c31e6383739de390b35d804ddd78dc3c981566a607e66c2df96",
+      "mapping_verified": true,
+      "physical_id": "C09",
+      "reservation": "reserved-01",
+      "source_identity_id": "C09"
+    },
+    {
+      "mapping_review_sha256": "b630fc3402ed1c31e6383739de390b35d804ddd78dc3c981566a607e66c2df96",
+      "mapping_verified": true,
+      "physical_id": "C10",
+      "reservation": "reserved-02",
+      "source_identity_id": "C10"
+    },
+    {
+      "mapping_review_sha256": null,
+      "mapping_verified": false,
+      "physical_id": null,
+      "reservation": "reserved-03",
+      "source_identity_id": null
+    },
+    {
+      "mapping_review_sha256": null,
+      "mapping_verified": false,
+      "physical_id": null,
+      "reservation": "reserved-04",
+      "source_identity_id": null
+    },
+    {
+      "mapping_review_sha256": null,
+      "mapping_verified": false,
+      "physical_id": null,
+      "reservation": "reserved-05",
+      "source_identity_id": null
+    }
+  ],
+  "schema": "carrier-phase9-physical-reservations-v1",
+  "source_id_unmapped_reservations": 3
+}

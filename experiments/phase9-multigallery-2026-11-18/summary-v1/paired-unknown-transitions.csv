@@ -1,0 +1,9 @@
+method,fpir_limit,scope,unknown_queries,both_accepted,both_rejected,left_accepted_right_rejected,left_rejected_right_accepted,left_unknown_accepted,right_unknown_accepted,net_accept_count_change_right_minus_left,fpir_delta_right_minus_left,predicted_gallery_identity_changed
+score_only,0.05,development,60,2,56,1,1,3,3,0,0.0,25
+score_only,0.05,query_oof,60,3,55,1,1,4,4,0,0.0,25
+score_only,0.1,development,60,4,52,2,2,6,6,0,0.0,25
+score_only,0.1,query_oof,60,4,53,1,2,5,6,1,0.016666666666666666,25
+score_and_margin,0.05,development,60,0,54,3,3,3,3,0,0.0,25
+score_and_margin,0.05,query_oof,60,2,51,2,5,4,7,3,0.05,25
+score_and_margin,0.1,development,60,3,51,3,3,6,6,0,0.0,25
+score_and_margin,0.1,query_oof,60,4,48,2,6,6,10,4,0.06666666666666667,25

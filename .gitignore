@@ -104,3 +104,10 @@ experiments/phase8-local-2026-11-18/external-backup/*.json
 !experiments/phase8-local-2026-11-18/external-backup/phase7-parts-index.json
 !experiments/phase8-local-2026-11-18/external-backup/phase8-parts-index.json
 experiments/phase8-local-2026-11-18/external-backup/helper-tests.xml
+
+# Phase 9 verbose local evidence; compact comparison tables remain tracked.
+experiments/phase9-multigallery-2026-11-18/preservation-before.json
+experiments/phase9-multigallery-2026-11-18/results-v1/unknown-analysis.json
+experiments/phase9-multigallery-2026-11-18/results-v1/paired-unknown-transitions.json
+experiments/phase9-multigallery-2026-11-18/results-v1/query-predictions.csv
+experiments/phase9-multigallery-2026-11-18/results-v1/*-margin-frontier.csv

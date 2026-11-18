@@ -1,0 +1,26 @@
+{
+  "blocked_values": {
+    "physical_id": [
+      "C09",
+      "C10"
+    ],
+    "pixel_sha256": [],
+    "raw_sha256": [],
+    "source_component": [],
+    "source_identity_id": [
+      "C09",
+      "C10"
+    ],
+    "view_group": []
+  },
+  "coverage": {
+    "all_five_physical_reservations": false,
+    "all_historical_development_ids_and_source_components": false,
+    "all_phase5_test_ids_and_source_components": false,
+    "all_v2_ids_and_source_components": false
+  },
+  "coverage_review_sha256": null,
+  "note": "Incomplete preparation template, not a certified exclusion registry. Populate all historical/v2/Phase5 identity and source components without evaluating Test.",
+  "schema": "carrier-phase9-protected-registry-v1",
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3"
+}
