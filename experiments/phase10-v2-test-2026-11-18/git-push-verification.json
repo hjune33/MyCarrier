@@ -1,0 +1,21 @@
+{
+  "schema": "phase10-github-result-push-verification-v1",
+  "repository": "wnsdn822/MyCarrier",
+  "repository_private": true,
+  "branch": "codex/head-only-finetuning-20261105",
+  "pretest_protocol_commit": "cdc9e49f5d6f51e206248cdc1908ec7ab6a8732e",
+  "result_payload_commit": "85de074f08b2dd7cce2e269ef1cb62a44b997883",
+  "github_connector_branch_sha": "85de074f08b2dd7cce2e269ef1cb62a44b997883",
+  "remote_result_sha_matches": true,
+  "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "result_payload_files": 32,
+  "tracked_file_bytes": 633580,
+  "raw_images_or_model_weights_or_vectors_or_archive_published": false,
+  "credential_signature_scan_hits": 0,
+  "test_inference_passes": 1,
+  "fixed_Validation_thresholds_used": true,
+  "Test_threshold_retuning": false,
+  "final_tests_passed": 262,
+  "v2_Test_current_state": "consumed_one_pass_no_reinference",
+  "note": "A follow-up receipt commit records verified result publication; no scientific conditions or results changed."
+}

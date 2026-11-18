@@ -683,3 +683,5 @@ Phase 9 GitHub 반영 확인: payload `55284a9e80d54e510189965e9c20274c4676d5f4`
 다음은이미Phase9에서선정한2장등록+Score-only를로컬서비스prototype으로구현하고,등록품질/거절표현/모델·Gallery버전저장/검색API/batch1지연·동시요청·복원검증을진행하는것이다. 실물3개매핑과새독립촬영/Unknown평가를분리하고cosinescore를정답확률로표시하지않는다. 서비스운영점은Test결과에맞춰고르지않는다.
 
 [최종보고서](docs/phase10_v2_test_results_2026-11-18.md) · [고정운영점](experiments/phase10-v2-test-2026-11-18/results-v1/metrics.csv) · [별도결과검산](experiments/phase10-v2-test-2026-11-18/independent-result-verification.json) · [완료marker](experiments/phase10-v2-test-2026-11-18/test-inference-completed.json) · [로컬보존](experiments/phase10-v2-test-2026-11-18/local-result-preservation.json). 이후검증은저장결과만읽는다. GitHub최종결과반영은후속실제원격SHA확인을따른다.
+
+Phase10 GitHub 최종반영 확인: 사전봉인 `cdc9e49f5d6f51e206248cdc1908ec7ab6a8732e` 뒤 실제1회추론을실행했고, 결과payload `85de074f08b2dd7cce2e269ef1cb62a44b997883`를기존비공개브랜치에Push해connector원격SHA일치를확인했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로불변이다. 코드/작은지표/프로토콜/guard/검증만반영했고사진·모델·NPZ·ZIP은제외했다. 후속영수증커밋은과학적조건/수치를바꾸지않는다.

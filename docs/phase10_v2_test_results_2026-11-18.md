@@ -190,3 +190,5 @@ CRC와 내부94파일 SHA가 일치했다(총96 ZIP entries).
 
 두 운영점은 사전 고정값으로 평가·보고했으며, 이 Test에서 결과가 더 좋았다는 이유로10% 운영점을 사후 채택하지 않았다.
 새 서비스의 운영 요구와 별도 Calibration 없이 threshold를 배포 추천값으로 바꾸지 않는다.
+
+GitHub 결과 payload `85de074f08b2dd7cce2e269ef1cb62a44b997883`의 원격 SHA 일치를 확인했다. 사전 봉인 commit 뒤1회 추론이 완료됐고 main은 불변이다. [반영 검증 영수증](../experiments/phase10-v2-test-2026-11-18/git-push-verification.json)을 따른다.
