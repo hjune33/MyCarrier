@@ -246,3 +246,7 @@ Codex Remote가 미연결이라고 판단하지 않으며, 현재 Cloud 명령 �
 
 새 검수/다운로드 보호 테스트17개(바이너리 검수13+복사 보존4)가 통과했다.
 이 합성 검증은 실제2,539파일 검수와 구분한다.
+
+최종 Git 반영: payload `febf2b77cdc530a3b485e114c2a858fc6b83be16`를
+`codex/head-only-finetuning-20261105`에 Push했고 git ls-remote와 GitHub connector의
+SHA 일치를 확인했다. [원격 확인 기록](../audits/2026-11-18/git-push-verification.json).

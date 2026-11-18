@@ -535,3 +535,5 @@ Drive목록2539장/516ID/780449685bytes를 모두별도읽기전용미러로수�
 7번실제MacStudio점검은사용자지시로제외했다. 8번LoRA/마지막2·4block/전체학습비교는86.58MBackbone과98,432Head구조기반float32이론하한으로정리했다. 실제Macthroughput/peak-memory/MPS를측정한것으로기록하지않았다. 우선검토안은검수승인후작은rank4/8LoRA나마지막2block이며기존CLS로Backbone학습을대신할수없다. 실제파인튜닝·모델추론·학습코드변경·가중치업데이트·새Test평가·유료GPU생성은전부없다. 새검수/복사보호합성테스트13+4=17개가통과했고기존423파일SHA및projects원래prefix도불변이다.
 
 결과: [검수/준비보고서](docs/dataset_audit_and_local_preparation_2026-11-18.md), [사용자검수CSV](audits/2026-11-18/user-review-queue.csv), [v2분할안](docs/v2_split_proposal_2026-11-18.md), [자원이론비교](docs/local_finetuning_feasibility_2026-11-18.md). 큰원본·516contactsheet·신규시각증거는Git밖의검수mirror/run폴더에있고작은증거/해시/CSV만Git에반영한다. 전체원본앨범의기대업로드파일명세는없어현재Drive목록전수확인과원래업로드의도완전성은구분한다. 다음은검수표의라벨·출처·관계와실물3개매핑확인후v2프로토콜을승인하는것이며, 실제학습은별도작업이다.
+
+검수결과GitHub반영확인: payload commit `febf2b77cdc530a3b485e114c2a858fc6b83be16`를 기존 `codex/head-only-finetuning-20261105`에 Push했다. git ls-remote와GitHub connector branch조회SHA가모두일치했고main은d8f1ab5그대로다. 원본/가중치/배열/시트사진은Git에포함하지않았으며7번실측제외·실제학습미실행상태를보존했다. 후속상태기록커밋은과학적결과를변경하지않는다.
