@@ -648,3 +648,14 @@ Unknown은60장·17 Proxy ID·16 leakage group이다. cap5/10에서 양쪽수락
 Phase9 보존 최종검증: 기존2,073파일SHA일치,AGENTS.md/projects.md/.gitignore원래본문prefix보존,보호파일누락/변경0건이다. raw이미지는이번에다시읽지않았으며과거raw/pixel검증과이번metadata/복원벡터검증을구분한다.
 
 Phase 9 GitHub 반영 확인: payload `55284a9e80d54e510189965e9c20274c4676d5f4`를 기존 비공개 `codex/head-only-finetuning-20261105`에 Push하고 GitHub connector 원격 SHA 일치를 확인했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 코드·작은 결과·프로토콜47파일(기존 문서 포함1,040,371bytes)을 전송했고 원본·모델·NPZ·ZIP은 제외했다. 후속 영수증 커밋은 실험 수치를 변경하지 않는다.
+
+
+## 2026-11-18 — Phase 10 v2 Test 최종 평가 사전 봉인
+
+새 사용자 요청으로 고정Last2seed42epoch3의v2Test81ID289장최종추론1회를승인받았다. 기존Phase5Test/모델가중치/v2Lock을보존하며모델학습·Testthreshold재조정·Gallery정책사후변경은금지한다. 실제Test점수확인전JSON을고정했다. 최종protocolSHA `d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a`, modelSHA `97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973`, v2LockSHA `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`다.
+
+원래Test G64/K166/U59에서점수와무관한같은minrawSHA overlay를구성했다. 주비교는동일K102/U59,Gallery64ID(64/128사진)이고잔여Known0인12ID는Gallery유지/지표제외사유기록이다. Validation Score-only threshold를1장5/10% `0.7094194513137506`/`0.6890006260622897`,2장 `0.7254211227258719`/`0.7070059653125683`로고정했다. Test에서목표를넘어도조정하지않는다.
+
+최종자동테스트251개통과,Test289장raw/pixel검증성공이다. 동시이벤트생성회귀에서발견한오류는Test추론전에고쳤고구준비JSON도보존했다. Validation복원/고정수락판단검증후dualguard로각Test사진1회만추론한다. 실행중단시누락행재추론을금지하고전체저장벡터에한해SHA/coverage검증분석만허용한다. ProxyTest와독립실물/공항성능은구분하고실물3미매핑한계도유지한다. 아직Test결과완료를주장하지않으며아래후속기록을따른다.
+
+[사전프로토콜](docs/phase10_v2_test_protocol_2026-11-18.md) · [최종봉인JSON](experiments/phase10-v2-test-2026-11-18/sealed-v2/evaluation-protocol.json) · [사전테스트](experiments/phase10-v2-test-2026-11-18/pretest-final-tests.xml)

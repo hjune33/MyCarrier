@@ -1,0 +1,12 @@
+{
+  "schema": "phase10-pre-Test-preparation-v1",
+  "user_authorization": "Phase10 current user request authorizes one fixed v2 Test inference; old Phase5 protected",
+  "frozen_at_utc": "2026-11-18T11:25:24.281735+00:00",
+  "protocol_file_sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a",
+  "test_integrity_raw_and_pixel_verified": 289,
+  "test_model_inference_calls": 0,
+  "source_root": "/Users/junu/MyCarrier/datasets/phase7-v2-source",
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "original_dataset_lock_modified": false,
+  "paid_gpu_used": false
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "phase10-model-restoration-preflight-v1",
+  "protocol_sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a",
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "full_model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+  "fresh_model_restoration_verified": true,
+  "validation_images": 282,
+  "validation_vectors_exact": true,
+  "maximum_vector_absolute_error": 0.0,
+  "fixed_threshold_decision_checks": [
+    {
+      "mode": "reduced_single",
+      "predicted_ids_and_fixed_threshold_decisions_equal": true,
+      "maximum_score_absolute_error": 0.0
+    },
+    {
+      "mode": "reduced_mean2",
+      "predicted_ids_and_fixed_threshold_decisions_equal": true,
+      "maximum_score_absolute_error": 0.0
+    }
+  ],
+  "test_images_inferred": 0,
+  "optimizer_steps": 0,
+  "threshold_calibration_calls": 0,
+  "device": "mps",
+  "elapsed_seconds": 11.949306041933596,
+  "resources": {
+    "process_peak_rss_bytes": 1017151488,
+    "mps_current_bytes": 346715648,
+    "mps_driver_bytes": 1529479168,
+    "mps_recommended_bytes": 26800603136,
+    "swap_bytes": 7329745469,
+    "swap_growth_bytes": 0
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "pillow-heif": "1.8.1"
+  }
+}

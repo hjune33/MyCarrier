@@ -96,3 +96,11 @@
 - 2장 등록의 FNIR 이득과 Unknown 오수락 감소를 구분한다. 현재 Unknown60/17 Proxy ID/16 leakage group을 독립 실물·촬영자 다양성으로 확대하지 않는다. 다음 독립 검증 후보와 production 추천을 구분한다.
 - `scripts/phase9_independent.py`는 후속 독립 촬영을 위한 metadata-only 준비 gate다. 새 자료0장·실물3개 미매핑·보호 registry 미완성을 성공으로 표시하지 않는다. gate 통과도 추론 승인이 아니며, 기존 Test나 예약 실물을 새 독립 자료로 자동 편입하지 않는다.
 - 재개는 `docs/phase9_multigallery_validation_2026-11-18.md`와 `docs/phase9_independent_evaluation_protocol.md`를 먼저 읽는다. 새 계산/준비 영수증은 새 경로로 보존한다.
+
+## Phase 10 v2 Test 최종 평가 승인 — 2026-11-18
+
+- 새 사용자 요청으로 고정 Last2 seed42·epoch3의 v2 Test81 ID·289장 최종 추론1회가 허용됐다. 과거 Phase7~9의 v2 Test 미승인 기록은 당시 상태다. 기존 Phase5 Test는 계속 보호한다. 모델 추가 학습·새 checkpoint 선택·Test threshold 보정은 금지한다.
+- 실제 Test 점수 확인 전에 `scripts/phase10_protocol.py`의 metadata-only overlay와 Validation Score-only threshold, 코드/모델/전처리 SHA를 봉인한다. 주 비교는 동일 Known102/Unknown59의 single vs mean2이며, 잔여 Known이 없는12 ID는 사유를 기록하고 Gallery에는 유지한다. 원래 Known166 context와 효과를 혼합하지 않는다.
+- `scripts/phase10_evaluate.py`는 복원 Validation 확인 후 dualguard를 획득하고 각 Test 이미지를1회 추론한다. 재개는 `experiments/phase10-v2-test-2026-11-18/one-shot-guard.json`과 `datasets/.locked-v2-test-519976768737ef8fd27e0e9c2.json`을 함께 확인한다. guard·원래 v2 Lock·기존 ledger/결과를 삭제하거나 초기화하지 않는다.
+- 중단 후에는 완전히 저장된 임베딩의 SHA/행 coverage를 검증한 분석만 허용한다. 누락 벡터 재생성·같은 Test의 재추론은 하지 않는다. 성능이 나빠도 모델·threshold·등록 규칙을 바꾸지 않는다.
+- 로컬 MPS만 사용하며 유료 GPU를 사용하지 않는다. Proxy 미사용 Test와 독립 실물/공항 성능을 구분하고 실물3개 미매핑 한계를 유지한다. 재개 전에 Phase10 프로토콜·최종 결과·완료 표식·SHA를 확인한다.

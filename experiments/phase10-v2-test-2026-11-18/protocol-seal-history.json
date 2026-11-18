@@ -1,0 +1,19 @@
+{
+  "schema": "phase10-protocol-seal-history-v1",
+  "superseded_before_any_Test_inference": {
+    "path": "sealed-v1/evaluation-protocol.json",
+    "sha256": "461f8c205eaba6a23c1f7c04cc14c8a02ce1d170e28a3aea00645db56bcc3815"
+  },
+  "final_pretest_protocol": {
+    "path": "sealed-v2/evaluation-protocol.json",
+    "sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a"
+  },
+  "reason": "Concurrent openat(O_CREAT) event creation failed before Test inference. Exclusive first creation + existing open fixed; regression covers960thread and48process appends. Prior prepared files preserved; no Test scores existed.",
+  "final_pretest_tests": {
+    "path": "pretest-final-tests.xml",
+    "passed": 251,
+    "failed": 0
+  },
+  "test_inference_calls_at_final_seal": 0,
+  "post_test_policy_change_allowed": false
+}

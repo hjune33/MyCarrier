@@ -111,3 +111,12 @@ experiments/phase9-multigallery-2026-11-18/results-v1/unknown-analysis.json
 experiments/phase9-multigallery-2026-11-18/results-v1/paired-unknown-transitions.json
 experiments/phase9-multigallery-2026-11-18/results-v1/query-predictions.csv
 experiments/phase9-multigallery-2026-11-18/results-v1/*-margin-frontier.csv
+
+# Phase 10 immutable local detail; final protocol/one-shot receipts stay tracked.
+experiments/phase10-v2-test-2026-11-18/preservation-before.json
+experiments/phase10-v2-test-2026-11-18/sealed-v1/
+experiments/phase10-v2-test-2026-11-18/pretest-tests.xml
+experiments/phase10-v2-test-2026-11-18/pretest-tests-v2.xml
+experiments/phase10-v2-test-2026-11-18/results-v1/all-results.json
+experiments/phase10-v2-test-2026-11-18/results-v1/similarities.json
+experiments/phase10-v2-test-2026-11-18/logs/
