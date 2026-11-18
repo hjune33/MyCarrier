@@ -70,6 +70,18 @@ def validate_membership(files):
         paths.add(str(relative))
 
 
+def validate_outputs(root, *destinations, protected=()):
+    resolved = [dest.resolve() for dest in destinations]
+    for index, (dest, target) in enumerate(zip(destinations, resolved)):
+        for keep in (root, *map(Path.resolve, protected), *resolved[:index]):
+            if target == keep or keep in target.parents or target in keep.parents:
+                raise ValueError("Audit outputs must not overlap sources, historical evidence, or each other")
+        if dest.exists():
+            raise ValueError("Audit output must be new")
+        if any(path.is_symlink() for path in (dest, *dest.parents)):
+            raise ValueError("Output symlink is not allowed")
+
+
 def inspect_file(root, entry):
     relative = safe_relative(entry["relative_path"])
     path = root / str(relative)
@@ -82,7 +94,7 @@ def inspect_file(root, entry):
         "drive_mime_type": entry.get("mime_type", ""), "format": "", "mode": "",
         "width": "", "height": "", "frame_count": "", "decode_status": "unverified",
         "error": "", "sha256": "", "pixel_sha256": "", "phash": "",
-        "training_loader_extension_supported": ext in IMAGE_EXTENSIONS,
+        "discovery_extension_supported": ext in IMAGE_EXTENSIONS,
         "is_image_candidate": bool(entry.get("mime_type", "").startswith("image/")
                                    or ext in IMAGE_EXTENSIONS or ext in {".avif", ".gif", ".bmp", ".tif", ".tiff", ".jfif"}),
         "decision": "review_required", "label_scope": "unknown",
@@ -131,7 +143,8 @@ def inspect_file(root, entry):
                 if row["frame_count"] > 1:
                     reasons.append("multiple_frames_need_representative_review")
                 expected_formats = {".jpg": {"JPEG"}, ".jpeg": {"JPEG"}, ".png": {"PNG"},
-                    ".webp": {"WEBP"}, ".heic": {"HEIF", "HEIC"}, ".heif": {"HEIF", "HEIC"}}
+                    ".webp": {"WEBP"}, ".heic": {"HEIF", "HEIC"}, ".heif": {"HEIF", "HEIC"},
+                    ".avif": {"AVIF"}}
                 if ext in expected_formats and row["format"] not in expected_formats[ext]:
                     reasons.append("extension_format_mismatch")
                 if row["width"] < 224 or row["height"] < 224:
@@ -139,8 +152,8 @@ def inspect_file(root, entry):
             except Exception as exc:
                 row.update(decode_status="decoder_failed", error=f"{type(exc).__name__}: {exc}")
                 reasons.append("decoder_or_corrupt_file_requires_review")
-        if not row["training_loader_extension_supported"]:
-            reasons.append("extension_not_supported_by_existing_training_loader")
+        if not row["discovery_extension_supported"]:
+            reasons.append("extension_not_in_existing_discovery_allowlist")
     match = re.search(r"캐리어\s*0*(\d+)[_\s]", row["original_name"])
     if match and int(match.group(1)) != int(row["source_label"][1:]):
         reasons.append("filename_parent_id_conflict_candidate")
@@ -188,12 +201,8 @@ def main():
     parser.add_argument("--skip-contact-sheets", action="store_true")
     args = parser.parse_args()
     root = args.data_root.resolve(strict=True)
-    for dest in (args.metadata_dir, args.output_dir):
-        target = dest.resolve()
-        if target == root or root in target.parents or target in root.parents or dest.exists():
-            raise ValueError("Audit output must be new and outside source root")
-        if any(path.is_symlink() for path in (dest, *dest.parents)):
-            raise ValueError("Output symlink is not allowed")
+    validate_outputs(root, args.metadata_dir, args.output_dir,
+                     protected=(REPO / "recovery", REPO / "experiments"))
     manifest = read_json(args.source_manifest)
     files = manifest["files"] if isinstance(manifest, dict) else manifest
     validate_membership(files)

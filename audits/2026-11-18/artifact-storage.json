@@ -1,0 +1,23 @@
+{
+  "schema": "carrier-audit-artifact-storage-v1",
+  "date_seoul": "2026-11-18",
+  "source_drive_root": "1ahliT3jK5Zlo6y09JAUC4pXM9VfGnPoW",
+  "source_manifest_sha256": "84d0b1d80be66acd27d369ae39c6e12bc2811aef1ebcb9f5307032877d65dc9b",
+  "raw_mirror": "/workspace/datasets/carrier-audit-2026-11-18",
+  "raw_bytes": 780449685,
+  "raw_file_count": 2539,
+  "raw_files_readonly": true,
+  "binary_contact_sheets": "/workspace/carrier-runs/audit-2026-11-18/media-v1",
+  "new_visual_previews": [
+    "/workspace/carrier-runs/audit-2026-11-18/visual-a",
+    "/workspace/carrier-runs/audit-2026-11-18/visual-b"
+  ],
+  "transfer_receipts": "/workspace/carrier-runs/audit-2026-11-18/downloads",
+  "binary_stdout_log": "/workspace/carrier-runs/audit-2026-11-18/binary-audit.log",
+  "git_scope": "audit-only scripts, metadata, hashes, reviewCSV, proposal and reports; no source photos/model weights/cache",
+  "source_drive_modified": false,
+  "new_independent_external_raw_or_preview_backup_created": false,
+  "source_drive_is_primary_source_not_new_independent_backup": true,
+  "large_old_model_or_cls_cache_restored_to_this_machine": false,
+  "note": "Restore sources via authenticated Drive file IDs and verify inventory rawSHA; original names/aliases including C21 preserved. Do not infer model/cache restoration from image audit success."
+}

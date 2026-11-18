@@ -1,0 +1,109 @@
+[
+  {
+    "additional_review_overlay_groups": [
+      "phash-C246-C268"
+    ],
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 6,
+    "relative_paths": [
+      "C246/session01/s-l1600 (2).webp",
+      "C268/session01/s-l1600 (4).webp"
+    ],
+    "source_labels": [
+      "C246",
+      "C268"
+    ]
+  },
+  {
+    "additional_review_overlay_groups": [
+      "phash-C36-C381"
+    ],
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 6,
+    "relative_paths": [
+      "C36/session01/CleanShot 2026-11-02 at 10.55.44@2x.png",
+      "C381/session01/1790849210316IFO_YUzSe.webp"
+    ],
+    "source_labels": [
+      "C36",
+      "C381"
+    ]
+  },
+  {
+    "additional_review_overlay_groups": [
+      "phash-C62-C432"
+    ],
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 4,
+    "relative_paths": [
+      "C432/session01/1791866575683r42_vqtzL.webp",
+      "C62/session01/442364601_2_1793166746.webp"
+    ],
+    "source_labels": [
+      "C62",
+      "C432"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "filename_listing_token_only",
+    "source_labels": [
+      "C446",
+      "C447"
+    ],
+    "token": "428496836"
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "visual_source_or_product_similarity_only",
+    "record": "visual-a.json",
+    "source_labels": [
+      "C291",
+      "C292"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "visual_source_or_product_similarity_only",
+    "record": "visual-b.json",
+    "source_labels": [
+      "C421",
+      "C422",
+      "C432",
+      "C433"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "disposition": "soft_quarantine_until_user_review",
+    "group_id": "pastel-display-source-and-design-family-candidate",
+    "kind": "cross_id_review_overlay_candidate",
+    "record": "audits/2026-11-18/cross-id-similarity-review.json",
+    "source_labels": [
+      "C62",
+      "C421",
+      "C422",
+      "C430",
+      "C431",
+      "C432",
+      "C433"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "disposition": "soft_quarantine_until_user_review",
+    "group_id": "tumi-retail-red-mat-source-candidate",
+    "kind": "cross_id_review_overlay_candidate",
+    "record": "audits/2026-11-18/cross-id-similarity-review.json",
+    "source_labels": [
+      "C448",
+      "C452",
+      "C453",
+      "C454",
+      "C459"
+    ]
+  }
+]

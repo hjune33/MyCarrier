@@ -1,0 +1,31 @@
+{
+  "schema": "carrier-avif-stage-compatibility-probe-v1",
+  "purpose": "Technical decoder/discovery comparison only; no human approval or training contract constructed",
+  "model_inference_or_training_executed": false,
+  "label_approval_created": false,
+  "source_relative_path": "C373/session01/m94687520748_3.avif",
+  "source_sha256_before": "ebe2fdca57170cd97c96ca07e6c86041ba41d84b8565f33761f347a0dbe769f2",
+  "source_sha256_after": "ebe2fdca57170cd97c96ca07e6c86041ba41d84b8565f33761f347a0dbe769f2",
+  "pixel_sha256": "1ee462ee4f7727edd4e8a7d2901bfdee220649dd128b562337de7e319991332b",
+  "pillow_compiled_avif_decoder": true,
+  "actual_format": "AVIF",
+  "actual_frame_count": 1,
+  "actual_size": [
+    768,
+    1024
+  ],
+  "direct_existing_representative_reader_succeeded": true,
+  "representative_reader_output": {
+    "mode": "RGB",
+    "size": [
+      768,
+      1024
+    ]
+  },
+  "isolated_exact_byte_copy_discovery_errors": [
+    "unsupported_file:C373/session01/m94687520748_3.avif"
+  ],
+  "discovery_code_sha256": "013fea344c5ccc8e9f8162ea5b98b9d6e13a972701091adee1ce96228a44adf5",
+  "representative_reader_code_sha256": "5a82c206b4f688eafd64cca2bb78b2b3e8196f5dcbdf80d98d3c410368e055db",
+  "conclusion": "AVIF is readable as RGB by installed Pillow and unchanged per-image representative reader. Existing audit discovery allowlist rejects .avif; full historical Phase2 contract is also frozen and does not admit new files. This is not a model-loader failure or approved v2 compatibility."
+}

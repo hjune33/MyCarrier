@@ -1,0 +1,32 @@
+{
+  "schema": "carrier-post-binary-discovery-coverage-v1",
+  "scan_inventory_sha256": "c3c9eaf62748cb98f6d96e8eb5ed565b854e00d16d2bb7b9f900693ba9f7c864",
+  "not_label_approval_or_training_readiness": true,
+  "coverage": {
+    "all": {
+      "all_images": 2539,
+      "all_ids": 516,
+      "discovery_allowlisted_decoded_images": 2336,
+      "ids_with_2plus_distinct_pixels_among_allowlisted": 464
+    },
+    "new_ids": {
+      "all_images": 1688,
+      "all_ids": 342,
+      "discovery_allowlisted_decoded_images": 1485,
+      "ids_with_2plus_distinct_pixels_among_allowlisted": 290
+    },
+    "nonreserved": {
+      "all_images": 2399,
+      "all_ids": 490,
+      "discovery_allowlisted_decoded_images": 2196,
+      "ids_with_2plus_distinct_pixels_among_allowlisted": 438
+    },
+    "new_bytes": {
+      "all_images": 1689,
+      "all_ids": 343,
+      "discovery_allowlisted_decoded_images": 1486,
+      "ids_with_2plus_distinct_pixels_among_allowlisted": 290
+    }
+  },
+  "stage_limitation": "All2539decoded; allowlist coverage is a discovery-stage constraint, not a Pillow/RGB-reader decoder failure. AVIF actual sample reader success recorded separately."
+}

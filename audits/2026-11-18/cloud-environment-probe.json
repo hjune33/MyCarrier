@@ -1,0 +1,27 @@
+{
+  "schema": "mycarrier-local-mac-probe-v1",
+  "created_utc": "2026-11-18T03:34:13.895732+00:00",
+  "platform": {
+    "system": "Linux",
+    "release": "6.18.57",
+    "machine": "x86_64",
+    "macos_version": ""
+  },
+  "python": {
+    "version": "3.12.14",
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python"
+  },
+  "executed_on_mac": false,
+  "no_training_or_model_inference": true,
+  "package_installation_performed": false,
+  "mps_tensor_check_requested": false,
+  "errors": [],
+  "storage": {
+    "requested_path": "/workspace",
+    "total_bytes": 33770192896,
+    "used_bytes": 270979072,
+    "free_bytes": 31764451328
+  },
+  "verification_status": "not_a_mac; local_Mac_remains_unverified",
+  "all_required_checks_passed": false
+}

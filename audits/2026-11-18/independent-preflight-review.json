@@ -1,0 +1,122 @@
+{
+  "schema": "carrier-independent-preflight-review-v1",
+  "created_utc": "2026-11-18T03:56:12.798657+00:00",
+  "reviewer": "v2_visual_b",
+  "status": "preflight_passed_full_binary_scan_pending",
+  "blocking_issues_found": [],
+  "review_method": "Read-only metadata/SHA/code/document audit; no additional downloads, model inference, training or full media re-scan.",
+  "reviewed_input_sha256": {
+    "audits/2026-11-18/drive-files.json": "84d0b1d80be66acd27d369ae39c6e12bc2811aef1ebcb9f5307032877d65dc9b",
+    "audits/2026-11-18/evaluation-reservation-denylist.json": "a40ce0718b1f51c1a52eb0f756c1e0861ef6a59c7aa68e85e39628edb6157b0c",
+    "audits/2026-11-18/v2-split-proposal.json": "1b80e9447d2ca7769eed6755cf7f27cf00fd7991624924b87f15674b0e1eadaf",
+    "audits/2026-11-18/upload-completeness.json": "7e3e7ddc052da4a9449f89f7978c1232d97d0aafe65bc8c12e12f58d6414f5e2",
+    "audits/2026-11-18/avif-stage-compatibility-probe.json": "9ca9a0aa15d0e37a75d171209136efd98724273ff1bca718fa2daaf3259df727",
+    "audits/2026-11-18/extension-compatibility-metadata-only.json": "02b76595db41b7526e556c50164b3427d0e2e888c84fd17c85c2bc407ff5dd1c",
+    "audits/2026-11-18/new-file-review-required.csv": "2e656183d5fe9ea63f4129b9cf077322adfe1f7a18a33b7b87a55a11bb2edd7d",
+    "docs/v2_split_proposal_2026-11-18.md": "78ca48aa200a36ae64509a0e706b5461803b91afac09d35a9237e3a180732c87",
+    "docs/local_finetuning_feasibility_2026-11-18.md": "84b14966da091bd5fb6057344761fc119d579c128ba6830cbe055039acec502a",
+    "scripts/audit_v2_media.py": "b8055b966b04fd45f4c2dcf516544e1567b555861b10686176d400ef6e64a084",
+    "scripts/probe_local_mac.py": "437ad5cf8ea941e00b8c4dee7ac7511fac9e6c06e814efcc5e394021f547b151"
+  },
+  "checks": {
+    "source_manifest_unique_drive_ids_and_paths": 2539,
+    "expected_source_labels_present": 516,
+    "historical_850_drive_id_name_size_label_path_metadata_matches": 850,
+    "source_and_policy_sha_links_verified": true,
+    "historical_test_whole_folder_images": 129,
+    "current_test_whole_folder_images": 130,
+    "current_test_and_C09_C10_reserved_images": 140,
+    "blocked_source_labels": 26,
+    "historical_hash_pin_entries_unchanged": 139,
+    "historical_development_ids": 97,
+    "historical_used_development_images": 497,
+    "historical_development_train_only_proposal": true,
+    "fresh_v2_validation_test_new_independent_component_policy": true,
+    "new_review_queue_files": 1689,
+    "new_review_queue_training_approvals": 0,
+    "new_review_queue_inherited_approvals": 0,
+    "v2_final_split_assignments_created": 0,
+    "avif_metadata_files": 203,
+    "avif_source_ids": 53,
+    "avif_only_source_ids": 52,
+    "avif_real_sample_sha_and_unchanged_code_sha_verified": true,
+    "avif_probe_correctly_distinguishes_successful_RGB_reader_from_unsupported_discovery_extension": true,
+    "existing_tracked_file_sha_unchanged": 423,
+    "analytical_memory_formulas_match_document": true
+  },
+  "analytical_memory_recalculation": [
+    {
+      "method": "lora4",
+      "trainable_parameters": 319616,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 335.16
+    },
+    {
+      "method": "lora8",
+      "trainable_parameters": 540800,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 338.53
+    },
+    {
+      "method": "lora16",
+      "trainable_parameters": 983168,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 345.28
+    },
+    {
+      "method": "last2",
+      "trainable_parameters": 14278784,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 494.06
+    },
+    {
+      "method": "last4",
+      "trainable_parameters": 28457600,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 656.33
+    },
+    {
+      "method": "full",
+      "trainable_parameters": 86678912,
+      "analytical_float32_weight_gradient_adamw_minimum_MiB": 1322.62
+    }
+  ],
+  "script_review": {
+    "imports_or_executes_model": false,
+    "v2_label_approved_always_false": true,
+    "outputs_must_be_fresh_and_disjoint_from_sources_and_old_evidence": true,
+    "all_image_frames_loaded_for_binary_validation": true,
+    "old_approval_inheritance_bound_to_raw_and_pixel_sha": true,
+    "all_sources_reread_after_preview_generation": true,
+    "exact_duplicate_reserved_component_closure": true,
+    "phash_is_candidate_only_no_identity_merge": true,
+    "new_final_training_split_created": false
+  },
+  "reporting_caveats": [
+    {
+      "topic": "inherited_MPO_frame0",
+      "detail": "Generic multiple_frames_need_representative_review reason remains even when existing_frame0_review_reused=true. Do not request fresh frame approval or count reused historical frame0 as newly unresolved; hash/pixel mismatches are separate."
+    },
+    {
+      "topic": "unique_pixel_arrays_are_not_approved_view_groups",
+      "detail": "binary_two_distinct_views_available is computed from >=2 unique decoded pixel SHA values. It is not proof of two independent approved views or training readiness."
+    },
+    {
+      "topic": "reservation_scope",
+      "detail": "Binary script reports exact duplicate closure and direct pHash similarity-to-reserved candidates. Full physical/product/source relations and unresolved graph components remain human-review gates in the proposal; no complete v2 split is claimed."
+    },
+    {
+      "topic": "AVIF_stage",
+      "detail": "Actual installed Pillow and unchanged representative reader decode a real AVIF sample successfully. Existing audit discovery allowlist rejects .avif. Historical Phase2 membership is frozen; these are distinct stages."
+    },
+    {
+      "topic": "upload_scope",
+      "detail": "All516 ID folders and observed2539entries are listed, but no original planned new-source upload file manifest was supplied. Filename ordinal gaps are not missing-upload proof."
+    }
+  ],
+  "remaining_gates": [
+    "Complete all2539 authenticated downloads and binary source/hash/decoder audit.",
+    "Review unresolved identity, source, product, duplicate, object-count and frame-policy candidates; no new label approvals yet.",
+    "Confirm physical holdout registry wording total5or7 and unmapped actual-case IDs.",
+    "Obtain actual Mac probe; Cloud Linux is not Mac hardware/MPS evidence."
+  ],
+  "future_reuse_hardening_note": "Generic old-review inheritance currently tests raw/pixel equality; bind source label/name/path as well when reusing the auditor on other manifests. This invocation independently verified all850 historical label/name/path metadata, and never grants a v2 approval.",
+  "full_binary_audit_performed_by_this_review": false,
+  "new_model_inference_or_training_executed": false,
+  "old_data_models_results_or_training_code_modified": false
+}

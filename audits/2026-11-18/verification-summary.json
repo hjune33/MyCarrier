@@ -1,0 +1,28 @@
+{
+  "schema": "carrier-audit-verification-summary-v1",
+  "new_registered_pytest_cases_passed": 17,
+  "new_audit_cases_passed": 13,
+  "new_materialization_preservation_cases_passed": 4,
+  "commands": [
+    "/workspace/scratch/carrier-audit-venv/bin/python -m pytest scripts/tests/test_audit_v2_media.py -q",
+    "/workspace/scratch/carrier-audit-venv/bin/python -m pytest scripts/tests/test_materialize_audit_downloads.py -q"
+  ],
+  "actual_media_audit_exit_code": 0,
+  "actual_source_files_audited": 2539,
+  "eligibility_v1_and_v2_exit_codes": [
+    0,
+    0
+  ],
+  "original_protected_file_count_unchanged": 423,
+  "all_media_and_both_eligibility_ledger_hashes_verified": true,
+  "old_training_or_Test_suite_rerun": false,
+  "model_or_optimizer_created": false,
+  "new_script_sha256": {
+    "scripts/audit_v2_media.py": "b8055b966b04fd45f4c2dcf516544e1567b555861b10686176d400ef6e64a084",
+    "scripts/materialize_audit_downloads.py": "9e2d3d305b88f1a10e262d499834afd55046cf1593a6a172ddc04591e99fec86",
+    "scripts/analyze_v2_eligibility.py": "e861f8abddb144f3686bbff83b216b800d4c291dee75ce1020e8483469b5b786",
+    "scripts/probe_local_mac.py": "437ad5cf8ea941e00b8c4dee7ac7511fac9e6c06e814efcc5e394021f547b151"
+  },
+  "actual_Mac_requirement7_excluded": true,
+  "scope": "Synthetic guards plus actual read-only image/data verification; not model accuracy/performance training tests."
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "carrier-audit-scope-resolution-v1",
+  "date_seoul": "2026-11-18",
+  "user_exact_update": "확인어려우면 7번 요구사항은 제외하고 진행해줘",
+  "excluded_requirement": 7,
+  "excluded_scope": "Actual current Mac Studio CPU/GPU/unified memory/storage/PyTorch MPS inspection",
+  "resource_comparison_requirement_8_retained": true,
+  "resource_estimates_are_analytical_not_measured": true,
+  "mac_connection_work_stopped_for_this_task": true,
+  "physical_holdout_count_confirmed_total": 5,
+  "model_training_authorized": false,
+  "training_code_or_weight_updates_authorized": false
+}

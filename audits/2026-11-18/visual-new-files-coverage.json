@@ -1,0 +1,22 @@
+{
+  "schema": "carrier-new-files-visual-coverage-v1",
+  "new_file_count": 1689,
+  "new_id_folders": 342,
+  "additional_reserved_old_Test_ID_files": 1,
+  "all_new_file_entries_actually_viewed_as_previews": true,
+  "viewing_scope": "frame0 contact-sheet previews; selected full-resolution detail views; not a physical identity approval",
+  "new_label_approvals": 0,
+  "model_inference_or_training": false,
+  "source_manifest_sha256": "84d0b1d80be66acd27d369ae39c6e12bc2811aef1ebcb9f5307032877d65dc9b",
+  "parts": {
+    "visual-a.json": "0437107b65e257ce4247d4e858eb24d11b7be5356a955d3225e211e8792b08cf",
+    "visual-b.json": "40ac6dba969dfd4452d951160fc66757faccf6a74640f47496087d1653286845",
+    "visual-reserved-C37.json": "4398d3ed8e585b478649365bf9518ed18793e79a7bf549accf24980aac8c347e"
+  },
+  "csv_sha256": "63b6fc7bbcf9d8d978ca168b93f6fc17f35aa0d0644d252b5f0388da737ebe77",
+  "limits": [
+    "Not full-resolution inspection for every image.",
+    "No physical-instance, source provenance, AI-absence, or label approval inferred from previews.",
+    "Existing historical850 review evidence is reused only after binary/pixel match, not silently reapproved."
+  ]
+}

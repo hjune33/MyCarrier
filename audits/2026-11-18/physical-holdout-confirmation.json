@@ -1,0 +1,15 @@
+{
+  "schema": "carrier-physical-holdout-user-confirmation-v1",
+  "date_seoul": "2026-11-18",
+  "source": "User reply in this task",
+  "user_exact_answer": "C09/C10 포함 총 5개",
+  "total_physical_instances": 5,
+  "known_source_labels": [
+    "C09",
+    "C10"
+  ],
+  "remaining_reserved_slots": 3,
+  "total_count_clarification_resolved": true,
+  "remaining_three_instance_source_id_mapping_verified": false,
+  "action": "Preserve existing five reservations; do not invent source IDs for remaining three; all unmapped potential new labels remain unapproved."
+}

@@ -1,0 +1,567 @@
+{
+  "schema": "carrier-extension-compatibility-metadata-only-v1",
+  "not_binary_decode_or_label_approval": true,
+  "not_final_training_size": true,
+  "all_files": {
+    "files": 2539,
+    "ids": 516,
+    "id_extension_mixes": {
+      "C288": {
+        ".avif": 1,
+        ".webp": 3
+      },
+      "C326": {
+        ".avif": 4
+      },
+      "C327": {
+        ".avif": 4
+      },
+      "C328": {
+        ".avif": 3
+      },
+      "C329": {
+        ".avif": 5
+      },
+      "C330": {
+        ".avif": 3
+      },
+      "C331": {
+        ".avif": 6
+      },
+      "C332": {
+        ".avif": 4
+      },
+      "C333": {
+        ".avif": 3
+      },
+      "C334": {
+        ".avif": 5
+      },
+      "C335": {
+        ".avif": 6
+      },
+      "C336": {
+        ".avif": 3
+      },
+      "C337": {
+        ".avif": 4
+      },
+      "C338": {
+        ".avif": 7
+      },
+      "C339": {
+        ".avif": 4
+      },
+      "C340": {
+        ".avif": 3
+      },
+      "C341": {
+        ".avif": 3
+      },
+      "C342": {
+        ".avif": 3
+      },
+      "C343": {
+        ".avif": 3
+      },
+      "C344": {
+        ".avif": 2
+      },
+      "C345": {
+        ".avif": 7
+      },
+      "C346": {
+        ".avif": 2
+      },
+      "C347": {
+        ".avif": 6
+      },
+      "C348": {
+        ".avif": 4
+      },
+      "C349": {
+        ".avif": 3
+      },
+      "C350": {
+        ".avif": 2
+      },
+      "C351": {
+        ".avif": 4
+      },
+      "C352": {
+        ".avif": 2
+      },
+      "C353": {
+        ".avif": 3
+      },
+      "C354": {
+        ".avif": 4
+      },
+      "C355": {
+        ".avif": 5
+      },
+      "C356": {
+        ".avif": 3
+      },
+      "C357": {
+        ".avif": 2
+      },
+      "C358": {
+        ".avif": 4
+      },
+      "C359": {
+        ".avif": 4
+      },
+      "C360": {
+        ".avif": 6
+      },
+      "C361": {
+        ".avif": 4
+      },
+      "C362": {
+        ".avif": 3
+      },
+      "C363": {
+        ".avif": 3
+      },
+      "C364": {
+        ".avif": 3
+      },
+      "C365": {
+        ".avif": 3
+      },
+      "C366": {
+        ".avif": 6
+      },
+      "C367": {
+        ".avif": 4
+      },
+      "C368": {
+        ".avif": 4
+      },
+      "C369": {
+        ".avif": 3
+      },
+      "C370": {
+        ".avif": 4
+      },
+      "C371": {
+        ".avif": 3
+      },
+      "C372": {
+        ".avif": 4
+      },
+      "C373": {
+        ".avif": 4
+      },
+      "C374": {
+        ".avif": 4
+      },
+      "C375": {
+        ".avif": 5
+      },
+      "C376": {
+        ".avif": 6
+      },
+      "C377": {
+        ".avif": 3
+      }
+    },
+    "existing_discovery_allowlist_image_entries_metadata_only": 2336,
+    "ids_with_at_least_2_discovery_allowlisted_entries_before_decode_dedup": 464
+  },
+  "new_id_cohort": {
+    "files": 1688,
+    "ids": 342,
+    "id_extension_mixes": {
+      "C288": {
+        ".avif": 1,
+        ".webp": 3
+      },
+      "C326": {
+        ".avif": 4
+      },
+      "C327": {
+        ".avif": 4
+      },
+      "C328": {
+        ".avif": 3
+      },
+      "C329": {
+        ".avif": 5
+      },
+      "C330": {
+        ".avif": 3
+      },
+      "C331": {
+        ".avif": 6
+      },
+      "C332": {
+        ".avif": 4
+      },
+      "C333": {
+        ".avif": 3
+      },
+      "C334": {
+        ".avif": 5
+      },
+      "C335": {
+        ".avif": 6
+      },
+      "C336": {
+        ".avif": 3
+      },
+      "C337": {
+        ".avif": 4
+      },
+      "C338": {
+        ".avif": 7
+      },
+      "C339": {
+        ".avif": 4
+      },
+      "C340": {
+        ".avif": 3
+      },
+      "C341": {
+        ".avif": 3
+      },
+      "C342": {
+        ".avif": 3
+      },
+      "C343": {
+        ".avif": 3
+      },
+      "C344": {
+        ".avif": 2
+      },
+      "C345": {
+        ".avif": 7
+      },
+      "C346": {
+        ".avif": 2
+      },
+      "C347": {
+        ".avif": 6
+      },
+      "C348": {
+        ".avif": 4
+      },
+      "C349": {
+        ".avif": 3
+      },
+      "C350": {
+        ".avif": 2
+      },
+      "C351": {
+        ".avif": 4
+      },
+      "C352": {
+        ".avif": 2
+      },
+      "C353": {
+        ".avif": 3
+      },
+      "C354": {
+        ".avif": 4
+      },
+      "C355": {
+        ".avif": 5
+      },
+      "C356": {
+        ".avif": 3
+      },
+      "C357": {
+        ".avif": 2
+      },
+      "C358": {
+        ".avif": 4
+      },
+      "C359": {
+        ".avif": 4
+      },
+      "C360": {
+        ".avif": 6
+      },
+      "C361": {
+        ".avif": 4
+      },
+      "C362": {
+        ".avif": 3
+      },
+      "C363": {
+        ".avif": 3
+      },
+      "C364": {
+        ".avif": 3
+      },
+      "C365": {
+        ".avif": 3
+      },
+      "C366": {
+        ".avif": 6
+      },
+      "C367": {
+        ".avif": 4
+      },
+      "C368": {
+        ".avif": 4
+      },
+      "C369": {
+        ".avif": 3
+      },
+      "C370": {
+        ".avif": 4
+      },
+      "C371": {
+        ".avif": 3
+      },
+      "C372": {
+        ".avif": 4
+      },
+      "C373": {
+        ".avif": 4
+      },
+      "C374": {
+        ".avif": 4
+      },
+      "C375": {
+        ".avif": 5
+      },
+      "C376": {
+        ".avif": 6
+      },
+      "C377": {
+        ".avif": 3
+      }
+    },
+    "existing_discovery_allowlist_image_entries_metadata_only": 1485,
+    "ids_with_at_least_2_discovery_allowlisted_entries_before_decode_dedup": 290
+  },
+  "nonreserved_upper_bound": {
+    "files": 2399,
+    "ids": 490,
+    "id_extension_mixes": {
+      "C288": {
+        ".avif": 1,
+        ".webp": 3
+      },
+      "C326": {
+        ".avif": 4
+      },
+      "C327": {
+        ".avif": 4
+      },
+      "C328": {
+        ".avif": 3
+      },
+      "C329": {
+        ".avif": 5
+      },
+      "C330": {
+        ".avif": 3
+      },
+      "C331": {
+        ".avif": 6
+      },
+      "C332": {
+        ".avif": 4
+      },
+      "C333": {
+        ".avif": 3
+      },
+      "C334": {
+        ".avif": 5
+      },
+      "C335": {
+        ".avif": 6
+      },
+      "C336": {
+        ".avif": 3
+      },
+      "C337": {
+        ".avif": 4
+      },
+      "C338": {
+        ".avif": 7
+      },
+      "C339": {
+        ".avif": 4
+      },
+      "C340": {
+        ".avif": 3
+      },
+      "C341": {
+        ".avif": 3
+      },
+      "C342": {
+        ".avif": 3
+      },
+      "C343": {
+        ".avif": 3
+      },
+      "C344": {
+        ".avif": 2
+      },
+      "C345": {
+        ".avif": 7
+      },
+      "C346": {
+        ".avif": 2
+      },
+      "C347": {
+        ".avif": 6
+      },
+      "C348": {
+        ".avif": 4
+      },
+      "C349": {
+        ".avif": 3
+      },
+      "C350": {
+        ".avif": 2
+      },
+      "C351": {
+        ".avif": 4
+      },
+      "C352": {
+        ".avif": 2
+      },
+      "C353": {
+        ".avif": 3
+      },
+      "C354": {
+        ".avif": 4
+      },
+      "C355": {
+        ".avif": 5
+      },
+      "C356": {
+        ".avif": 3
+      },
+      "C357": {
+        ".avif": 2
+      },
+      "C358": {
+        ".avif": 4
+      },
+      "C359": {
+        ".avif": 4
+      },
+      "C360": {
+        ".avif": 6
+      },
+      "C361": {
+        ".avif": 4
+      },
+      "C362": {
+        ".avif": 3
+      },
+      "C363": {
+        ".avif": 3
+      },
+      "C364": {
+        ".avif": 3
+      },
+      "C365": {
+        ".avif": 3
+      },
+      "C366": {
+        ".avif": 6
+      },
+      "C367": {
+        ".avif": 4
+      },
+      "C368": {
+        ".avif": 4
+      },
+      "C369": {
+        ".avif": 3
+      },
+      "C370": {
+        ".avif": 4
+      },
+      "C371": {
+        ".avif": 3
+      },
+      "C372": {
+        ".avif": 4
+      },
+      "C373": {
+        ".avif": 4
+      },
+      "C374": {
+        ".avif": 4
+      },
+      "C375": {
+        ".avif": 5
+      },
+      "C376": {
+        ".avif": 6
+      },
+      "C377": {
+        ".avif": 3
+      }
+    },
+    "existing_discovery_allowlist_image_entries_metadata_only": 2196,
+    "ids_with_at_least_2_discovery_allowlisted_entries_before_decode_dedup": 438
+  },
+  "avif_id_count": 53,
+  "avif_only_id_count": 52,
+  "avif_only_ids": [
+    "C326",
+    "C327",
+    "C328",
+    "C329",
+    "C330",
+    "C331",
+    "C332",
+    "C333",
+    "C334",
+    "C335",
+    "C336",
+    "C337",
+    "C338",
+    "C339",
+    "C340",
+    "C341",
+    "C342",
+    "C343",
+    "C344",
+    "C345",
+    "C346",
+    "C347",
+    "C348",
+    "C349",
+    "C350",
+    "C351",
+    "C352",
+    "C353",
+    "C354",
+    "C355",
+    "C356",
+    "C357",
+    "C358",
+    "C359",
+    "C360",
+    "C361",
+    "C362",
+    "C363",
+    "C364",
+    "C365",
+    "C366",
+    "C367",
+    "C368",
+    "C369",
+    "C370",
+    "C371",
+    "C372",
+    "C373",
+    "C374",
+    "C375",
+    "C376",
+    "C377"
+  ],
+  "compatibility_stage_caveat": "Extension counts measure current audit discovery allowlist coverage only. Actual AVIF sample decoded through unchanged per-image representative reader; frozen historical Phase2 membership does not admit any new data. This is not a claim that model input decoding fails.",
+  "read_only_actual_avif_stage_probe": "avif-stage-compatibility-probe.json"
+}

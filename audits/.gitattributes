@@ -1,0 +1,2 @@
+# Audit CSV/JSON hashes bind exact bytes, including line endings.
+** -text

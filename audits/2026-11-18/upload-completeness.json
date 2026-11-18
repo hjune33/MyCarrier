@@ -1,0 +1,41 @@
+{
+  "schema": "carrier-upload-completeness-evidence-v1",
+  "scope": "C01..C517 excluding C138",
+  "expected_folder_count": 516,
+  "observed_folder_count": 516,
+  "all_expected_folders_present": true,
+  "empty_id_folders": 0,
+  "directly_checked_folder_lists": 1033,
+  "any_folder_at_listing_100_item_limit": false,
+  "observed_image_entries": 2539,
+  "observed_file_bytes_from_drive_metadata": 780449685,
+  "source_manifest_sha256": "84d0b1d80be66acd27d369ae39c6e12bc2811aef1ebcb9f5307032877d65dc9b",
+  "all_observed_bytes_downloaded_and_verified": true,
+  "status_of_binary_readback": "completed; 2539files/850historical rawSHA matches, see download-readback-verification.json",
+  "original_planned_upload_file_manifest_provided": false,
+  "completeness_of_intended_source_upload_verified": false,
+  "known_historical_850_drive_id_name_size_membership_matched": true,
+  "missing_historical_drive_ids": 0,
+  "example_ordinal_gap_only_not_missing_upload_proof": {
+    "source_label": "C517",
+    "file_count": 10,
+    "observed_name_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12
+    ],
+    "missing_between_1_and_max": [
+      8,
+      9
+    ],
+    "interpretation": "No expected new-source upload list was provided; gaps may be intentional photo selection. Do not invent missing files or mark upload failure from indices alone."
+  },
+  "drive_files_or_sharing_modified": false
+}

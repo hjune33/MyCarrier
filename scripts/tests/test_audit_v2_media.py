@@ -70,7 +70,7 @@ def test_manifest_duplicate_drive_id_and_parent_disagreement_rejected(tmp_path):
         audit.validate_membership([{**item, "source_label": "C177"}])
 
 
-def test_decodable_unknown_training_extension_is_compatibility_warning(tmp_path):
+def test_decodable_unknown_discovery_extension_is_compatibility_warning(tmp_path):
     item = entry(tmp_path, "a.png")
     original = tmp_path / item["relative_path"]
     renamed = original.with_suffix(".jfif")
@@ -78,8 +78,33 @@ def test_decodable_unknown_training_extension_is_compatibility_warning(tmp_path)
     item.update(relative_path=renamed.relative_to(tmp_path).as_posix(), name=renamed.name)
     row = audit.inspect_file(tmp_path, item)
     assert row["decode_status"] == "ok"
-    assert row["training_loader_extension_supported"] is False
-    assert "extension_not_supported" in row["reason"]
+    assert row["discovery_extension_supported"] is False
+    assert "extension_not_in_existing_discovery_allowlist" in row["reason"]
+
+
+def test_png_bytes_with_avif_name_are_a_format_mismatch_not_a_decode_failure(tmp_path):
+    item = entry(tmp_path, "a.png")
+    original = tmp_path / item["relative_path"]
+    renamed = original.with_suffix(".avif")
+    original.rename(renamed)
+    item.update(relative_path=renamed.relative_to(tmp_path).as_posix(), name=renamed.name,
+                mime_type="image/avif")
+    row = audit.inspect_file(tmp_path, item)
+    assert row["decode_status"] == "ok"
+    assert row["format"] == "PNG"
+    assert "extension_format_mismatch" in row["reason"]
+    assert row["discovery_extension_supported"] is False
+    assert row["v2_label_approved"] is False
+
+
+def test_audit_outputs_cannot_overlap_each_other_or_historical_evidence(tmp_path):
+    source = tmp_path / "raw"
+    source.mkdir()
+    with pytest.raises(ValueError, match="overlap"):
+        audit.validate_outputs(source, tmp_path / "new", tmp_path / "new" / "nested")
+    with pytest.raises(ValueError, match="overlap"):
+        audit.validate_outputs(source, tmp_path / "history" / "new", protected=(tmp_path / "history",))
+    audit.validate_outputs(source, tmp_path / "metadata", tmp_path / "visuals")
 
 
 def test_all_frames_are_decoded_but_new_representative_not_approved(tmp_path):

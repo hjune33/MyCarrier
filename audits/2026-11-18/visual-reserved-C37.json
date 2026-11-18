@@ -1,0 +1,16 @@
+{
+  "schema": "carrier-reserved-new-image-visual-review-v1",
+  "date_seoul": "2026-11-18",
+  "reviewer": "root",
+  "relative_path": "C37/session01/1793931259128naU_cJ5c1.webp",
+  "drive_file_id": "1ABh2hoJXHfhuhWRZ5WV0EFiMviss1FGE",
+  "sha256": "ea4fd00163ab5b0ec40cad86411a838309c0f59896b5d47aa1354d6b7cb6cec2",
+  "actually_viewed": true,
+  "purpose": "image quality audit only; no model evaluation",
+  "reservation_status": "whole_old_Phase5_Test_ID_C37_reserved_from_all_v2_splits",
+  "v2_label_approved": false,
+  "model_inference_executed": false,
+  "threshold_or_model_selection_used": false,
+  "note": "Visual observation recorded separately after viewing; identity not inferred or approved.",
+  "visual_observation": "One rose/copper ribbed hardcase side is visible on tile flooring with protective wrapping on handles; no obvious collage or extra complete suitcase seen. Physical identity/source/AI status not verified."
+}

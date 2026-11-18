@@ -1,0 +1,21 @@
+{
+  "schema": "carrier-mac-studio-remote-access-verification-v1",
+  "date_seoul": "2026-11-18",
+  "user_identifies_device_as": "Mac Studio",
+  "user_reports_codex_remote_connected": true,
+  "codex_remote_host_seen_in_app_listing": true,
+  "remote_host_id": "remote-control:env_e_6accdc06fa548320a0984f20097c49d8",
+  "remote_host_records_readable": true,
+  "calling_task_executor": "Linux Cloud /workspace",
+  "calling_task_app_terminal_attached": false,
+  "cloud_ssh_config_present": false,
+  "cloud_vpn_configured": false,
+  "remote_create_thread_tool_available": false,
+  "remote_handoff_tool_available": false,
+  "remote_command_execution_tool_available_to_this_turn": false,
+  "fresh_mac_hardware_or_mps_probe_executed": false,
+  "initial_explanation_corrected": "Absence of Cloud SSH/VPN does not mean Codex Remote is disconnected; app remote host was subsequently verified.",
+  "remote_image_upload_thread_read_status": "Provider returned response size limit even with one turn and outputs omitted; no local-source count or hardware proof inferred from unreadable history.",
+  "no_ssh_reconfiguration_required_for_using_existing_remote_session": true,
+  "next_path": "Run the read-only probe inside a Mac Studio Codex Remote task; no separate SSH setup is required for that path."
+}

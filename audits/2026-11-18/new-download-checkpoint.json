@@ -1,0 +1,10 @@
+{
+  "schema": "carrier-new-download-cohort-checkpoint-v1",
+  "new_files": 1689,
+  "historical_sha_matched_so_far": 113,
+  "total_materialized": 1802,
+  "drive_byte_sizes_and_copy_sha_verified": true,
+  "all_historical_850_sha_complete": false,
+  "full_decode_pixel_duplicate_audit_complete": false,
+  "no_new_label_approved": true
+}

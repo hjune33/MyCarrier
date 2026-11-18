@@ -1,0 +1,297 @@
+{
+  "schema": "carrier-cross-id-similarity-review-v1",
+  "created_utc": "2026-11-18T04:32:11.910448+00:00",
+  "reviewer": "v2_visual_b",
+  "scope": "Targeted read-only inspection of three new cross-ID pHash candidates and explicit unconfirmed relation groups",
+  "status": "visual_review_completed_human_relations_pending",
+  "input_sha256": {
+    "audits/2026-11-18/media-v1/perceptual_candidates.csv": "8b0b96e1874befb315e3132a1ed12cf0a7ebbb618a13a0f667efba3c6d434ddf",
+    "audits/2026-11-18/media-v1/inventory.csv": "c3c9eaf62748cb98f6d96e8eb5ed565b854e00d16d2bb7b9f900693ba9f7c864",
+    "recovery/2026-11-05/phase2-replay-v1/phase2/review_inputs/pair_reviews.csv": "fd431a6556c51695b2270588f3df6972fc4d420e087f2f11ee774ce5d716e4fc",
+    "audits/2026-11-18/visual-b.json": "40ac6dba969dfd4452d951160fc66757faccf6a74640f47496087d1653286845",
+    "audits/2026-11-18/visual-b.csv": "110e2c49e9c3d07d71d8f80a620dd7b557fc40f651599eb9644a4a87ae3c661b"
+  },
+  "cross_id_phash_pairs_total": 4,
+  "new_pending_pair_count": 3,
+  "previous_exact_sha_human_resolution_preserved_count": 1,
+  "targeted_comparison_images_actually_viewed": 3,
+  "targeted_pair_reviews": [
+    {
+      "source_labels": [
+        "C246",
+        "C268"
+      ],
+      "phash_distance": 6,
+      "cross_label": true,
+      "byte_exact": false,
+      "pixel_exact": false,
+      "images": [
+        {
+          "source_label": "C246",
+          "relative_path": "C246/session01/s-l1600 (2).webp",
+          "raw_sha256": "55bbde7695c93b7781079e01ccbc20f3e83d94268a4640a323e21c240c3a6b7a",
+          "pixel_sha256": "5d8e7466d3b333e86470a87c49ac85c6f9277a6ec1fdba4f1f21f9ed665e07e0",
+          "data_cohort": "new_id",
+          "historical_split": "",
+          "historical_role": ""
+        },
+        {
+          "source_label": "C268",
+          "relative_path": "C268/session01/s-l1600 (4).webp",
+          "raw_sha256": "9861827a7fd38a096743857b3a9f086f3a6ded0e2c70f8afcdef6a71fb7ff129",
+          "pixel_sha256": "76cf71cf723b99a7c8b7cd148e675c49e5e1f1815a0aaafaed01a8ee0f856bc5",
+          "data_cohort": "new_id",
+          "historical_split": "",
+          "historical_role": ""
+        }
+      ],
+      "comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C246-C268.jpg",
+      "comparison_image_sha256": "17177fedf2dda936ef5f1c3ac88ad1baa0954dcc121b80d7d63507fb9be70b32",
+      "actual_viewed": true,
+      "observations": {
+        "appearance": "Both are narrow side views of dark fabric wheeled luggage. The left image has a visible white swirl-like mark and silver-centred wheel hub; the right has different visible zipper/fabric colouring, wheel hub and floor/background.",
+        "image_observation": "Not an apparent identical full-frame photograph; actual byte and RGB-pixel hashes also differ.",
+        "source_observation": "Backgrounds differ visibly; a shared product family or physical-instance relation is not established or disproved by this pair.",
+        "candidate_kind": "similar_exterior_or_product_relation_unresolved"
+      },
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "human_resolution": "pending",
+      "automatic_merge": false,
+      "automatic_negative_label": false,
+      "new_label_approval": false,
+      "disposition": "soft_quarantine_until_user_review"
+    },
+    {
+      "source_labels": [
+        "C36",
+        "C381"
+      ],
+      "phash_distance": 6,
+      "cross_label": true,
+      "byte_exact": false,
+      "pixel_exact": false,
+      "images": [
+        {
+          "source_label": "C36",
+          "relative_path": "C36/session01/CleanShot 2026-11-02 at 10.55.44@2x.png",
+          "raw_sha256": "9f67514cf8401cea023a2427becac31e877833c21864db3989ee1bda5fa7860f",
+          "pixel_sha256": "c49a149f8c476c90e4427b2ce112cbfa8631101b5a378c3f2b601ce6a5a39446",
+          "data_cohort": "historical_850",
+          "historical_split": "train",
+          "historical_role": "train"
+        },
+        {
+          "source_label": "C381",
+          "relative_path": "C381/session01/1790849210316IFO_YUzSe.webp",
+          "raw_sha256": "7ce36aa2d8fefc8ee01e0a6d844d828118b2dba27a1b29a08e5f4dfec2e4cbb7",
+          "pixel_sha256": "06d1e738be707a4c611a82859cee180cb81d1074cdde2e0e5060633ae8c67b98",
+          "data_cohort": "new_id",
+          "historical_split": "",
+          "historical_role": ""
+        }
+      ],
+      "comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C36-C381.jpg",
+      "comparison_image_sha256": "6d00a05170ebddda65448fae5d65fbbbdc67184ab74b959fa28ddd194ebc93f0",
+      "actual_viewed": true,
+      "observations": {
+        "appearance": "C36 shows a dark-blue soft fabric case with a front pocket; C381 shows a black vertically ribbed hard-shell case with visible spinner wheels. Handles, shell texture and body outline differ.",
+        "image_observation": "Different visible case appearances and no apparent exact full-frame photograph duplication. This is not a new confirmed-distinct physical label.",
+        "source_observation": "The pale wall, dark skirting line and chipped beige floor look shared/similar. A photographic-source/background relation to historical Train C36 requires confirmation before C381 can be treated as fresh independent evaluation data.",
+        "candidate_kind": "possible_shared_photographic_source_with_historical_development"
+      },
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "human_resolution": "pending",
+      "automatic_merge": false,
+      "automatic_negative_label": false,
+      "new_label_approval": false,
+      "disposition": "soft_quarantine_until_user_review"
+    },
+    {
+      "source_labels": [
+        "C432",
+        "C62"
+      ],
+      "phash_distance": 4,
+      "cross_label": true,
+      "byte_exact": false,
+      "pixel_exact": false,
+      "images": [
+        {
+          "source_label": "C432",
+          "relative_path": "C432/session01/1791866575683r42_vqtzL.webp",
+          "raw_sha256": "eaa044033491b12fda4de230c64dbf286984472ec6ebf2c02d1ca78e31c3b34f",
+          "pixel_sha256": "32280a85aba23bea21c0b538a987b79a8905948d49414594ccc5ddfde54f6464",
+          "data_cohort": "new_id",
+          "historical_split": "",
+          "historical_role": ""
+        },
+        {
+          "source_label": "C62",
+          "relative_path": "C62/session01/442364601_2_1793166746.webp",
+          "raw_sha256": "2e41f079cf4eb9be11ac4fdccb9a7ad2c6aad0244b5c945d846b83593270ca46",
+          "pixel_sha256": "9fb7888ba0ba8f8b7803e62a4c4769861e5e3a04f656b7dad5f08cdf2ad3e30f",
+          "data_cohort": "historical_850",
+          "historical_split": "train",
+          "historical_role": "train"
+        }
+      ],
+      "comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C432-C62.jpg",
+      "comparison_image_sha256": "6a7db3f08bfb936a21f1a8f1a5f7f7fe74c16fd91e2afba417b68d73859545e5",
+      "actual_viewed": true,
+      "observations": {
+        "appearance": "C432 is mint-coloured with orange wheel hubs and a heart-design family in earlier views; C62 is pink with Snoopy wheel graphics/zip pulls. The visible colours, wheel graphics and case details differ.",
+        "image_observation": "Not an apparent identical full-frame photograph; colour/graphics differences do not by themselves prove different physical objects or authorize Negative labels.",
+        "source_observation": "The pastel display cases behind a striped translucent curtain and the textured display mat look shared. Earlier reviewed C421/C422/C430/C431/C432/C433 belong to related-looking design/size/colour sets in the same-looking display context.",
+        "candidate_kind": "possible_shared_source_or_product_family_with_historical_development"
+      },
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "human_resolution": "pending",
+      "automatic_merge": false,
+      "automatic_negative_label": false,
+      "new_label_approval": false,
+      "disposition": "soft_quarantine_until_user_review"
+    }
+  ],
+  "review_relation_groups": [
+    {
+      "group_id": "phash-C246-C268",
+      "related_labels": [
+        "C246",
+        "C268"
+      ],
+      "confirmed": false,
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "disposition": "soft_quarantine_until_user_review",
+      "evidence": {
+        "appearance": "Both are narrow side views of dark fabric wheeled luggage. The left image has a visible white swirl-like mark and silver-centred wheel hub; the right has different visible zipper/fabric colouring, wheel hub and floor/background.",
+        "image_observation": "Not an apparent identical full-frame photograph; actual byte and RGB-pixel hashes also differ.",
+        "source_observation": "Backgrounds differ visibly; a shared product family or physical-instance relation is not established or disproved by this pair.",
+        "candidate_kind": "similar_exterior_or_product_relation_unresolved"
+      },
+      "evidence_comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C246-C268.jpg",
+      "phash_distance": 6
+    },
+    {
+      "group_id": "phash-C36-C381",
+      "related_labels": [
+        "C36",
+        "C381"
+      ],
+      "confirmed": false,
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "disposition": "soft_quarantine_until_user_review",
+      "evidence": {
+        "appearance": "C36 shows a dark-blue soft fabric case with a front pocket; C381 shows a black vertically ribbed hard-shell case with visible spinner wheels. Handles, shell texture and body outline differ.",
+        "image_observation": "Different visible case appearances and no apparent exact full-frame photograph duplication. This is not a new confirmed-distinct physical label.",
+        "source_observation": "The pale wall, dark skirting line and chipped beige floor look shared/similar. A photographic-source/background relation to historical Train C36 requires confirmation before C381 can be treated as fresh independent evaluation data.",
+        "candidate_kind": "possible_shared_photographic_source_with_historical_development"
+      },
+      "evidence_comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C36-C381.jpg",
+      "phash_distance": 6
+    },
+    {
+      "group_id": "phash-C62-C432",
+      "related_labels": [
+        "C62",
+        "C432"
+      ],
+      "confirmed": false,
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "disposition": "soft_quarantine_until_user_review",
+      "evidence": {
+        "appearance": "C432 is mint-coloured with orange wheel hubs and a heart-design family in earlier views; C62 is pink with Snoopy wheel graphics/zip pulls. The visible colours, wheel graphics and case details differ.",
+        "image_observation": "Not an apparent identical full-frame photograph; colour/graphics differences do not by themselves prove different physical objects or authorize Negative labels.",
+        "source_observation": "The pastel display cases behind a striped translucent curtain and the textured display mat look shared. Earlier reviewed C421/C422/C430/C431/C432/C433 belong to related-looking design/size/colour sets in the same-looking display context.",
+        "candidate_kind": "possible_shared_source_or_product_family_with_historical_development"
+      },
+      "evidence_comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C432-C62.jpg",
+      "phash_distance": 4
+    },
+    {
+      "group_id": "pastel-display-source-and-design-family-candidate",
+      "related_labels": [
+        "C62",
+        "C421",
+        "C422",
+        "C430",
+        "C431",
+        "C432",
+        "C433"
+      ],
+      "confirmed": false,
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "disposition": "soft_quarantine_until_user_review",
+      "evidence": "Same-looking pastel display/striped-curtain backdrop and mat appear in targeted historical Train C62 and the previously reviewed new-member previews. C421/C422 versus C432/C433 have visibly different taller versus shorter/wider size proportions; C430/C431/C62 are Snoopy-style designs and C421/C422/C432/C433 are heart/ripple-style designs. The broad group is a possible shared photographic-source relation, not a claim that all members are the same SKU or physical instance.",
+      "evidence_comparison_image": "/workspace/carrier-runs/audit-2026-11-18/cross-id-similarity-review/C432-C62.jpg",
+      "existing_visual_proof": "audits/2026-11-18/visual-b.json"
+    },
+    {
+      "group_id": "tumi-retail-red-mat-source-candidate",
+      "related_labels": [
+        "C448",
+        "C452",
+        "C453",
+        "C454",
+        "C459"
+      ],
+      "confirmed": false,
+      "identity_relation": "unreviewed",
+      "product_relation": "unreviewed",
+      "source_relation": "unreviewed",
+      "disposition": "soft_quarantine_until_user_review",
+      "evidence": "Earlier actually viewed previews show same-looking red mat, white shelving and TUMI retail material across these IDs. This supports checking a shared photographic-source/background relation; it does not confirm a seller/source origin, common SKU, or physical identity.",
+      "existing_visual_proof": "audits/2026-11-18/visual-b.json",
+      "existing_detail_image": "/workspace/carrier-runs/audit-2026-11-18/visual-b/detail-C459-3.jpg"
+    }
+  ],
+  "historical_resolution_preserved": {
+    "source_labels": [
+      "C103",
+      "C98"
+    ],
+    "left_path": "C103/session01/442881320_2_1793343416.webp",
+    "right_path": "C98/session01/443373071_2_1793013184.webp",
+    "left_sha256": "a9b7f46a2427817f887c209d61b3a21a3214e0893649a0290bdbb152bcfda9cd",
+    "right_sha256": "4ad7f4b23c14aa8a69189b66c61f1e883376c120171aa1eaeff6a99a23a81f42",
+    "phash_distance": 4,
+    "identity_relation": "confirmed_distinct",
+    "image_relation": "not_duplicate",
+    "product_relation": "unknown",
+    "source_relation": "unknown",
+    "reviewer": "사용자(현재 대화 확인)",
+    "reviewed_at": "2026-11-02",
+    "approval_applies_only_to_pinned_prior_pair": true,
+    "new_approval_created": false,
+    "new_visual_reapproval_performed": false
+  },
+  "all_new_pair_relations_remain_unconfirmed": true,
+  "new_label_approvals": 0,
+  "physical_identity_merges": 0,
+  "new_negative_labels_created": 0,
+  "frozen_visual_A_or_B_or_media_metadata_modified": false,
+  "original_source_bytes_rechecked_unchanged": true,
+  "model_inference_executed": false,
+  "training_executed": false,
+  "additional_downloads_executed": false,
+  "limitations": [
+    "Perceptual hash similarity is not a physical identity or duplicate label.",
+    "A visibly different shell/colour/graphic or background does not authorize confirmed-distinct physical labels.",
+    "Shared-looking backgrounds support a source-relation review candidate, not a verified common seller or provenance.",
+    "Review groups are soft quarantine overlays for future split review; no final source graph or training split is created.",
+    "Earlier frozen visual proofs remain unchanged; this file records a new overlay only."
+  ]
+}

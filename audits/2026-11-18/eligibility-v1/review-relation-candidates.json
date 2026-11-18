@@ -1,0 +1,70 @@
+[
+  {
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 6,
+    "relative_paths": [
+      "C246/session01/s-l1600 (2).webp",
+      "C268/session01/s-l1600 (4).webp"
+    ],
+    "source_labels": [
+      "C246",
+      "C268"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 6,
+    "relative_paths": [
+      "C36/session01/CleanShot 2026-11-02 at 10.55.44@2x.png",
+      "C381/session01/1790849210316IFO_YUzSe.webp"
+    ],
+    "source_labels": [
+      "C36",
+      "C381"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "phash_similarity_only",
+    "phash_distance": 4,
+    "relative_paths": [
+      "C432/session01/1791866575683r42_vqtzL.webp",
+      "C62/session01/442364601_2_1793166746.webp"
+    ],
+    "source_labels": [
+      "C62",
+      "C432"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "filename_listing_token_only",
+    "source_labels": [
+      "C446",
+      "C447"
+    ],
+    "token": "428496836"
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "visual_source_or_product_similarity_only",
+    "record": "visual-a.json",
+    "source_labels": [
+      "C291",
+      "C292"
+    ]
+  },
+  {
+    "confirmed_relation": false,
+    "kind": "visual_source_or_product_similarity_only",
+    "record": "visual-b.json",
+    "source_labels": [
+      "C421",
+      "C422",
+      "C432",
+      "C433"
+    ]
+  }
+]
