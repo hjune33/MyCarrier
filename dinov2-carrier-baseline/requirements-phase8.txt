@@ -1,0 +1,3 @@
+# Same model/media runtime as Phase 7, plus the measured analysis plotting library.
+-r requirements-phase7.txt
+matplotlib==3.10.7

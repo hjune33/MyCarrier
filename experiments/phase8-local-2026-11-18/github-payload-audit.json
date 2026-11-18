@@ -1,0 +1,15 @@
+{
+  "repository": "wnsdn822/MyCarrier",
+  "private_repository_currently_verified": true,
+  "owner": "wnsdn822",
+  "connected_admin_and_push_permissions": true,
+  "verified_via": "GitHub connector GET /repos/wnsdn822/MyCarrier",
+  "metadata_files_before_audit": 45,
+  "metadata_bytes_before_audit": 1225593,
+  "scope": "Phase8 code, tests, report, aggregate tables/plots, candidate configuration and small model-backup SHA receipts only",
+  "excluded": "raw images, model binaries, NPZ, ZIP/chunks, detailed logs, intermediate analyses, per-model rejection grids and raw Drive API metadata",
+  "external_backup_user_authorized": true,
+  "signed_download_urls_in_metadata": false,
+  "test_fixture_urls": "test.oaiusercontent.com/raw?sig=private-secret is a non-capable mocked test URL only",
+  "recorded_at_utc": "2026-11-18T07:28:07.204426+00:00"
+}

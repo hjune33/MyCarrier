@@ -86,3 +86,20 @@ experiments/phase7-local-2026-11-18/all-local-run-artifacts.json
 experiments/phase7-local-2026-11-18/environment/pip-freeze.txt
 experiments/phase7-local-2026-11-18/tests.xml
 experiments/phase7-local-2026-11-18/runner-tests.xml
+
+# Phase 8 verbose local execution evidence; selected summaries are published.
+experiments/phase8-local-2026-11-18/logs/
+experiments/phase8-local-2026-11-18/open-set-seed42-v1/
+experiments/phase8-local-2026-11-18/open-set-available7-v1/
+experiments/phase8-local-2026-11-18/input-seed42.json
+experiments/phase8-local-2026-11-18/input-available7.json
+experiments/phase8-local-2026-11-18/component-tests.xml
+experiments/phase8-local-2026-11-18/package-tests.xml
+experiments/phase8-local-2026-11-18/selection-tests.xml
+experiments/phase8-local-2026-11-18/open-set-all9-v1/*-seed*/
+experiments/phase8-local-2026-11-18/external-backup/*.json
+!experiments/phase8-local-2026-11-18/external-backup/phase7-external-backup-verified.json
+!experiments/phase8-local-2026-11-18/external-backup/phase8-external-backup-verified.json
+!experiments/phase8-local-2026-11-18/external-backup/all-selected-models-external-backup-verified.json
+!experiments/phase8-local-2026-11-18/external-backup/phase7-parts-index.json
+!experiments/phase8-local-2026-11-18/external-backup/phase8-parts-index.json

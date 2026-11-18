@@ -1,0 +1,13 @@
+{
+  "code_sha256": {
+    "scripts/phase8_open_set.py": "abed80b8b80c5f05b87faaaa39029fa67dde9a21640f430ad028933868766dd5",
+    "dinov2-carrier-baseline/retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90",
+    "dinov2-carrier-baseline/v2_data.py": "8d3b303da28a567a33efd177ae81b59a0f507a4dffc1285bf52b88b915a62c8e"
+  },
+  "numpy_version": "2.3.5",
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "original_media_reads": 0,
+  "model_inference_calls": 0,
+  "test_used": false,
+  "validation_selected_model_cross_calibration_is_not_independent_test": true
+}

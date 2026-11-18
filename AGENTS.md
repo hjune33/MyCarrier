@@ -77,3 +77,13 @@
 - 실행 산출물은 `carrier-runs/phase7-local-2026-11-18`, 원본/검증된 base는 `datasets/phase7-*`, 작은 증빙은 `experiments/phase7-local-2026-11-18`에 있다. 새 실행은 새 출력 디렉터리를 사용한다. 입력·코드 SHA가 달라지면 기존 캐시/체크포인트 검사를 완화하지 않는다.
 - 후속 재현은 `docs/phase7_local_finetuning_2026-11-18.md`, 사전 고정 프로토콜·실행 명령·실제 완료 marker를 먼저 읽는다. 단일 seed·서로 다른 학습 예산·Validation 선택 지표를 독립 Test/공항 성능이나 아키텍처 우열의 확정 근거로 확대하지 않는다.
 - 모델 가중치·NPZ·원본은 Git 밖에 두고 SHA/복원 증빙만 Git에 남긴다. 같은 내부 SSD의 ZIP 보존과 독립 외부 모델 백업을 구분한다.
+
+## Phase 8 반복 검증·오탐 분석 연속성 — 2026-11-18
+
+- 사용자 Phase 8 요청으로 seed43/44의 Head·LoRA·Last2 반복과 Validation 오탐 개선 및 모델 외부 백업이 허용되었다. 각 seed의 새 Head에서 같은 seed의 이미지 모델을 시작해 전체 2단계 과정의 편차를 비교한다. 기존 Phase 7 runner/core·결과·모델은 보존한다.
+- 반복 학습은 `scripts/run_phase8_training.py`와 별도 `carrier-runs/phase8-local-2026-11-18`를 사용한다. 예산은 Head100 epoch, 이미지 모델5 epoch로 Phase 7과 같다. 새 실행은 새 경로를 사용하며 중단된 디렉터리를 덮어쓰지 않는다. 이미지 학습은 로컬 MPS, 작은 CLS Head는 기존 CPU 조건을 유지한다. 유료 GPU는 사용하지 않는다.
+- 사전 조건과 선택 기준은 `experiments/phase8-local-2026-11-18/pre-registered-protocol.json` SHA `d6e6d6fd6d7aa704573d15c9b20c4a74c1c34ccfe9c3bc52d065be3f25efc676`를 따른다. 모델 epoch는 기존 mAP 우선 규칙, 오탐 운영점은 FPIR5/10% 제약 아래 최소 FNIR로 고른다. 3개 seed의 표본 표준편차와 최적/최종 epoch 차이를 함께 보고한다.
+- 메인 비교는 고정 Validation282장·Gallery64·Known Query158·Unknown Query60이다. 2-view Gallery는 원래 Query 중 점수와 무관한 raw SHA 순서로 등록 사진을 골라 Query에서 제외한 별도 overlay다. 동일하게 축소한 Query 집합에서 single/mean2만 비교하며, 원래 Lock·역할은 수정하지 않는다. 메인158개와 축소94개의 지표 차이를 Gallery 효과라고 하지 않는다.
+- margin과 threshold의 같은 Validation 최적화와 Query OOF calibration 검증을 구분한다. checkpoint 자체가 전체 Validation에서 선택됐으므로 OOF도 독립 모델 Test가 아니다. 효과가 확인되지 않은 규칙을 개선으로 보고하지 않는다. 최종 후보는 development-only이며 실사용 검증 완료로 표시하지 않는다.
+- Phase 5 Test·v2 Test의 이미지/특징/결과는 Phase 8 학습·선택에 사용하지 않는다. 실물5개 예약과 미매핑3개 상태를 유지한다. 원본·고정 v2 Lock·기존 모델/실험을 바꾸지 않는다.
+- 외부 모델 백업은 사용자 소유 비공유 Drive 폴더에 원본 이미지·인증정보 없이 보존한다. 도구의100MiB 파일 한도는64MiB 조각+index로 처리하고, 원격 조각·index readback SHA와 재조립 ZIP SHA/CRC/member SHA를 확인해야 완료다. 인증 URL은 임시 파일로만 쓰고 영구 증빙/Git에 넣지 않는다. ZIP의 로컬 복사와 외부 백업을 구분한다.

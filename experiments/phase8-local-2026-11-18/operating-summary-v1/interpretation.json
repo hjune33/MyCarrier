@@ -1,0 +1,42 @@
+{
+  "schema": "phase8-operating-statistical-summary-v1",
+  "complete_models": 9,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "sample_sd_definition": "sample standard deviation, denominator n-1, across three training seeds; error bars are not confidence intervals",
+  "main_query_cohort": {
+    "known": 158,
+    "unknown": 60,
+    "gallery_identities": 64
+  },
+  "matched_gallery_query_cohort": {
+    "known": 94,
+    "unknown": 60,
+    "gallery_identities": 64
+  },
+  "multiview_query_cohort_matches_exactly": true,
+  "same_calibration_fpir_cap_does_not_mean_equal_observed_fpir": true,
+  "OOF_is_independent_model_evaluation": false,
+  "interpretation": [
+    "Development score+margin search contains score-only as a special case, so in-sample gains can arise from additional fitting flexibility.",
+    "Query OOF thresholds were fitted without their held-out source groups, but model checkpoints used full Validation; this is calibration sensitivity, not independent Test evidence.",
+    "Read actual OOF FPIR and constraint_met_seeds beside FNIR; fitting a 5% or 10% cap does not guarantee that rate on held-out queries.",
+    "Gallery deltas compare mean2 against single on identical Known94/Unknown60 only; never compare these deltas with the original Known158 headline.",
+    "Three seeds do not establish statistical significance, physical identity correctness, airport performance or deployment readiness."
+  ],
+  "source_analysis_artifact_sha256": {
+    "analysis-input-manifest.json": "1620510eda3fdefd255216beaa02d9422aa10a70959b91072988b47591f21eef",
+    "analysis-context.json": "034547ba2329ad1e86ac4cc99ee28572e11a8ef6d34ce4e30baab3a77f77668c",
+    "gallery-overlays.json": "4f2f17603bacb6251652cf37fad62d190ba6da5b5d4adbc464cf1f9afcfdadb3",
+    "model-comparison.csv": "963cd9d860a8d5cab860f6637993d797433349c7fa4f259641b39b3817e17d0c",
+    "constrained-operating-points.csv": "5d4c020308e85a85b233a801e2bfab48508db2f6befe5987d19dd0ff5f20dafb",
+    "oof-operating-points.csv": "fefe322df119a1be1bd1cfd8a5e38c721f4a99d16b1c06e3df910c84dc9282ec"
+  },
+  "summary_code_sha256": "9080eb7cd65e1a59e1e5c2c8d3dd57e8e76595d16f2539298a6be17222f767ec",
+  "source_image_reads": 0,
+  "model_inference_calls": 0,
+  "test_used": false
+}

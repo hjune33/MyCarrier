@@ -1,0 +1,58 @@
+{
+  "schema": "mycarrier-chunked-model-backup-v1",
+  "archive_name": "mycarrier-phase7-local-20261118-selected-v1.zip",
+  "archive_sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360",
+  "archive_bytes": 493299331,
+  "part_bytes": 67108864,
+  "parts": [
+    {
+      "index": 1,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part001",
+      "bytes": 67108864,
+      "sha256": "e0eea58d22c6dc885bb23fb2aa1a0e109e45c06a2bb7d70c574db6aa105f2ec0"
+    },
+    {
+      "index": 2,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part002",
+      "bytes": 67108864,
+      "sha256": "4a0b4e90f1dae461715a26da83ae649444aece8c967d8227ecb78609a78de4d9"
+    },
+    {
+      "index": 3,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part003",
+      "bytes": 67108864,
+      "sha256": "aa8c36a3354d3b7c108c11784959a5d1d4b1189b74a28fff07c72c54a1a40982"
+    },
+    {
+      "index": 4,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part004",
+      "bytes": 67108864,
+      "sha256": "cfe3e2efdd68248762aa7fb3554635ac99a2ae4ac71efa73441d03b9d902d6bc"
+    },
+    {
+      "index": 5,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part005",
+      "bytes": 67108864,
+      "sha256": "1e4c1cd720e7552dd4880d78da1deb1edd3b62299c93712c316000b2e2d5d9e0"
+    },
+    {
+      "index": 6,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part006",
+      "bytes": 67108864,
+      "sha256": "db6e24339c0f98bf30ddfb135f7f6a02faa111abc158352acea4f474616d40d4"
+    },
+    {
+      "index": 7,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part007",
+      "bytes": 67108864,
+      "sha256": "c3434ae15c4a3160618affcc6825d41207fd4bc126b2384d4204f357b8e0fe8c"
+    },
+    {
+      "index": 8,
+      "name": "mycarrier-phase7-local-20261118-selected-v1.zip.part008",
+      "bytes": 23537283,
+      "sha256": "9b44a9fd474483a8a5787e1422e5ece743315a26fad87854b7c60ab9ed4ef399"
+    }
+  ],
+  "raw_images_included": false
+}

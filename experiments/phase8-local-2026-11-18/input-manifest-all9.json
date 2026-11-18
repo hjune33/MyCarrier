@@ -1,0 +1,85 @@
+{
+  "models": [
+    {
+      "name": "head_only-seed42",
+      "family": "head_only",
+      "seed": 42,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/head-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/head-v1/restored-validation.npz",
+      "vectors_sha256": "c2f9733c969783ea9beea2dd16847355e7f5540045f2cc5de1c6f953b922d071",
+      "checkpoint_sha256": "e763c24bba0fcdb9f91b33ec599387a8f3c6aadb82ea2c935a1ae91ff6f83f2a"
+    },
+    {
+      "name": "head_only-seed43",
+      "family": "head_only",
+      "seed": 43,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/head-seed43-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/head-seed43-v1/restored-validation.npz",
+      "vectors_sha256": "95ef8c9922b163f3873dbdc1580cd8fcaa69712dd8dcdce9815ea7459f0b15ec",
+      "checkpoint_sha256": "31d810de5d1bcc29517dd07602cb65e9f04e677ed789324b436f2116406cab50"
+    },
+    {
+      "name": "head_only-seed44",
+      "family": "head_only",
+      "seed": 44,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/head-seed44-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/head-seed44-v1/restored-validation.npz",
+      "vectors_sha256": "d3267ac0787ae8dbfd72965ff7e21d9fd19904348b83fee606ea1aa41e1d9be5",
+      "checkpoint_sha256": "42d91891795ca7b65173a440ce60b57be6f58f89a48fbf8b2c478527541fc72a"
+    },
+    {
+      "name": "lora-seed42",
+      "family": "lora",
+      "seed": 42,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/lora-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/lora-v1/restored-validation.npz",
+      "vectors_sha256": "3392777b40b0d2e678e16e5af8bca44278aaa0632f69ea6640788bf39bde0f64",
+      "checkpoint_sha256": "1dbb0f2859079274e98df875e9b5166dbd23a4549a177fd842debfdb1e1001bb"
+    },
+    {
+      "name": "lora-seed43",
+      "family": "lora",
+      "seed": 43,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/lora-seed43-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/lora-seed43-v1/restored-validation.npz",
+      "vectors_sha256": "82ac93f2d2f3cc7f9c4def2bf4d05708ef911bc4bfdfd5086be374b857df5692",
+      "checkpoint_sha256": "1f1d13b32f02b8fa1243f7ae9feee5b841cca8f01fc9c675dde1a3e866281e86"
+    },
+    {
+      "name": "lora-seed44",
+      "family": "lora",
+      "seed": 44,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/lora-seed44-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/lora-seed44-v1/restored-validation.npz",
+      "vectors_sha256": "d82dd5e14cd295b8cf4f8b594b011f262804db277150e95035d54274b136eec8",
+      "checkpoint_sha256": "4e64cee2487e26b4d4a73a05e93174183b26c80cf376424525a2929f72a2b87b"
+    },
+    {
+      "name": "last2-seed42",
+      "family": "last2",
+      "seed": 42,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/last2-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase7-local-2026-11-18/last2-v1/restored-validation.npz",
+      "vectors_sha256": "18df68cf87a8d57f8aa8348588568fe6f752eb4baf5e096f93756f56eafdfeac",
+      "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973"
+    },
+    {
+      "name": "last2-seed43",
+      "family": "last2",
+      "seed": 43,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/last2-seed43-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/last2-seed43-v1/restored-validation.npz",
+      "vectors_sha256": "1d7fc3624883efb35f955278e3f0abc26978db3bcbbe188f545124c36e75ff35",
+      "checkpoint_sha256": "19f85590f39b1e4df5522d21a5e320aa95d942a9ceae95fe537fe4b3176e54c5"
+    },
+    {
+      "name": "last2-seed44",
+      "family": "last2",
+      "seed": 44,
+      "run_dir": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/last2-seed44-v1",
+      "vectors_path": "/Users/junu/MyCarrier/carrier-runs/phase8-local-2026-11-18/last2-seed44-v1/restored-validation.npz",
+      "vectors_sha256": "d7ac0716b4b39f6f06f3d7042d275299d58e4fcb2f7c09e30af6c89a14665be9",
+      "checkpoint_sha256": "248c0c0582c241baa97a835a72edf6d3460e9774ad92c9c561f80f05a75c3815"
+    }
+  ]
+}

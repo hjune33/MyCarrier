@@ -1,0 +1,17 @@
+{
+  "split": "validation",
+  "acceptance": "top1_cosine >= score_threshold AND (top1_cosine-top2_cosine) >= margin_threshold",
+  "constrained_selection": [
+    "min_fnir",
+    "max_identity_f1",
+    "min_fpir",
+    "max_score_threshold",
+    "max_margin_threshold"
+  ],
+  "score_candidates": "unique calibration top1 scores, -1, nextafter(1,+inf)",
+  "margin_candidates": "unique calibration top1-top2 margins, 0, nextafter(2,+inf)",
+  "fpir_constraint": "unknown_accept_count <= floor(limit * calibration_unknown_count), floating-point stable",
+  "in_sample_warning": "Selection and evaluation on same Validation is optimistic, not independent Test evidence",
+  "prototype": "L2-normalized mean of per-image L2-normalized Gallery vectors, one prototype per identity",
+  "gallery_overlay": "minimum raw_sha256 Known Query per identity becomes second Gallery view; remove its view group from Query; never change locked source roles"
+}

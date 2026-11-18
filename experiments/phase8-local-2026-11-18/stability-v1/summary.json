@@ -1,0 +1,50 @@
+{
+  "schema": "mycarrier-phase8-seed-stability-v1",
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "complete_three_seed_comparison": true,
+  "selected_runs": 9,
+  "seeds_requested": [
+    42,
+    43,
+    44
+  ],
+  "missing": [],
+  "validation_images": 282,
+  "gallery_images": 64,
+  "known_queries": 158,
+  "unknown_queries": 60,
+  "selection": "validation_mAP_then_top1_then_f1_then_lower_fpir_then_earlier_epoch",
+  "sample_sd_definition": "sqrt(sum((x-mean)^2)/(n-1)); null for n=1",
+  "best_epoch_distribution": {
+    "head_only": {
+      "70": 1,
+      "83": 1,
+      "100": 1
+    },
+    "lora": {
+      "3": 1,
+      "5": 2
+    },
+    "last2": {
+      "3": 1,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "phase7_preservation": {
+    "manifest_sha256": "c9cafe6b8c21daa358dd209f31e7be5140e7a7e3d9f6917443ca77342b3154bc",
+    "verified_files": 366,
+    "verified_bytes": 539999540,
+    "all_preserved_sha256_unchanged": true,
+    "source_image_reads": 0,
+    "model_inference": false
+  },
+  "all_epochs_finite_full_train_coverage": true,
+  "all_epoch_checkpoints_present_sha_recorded": true,
+  "selected_checkpoint_sha_verified_against_completion": true,
+  "restored_full_validation_vectors_reproduce_saved_selected_predictions": true,
+  "source_image_reads": 0,
+  "test_inference": false,
+  "physical_evaluation_inference": false,
+  "interpretation": "Validation-selected, coupled Head warm-start repeats; three seeds do not establish statistical significance or physical/airport generalization"
+}

@@ -1,0 +1,18 @@
+{
+  "lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "phase7_artifacts_sha_verified": 477,
+  "train_validation_raw_and_pixel_verified": {
+    "train": 1254,
+    "validation": 282
+  },
+  "v2_test_images_opened": 0,
+  "protected_physical_evaluation_images_used": 0,
+  "unmapped_physical_slots": 3,
+  "code_sha256": {
+    "local_finetuning.py": "91cec076861b139797b53cf871b1a68794075fd7a414894994f791e136eb5447",
+    "image_training.py": "86898e8ffac4d0004ed1f0e1d0529cb90cb080257ba674f7aa89f8a777daeb8d",
+    "head_training.py": "3e016fefe34258559f098a13dd28b57c04c77d67ec18efdf004dcf46e28dccdf",
+    "retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90"
+  },
+  "verified_at_utc": "2026-11-18T06:33:57.605105+00:00"
+}

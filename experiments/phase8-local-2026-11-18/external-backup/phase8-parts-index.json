@@ -1,0 +1,40 @@
+{
+  "schema": "mycarrier-chunked-model-backup-v1",
+  "archive_name": "mycarrier-phase8-local-20261118-repeats-v1.zip",
+  "archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b",
+  "archive_bytes": 327471180,
+  "part_bytes": 67108864,
+  "parts": [
+    {
+      "index": 1,
+      "name": "mycarrier-phase8-local-20261118-repeats-v1.zip.part001",
+      "bytes": 67108864,
+      "sha256": "030c04fb5b0aa069b9175d00261c1c15a711c1e42cd25d608703c9da19a3b16b"
+    },
+    {
+      "index": 2,
+      "name": "mycarrier-phase8-local-20261118-repeats-v1.zip.part002",
+      "bytes": 67108864,
+      "sha256": "b05d8b467d9541650f70982905653b9854a53cd360e759c0d10ca0a5a40d9249"
+    },
+    {
+      "index": 3,
+      "name": "mycarrier-phase8-local-20261118-repeats-v1.zip.part003",
+      "bytes": 67108864,
+      "sha256": "7b46ee936ae4b007b93e8a9889b976bfb6e6ec7a6fdd96196e4bd2e4692883a5"
+    },
+    {
+      "index": 4,
+      "name": "mycarrier-phase8-local-20261118-repeats-v1.zip.part004",
+      "bytes": 67108864,
+      "sha256": "b517f5e162f222c8fedadc38d6b70807837f84777132e8ae3ffb413b4356a03f"
+    },
+    {
+      "index": 5,
+      "name": "mycarrier-phase8-local-20261118-repeats-v1.zip.part005",
+      "bytes": 59035724,
+      "sha256": "cd2821d455e0a2ed24c441b9ea8acb0791ab81bfc8d4acbb302731ee6312f0fc"
+    }
+  ],
+  "raw_images_included": false
+}

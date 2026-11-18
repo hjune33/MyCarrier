@@ -586,3 +586,33 @@ checkpoint와threshold는 같은Validation에서만 선택했다. Head epoch100,
 [최종보고서](docs/phase7_local_finetuning_2026-11-18.md) · [비교CSV](experiments/phase7-local-2026-11-18/comparison/comparison.csv) · [threshold곡선](experiments/phase7-local-2026-11-18/comparison/validation-tradeoff.svg) · [모델보존영수증](experiments/phase7-local-2026-11-18/preservation-v2/model-preservation.json). 다음은독립외부모델백업·실물3개매핑·다중seed/별도촬영검증이다. 새Test를별도승인없이실행하거나이번결과로수정하지않는다.
 
 Phase 7 GitHub 반영 확인: 비공개 저장소의 기존 `codex/head-only-finetuning-20261105`에 payload commit `6fa47e4d736b60b1d9a978524842ef6bd9ae3355`를 Push했고 GitHub connector의 원격 branch SHA가 일치했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 최초 자동 검토 거절은 저장소 private/admin/push 권한 확인과 상세 복원 메타데이터68개 제외로 해소했다. 코드와 요약 증빙만 전송했고 원본·모델·NPZ·ZIP·상세 Drive 영수증은 전송하지 않았다. 독립 외부 모델 백업은 계속 미실행이다. 후속 영수증 커밋은 실측 결과를 바꾸지 않는다.
+
+## 2026-11-18 — Phase 8 반복 학습·오탐 검증 착수 기록
+
+착수 후 고정 Lock과 Phase 7 산출물477개 SHA, 현재 Train1,254장·Validation282장 raw/pixel을 확인했다. v2 Test 이미지와 실물 평가 자료는 열지 않았다. 사전 조건을 별도 JSON으로 고정하고, seed43/44마다 새 Head에서 Last2·LoRA를 시작하는 동일 2단계 반복을 진행한다. Head43/44 학습·fresh 복원이 끝났고 Last2 반복을 실행 중이다. 이미지 학습은 Mac Studio MPS, 작은 cached Head는 기존 CPU 조건을 유지한다. 구체 명령·완료 marker는 `experiments/phase8-local-2026-11-18`와 `carrier-runs/phase8-local-2026-11-18`에 남긴다. 결과·안정성·백업의 최종 상태는 아래 후속 완료 기록으로 구분한다.
+
+### Phase 8 최종 결과 — 반복·오탐 분석·외부 모델 백업 완료
+
+Head-only·LoRA·Last2 각각 seed42/43/44 총9개를 같은 v2 Validation282장(G64/KQ158/UQ60)에서 비교했다. 새6개는 대응 seed Head에서 시작하는 동일2단계 반복이며, 예산은 Head100 epoch, 이미지 모델5 epoch로 유지했다. Mac Studio M1 Max·32GiB에서 이미지 학습은MPS, 작은 CLS Head는기존CPU 조건이다. 유료GPU·두Test·실물평가 자료를 학습/선택에 사용하지 않았고 원본·고정Lock·기존모델/결과도 그대로다. 현재 Train/Validation1,536장의 학습 전후 raw/pixel·모든근거 hash와 Phase7 산출물477개SHA·기존ZIP 불변을 확인했다. 실물5개 예약 중3개source ID 미매핑 상태는 유지한다.
+
+아래는 seed3개 평균±표본SD이며, F1/FPIR/FNIR은 mAP로 선택된 각모델의 Validation F1 최적 score threshold 값이다.
+
+| 모델 | Top-1 | mAP | F1 | FPIR | FNIR |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Head-only |79.11±1.90%|0.8599±0.0103|0.7125±0.0100|33.89±6.74%|32.49±3.60%|
+| LoRA |79.75±0.00%|0.8690±0.0053|0.7221±0.0021|33.33±17.40%|31.43±7.31%|
+| Last2 |85.23±1.46%|0.9015±0.0070|0.7760±0.0186|40.00±10.93%|21.94±5.67%|
+
+Last2의 순위 이득은 세 seed 모두 관찰됐다. 그러나 선택 epoch는3/4/5로 갈렸고 seed42/43의 마지막 epoch mAP는 최적점보다3.15/3.33%p 낮았다. 손실 감소만으로 안정성·수렴을 주장하지 않는다. LoRA도 Top-1은 같지만 F1 threshold의 FPIR 편차가 커 검색과 거절 안정성을 구분했다.
+
+Last2의 full218 Query에서 FPIR5% 상한 FNIR 평균은 score47.89%→score+margin46.41%, 10%는44.73→42.62%였다. 하지만 source-group Query5fold OOF에서5% margin FNIR은 세 seed 모두 악화했고 평균 FPIR7.22%·FNIR50.84%였다(score5.56%·49.37%). 모델이 전체Validation에서 선택된 OOF는 독립Test가 아니며 안정적인margin개선은 확인하지 못했다.
+
+2장Gallery는 query 중 rawSHA 순으로1장/ID를 등록에 추가하고 해당사진을 query에서 제외한 별도overlay다. 기존Lock/역할은 수정하지 않았다. 같은 Known94·Unknown60 코호트에서 single/mean2를 비교하면 Last2 score-only FNIR은5%상한49.29→39.01%,10%상한46.81→34.04%였고3/3seed에서좋아졌다. 실제FPIR이동일한것은아니며상한제약비교다. OOF도FNIR방향은같지만목표FPIR초과사례가남아독립평가/운영보장으로확대하지않는다. 원래Known158메인지표와직접비교하지않는다.
+
+사전등록SHA `d6e6d6fd6d7aa704573d15c9b20c4a74c1c34ccfe9c3bc52d065be3f25efc676`의 평균FNIR@5%(margin)·동률규칙과medianseed기준으로 개발대표는 **기존Last2 seed42 epoch3**다. weightSHA `97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973`, 후보LockSHA `597f29a3ae1a09f0ae3f1c9538e4fbcc0fcec0a0cec6212e5ec5b3d8cafae3ad`. 개발OP5는score≥0.6435996740857666 AND gap≥0.1433929691866459, OP10은score≥0.6847915755461291 AND gap≥0.07091720533240287다. production_recommended=false이며이margin값을실사용추천으로보고하지않는다.
+
+자동테스트281개통과, 새6모델fresh복원에서Val218 Query의ID/score/고정threshold지표일치. 전체9개 이력·budget·대응Head·checkpoint/NPZ SHA·canonical282·metric를교차검산했다. 새로운모델ZIP327,471,180bytes/SHA `112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b`, 내부95파일CRC/SHA검증완료다.
+
+외부모델백업도완료했다. 사용자소유비공유Drive폴더 `1ViLHOuDy5tOtnw1_nau2XxQmDfI2jcGP`에기존Phase7 ZIP(493,299,331bytes/SHA014d1d00…3360)과새Phase8 ZIP을64MiB13조각+index2개로보존했다. 모두원격raw재다운로드·재조립SHA·CRC·내부461파일SHA일치, 원격15파일private/owner-only재확인이다. base/seed42는Phase7세트, 새6개와운영점·overlay는Phase8세트가함께필요하다. 원본이미지·인증정보·공유변경은없고원ZIP둘도불변이다. 전체원본/모든epoch의독립외부백업을주장하지않는다.
+
+[최종보고서](docs/phase8_last2_validation_2026-11-18.md) · [seed통계](experiments/phase8-local-2026-11-18/stability-v1/family-statistics.csv) · [운영점비교](experiments/phase8-local-2026-11-18/operating-summary-v1/family-operating-summary.csv) · [개발후보Lock](experiments/phase8-local-2026-11-18/development-candidate-lock.json) · [전체외부모델백업](experiments/phase8-local-2026-11-18/external-backup/all-selected-models-external-backup-verified.json). 다음은margin채택보류·score-only대조군유지,별도등록2장/독립촬영/다양한Unknown평가설계와실물3개매핑이다. 두Test는계속별도승인전사용하지않는다. GitHub반영상태는후속실제원격SHA확인을따른다.

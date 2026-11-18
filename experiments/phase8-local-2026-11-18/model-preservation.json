@@ -1,0 +1,54 @@
+{
+  "archive": "/Users/junu/MyCarrier/checkpoints/mycarrier-phase8-local-20261118-repeats-v1.zip",
+  "bytes": 327471180,
+  "sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b",
+  "selected_repeat_models": [
+    {
+      "family": "head_only",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/head-seed43-v1/epoch-070.pt",
+      "sha256": "31d810de5d1bcc29517dd07602cb65e9f04e677ed789324b436f2116406cab50"
+    },
+    {
+      "family": "head_only",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/head-seed44-v1/epoch-083.pt",
+      "sha256": "42d91891795ca7b65173a440ce60b57be6f58f89a48fbf8b2c478527541fc72a"
+    },
+    {
+      "family": "last2",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/last2-seed43-v1/epoch-004.pt",
+      "sha256": "19f85590f39b1e4df5522d21a5e320aa95d942a9ceae95fe537fe4b3176e54c5"
+    },
+    {
+      "family": "last2",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/last2-seed44-v1/epoch-005.pt",
+      "sha256": "248c0c0582c241baa97a835a72edf6d3460e9774ad92c9c561f80f05a75c3815"
+    },
+    {
+      "family": "lora",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/lora-seed43-v1/epoch-005.pt",
+      "sha256": "1f1d13b32f02b8fa1243f7ae9feee5b841cca8f01fc9c675dde1a3e866281e86"
+    },
+    {
+      "family": "lora",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/lora-seed44-v1/epoch-005.pt",
+      "sha256": "4e64cee2487e26b4d4a73a05e93174183b26c80cf376424525a2929f72a2b87b"
+    }
+  ],
+  "base_dependency_sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360",
+  "members": 95,
+  "crc_and_member_sha_verified": true,
+  "external_backup_verified": false,
+  "raw_images_included": false,
+  "full_optimizer_and_rng_payloads_verified": true,
+  "development_metadata_required_and_included": true,
+  "payload_validation_scope": "Trainable tensor finiteness, optimizer state/groups and RNG keys present; SHA/CRC and fresh model predictions bound; no resume optimizer step performed by this packer",
+  "candidate_lock_sha256": "597f29a3ae1a09f0ae3f1c9538e4fbcc0fcec0a0cec6212e5ec5b3d8cafae3ad",
+  "input_manifest_sha256": "896f1fbede38a6406d8a489165ac8774d452683643a82548871d006179e6fe23",
+  "preregistered_protocol_sha256": "d6e6d6fd6d7aa704573d15c9b20c4a74c1c34ccfe9c3bc52d065be3f25efc676"
+}

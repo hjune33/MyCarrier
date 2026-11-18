@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "architecture": "arm64",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "pillow-heif": "1.8.1",
+    "safetensors": "0.8.0",
+    "matplotlib": "3.10.7",
+    "pytest": "9.2.0"
+  }
+}

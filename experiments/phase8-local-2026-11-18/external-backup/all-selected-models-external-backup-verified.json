@@ -1,0 +1,116 @@
+{
+  "schema": "mycarrier-phase8-all-selected-models-external-backup-v1",
+  "verified_at_utc": "2026-11-18T07:24:12.866715+00:00",
+  "external_backup_verified": true,
+  "provider": "Google Drive",
+  "folder_url": "https://drive.google.com/drive/folders/1ViLHOuDy5tOtnw1_nau2XxQmDfI2jcGP",
+  "folder_id": "1ViLHOuDy5tOtnw1_nau2XxQmDfI2jcGP",
+  "private_user_owned_destination_verified": true,
+  "remote_files_owner_only_reverified": 15,
+  "selected_model_count": 9,
+  "families": [
+    "head_only",
+    "lora",
+    "last2"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "raw_images_included": false,
+  "sharing_changed": false,
+  "signed_transfer_manifests_retained": false,
+  "provider_checksum_returned": false,
+  "verification": "Every ordered part and both indexes independently raw-fetched from Drive; both reassembled archives match original SHA, CRC and every member SHA",
+  "dependency_note": "The Phase8 repeat archive requires the Phase7 archive for the pinned base weights and seed42 selected models; restore both archive sets using their own index and parts",
+  "archives": [
+    {
+      "archive_name": "mycarrier-phase7-local-20261118-selected-v1.zip",
+      "bytes": 493299331,
+      "sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360",
+      "part_count": 8,
+      "index_file_id": "1OqqhkcftHo8L46atNwkfpicqy2MZn-Oy",
+      "index_url": "https://drive.google.com/file/d/1OqqhkcftHo8L46atNwkfpicqy2MZn-Oy/view?usp=drivesdk",
+      "index_sha256": "e3ae413054236ce066f5055db9735d6e06fb777c82e2bf29f895c8d627eeffad",
+      "members_sha_verified": 366,
+      "receipt": "phase7-external-backup-verified.json"
+    },
+    {
+      "archive_name": "mycarrier-phase8-local-20261118-repeats-v1.zip",
+      "bytes": 327471180,
+      "sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b",
+      "part_count": 5,
+      "index_file_id": "1Yu9mscU_zAxuQZObOD-N6NV2JVUvdn0g",
+      "index_url": "https://drive.google.com/file/d/1Yu9mscU_zAxuQZObOD-N6NV2JVUvdn0g/view?usp=drivesdk",
+      "index_sha256": "1b620b5ba2ceda41667cdefbaa53a67cdd0f91182920d39c12c009615a0cc61a",
+      "members_sha_verified": 95,
+      "receipt": "phase8-external-backup-verified.json"
+    }
+  ],
+  "selected_models": [
+    {
+      "family": "head_only",
+      "seed": 42,
+      "checkpoint": "carrier-runs/phase7-local-2026-11-18/head-v1/epoch-100.pt",
+      "sha256": "e763c24bba0fcdb9f91b33ec599387a8f3c6aadb82ea2c935a1ae91ff6f83f2a",
+      "required_archive_sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360"
+    },
+    {
+      "family": "lora",
+      "seed": 42,
+      "checkpoint": "carrier-runs/phase7-local-2026-11-18/lora-v1/epoch-003.pt",
+      "sha256": "1dbb0f2859079274e98df875e9b5166dbd23a4549a177fd842debfdb1e1001bb",
+      "required_archive_sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360"
+    },
+    {
+      "family": "last2",
+      "seed": 42,
+      "checkpoint": "carrier-runs/phase7-local-2026-11-18/last2-v1/epoch-003.pt",
+      "sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+      "required_archive_sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360"
+    },
+    {
+      "family": "head_only",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/head-seed43-v1/epoch-070.pt",
+      "sha256": "31d810de5d1bcc29517dd07602cb65e9f04e677ed789324b436f2116406cab50",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    },
+    {
+      "family": "head_only",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/head-seed44-v1/epoch-083.pt",
+      "sha256": "42d91891795ca7b65173a440ce60b57be6f58f89a48fbf8b2c478527541fc72a",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    },
+    {
+      "family": "last2",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/last2-seed43-v1/epoch-004.pt",
+      "sha256": "19f85590f39b1e4df5522d21a5e320aa95d942a9ceae95fe537fe4b3176e54c5",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    },
+    {
+      "family": "last2",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/last2-seed44-v1/epoch-005.pt",
+      "sha256": "248c0c0582c241baa97a835a72edf6d3460e9774ad92c9c561f80f05a75c3815",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    },
+    {
+      "family": "lora",
+      "seed": 43,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/lora-seed43-v1/epoch-005.pt",
+      "sha256": "1f1d13b32f02b8fa1243f7ae9feee5b841cca8f01fc9c675dde1a3e866281e86",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    },
+    {
+      "family": "lora",
+      "seed": 44,
+      "checkpoint": "carrier-runs/phase8-local-2026-11-18/lora-seed44-v1/epoch-005.pt",
+      "sha256": "4e64cee2487e26b4d4a73a05e93174183b26c80cf376424525a2929f72a2b87b",
+      "required_archive_sha256": "112013340f8d70e57a1382dc7de1fd3ddb639254387ac485b059a5aca66c5f7b"
+    }
+  ]
+}
