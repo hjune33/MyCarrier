@@ -1,0 +1,109 @@
+{
+  "current_drive_inventory": {
+    "current_legacy_test_folder_image_count": 130,
+    "current_test_and_mapped_physical_reserved_images": 140,
+    "historical_source_metadata_matched_files": 850,
+    "image_file_count": 2539,
+    "inventory_count_is_not_label_approval": true,
+    "manifest": "drive-files.json",
+    "manifest_sha256": "84d0b1d80be66acd27d369ae39c6e12bc2811aef1ebcb9f5307032877d65dc9b",
+    "new_file_in_old_test_identity": "C37/session01/1793931259128naU_cJ5c1.webp",
+    "new_image_file_count": 1689,
+    "new_source_folder_count": 342,
+    "new_source_folder_image_count": 1688,
+    "raw_and_pixel_verification_complete": false,
+    "source_folder_count": 516
+  },
+  "date_seoul": "2026-11-18",
+  "eligible_before_assignment_gates": [
+    "source_bytes_verified",
+    "decode_and_approved_frame_policy_verified",
+    "image_and_id_review_approval_linked_to_hash",
+    "at_least_two_distinct_approved_view_groups",
+    "no_reserved_identity_hash_drive_id_or_confirmed_related_component",
+    "no_unresolved_identity_product_source_duplicate_relation_crossing_partitions",
+    "all_unknown_new_source_and_ai_status_reviewed_or_explicit_proxy_approval_without_physical_claim"
+  ],
+  "existing_protocol_modified": false,
+  "final_manifest_created": false,
+  "fresh_evaluation_policy": {
+    "gallery_query_disjoint_view_groups": true,
+    "independent_capture_session_claimed": false,
+    "minimum_known_ids_per_eval": 5,
+    "minimum_unknown_ids_per_eval": 5,
+    "must_not_connect_to_legacy_development_or_reserved_components": true,
+    "new_source_folder_upper_bound": 342,
+    "new_source_numeric_range": [
+      176,
+      517
+    ],
+    "one_gallery_image_per_known_id": true,
+    "roles_locked_before_model_scores": true,
+    "target_unknown_id_fraction": 0.2,
+    "v2_test_used_for_selection": false
+  },
+  "historical_development_policy": {
+    "all_old_or_historical_connected_groups_forced_train_if_newly_approved": true,
+    "fresh_v2_validation_or_test_allowed": false,
+    "known_used_development_id_count": 97,
+    "known_used_development_image_count": 497,
+    "reuse_only_as_v2_train_after_original_approval_byte_identity_check": true
+  },
+  "legacy_evaluation_scope": {
+    "current_drive_old_test_folder_images": 130,
+    "exclude_phase5_test_whole_source_identity_and_related_components": true,
+    "historical_physical_total": 5,
+    "known_physical_reserved_source_labels": [
+      "C09",
+      "C10"
+    ],
+    "old_test_entire_folder_images": 129,
+    "old_test_evaluated_images": 128,
+    "old_test_id_count": 24,
+    "unmapped_historical_physical_ids": [
+      "aux03",
+      "aux04",
+      "aux05"
+    ],
+    "wording_total_five_or_seven_clarification_required": true
+  },
+  "legacy_training_or_evaluation_code_changed": false,
+  "model_inference_executed": false,
+  "new_label_approval_created": false,
+  "reservation_denylist": "evaluation-reservation-denylist.json",
+  "reservation_denylist_sha256": "a40ce0718b1f51c1a52eb0f756c1e0861ef6a59c7aa68e85e39628edb6157b0c",
+  "schema": "carrier-v2-split-proposal-v1",
+  "status": "design_only_not_assigned",
+  "suggested_assignment": {
+    "algorithm": "Authenticated approval/relation graph; historical components forced Train; stable canonical component order, PCG64 split seed shuffle then descending-size stable order; minimize squared relative target count error; ties Train-Validation-Test. New version only; not executed.",
+    "component_size_preserved": true,
+    "gallery_seed": 44,
+    "known_unknown_seed": 43,
+    "split_seed": 42,
+    "target_id_fractions": {
+      "test": 0.2,
+      "train": 0.6,
+      "validation": 0.2
+    }
+  },
+  "training_authorized": false,
+  "training_executed": false,
+  "unapproved_arithmetic_examples": [
+    {
+      "approved": false,
+      "assumption": "All516sourcefolders eligible except24legacyTest+2mappedphysical, no further holdouts/quarantine/duplicates",
+      "eligible_id_upper_bound": 490,
+      "test": 98,
+      "train": 294,
+      "validation": 98
+    },
+    {
+      "approved": false,
+      "assumption": "Only97historicaldevelopment+all342newIDs eligible with no connected-component or holdout loss",
+      "eligible_id_upper_bound": 439,
+      "test": 88,
+      "train": 263,
+      "validation": 88
+    }
+  ]
+}

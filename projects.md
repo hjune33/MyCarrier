@@ -499,3 +499,18 @@ Phase 4 최종 보존 확인: 실측/코드 스냅샷 로컬커밋 b245c6f, 로�
 [최종 Test 보고서](docs/phase5_test_results_2026-11-07.md) · [이미지 오류 분석](docs/phase5_test_error_analysis_2026-11-07.md) · [복원/결과 재사용 절차](docs/phase5_test_usage.md). 다음은 다양한 unknown·같은 제품의 다른 실물·독립 촬영 자료로 별도 개발/평가를 설계하고, Train/Validation에서만 다중시점등록·전처리·거절규칙을 연구하는 것이다. Train Hard Negative30은 사용자 검증 전 후보 그대로다. 이번 Test를 보고 모델/Threshold를 바꾸거나 독립Test로 다시 보고하지 않는다. GitHub Push 확인은 후속 실제 원격SHA 기록을 따른다.
 
 Phase 5 GitHub 반영 확인: 실험·보고서 commit `6664fbb057fe5974bd371ce7e310c2575f2addc2`를 기존 `codex/head-only-finetuning-20261105`에 Push했고, git ls-remote 및 GitHub connector의 branch SHA가 모두 일치했다. main은 변경하지 않았다. 원본/가중치/배열/사진은 Git에 추가하지 않았으며, 선택 후보 외부 백업은 별도 Drive readback 증빙을 따른다. 후속 상태 기록 커밋은 실측 결과를 바꾸지 않는다.
+
+
+## 2026-11-18 — 확장 데이터셋 검수 시작 및 Drive 전수 목록 확인
+
+이전 Cloud 디스크가 자동 공유되지 않는 새 실행 환경에서 기존 Head-only 브랜치를 fetch해 AGENTS.md·projects.md·Phase4/5 결과/코드를 확인했다. 기존 Git의 코드·프로토콜·실측 결과는 보존했고, 이전 원본/Backbone/CLS/로컬 체크포인트는 현재 디스크에 존재하지 않는다. 이 부재를 복원 완료로 표시하지 않는다. 이번 작업은 데이터 검수·v2 분할 제안·Mac 자원 점검 준비이며, 학습 코드/모델 가중치 변경·모델 추론·파인튜닝·유료 GPU 생성은 허용되지 않았다.
+
+Drive 캐리어사진 루트의 C01~C517(C138 제외) 516개 폴더와 517개 세션 폴더, 총1033개 하위 목록을 직접 조회했다. 모든516ID가 비어 있지 않고 폴더별 목록이100개 제한에 도달한 경우는0이다. 실제 목록은 **2539장/780449685bytes**다. 기대할 신규 원본별 총파일 수가 별도로 제공되지 않았으므로, 모든 폴더 존재·현재 Drive 목록 전수 확인과 원래 업로드하려던 모든 사진의 완료는 구분한다.
+
+기존850개는 DriveID/원래이름/크기/소속이 전부 metadata상 일치하고, 파일 추가1689개는 신규C176~517의342ID/1688장과 기존Test C37추가1장으로 구성된다. 기존ID폴더 사진은851장이다. 형식은JPG395/WebP1820/AVIF203/PNG89/HEIC32다. 전체바이트·디코딩·중복 검증을 위해 원본을 새 검수용 미러 `/workspace/datasets/carrier-audit-2026-11-18`로 다운로드 중이며, 이전850개SHA는 실제readback이 끝난 뒤에만 일치로 기록한다. 원본Drive는 수정하지 않았다.
+
+기존Phase5 Test24개ID의 전체폴더를 예약한다. 평가128장/역사적폴더129장에 새C37파일을 더해 현재130장이고, C09/C10기존10장과 합쳐26ID/140장이 직접 예약된다. 실물예약의 기존기록은 C09/C10을 포함한총5개이고 나머지3개는미매핑촬영대기다. 이번사용자표현이총7개를뜻하는지는확인대기로남기며, 임의로새ID를연결하지않는다. v2는라벨승인·누출관계확인후별도안으로만제안하고 최종분할을생성하지않는다.
+
+로컬Mac접속경로가없어 CPU/GPU/통합메모리/여유저장공간/MPS실측은아직미확인이다. `scripts/probe_local_mac.py`와자원이론비교문서를준비했고 Mac의실제Python실행JSON을요청했다. LinuxCloud검사를Mac검증으로대체하지않는다. 신규1689파일은모두승인대기이며, 시각검수에서도실물수·ID혼합을불확실하게보이는경우에는후보로만남긴다.
+
+근거: `audits/2026-11-18/drive-files.json`, `direct-listings/`, `evaluation-reservation-denylist.json`, `new-file-review-required.csv`, [v2 분할안](docs/v2_split_proposal_2026-11-18.md), [로컬 자원 비교](docs/local_finetuning_feasibility_2026-11-18.md). 바이너리·시각검수완료시실제성공/실패/미검증수치를후속기록한다.
