@@ -1,0 +1,41 @@
+# ===== 비밀/민감 (절대 올리면 안 됨) =====
+MyCarrier/secret.py
+**/secret.py
+
+# ===== 데이터베이스 =====
+*.db
+MyCarrier/*.db
+
+# ===== 파이썬 =====
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# ===== 가상환경 (용량 큼) =====
+MyCarrier/dinoenv/
+dinoenv/
+venv/
+.venv/
+
+# ===== Flutter / Dart (빌드 산출물) =====
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# webapp 은 flutter build web 결과물이라 재생성됨 (배포 때만 필요)
+MyCarrier/webapp/
+
+# ===== iOS / macOS =====
+**/Pods/
+*.xcworkspace
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# ===== 기타 =====
+.DS_Store
+*.log
