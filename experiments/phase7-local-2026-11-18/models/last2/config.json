@@ -1,0 +1,70 @@
+{
+  "lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "model": {
+    "model_id": "facebook/dinov2-base",
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "weight_files": {
+      "model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841"
+    },
+    "config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "hidden_size": 768,
+    "attention_implementation": "eager",
+    "dtype": "float32"
+  },
+  "preprocessing": {
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+    "resize_short_edge": 256,
+    "resize_rounding": "python_round",
+    "resample": "PIL_BICUBIC",
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "scale": "divide_by_255",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "augmentation": false
+  },
+  "versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "pillow-heif": "1.8.1"
+  },
+  "seed": 42,
+  "p": 4,
+  "k": 2,
+  "loss": "supcon",
+  "temperature": 0.07,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "epochs": 5,
+  "mode": "last2",
+  "initial_head_sha256": "e763c24bba0fcdb9f91b33ec599387a8f3c6aadb82ea2c935a1ae91ff6f83f2a",
+  "selection": "validation_mAP_then_top1_then_f1_then_lower_fpir_then_earlier_epoch",
+  "augmentation": false,
+  "test_inference": false,
+  "physical_evaluation_inference": false,
+  "train_images": 1254,
+  "train_ids": 254,
+  "validation_images": 282,
+  "validation_known_queries": 158,
+  "validation_unknown_queries": 60,
+  "code_sha256": {
+    "local_finetuning.py": "91cec076861b139797b53cf871b1a68794075fd7a414894994f791e136eb5447",
+    "image_training.py": "86898e8ffac4d0004ed1f0e1d0529cb90cb080257ba674f7aa89f8a777daeb8d",
+    "head_training.py": "3e016fefe34258559f098a13dd28b57c04c77d67ec18efdf004dcf46e28dccdf",
+    "retrieval_metrics.py": "84acd104a247ee15caaeca4183a69354ffd869ae89b7165a16f4917f1d67ed90"
+  }
+}

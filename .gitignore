@@ -66,3 +66,23 @@ checkpoints/
 embedding_cache/
 htmlcov/
 .coverage
+
+# Phase 7 local environment and immutable run artifacts
+.venv-phase7/
+
+# Keep verbose Phase 7 restoration evidence on this Mac; publish summaries only.
+experiments/phase7-local-2026-11-18/logs/
+experiments/phase7-local-2026-11-18/probes/
+experiments/phase7-local-2026-11-18/preservation-v2/models/
+experiments/phase7-local-2026-11-18/models/*/validation/
+experiments/phase7-local-2026-11-18/data-*.csv
+experiments/phase7-local-2026-11-18/data-restoration-provenance.json
+experiments/phase7-local-2026-11-18/data-integrity-local-restoration.json
+experiments/phase7-local-2026-11-18/drive-restore-*.json
+experiments/phase7-local-2026-11-18/icloud-restore-receipt.json
+experiments/phase7-local-2026-11-18/restoration-helper-verification.json
+experiments/phase7-local-2026-11-18/preservation-first-attempt.json
+experiments/phase7-local-2026-11-18/all-local-run-artifacts.json
+experiments/phase7-local-2026-11-18/environment/pip-freeze.txt
+experiments/phase7-local-2026-11-18/tests.xml
+experiments/phase7-local-2026-11-18/runner-tests.xml

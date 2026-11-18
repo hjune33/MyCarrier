@@ -66,3 +66,14 @@
 - v2는 `audits/2026-11-18/v2-finalization`의 SHA로 고정된 별도 버전이다. 모델 선택 전에 고정한 Test의 라벨·역할·제외·전처리는 결과를 보고 바꾸지 않는다. 수정 필요 시 기존 lock을 보존하고 별도 데이터셋 버전과 변경 근거를 만든다. 새 환경에서는 lock의 신뢰 SHA, 모든 입력 manifest, 원본 SHA와 대표 RGB pixel SHA를 다시 검증한다.
 - 서로 다른 바이트라는 사실만으로 유효한 독립 Gallery/Query라고 판단하지 않는다. 알려진 반복/동일 뷰를 묶고 검수된 전체 대상 뷰에서 역할을 정한다. 알려진 출처 연결을 차단한 것과 모든 인터넷 원출처의 독립성을 증명한 것은 구분한다.
 - LoRA/Backbone 학습은 기존 CLS 전용 Head 실행기로 대신하지 않는다. 별도 승인 작업에서 이미지 단위 학습·관계 마스킹·동결/gradient·누출 검증과 실제 장치 자원을 확인한다. Mac 실측은 이번 데이터 작업의 필수 완료 조건이 아니다.
+
+## Phase 7 로컬 학습 연속성 — 2026-11-18
+
+- 사용자의 새 Phase 7 요청으로 고정 v2 Train 254 ID·1,254장 학습과 Validation 81 ID·282장 모델/threshold 선택, 이미지 기반 LoRA 및 마지막 2개 블록 학습이 허용되었다. 위의 과거 단계별 학습 금지 문구는 당시 승인 범위 기록이며 이번 명시적 요청과 구분한다.
+- v2 Lock SHA `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`, 원본과 기존 Phase 4/5 결과를 유지한다. 기존 Phase 5 Test의 모든 ID/출처 성분과 새 v2 Test는 학습·모델/threshold 선택·특징 추출에 사용하지 않는다. 이미지 해시·디코딩 무결성 검증은 모델 추론과 구분한다.
+- 실물 평가 총5개 예약을 유지한다. C09/C10 외 3개는 source ID 미매핑이므로 임의로 ID를 연결하거나 전체5개의 기계적 제외를 증명했다고 하지 않는다.
+- 새 구현은 `image_training.py`와 `local_finetuning.py`이며 기존 pinned loader·전처리·Phase 4/5 실행기를 수정하지 않는다. Backbone 적응에 최종 CLS 캐시를 사용하지 않는다. P4K2의 매 epoch Train 전수 coverage와 관계 마스크를 유지한다.
+- 로컬 Mac MPS만 사용하며 유료 GPU는 사용하지 않는다. 실제 메모리·swap을 측정하고 한도 초과 시 중단한다. MPS watermark를 해제하거나 CPU fallback을 숨기지 않는다. 작은 cached Head는 CPU에서 실행한다.
+- 실행 산출물은 `carrier-runs/phase7-local-2026-11-18`, 원본/검증된 base는 `datasets/phase7-*`, 작은 증빙은 `experiments/phase7-local-2026-11-18`에 있다. 새 실행은 새 출력 디렉터리를 사용한다. 입력·코드 SHA가 달라지면 기존 캐시/체크포인트 검사를 완화하지 않는다.
+- 후속 재현은 `docs/phase7_local_finetuning_2026-11-18.md`, 사전 고정 프로토콜·실행 명령·실제 완료 marker를 먼저 읽는다. 단일 seed·서로 다른 학습 예산·Validation 선택 지표를 독립 Test/공항 성능이나 아키텍처 우열의 확정 근거로 확대하지 않는다.
+- 모델 가중치·NPZ·원본은 Git 밖에 두고 SHA/복원 증빙만 Git에 남긴다. 같은 내부 SSD의 ZIP 보존과 독립 외부 모델 백업을 구분한다.

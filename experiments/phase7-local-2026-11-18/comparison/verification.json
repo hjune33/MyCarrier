@@ -1,0 +1,17 @@
+{
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "canonical_validation_images": 282,
+  "gallery_images": 64,
+  "validation_queries_per_model": 218,
+  "known": 158,
+  "unknown": 60,
+  "identical_query_order": true,
+  "full_vector_rows_match_locked_validation": true,
+  "saved_top1_ids_and_scores_verified_from_full_vectors": true,
+  "score_absolute_tolerance": 2e-05,
+  "top1_f1_fpir_fnir_independently_recomputed": true,
+  "threshold_sweeps_independently_recomputed": true,
+  "mAP_independently_recomputed_from_preserved_full_validation_vectors": true,
+  "test_inference": false,
+  "models": 4
+}

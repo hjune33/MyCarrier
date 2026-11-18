@@ -1,0 +1,13 @@
+{
+  "batch": 8,
+  "updates": 3,
+  "gradient_finite": true,
+  "frozen_unchanged": true,
+  "sampled_mps_driver_bytes": 2629681152,
+  "swap_growth_bytes": 0,
+  "probe_training_seconds": 7.737103917635977,
+  "projection_including_initial_kernel_warmup_seconds": 2243.7601361144334,
+  "maximum_projected_training_seconds": 2700,
+  "decision": "proceed with preregistered 5 epochs",
+  "test_used": false
+}

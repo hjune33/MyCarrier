@@ -3,3 +3,6 @@ recovery/** -text
 experiments/** -text
 # Matplotlib SVG path wrapping is preserved as part of the hashed artifact.
 experiments/**/*.svg -whitespace
+
+# Standard CSV CRLF bytes in the immutable Phase 7 evidence.
+experiments/phase7-local-2026-11-18/**/*.csv whitespace=cr-at-eol

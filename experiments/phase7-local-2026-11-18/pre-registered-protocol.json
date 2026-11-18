@@ -1,0 +1,16 @@
+{
+  "date_seoul": "2026-11-18",
+  "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "train": {"images":1254,"ids":254},
+  "validation": {"images":282,"known_ids":64,"unknown_ids":17,"gallery":64,"known_queries":158,"unknown_queries":60},
+  "protected": {"phase5_test":"all 24 identities, hashes and source components excluded by locked loader","v2_test":"integrity only, no inference","physical_carriers":5,"unmapped_slots":3},
+  "shared": {"seed":42,"head":"linear 768 to 128, normalized CLS input and output","loss":"masked SupCon","temperature":0.07,"p":4,"k":2,"sampler":"every Train image at least once each epoch; distinct identity and view groups; explicit padding","augmentation":false,"precision":"float32","weight_decay":0.0001,"gradient_clip_l2":1.0,"preprocessing":"locked short256 bicubic center224 ImageNet","threshold":"Validation max identity F1, lower FPIR, higher threshold ties","checkpoint_selection":"Validation mAP, Top1, identity F1, lower FPIR, earlier epoch"},
+  "models": [
+    {"mode":"frozen","training":false},
+    {"mode":"head_only","epochs":100,"learning_rate":0.001,"input":"new v2 frozen CLS cache, Train/Validation only"},
+    {"mode":"lora","epochs":5,"learning_rate":0.0001,"rank":4,"alpha":4,"targets":"Q/K/V all12 blocks, bias frozen","initial_head":"selected v2 head_only"},
+    {"mode":"last2","epochs":5,"learning_rate":0.00001,"targets":"last2 blocks + final layernorm + head","frozen_prefix":"no_grad","initial_head":"selected v2 head_only"}
+  ],
+  "resource_policy":{"initial_image_probe":"3 real Train batches, P4K2; not model selection","max_mps_driver_gib":10,"max_swap_growth_gib":1,"projected_image_run_max_minutes":45,"paid_gpu":false,"disable_mps_watermark":false,"silent_cpu_fallback":false},
+  "interpretation":"single-seed bounded local pilot; different optimizer budgets are explicit; Validation-selected results are not independent Test or airport physical Re-ID evidence"
+}

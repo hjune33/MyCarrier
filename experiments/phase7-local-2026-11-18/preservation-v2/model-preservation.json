@@ -1,0 +1,11 @@
+{
+  "archive": "/Users/junu/MyCarrier/checkpoints/mycarrier-phase7-local-20261118-selected-v1.zip",
+  "bytes": 493299331,
+  "sha256": "014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360",
+  "member_count": 366,
+  "crc_and_all_member_sha_readback_verified": true,
+  "storage": "same Mac internal SSD",
+  "independent_external_model_backup_verified": false,
+  "raw_images_included": false,
+  "github_weights_uploaded": false
+}

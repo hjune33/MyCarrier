@@ -1,0 +1,14 @@
+{
+  "repository": "wnsdn822/MyCarrier",
+  "repository_private_verified": true,
+  "owner": "wnsdn822",
+  "connected_permissions_admin_and_push": true,
+  "repository_metadata_verified_via": "GitHub connector GET /repos/wnsdn822/MyCarrier",
+  "automatic_review_initial_push_rejected": true,
+  "safe_revision": "exclude all verbose restoration inventories, Drive file receipts, raw local provenance, logs, duplicate outputs and intermediate tests; retain local files unchanged",
+  "result_metadata_files_before_audit": 35,
+  "result_metadata_bytes_before_audit": 575672,
+  "local_only_files": 68,
+  "source_media_weights_npz_and_zip_in_git": false,
+  "credential_pattern_scan": "no bearer URLs or tokens found"
+}

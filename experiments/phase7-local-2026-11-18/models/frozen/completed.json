@@ -1,0 +1,37 @@
+{
+  "metrics": {
+    "top1": 0.3987341772151899,
+    "mAP": 0.5230108731608585,
+    "threshold": 0.46898596790210373,
+    "precision": 0.2938388625592417,
+    "recall": 0.3924050632911392,
+    "f1": 0.33604336043360433,
+    "accuracy": 0.29357798165137616,
+    "fpir": 0.9666666666666667,
+    "fnir": 0.6075949367088608,
+    "tp": 62,
+    "fp": 149,
+    "fn": 96,
+    "tn": 2,
+    "query_count": 218,
+    "known_query_count": 158,
+    "unknown_query_count": 60,
+    "known_correct_accepted": 62,
+    "known_misidentified": 91,
+    "known_rejected": 5,
+    "unknown_accepted": 58,
+    "unknown_rejected": 2,
+    "known_rejection_rate": 0.03164556962025317,
+    "known_misidentification_rate": 0.5759493670886076,
+    "detection_precision": 0.7251184834123223,
+    "detection_recall": 0.9683544303797469,
+    "detection_f1": 0.8292682926829268
+  },
+  "elapsed_seconds": 69.31148512475193,
+  "memory": {
+    "process_peak_rss_bytes": 1682243584,
+    "mps_current_bytes": 346321920,
+    "mps_driver_bytes": 1521090560,
+    "mps_recommended_bytes": 26800603136
+  }
+}

@@ -558,3 +558,29 @@ CSV SHA `65a2b87652290a833deb242a6a386f98ec07ebb3328cab377c1d6bf9a159bf1c`, prot
 데이터준비후별도승인작업으로LoRA/부분Backbone구현에진입가능하다. 기존cachedCLS Head실행기는이미지기반Backbone학습runner가아니므로즉시실학습명령을실행할준비완료로표시하지않는다. 공식가중치복원/SHA·이미지sampler·gradient/동결검증·실행장치메모리점검이필요하다. 이번Mac실측은기존사용자제외범위를유지했고유료GPU생성/학습/Threshold/새Test모델추론은없다. Git은작은metadata보관이며새로운독립원본·모델백업완료를주장하지않는다.
 
 후속 GitHub 반영 확인: payload commit `25b6b8c595bb51c10a9c8efa093b24dcb513d9b1`를 기존 `codex/head-only-finetuning-20261105`에 정상 Push했고 `git ls-remote`의 원격 SHA와 일치했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 원본·모델·시트는 업로드하지 않았다. `git-push-verification.json`과 completion의 실제 원격 상태를 후속 기록으로 보존하며, 데이터 lock·코드·분할은 그대로다.
+
+
+## 2026-11-18 — Phase 7 Mac Studio 로컬 파인튜닝·v2 Validation 비교
+
+**상태: v2 무결성·로컬 환경 점검, Head-only 재학습, 이미지 LoRA·마지막2개 블록 구현/실제 학습, 공통 Validation 비교와 로컬 모델 보존 완료. GitHub 원격 확인은 후속 영수증을 따른다.**
+
+고정 Lock `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`와 모든 연결 근거를 확인했다. 별도 mirror의1,825장 raw 크기/SHA·대표RGB pixel SHA를 학습 전후 전수검증했다. Train254ID·1,254장 / Validation81ID·282장 / 새Test81ID·289장을 유지했다. 기존Phase5Test의 모든 ID·연결성분과 C09/C10은 제외했다. 새Test는 무결성만 검사했고 모델 추론·학습·선택에는 쓰지 않았다. 실물총5개 예약을 유지하되 나머지3개 source ID 미매핑을 임의로 해소하지 않았다. 원본·확정Lock·기존실험은 변경하지 않았다.
+
+Mac Studio M1 Max·32GiB·macOS26.5.1에서 MPS 실제 forward/backward를 확인했다. 별도venv의 torch2.8.0/transformers4.57.1/Pillow12.3.0/pillow-heif1.8.1을 썼다. 공식base revision f9e44c8, weightSHA d73036b5를 확인해 재사용했다. 유료GPU는 사용하지 않았다. 작은cached Head는CPU, CLS추출/이미지학습은MPS다.
+
+seed42·Linear128·maskedSupCon·P4K2·매epoch Train전수coverage·고정256/224전처리·증강없음을 사전고정했다. Head100epoch(lr1e-3) 후 그 선택Head에서 이미지LoRA QKV rank4/alpha4 5epoch(lr1e-4), 마지막2블록+최종norm 5epoch(lr1e-5)를 각각 시작했다. 마지막방식은 앞10블록no_grad이며 기존CLS로Backbone학습을 대신하지 않았다. 두이미지모델probe와본학습모두 관측swap증가0/자원중단0이다.
+
+| 모델 | Top-1 | mAP | identity F1 | FPIR | FNIR | 실행(s) | 관측MPS driver(GiB) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Frozen |39.87%|0.5230|0.3360|96.67%|60.76%|69.31|1.417(종료snapshot)|
+| Head-only |81.01%|0.8693|0.7197|41.67%|28.48%|39.76|CPU|
+| LoRA |79.75%|0.8721|0.7233|45.00%|27.22%|592.31|2.449(학습표본최대)|
+| Last2 |86.08%|0.9031|0.7926|38.33%|18.99%|473.41|1.451(학습표본최대)|
+
+checkpoint와threshold는 같은Validation에서만 선택했다. Head epoch100, LoRA/Last2 epoch3가 선택됐다. 실행구간은 사전이미지검증 뒤 모델준비/학습/Validation/복원을 포함하며 순수epoch학습합은37.95/492.38/376.39초다. RSS와MPS driver를합산하지않는다. Last2가이번실험에서가장나았지만, FPIR≤5%에서FNIR48.73%가남는다. 단일seed·상이한예산·Validation선택·Proxy라벨의한계가있고 공항/독립Test/실물5개성능으로보고하지않는다.
+
+자동테스트182개통과. 실제3모델을새인스턴스에복원해Validation218Query의예측ID·점수·고정threshold지표완전일치(score오차0)를확인했다. 고정Val282/218목록·전체벡터로Top1/mAP와수동TP/FP/FN/TN/F1/FPIR/FNIR·모든threshold를독립검산했다. 보존스크립트의상대경로오류는가중치변경없이수정하고회귀테스트후새preservation-v2에서검증했다.
+
+모든epoch결과는 `carrier-runs/phase7-local-2026-11-18`에, 선택모델3개/base/cache/Val벡터/결과묶음은 `checkpoints/mycarrier-phase7-local-20261118-selected-v1.zip`에보존했다. ZIP493,299,331bytes, SHA `014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360`; CRC및366파일SHA readback일치다. 같은Mac내부SSD사본이며독립외부모델백업완료는아니다. Git에는코드·작은지표·hash만넣고원본/가중치/NPZ/ZIP은넣지않는다.
+
+[최종보고서](docs/phase7_local_finetuning_2026-11-18.md) · [비교CSV](experiments/phase7-local-2026-11-18/comparison/comparison.csv) · [threshold곡선](experiments/phase7-local-2026-11-18/comparison/validation-tradeoff.svg) · [모델보존영수증](experiments/phase7-local-2026-11-18/preservation-v2/model-preservation.json). 다음은독립외부모델백업·실물3개매핑·다중seed/별도촬영검증이다. 새Test를별도승인없이실행하거나이번결과로수정하지않는다.

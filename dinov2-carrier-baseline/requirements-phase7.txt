@@ -1,0 +1,9 @@
+# Native arm64 macOS runtime measured in Phase 7; no CUDA/paid service needed.
+# Use a dedicated venv; existing environments and historical pins stay intact.
+torch==2.8.0
+transformers==4.57.1
+numpy==2.3.5
+Pillow==12.3.0
+pillow-heif==1.8.1
+safetensors==0.8.0
+pytest==9.2.0
