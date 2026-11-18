@@ -120,3 +120,11 @@ experiments/phase10-v2-test-2026-11-18/pretest-tests-v2.xml
 experiments/phase10-v2-test-2026-11-18/results-v1/all-results.json
 experiments/phase10-v2-test-2026-11-18/results-v1/similarities.json
 experiments/phase10-v2-test-2026-11-18/logs/
+
+# Separate application checkout and local service state are not research payloads.
+apps/
+service-data/
+.venv-service/
+
+# Phase 11 local inventory; compact service receipts are tracked.
+experiments/phase11-service-2026-11-18/preservation-before.json

@@ -1,0 +1,81 @@
+{
+  "schema": "phase11-preservation-verification-v1",
+  "verified_at_utc": "2026-11-18T13:44:57.407234+00:00",
+  "status": "passed",
+  "baseline_file": "preservation-before.json",
+  "baseline_file_sha256": "016d809a4171266bf2981e71affd8f753d1b3ff301305f05e4817da00629edc7",
+  "research_baseline_commit": "36c9307173841f1af99f768644a87ccadc9c7249",
+  "baseline_files": 2208,
+  "unchanged_exact_sha_files": 2205,
+  "authorized_append_only_documents": {
+    ".gitignore": {
+      "baseline_matches_original_commit": true,
+      "original_prefix_preserved": true,
+      "original_bytes": 3949
+    },
+    "AGENTS.md": {
+      "baseline_matches_original_commit": true,
+      "original_prefix_preserved": true,
+      "original_bytes": 22596
+    },
+    "projects.md": {
+      "baseline_matches_original_commit": true,
+      "original_prefix_preserved": true,
+      "original_bytes": 124884
+    }
+  },
+  "missing_or_changed_protected_files": [],
+  "protected_artifact_sha256": {
+    "carrier-runs/phase7-local-2026-11-18/last2-v1/epoch-003.pt": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "carrier-runs/phase7-local-2026-11-18/last2-v1/config.json": "2defcc0370d8d07cc5a3d7b8884c472c1351947bd679682ac8f194d4312a147e",
+    "carrier-runs/phase7-local-2026-11-18/last2-v1/completed.json": "d96614c8f05c56e7cb3bdc0e8c08b35d2b170d3e78092724d21110405770953c",
+    "audits/2026-11-18/v2-finalization/dataset-lock.json": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+    "experiments/phase5-test-2026-11-07/one-shot-ledger.json": "ca938c7a717cb2378f068f7288a03a9a525c4d9f21544a79b9073c1a87374a98",
+    "experiments/phase10-v2-test-2026-11-18/one-shot-guard.json": "3a50b41fd3a5da36f96088ecf65ab68596ec2d4140b803af658859637996c08f",
+    "experiments/phase10-v2-test-2026-11-18/test-inference-completed.json": "24919f041a56b3dee3b28f1ab57937659453ccf6f5947f6d3f7ce2f2fe613218",
+    "datasets/phase7-model-base/model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "datasets/phase7-model-base/config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "datasets/.locked-v2-test-519976768737ef8fd27e0e9c2.json": "21d8853824b1fafc260d6d645a2fed1d1470661c0ead995b0d4f583910c5b724"
+  },
+  "second_v2_guard_matches_original_Phase10_archive_manifest": true,
+  "dual_v2_guard_binding_and_claim_group_equal": true,
+  "app": {
+    "origin": "https://github.com/hjune33/MyCarrier",
+    "original_commit": "71b5cf1fe04af1a483339e57b42ef35b416b7ed2",
+    "original_commit_is_ancestor_of_HEAD": true,
+    "original_files_retained": 11,
+    "missing_original_files": [],
+    "legacy_helpers_unchanged": {
+      "register.py": {
+        "original_git_blob_SHA1": "e828731b4292f96397637485b2819c9b463871e1",
+        "content_sha256": "a171556760274286321461a6a5ce425d87709737960fafc3cace89b1021677e5",
+        "byte_identical": true
+      },
+      "quality.py": {
+        "original_git_blob_SHA1": "6f8c8ae27f2d0bb24091e3c4de53ae7ead2212d4",
+        "content_sha256": "14da8920657971231bfe91005c1c31b55502221b8ef81001cced18ab8c7d9add",
+        "byte_identical": true
+      },
+      "check.py": {
+        "original_git_blob_SHA1": "1412c7241cfce9a3e1732de9fcf317a5858c0fd2",
+        "content_sha256": "a032cb471b7835f9e194091a18461eea989dc42fa1b3069772e84cf16c97e03a",
+        "byte_identical": true
+      }
+    },
+    "baseline_app_original_files_git_blobs_field_is_content_SHA256": true,
+    "secret_and_runtime_db_paths_ignored": [
+      "secret.py",
+      "carriers.db",
+      "carriers.db-wal",
+      "carriers.db-shm"
+    ],
+    "secret_or_db_paths_tracked": [],
+    "secret_file_exists": false,
+    "secret_contents_read": false
+  },
+  "raw_Test_images_read_for_this_verification": 0,
+  "saved_Test_feature_values_interpreted": false,
+  "model_inference_calls": 0,
+  "training_or_threshold_tuning_calls": 0,
+  "limit": "Baseline-covered files and explicitly pinned model/Lock/ledger bytes verified. Source photograph bytes were not freshly rehashed here. Known Test/reserved hash protections do not prove automatic exclusion of transformed images or three unmapped physical reservations."
+}

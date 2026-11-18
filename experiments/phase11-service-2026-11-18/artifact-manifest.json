@@ -1,0 +1,53 @@
+{
+  "schema": "phase11-code-and-receipt-manifest-v1",
+  "research_base_commit": "36c9307173841f1af99f768644a87ccadc9c7249",
+  "app_commit": "4a8742023c8ee4d5a1f78d8e257acbdb43dac557",
+  "research_sha256": {
+    "docs/phase11_carrier_service_2026-11-18.md": "d40bafe2b0494a86828247705f0b5de83eeca515551f38711a0f29fadc9e4182",
+    "experiments/phase11-service-2026-11-18/environment.json": "5b62c2aac8b750c697eedc4e65b6f89cbcbccbe08b901e2e4aa36719b8c519d2",
+    "experiments/phase11-service-2026-11-18/execution-commands.json": "631d3f6db142310a491e91f97513dacf0b98f9e6c001a986a45a7dcbe6c85068",
+    "experiments/phase11-service-2026-11-18/final-tests.xml": "9b20e2cfde1445e355d00e2813e13e8bd4adce33dd99292fbfac2e3dc2d25285",
+    "experiments/phase11-service-2026-11-18/preservation-verified.json": "460795d98f06106ea877a021fd02a6d92a5fa1a1dd495072e60702d7549d96be",
+    "experiments/phase11-service-2026-11-18/runtime-final-health.json": "168819cc1f9388ad6b0f478cf92ba514059d976aa5bfa6be32792e1755f077d0",
+    "experiments/phase11-service-2026-11-18/runtime-final-verification.json": "0e242a1683295d8313d4c80234aa7cc3992b1ac092a42723132fcf2a75b0cbbe",
+    "experiments/phase11-service-2026-11-18/runtime-initial.json": "9af3d25b64b27f8a45a6c2e340d567321f3cde828b4cf126268384749e5373b4",
+    "experiments/phase11-service-2026-11-18/runtime-restart.json": "7c74a1fae42c0ad9885d9ff8216660f759624b103a36b631d37448726a8c66f9",
+    "experiments/phase11-service-2026-11-18/service-smoke-plan-v2.json": "fed10d7898e7896a1d7b667a7803beb33b6785efb4b1976ed3d269492a444a01",
+    "experiments/phase11-service-2026-11-18/service-smoke-plan.json": "3645169a8877cbc726ccc69079b60ac630488dee491b0064f0731280aa1b0cbd",
+    "experiments/phase11-service-2026-11-18/ui-smoke-plan.json": "d9f4eb3ec1646cdc749ea644de419f263a37b5c3a9f78b34dbf0a4d318b9f02c",
+    "experiments/phase11-service-2026-11-18/ui-verification.json": "2fe303057d323425b99b32dd3a9a4ebb9a5c6bd66895eec307b94f5fa306d08a",
+    "scripts/verify_phase11_service.py": "5a8ea213e43c3f2b65bd3a098c042451c9af6b04cb563d5d01d2d277b846f0d3",
+    "services/carrier_service/__init__.py": "e1fb9a89bd162a7db70c10a433a48bb10176d374301a4337aeb77a107360bada",
+    "services/carrier_service/decision.py": "4237cc47d08dd955209ac51223a1c9e4bd4cf74f7fcd115f0ee708a514886adc",
+    "services/carrier_service/images.py": "e7b1d7692fe1e39f9a40edae782b36510df3b907ec9a45524be30740392075b9",
+    "services/carrier_service/model.py": "cbdd4b34f5a1de65ca94108c9c46e087833d8474f406c002846e5727ad55571f",
+    "services/carrier_service/protection.py": "791f82111cbbcf8d808fa372e30dc2bf575c0e533b0f3fd4113cda474cd07e70",
+    "services/pyproject.toml": "47b093e61667e9ba6429c5f33d289d60613d0fc17f1b2f4d2f7d005b90acd1f3",
+    "services/tests/test_decision.py": "34256cea4ea4820aa0982a6dbcbde758992171fa475c46c676cedec6740d49b8",
+    "services/tests/test_images.py": "e7c569de0e88633b1e126b001a07552cd1b46f9fcdd52a48d9e0506471f8bbf4",
+    "services/tests/test_model.py": "0389c113c9de1eddc4e36e21f3526667105f5636fd95f0634b5143ee3a253a01",
+    "services/tests/test_protection.py": "534081c02f6b2e4a1cb8231edf970b973176959a51105ecc97bdbf6667a45150"
+  },
+  "app_sha256": {
+    ".gitignore": "db6e04dd5488b41c773f223dfc631b69c7e38e964655b47490b0cd9f4f7aceed",
+    "API.md": "f188fd717f1211358f89dc87a70af3e253f13bbc828e9e9b479f53f72f41b270",
+    "README.md": "1a0ebb0d28e0622a070c9f237857408ba53b4f6f897466b39aa32751cd5427b3",
+    "carrier_ops.py": "1504e046f66030e7420cd74d448d96dbe96d5737ed146ffa6c136f0faeba92a8",
+    "db.py": "435799f26805abd3ce60912f2e27fcc9376ebdb97938fe7ed4fa5291dcef716d",
+    "embedder.py": "3049299c6998c6f044cf6a913e375d8c431e175fbe1bee0afa2af231cec48070",
+    "index.html": "08f9dd1ba594b475aea0e52d69c3a1aedc5777b931d75ff1456468f5b6825b32",
+    "main.py": "d99e9639f0070ced1e70a8e74d5690a0157d7675827fc317577045055651258d",
+    "requirements.txt": "499ac56dfa7a61c2e3112f1fa48f46ab9e582e4e00b5b89664e86e248f6c54b2",
+    "tests/test_api.py": "537bed3fe12862ea7d5ee0f6056908d9ee87e434524d436f6c7abf094351d868",
+    "tests/test_db.py": "420e1a4d748aa845258bd821439a8a8e6c47774faa4f1a73b821034ca3b2fe19",
+    "tests/test_ui_contract.py": "ae145ecc55af365a4a6363c73c6e7e1e2afbefad95d9091452f6c803180e7264"
+  },
+  "excluded": "Original images, model files, prototypes, DB, preview media, preservation-before inventory, credentials; append-only global project history and publication receipts are committed separately",
+  "test_summary": {
+    "passed": 208,
+    "failures": 0,
+    "skipped": 0
+  },
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "no_test_inference_or_training": true
+}

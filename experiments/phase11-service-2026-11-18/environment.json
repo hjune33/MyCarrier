@@ -1,0 +1,19 @@
+{
+  "service_versions": {
+    "fastapi": "0.163.2",
+    "starlette": "1.10.0",
+    "uvicorn": "0.54.0",
+    "httpx": "0.28.1",
+    "python-multipart": "0.0.34",
+    "pydantic": "2.14.3",
+    "requests": "2.34.2",
+    "numpy": "2.3.5",
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "Pillow": "12.3.0",
+    "pillow-heif": "1.8.1",
+    "pytest": "9.2.0"
+  },
+  "original_phase7_environment_changed": false,
+  "model_runtime_reused_via_service_venv_pth": true
+}

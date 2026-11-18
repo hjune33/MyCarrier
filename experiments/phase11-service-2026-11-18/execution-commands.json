@@ -1,0 +1,29 @@
+{
+  "cwd": "/Users/junu/MyCarrier",
+  "app_checkout": "apps/mycarrier-app",
+  "service_environment": ".venv-service",
+  "server": {
+    "cwd": "apps/mycarrier-app",
+    "environment": {
+      "MYCARRIER_RESEARCH_ROOT": "/Users/junu/MyCarrier",
+      "MYCARRIER_DB_PATH": "/Users/junu/MyCarrier/service-data/phase11-demo/carriers.db",
+      "MYCARRIER_DEV_OPERATING_POINT": "fpir5"
+    },
+    "argv": [
+      "/Users/junu/MyCarrier/.venv-service/bin/python",
+      "-m",
+      "uvicorn",
+      "main:app",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8011",
+      "--workers",
+      "1"
+    ]
+  },
+  "automated_tests": ".venv-service/bin/python -m pytest services/tests apps/mycarrier-app/tests --junitxml=experiments/phase11-service-2026-11-18/final-tests.xml -q",
+  "initial_real_photo_check": ".venv-service/bin/python scripts/verify_phase11_service.py initial --output experiments/phase11-service-2026-11-18/runtime-initial.json",
+  "restart_real_photo_check": ".venv-service/bin/python scripts/verify_phase11_service.py restart --baseline experiments/phase11-service-2026-11-18/runtime-initial.json --output experiments/phase11-service-2026-11-18/runtime-restart.json",
+  "rerun_policy": "Use new receipt paths and a separate fresh empty demo DB for initial. Current demo DB has already passed delete/re-registration; do not erase it to rerun the original receipt. No Test/model tuning permitted."
+}

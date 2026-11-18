@@ -1,0 +1,316 @@
+{
+  "verified_at": "2026-11-18T13:44:15.199642+00:00",
+  "schema": "phase11-final-code-fixed-model-smoke-v1",
+  "health": {
+    "status": "ready",
+    "instance_id": "baacfbce717e4a0c996853c8e934284e",
+    "model": {
+      "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+      "family": "last2",
+      "seed": 42,
+      "epoch": 3,
+      "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+      "base_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+      "base_config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+      "config_sha256": "2defcc0370d8d07cc5a3d7b8884c472c1351947bd679682ac8f194d4312a147e",
+      "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+      "preprocessing": {
+        "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+        "resize_short_edge": 256,
+        "resize_rounding": "python_round",
+        "resample": "PIL_BICUBIC",
+        "center_crop": [
+          224,
+          224
+        ],
+        "input_mode": "RGB",
+        "scale": "divide_by_255",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "augmentation": false
+      },
+      "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+      "versions": {
+        "torch": "2.8.0",
+        "transformers": "4.57.1",
+        "numpy": "2.3.5",
+        "Pillow": "12.3.0",
+        "pillow-heif": "1.8.1"
+      },
+      "embedding_dimension": 128,
+      "dimension": 128,
+      "device": "mps",
+      "dtype": "float32",
+      "batch_size": 1,
+      "scope": "development_service_fixed_model",
+      "cpu_fallback": false
+    },
+    "threshold_policy": {
+      "policy_version": "phase9-mean2-score-only-development-v1",
+      "policy_sha256": "397a909a41d71bdf4c347f033d27a9b1796090a6a218c590d84480eed96499ba",
+      "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+      "operating_point": "fpir5",
+      "threshold": 0.7254211227258719,
+      "validation_fpir_target": 0.05,
+      "validation_gallery_id_count": 64,
+      "validation_known_query_count": 94,
+      "validation_unknown_query_count": 60,
+      "development_only": true,
+      "production_ready": false,
+      "score_type": "cosine_similarity",
+      "similarity_is_probability": false,
+      "current_gallery_fpir_guaranteed": false,
+      "gallery_changes_require_separate_calibration": true,
+      "notification_transport_enabled": false
+    },
+    "gallery_version": 4,
+    "carriers": 2,
+    "startup_ms": 3707.4830839410424,
+    "model_integrity": {
+      "model_state_unchanged": true,
+      "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973"
+    },
+    "protection": {
+      "dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+      "protected_raw_hashes": 572,
+      "protected_pixel_hashes": 572,
+      "source_metadata_sha256": "c3c9eaf62748cb98f6d96e8eb5ed565b854e00d16d2bb7b9f900693ba9f7c864",
+      "metadata_only_no_image_reads": true,
+      "phase5_and_v2_test_protected": true,
+      "physical_reservations": 5,
+      "unmapped_physical_slots": 3,
+      "limitation": "Known byte/pixel identity only; transformed photos or unmapped physical identities are not automatically proven excluded"
+    },
+    "development_only": true,
+    "push_integration_enabled": false
+  },
+  "carriers": [
+    {
+      "carrier_id": 1,
+      "user_id": 1,
+      "flight_no": null,
+      "color_name": null,
+      "color_hex": null,
+      "created_at": "2026-11-18T12:15:21.870259+00:00",
+      "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+      "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+      "dimension": 128,
+      "image_count": 2,
+      "display_name": "로컬 점검 C01",
+      "prototype_sha256": "6f15345b12a807d613a152136a93faa68fbd673e375cb138634c8b1d940a9dc8",
+      "registered_gallery_version": 1,
+      "gallery_version": 4,
+      "compatible_model": true,
+      "status": "ready",
+      "image_metadata": [
+        {
+          "bytes": 2396990,
+          "decode_ms": 55.55804166942835,
+          "format": "JPEG",
+          "height": 4000,
+          "pixel_sha256": "7de5f6ad86d36660c502b025ad95c00d6c72d92e1ec0a6279abbf04e48629d3d",
+          "raw_sha256": "5b2b01429e225cfe120c79a511e39714f80d3ce9ffa73374e6a3c544cfc6762a",
+          "width": 2252
+        },
+        {
+          "bytes": 2296795,
+          "decode_ms": 55.35145755857229,
+          "format": "JPEG",
+          "height": 4000,
+          "pixel_sha256": "1d8508b1e9fc865d53cf22555056ceaa65562a5d7f148879fd65b09a2f7320ef",
+          "raw_sha256": "e7369559ff56b40e2e538721c6dbfb74ec4f335e8d3f4d4cc70b340f21b66e44",
+          "width": 2252
+        }
+      ],
+      "different_angles_confirmed": true,
+      "saved_prototype_bytes_sha256": "6f15345b12a807d613a152136a93faa68fbd673e375cb138634c8b1d940a9dc8"
+    },
+    {
+      "carrier_id": 3,
+      "user_id": 3,
+      "flight_no": null,
+      "color_name": null,
+      "color_hex": null,
+      "created_at": "2026-11-18T12:17:25.555454+00:00",
+      "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+      "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+      "dimension": 128,
+      "image_count": 2,
+      "display_name": "로컬 점검 C03",
+      "prototype_sha256": "e31658af4ecf2794845320721a08719b69017791a7ff507af7ca893a16f81095",
+      "registered_gallery_version": 4,
+      "gallery_version": 4,
+      "compatible_model": true,
+      "status": "ready",
+      "image_metadata": [
+        {
+          "bytes": 1860585,
+          "decode_ms": 66.71520788222551,
+          "format": "JPEG",
+          "height": 4000,
+          "pixel_sha256": "65c9aa714d096ef1c31c3a2c180c983fbfef66aced2a30cfc42421c78041c1fd",
+          "raw_sha256": "15be12a08cba69b4da04c680f7b6ba592c30213aebffc9a31de8c7b6c204c87c",
+          "width": 2252
+        },
+        {
+          "bytes": 2240683,
+          "decode_ms": 61.00620795041323,
+          "format": "JPEG",
+          "height": 4000,
+          "pixel_sha256": "1a7f022d7f7fd716176ad3ae0064e83a0eceeae19aba45e1664345efaccf90c6",
+          "raw_sha256": "1aff30fb04ada01877ce03cfb106e819856e7877600a336b5faccede02edcec9",
+          "width": 2252
+        }
+      ],
+      "different_angles_confirmed": true,
+      "saved_prototype_bytes_sha256": "e31658af4ecf2794845320721a08719b69017791a7ff507af7ca893a16f81095"
+    }
+  ],
+  "query_checks": [
+    {
+      "source_label": "C01",
+      "result": {
+        "success": true,
+        "threshold": 0.7254211227258719,
+        "operating_point": "fpir5",
+        "development_only": true,
+        "push_sent": false,
+        "gallery_size": 2,
+        "top1_id": 1,
+        "similarity": 0.8437459532693625,
+        "accepted": true,
+        "notification_recommended": true,
+        "reason": "accepted_at_development_threshold",
+        "notification_reason": "accepted_target_match",
+        "search_id": "a04bf4641cd842b9914b2ef23e90a04e",
+        "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+        "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+        "gallery_version": 4,
+        "excluded_legacy_or_incompatible_count": 0,
+        "threshold_policy": {
+          "policy_version": "phase9-mean2-score-only-development-v1",
+          "policy_sha256": "397a909a41d71bdf4c347f033d27a9b1796090a6a218c590d84480eed96499ba",
+          "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+          "operating_point": "fpir5",
+          "threshold": 0.7254211227258719,
+          "validation_fpir_target": 0.05,
+          "validation_gallery_id_count": 64,
+          "validation_known_query_count": 94,
+          "validation_unknown_query_count": 60,
+          "development_only": true,
+          "production_ready": false,
+          "score_type": "cosine_similarity",
+          "similarity_is_probability": false,
+          "current_gallery_fpir_guaranteed": false,
+          "gallery_changes_require_separate_calibration": true,
+          "notification_transport_enabled": false
+        },
+        "timings_ms": {
+          "decode_ms": 78.50266713649035,
+          "queue_wait_ms": 0.0024596229195594788,
+          "preprocessing_ms": 42.729499749839306,
+          "inference_ms": 185.35141739994287,
+          "total_ms": 253.58300004154444,
+          "request_total_ms": 336.86512522399426
+        }
+      },
+      "http_total_ms": 346.3958753272891,
+      "baseline_similarity_absolute_error": 0.0,
+      "notify": {
+        "success": true,
+        "search_id": "a04bf4641cd842b9914b2ef23e90a04e",
+        "notification_recommended": true,
+        "is_stale": false,
+        "notified": false,
+        "push_sent": false,
+        "reason": "accepted_at_development_threshold",
+        "message": "알림 판단만 제공합니다. 실제 푸시는 전송하지 않습니다."
+      }
+    },
+    {
+      "source_label": "C03",
+      "result": {
+        "success": true,
+        "threshold": 0.7254211227258719,
+        "operating_point": "fpir5",
+        "development_only": true,
+        "push_sent": false,
+        "gallery_size": 2,
+        "top1_id": 3,
+        "similarity": 0.9378382661360121,
+        "accepted": true,
+        "notification_recommended": true,
+        "reason": "accepted_at_development_threshold",
+        "notification_reason": "accepted_target_match",
+        "search_id": "a8bd4ca0af624385b572a77948dc3e12",
+        "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+        "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+        "gallery_version": 4,
+        "excluded_legacy_or_incompatible_count": 0,
+        "threshold_policy": {
+          "policy_version": "phase9-mean2-score-only-development-v1",
+          "policy_sha256": "397a909a41d71bdf4c347f033d27a9b1796090a6a218c590d84480eed96499ba",
+          "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+          "operating_point": "fpir5",
+          "threshold": 0.7254211227258719,
+          "validation_fpir_target": 0.05,
+          "validation_gallery_id_count": 64,
+          "validation_known_query_count": 94,
+          "validation_unknown_query_count": 60,
+          "development_only": true,
+          "production_ready": false,
+          "score_type": "cosine_similarity",
+          "similarity_is_probability": false,
+          "current_gallery_fpir_guaranteed": false,
+          "gallery_changes_require_separate_calibration": true,
+          "notification_transport_enabled": false
+        },
+        "timings_ms": {
+          "decode_ms": 72.36162573099136,
+          "queue_wait_ms": 0.0029588118195533752,
+          "preprocessing_ms": 42.04254224896431,
+          "inference_ms": 30.962416902184486,
+          "total_ms": 97.08608407527208,
+          "request_total_ms": 173.92074968665838
+        }
+      },
+      "http_total_ms": 181.77099991589785,
+      "baseline_similarity_absolute_error": 0.0,
+      "notify": {
+        "success": true,
+        "search_id": "a8bd4ca0af624385b572a77948dc3e12",
+        "notification_recommended": true,
+        "is_stale": false,
+        "notified": false,
+        "push_sent": false,
+        "reason": "accepted_at_development_threshold",
+        "message": "알림 판단만 제공합니다. 실제 푸시는 전송하지 않습니다."
+      }
+    }
+  ],
+  "source_sha256": {
+    "services/carrier_service/__init__.py": "e1fb9a89bd162a7db70c10a433a48bb10176d374301a4337aeb77a107360bada",
+    "services/carrier_service/decision.py": "4237cc47d08dd955209ac51223a1c9e4bd4cf74f7fcd115f0ee708a514886adc",
+    "services/carrier_service/images.py": "e7b1d7692fe1e39f9a40edae782b36510df3b907ec9a45524be30740392075b9",
+    "services/carrier_service/model.py": "cbdd4b34f5a1de65ca94108c9c46e087833d8474f406c002846e5727ad55571f",
+    "services/carrier_service/protection.py": "791f82111cbbcf8d808fa372e30dc2bf575c0e533b0f3fd4113cda474cd07e70",
+    "carrier_ops.py": "1504e046f66030e7420cd74d448d96dbe96d5737ed146ffa6c136f0faeba92a8",
+    "check.py": "a032cb471b7835f9e194091a18461eea989dc42fa1b3069772e84cf16c97e03a",
+    "db.py": "435799f26805abd3ce60912f2e27fcc9376ebdb97938fe7ed4fa5291dcef716d",
+    "embedder.py": "3049299c6998c6f044cf6a913e375d8c431e175fbe1bee0afa2af231cec48070",
+    "main.py": "d99e9639f0070ced1e70a8e74d5690a0157d7675827fc317577045055651258d",
+    "quality.py": "14da8920657971231bfe91005c1c31b55502221b8ef81001cced18ab8c7d9add",
+    "register.py": "a171556760274286321461a6a5ce425d87709737960fafc3cace89b1021677e5"
+  },
+  "test_images_or_features_used": 0,
+  "model_training_steps": 0,
+  "scope": "Train functional check only; no independent accuracy claim"
+}

@@ -105,3 +105,13 @@
 - 중단 후에는 완전히 저장된 임베딩의 SHA/행 coverage를 검증한 분석만 허용한다. 누락 벡터 재생성·같은 Test의 재추론은 하지 않는다. 성능이 나빠도 모델·threshold·등록 규칙을 바꾸지 않는다.
 - 로컬 MPS만 사용하며 유료 GPU를 사용하지 않는다. Proxy 미사용 Test와 독립 실물/공항 성능을 구분하고 실물3개 미매핑 한계를 유지한다. 재개 전에 Phase10 프로토콜·최종 결과·완료 표식·SHA를 확인한다.
 - 실제 289장1회 추론과 고정 운영점 평가가 완료됐다. **v2 Test는 사용 완료**다. 원래 v2 Lock/config의 `new_test_inference_executed=false`/`test_inference=false`는 과거 상태로 보존했으므로 미평가로 해석하지 않는다. 현재 guard·완료 marker와 `docs/phase10_v2_test_results_2026-11-18.md`가 실제 상태다. 후속 작업은 저장 결과 검산만 허용하고 Test를 다시 모델에 넣거나 이 결과로 모델/threshold/Gallery를 튜닝하지 않는다.
+
+## Phase 11 로컬 등록·검색 서비스 연속성 — 2026-11-18
+
+- 사용자 요청으로 고정 Last2(seed42, epoch3)의 2장 등록·정지사진 검색·개발용 수락/알림 판단과 기존 앱 연결이 허용되었다. 모델 추가 학습·threshold 튜닝·Test 재평가·실물 평가·영상 탐지/추적·실제 푸시는 포함하지 않는다. 사용 완료된 Phase 5/v2 Test의 guard와 기존 v2 Lock은 보존한다.
+- 공용 모델/이미지/판정/보호 코드는 `services/carrier_service`, 앱은 별도 `hjune33/MyCarrier`의 `codex/phase11-carrier-service` checkout(`apps/mycarrier-app`)이다. 후자는 연구 Git의 하위모듈이 아니다. 기존 항공편 코드·512차원 등록을 보존하고 호환되지 않는 등록은 새128차원 검색에서 제외한다.
+- `MYCARRIER_RESEARCH_ROOT`에 검증된 모델·코드를 지정하고 로컬 MPS, 단일 worker로 실행한다. 새 `.venv-service`는 기존 `.venv-phase7`을 수정하지 않는다. CPU fallback·임의 모델 다운로드·MPS watermark 해제를 하지 않는다.
+- 같은 캐리어의 다른 각도2장 확인은 사용자 입력이다. raw/pixel 중복 거절이 자동 각도·실물 동일성 검증은 아니다. 각각 unit128 임베딩의 normalized mean을 저장한다. Score-only 기본개발 threshold는0.7254211227258719(fpir5), 명시 설정 fpir10은0.7070059653125683다. cosine은 확률이 아니고 현재 Gallery에서 목표FPIR을 보장하지 않는다.
+- 서버 검색 ID와 모델/Gallery revision으로 알림 권장만 판단한다. 모델·Gallery 변경 후 과거 판단을 재사용하지 않는다. `push_sent=false`를 유지한다. 실제 푸시/영상 통합은 별도 단계다.
+- 알려진 평가 자료 raw/pixel 보호는 metadata-only pinned 목록으로 수행한다. 변형된 사진·미매핑 실물3개까지 자동 보호가 입증된 것으로 확대하지 않는다. 기능 실측은 명시된 Train 사진에만 수행하며 독립 정확도와 구분한다.
+- 로컬 DB·사진·썸네일·prototype 원문·모델은 Git 밖 `service-data` 등에 보존한다. 작은 영수증은 사진/embedding을 제거해 Git에 기록한다. 프로세스 재시작 복원과 외부 백업은 구분한다. 상세 결과·재개는 `docs/phase11_carrier_service_2026-11-18.md`를 먼저 읽는다.

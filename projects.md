@@ -685,3 +685,21 @@ Phase 9 GitHub 반영 확인: payload `55284a9e80d54e510189965e9c20274c4676d5f4`
 [최종보고서](docs/phase10_v2_test_results_2026-11-18.md) · [고정운영점](experiments/phase10-v2-test-2026-11-18/results-v1/metrics.csv) · [별도결과검산](experiments/phase10-v2-test-2026-11-18/independent-result-verification.json) · [완료marker](experiments/phase10-v2-test-2026-11-18/test-inference-completed.json) · [로컬보존](experiments/phase10-v2-test-2026-11-18/local-result-preservation.json). 이후검증은저장결과만읽는다. GitHub최종결과반영은후속실제원격SHA확인을따른다.
 
 Phase10 GitHub 최종반영 확인: 사전봉인 `cdc9e49f5d6f51e206248cdc1908ec7ab6a8732e` 뒤 실제1회추론을실행했고, 결과payload `85de074f08b2dd7cce2e269ef1cb62a44b997883`를기존비공개브랜치에Push해connector원격SHA일치를확인했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로불변이다. 코드/작은지표/프로토콜/guard/검증만반영했고사진·모델·NPZ·ZIP은제외했다. 후속영수증커밋은과학적조건/수치를바꾸지않는다.
+
+## 2026-11-18 — Phase 11 캐리어 2장 등록·검색 로컬 서비스
+
+사용자 지정 `hjune33/MyCarrier`의 실제 main `71b5cf1fe04af1a483339e57b42ef35b416b7ed2`를 확인했다. 기존 앱은 FastAPI·SQLite·단일 HTML이고 ResNet18 512차원 placeholder를 쓰고 있었다. 별도 `codex/phase11-carrier-service`에서 고정 Last2 128차원 모델로 연결했다. 연구 저장소는 기존 브랜치와 별도 `services/carrier_service`를 사용하고 기존 학습/평가 실행기를 수정하지 않았다. 원격 반영 완료는 아래 후속 실제 SHA 기록을 따른다.
+
+구현은 사진 정확히2장·사용자 다른각도 확인·raw/pixel 중복/보호 검사→이미지별unit128→normalizedmean prototype 저장, cosine Top1 검색, 등록/목록/상세/개별삭제, 모델·전처리·Gallery revision/검색 판단 저장이다. 기존512차원 등록은 보존하되 검색에서 제외한다. 개발용 Score-only threshold는 fpir5 `0.7254211227258719`(기본), fpir10 `0.7070059653125683`으로고정했다. Margin/추가학습/Test결과튜닝은없다. cosine은확률이아니며원래Validation G64/K94/U60의목표FPIR을현재Gallery에보장하지않는다. 알림은수락+지정target일치+현재모델/Gallery유효할때만권장하며실제push는항상false다.
+
+MacStudio M1Max32GiB·로컬MPS·float32·batch1로실행했다. `.venv-service`를분리해기존학습환경은변경하지않았다. 점수전고른Train C01/C03의서로다른사진각2장등록/각1장검색,Gallery상대미등록Train C04사진1장으로기능을확인했다. C01/C03은기대한ID와cosine0.843746/0.937838, C04는0.663925로거절됐다. **Train재사용기능확인일뿐새독립정확도검증이아니다.** 두Test·실물평가사진은사용하지않았고학습/유료GPU도0이다. 보호metadata raw/pixel각572해시를반려하며변형사진·실물3미매핑의한계는유지한다.
+
+warm20회단일사진모델forward 중앙30.79ms/p95 32.08ms,전처리42.06/43.09ms,전체HTTP171.05/175.24ms였다. 동시4요청·총8건은8건모두유효,HTTP중앙354.11/p95 474.03ms/최대506.58ms였다. GPU구간은직렬화하며큰Gallery·영상·원격통신측정으로확대하지않는다. 실제서버종료/새프로세스에서모델metadata·prototypeSHA·Galleryversion과두검색판단이정확히복원됐고cosine오차0이다. 삭제후과거알림은stale/권장false,재등록은새ID/새Galleryversion이다. 사진1장·중복2장·각도미확인·손상사진·confidence위조는실제HTTP422로거절했다.
+
+자동테스트208개통과/실패·skip0. 모델pin/이미지/판정/저장·migration·경합·checksum·모델변경후알림차단/API/UI로직을검사했다. 실제브라우저는화면/등록목록연결까지확인했고파일선택·재접속도구의장시간응답실패로화면제출전체흐름은미검증이다. 실제사진API흐름과분리해보고한다. 항공편실외부연동·인증/사용자권한격리·실제휴대폰QA·운영배포·실제push도미검증/미구현이다. 영상탐지·추적은확장하지않았다.
+
+modelSHA `97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973`,modelstateSHA `e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0`,v2Lock `519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3`,정책SHA `397a909a41d71bdf4c347f033d27a9b1796090a6a218c590d84480eed96499ba`를고정했다. 기존파일보존검증은preservation-verified.json,새코드·작은결과SHA는artifact-manifest.json을따른다. 원본·모델·DB·사진·prototype원문은Git밖에둔다. 기존모델외부백업은보존하고새모델/DB외부백업완료를주장하지않는다.
+
+[상세보고서](docs/phase11_carrier_service_2026-11-18.md) · [실제MPS측정](experiments/phase11-service-2026-11-18/runtime-initial.json) · [재시작복원](experiments/phase11-service-2026-11-18/runtime-restart.json) · [최종테스트](experiments/phase11-service-2026-11-18/final-tests.xml). 실행명령은보고서와execution-commands.json을따른다. 다음은허용된새사진으로실제휴대폰UI확인,인증/사용자Gallery격리,새독립평가를진행한뒤영상탐지·추적별대표프레임을현재검색API에연결하고시간상중복/오탐을별도검증하는것이다.
+
+Phase11 보존 확인: 기존2,208파일 중2,205개exactSHA일치,허용문서3개원래본문prefix보존,모델/base/v2Lock/Phase5·10guard등보호10SHA일치다. 앱기존원본11파일과이력을유지하고legacy3코드바이트동일을확인했다. 최종코드·영수증manifestSHA `860220ebdeaac8a88b20be6c14ad657b8455c5f252395ba302515532c75c0209`,앱payloadcommit `4a8742023c8ee4d5a1f78d8e257acbdb43dac557`이다. 마지막고정모델재시작에서도Gallery4/등록2개·두Query cosine오차0·서버검색ID기반알림판단을확인했다. 최종코드와측정receipt는manifest로연결하며사진/벡터원문은포함하지않는다.

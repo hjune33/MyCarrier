@@ -1,0 +1,12 @@
+{
+  "schema": "phase11-ui-verification-v1",
+  "html_render_and_two_registered_carriers_observed": true,
+  "ui_to_carriers_get_connected": true,
+  "browser_upload_registration_search_completed": false,
+  "failure": "Browser file chooser and reconnect tools expired their continuations after long nonresponses",
+  "real_photo_HTTP_flow_verified_separately": true,
+  "javascript_contract_tests_passed": 9,
+  "physical_mobile_device_QA": false,
+  "screenshot_saved": false,
+  "test_or_physical_eval_photo_used": false
+}

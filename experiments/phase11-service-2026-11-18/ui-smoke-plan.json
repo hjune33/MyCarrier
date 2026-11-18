@@ -1,0 +1,60 @@
+{
+  "registered_carrier": "C04",
+  "photos": [
+    {
+      "source_label": "C04",
+      "relative_path": "C04/session01/\uce90\ub9ac\uc5b404_\ube14\ub799_\uc815\uba74_01.jpg",
+      "raw_sha256": "236c92faf238373222ed34a479d689bcdc44c1f310d20fbfabd0506f05d68a12",
+      "pixel_sha256": "488930d4a013a35dfc078a7eee8975ebd79384f11e7a432b7757601db13ad7fa",
+      "partition": "train",
+      "role": "train",
+      "leakage_group": "v2-source:34a44366294a5bf0e0fe",
+      "view_group": "view:54adf339d3891e8b",
+      "label_scope": "proxy",
+      "frame_policy": "single_frame",
+      "bytes": "2279463",
+      "frame_count": "1",
+      "eligible_gallery_query": "false",
+      "gallery_query_reviewed": "false",
+      "cohort": "historical_development",
+      "decision_basis": "historical_selected_development_497_exact_byte_pixel_approval_reused"
+    },
+    {
+      "source_label": "C04",
+      "relative_path": "C04/session01/\uce90\ub9ac\uc5b404_\ube14\ub799_\uc0c1\ub2e8_01.jpg",
+      "raw_sha256": "6b8b7476e719c44596af98e54ba3e217dd4df9d5aed6f3dc8a467ac494ff7868",
+      "pixel_sha256": "eeaa59fd571aa5397142698f76abc7a5ebfaeaeac1184de605ddcde7a232e937",
+      "partition": "train",
+      "role": "train",
+      "leakage_group": "v2-source:34a44366294a5bf0e0fe",
+      "view_group": "view:2952ff503c617140",
+      "label_scope": "proxy",
+      "frame_policy": "single_frame",
+      "bytes": "1824856",
+      "frame_count": "1",
+      "eligible_gallery_query": "false",
+      "gallery_query_reviewed": "false",
+      "cohort": "historical_development",
+      "decision_basis": "historical_selected_development_497_exact_byte_pixel_approval_reused"
+    }
+  ],
+  "query": {
+    "source_label": "C04",
+    "relative_path": "C04/session01/\uce90\ub9ac\uc5b404_\ube14\ub799_\uce21\uba74_01.jpg",
+    "raw_sha256": "f7afa63692f6372d9c36ac5406c9b2600aaddf2de80e9d22614f4998b302c026",
+    "pixel_sha256": "aedc541aa9232de40893fb789ee96ea8065dc3b5dd6f19550d6c4994055819f7",
+    "partition": "train",
+    "role": "train",
+    "leakage_group": "v2-source:34a44366294a5bf0e0fe",
+    "view_group": "view:9053fe760718e38d",
+    "label_scope": "proxy",
+    "frame_policy": "single_frame",
+    "bytes": "2155594",
+    "frame_count": "1",
+    "eligible_gallery_query": "false",
+    "gallery_query_reviewed": "false",
+    "cohort": "historical_development",
+    "decision_basis": "historical_selected_development_497_exact_byte_pixel_approval_reused"
+  },
+  "scope": "browser functional smoke only; same Train-only photo-selection rule; no threshold/model tuning"
+}
