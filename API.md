@@ -1,39 +1,211 @@
-# API 명세
+# MyCarrier 로컬 개발 API — Phase 11
 
-## POST /register — 캐리어 등록
-사용자가 캐리어 영상/이미지를 올려 등록함
+FastAPI·SQLite·고정 Last2(seed42, epoch3)·128차원 prototype을 사용하는 정지 사진 서비스입니다.
+기본 주소는 `http://127.0.0.1:8000`이며 모바일 형태의 HTML 화면은 `GET /`에서 제공합니다.
+이 버전은 인증/사용자별 권한 격리 없는 로컬 prototype입니다. 원본 모델·v2 Lock을 변경하거나 추가 학습하지 않습니다.
 
-- 요청 (multipart/form-data): `user_id`(int), `flight_no`(str), `files`(영상/이미지 여러 장)
+## 공통 판정·이미지 규칙
 
-- 응답(성공): `{ "success": true, "carrier_id": 7 }`
-- 응답(품질 미달): `{ "success": false, "reason": "quality_low", "message": "다시 촬영해주세요" }`
+- 등록 사진은 정확히2장이고 `different_angles_confirmed=true`가 필요합니다. 이 확인은 사용자 입력이며 자동 각도 검증은 아닙니다.
+- 각 사진의128차원 임베딩을 L2 정규화 → 평균 → 다시 L2 정규화해 ID당 prototype 하나를 저장합니다.
+- Score-only 수락은 `top1 cosine >= threshold`입니다. 코사인 유사도는 정답 확률이 아닙니다.
+- `MYCARRIER_DEV_OPERATING_POINT=fpir5`가 기본입니다. 고정 threshold는 `fpir5=0.7254211227258719`, `fpir10=0.7070059653125683`입니다.
+- 목표5%/10%는 원래 Validation calibration의 이름이며, 현재 Gallery의 FPIR 보장값이 아닙니다. 서버가 Test 또는 요청 결과로 threshold를 재조정하지 않습니다.
+- JPEG·PNG·WebP·HEIF/HEIC·AVIF 단일 프레임만 지원합니다. 사진당12MiB·25MP·한 변 최대8192/최소32 pixel 제한입니다.
+- 같은 raw SHA 또는 대표 RGB pixel SHA의 등록 사진 두 장은 반려합니다. 손상·애니메이션·영상·MPO·알려진 보호 평가 사진도 반려합니다.
+- `/register`와 `/search`의 전체 multipart body 상한은 `2×12MiB+256KiB`입니다. 입력 파일 이름을 서버 저장 경로로 사용하지 않습니다.
 
+응답 예시는 형식 설명용이며 측정 결과가 아닙니다. 버전·ID·점수·시간은 실제 실행값에 따라 달라집니다.
 
+## POST /register — 사진2장 등록
 
-## GET /carriers — 매칭용 갤러리 제공
-등록된 전체 캐리어 벡터를 내려줌 (매칭 모듈이 사용)
+`multipart/form-data`:
 
-- 요청: 없음
+| 필드 | 형식 | 설명 |
+| --- | --- | --- |
+| `files` | file ×2 | 같은 필드명으로 사진2장 전송 |
+| `different_angles_confirmed` | bool | true 필수 |
+| `display_name` | string | 선택, 최대80자 |
+| `flight_no` | string | 선택, 최대32자 |
 
-- 응답: `[{ "carrier_id": 7, "user_id": 3, "embedding": [768개 float] }, ...]`
+```sh
+curl -X POST http://127.0.0.1:8000/register \
+  -F 'files=@/실제/허용된/정면.jpg' \
+  -F 'files=@/실제/허용된/옆면.jpg' \
+  -F 'different_angles_confirmed=true' \
+  -F 'display_name=파란 캐리어'
+```
 
+성공200:
 
+```json
+{
+  "success": true,
+  "carrier_id": 1,
+  "user_id": 1,
+  "image_count": 2,
+  "dimension": 128,
+  "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+  "gallery_version": 1,
+  "development_only": true,
+  "angle_validation": {
+    "different_angles_confirmed": true,
+    "camera_angle_automatically_verified": false,
+    "distinct_raw_and_pixel_hashes": true
+  }
+}
+```
 
-## POST /notify — 매칭 결과로 알림
-매칭 결과를 받아 신뢰도 높으면 사용자에게 알림 보냄
+실제 응답에는 metadata·썸네일·`used_frames=2`·`rejected_frames=0`·시간 정보 등이 추가됩니다.
+원본 사진 파일은 저장하지 않습니다. 허용된 대표 RGB에서 EXIF 없는 작은 JPEG 썸네일을 만들고, 이미지 해시와 prototype을 저장합니다.
 
-- 요청 (JSON): `{ "carrier_id": 7, "similarity": 0.92, "confidence": "high" }`  (confidence: high/medium/low)
+## GET /carriers — 목록과 호환 Gallery 정보
 
-- 응답: `{ "success": true }`
+기존 클라이언트 호환을 위해 배열을 반환하며 `embedding`도 포함합니다.
 
-- 동작: confidence "high"일 때 알림 발송
+```json
+[
+  {
+    "carrier_id": 1,
+    "user_id": 1,
+    "display_name": "파란 캐리어",
+    "flight_no": null,
+    "image_count": 2,
+    "dimension": 128,
+    "embedding": [0.1, 0.2],
+    "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+    "gallery_version": 1,
+    "registered_gallery_version": 1,
+    "compatible_model": true,
+    "status": "ready"
+  }
+]
+```
 
+위 `embedding`은 예시에서 줄인 값입니다. 실제 호환 벡터는128개 float이며 unit norm을 검증합니다.
+썸네일·생성 시각·전처리 SHA·prototype SHA·이미지 metadata 등도 반환합니다.
 
+기존512차원/버전 미상 데이터는 그대로 보존하고 `compatible_model=false`, `status=legacy_model_unknown`으로 표시합니다.
+목록에 있다는 사실이 현재 검색 Gallery에 포함됐음을 뜻하지 않습니다.
 
-## GET /flight — 편명으로 수취대 조회  ✅ 구현됨
-편명으로 수취대 번호·도착 시간 조회 (현재 목업, 추후 공공 API 연동)
+## GET /carriers/{carrier_id} — 상세
 
-- 요청: 쿼리 파라미터 `flight_no` (예: `?flight_no=KE123`)
+캐리어 metadata 한 객체를 반환합니다. 목록과 같은 버전/호환성 정보가 있으나 `embedding`은 제외합니다.
+없는 ID는404입니다.
 
-- 응답(성공): `{ "success": true, "flight_no": "KE123", "belt_no": 5, "arrival_time": "14:30" }`
-- 응답(없음): `{ "success": false, "message": "항공편 정보 없음" }`
+## DELETE /carriers/{carrier_id} — 개별 삭제
+
+```json
+{"success":true,"remaining":0,"gallery_version":2}
+```
+
+삭제마다 Gallery version이 증가하며 이전 검색 판단은 알림에 사용할 수 없게 됩니다. 없는 ID는404입니다.
+`DELETE /carriers` 전체 삭제는405로 비활성화했습니다.
+
+## POST /search — 사진 검색과 개발 판정
+
+`multipart/form-data`:
+
+| 필드 | 형식 | 설명 |
+| --- | --- | --- |
+| `file` | file ×1 | 검색할 정지 사진 |
+| `target_carrier_id` | int | 선택, 알림 확인할 등록 ID |
+
+```sh
+curl -X POST http://127.0.0.1:8000/search \
+  -F 'file=@/실제/허용된/검색사진.jpg' \
+  -F 'target_carrier_id=1'
+```
+
+성공200의 주요 필드:
+
+```json
+{
+  "success": true,
+  "top1_id": 1,
+  "similarity": 0.84,
+  "accepted": true,
+  "threshold": 0.7254211227258719,
+  "operating_point": "fpir5",
+  "development_only": true,
+  "gallery_size": 1,
+  "notification_recommended": true,
+  "notification_reason": "accepted_target_match",
+  "push_sent": false,
+  "reason": "accepted_at_development_threshold",
+  "search_id": "server-generated-id",
+  "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+  "gallery_version": 1
+}
+```
+
+- 가장 높은 cosine 후보가 Top-1입니다. 정확한 동점은 작은 carrier ID 순서입니다.
+- `accepted`는 threshold 수락 여부입니다. 같은 실물이 확정됐다는 뜻이 아닙니다.
+- `notification_recommended`는 **수락 + 지정 target과 Top-1 일치**일 때만 true입니다.
+- target 미지정·불일치·후보 거절이면 알림을 보류합니다. 없는 target은404, 이전 모델 target은422입니다.
+- 호환 Gallery가 비면 `top1_id=null`, `similarity=null`, `accepted=false`, `notification_recommended=false`, `reason=gallery_empty`입니다.
+- `excluded_legacy_or_incompatible_count`는 검색에서 제외한 기존 등록 수입니다.
+- 검색 중 Gallery가 바뀌어 결과를 저장할 수 없으면409 `gallery_changed`입니다. 일관된 snapshot의 결과만 저장합니다.
+- `threshold_policy`에 개발 정책·Validation 원래 ID 수·확률 아님·현재 FPIR 보장 없음이 기록됩니다.
+- `timings_ms`에 decode·queue wait·preprocessing·단일 이미지 inference·전체 request 구간을 구분합니다.
+
+## POST /notify — 서버에 저장된 검색의 알림 판단 조회
+
+`multipart/form-data` 또는 URL-encoded Form으로 `search_id`를 보냅니다.
+클라이언트 제공 `similarity`·`confidence=high`를 신뢰하던 이전 인터페이스는 사용하지 않습니다.
+
+```sh
+curl -X POST http://127.0.0.1:8000/notify -F 'search_id=server-generated-id'
+```
+
+```json
+{
+  "success": true,
+  "search_id": "server-generated-id",
+  "notification_recommended": true,
+  "is_stale": false,
+  "notified": false,
+  "push_sent": false,
+  "reason": "accepted_at_development_threshold",
+  "message": "알림 판단만 제공합니다. 실제 푸시는 전송하지 않습니다."
+}
+```
+
+검색 후 등록/삭제 등으로 Gallery version이 바뀌거나 후보가 없어지면 `is_stale=true`, `notification_recommended=false`, `reason=gallery_changed`입니다.
+현재 모델의 버전·가중치·전처리 등 식별정보가 달라져도 `is_stale=true`, `reason=model_changed`로 권장을 차단합니다.
+없는 검색 ID는404입니다. 실제 알림 전송 기능은 없으며 `notified=false`, `push_sent=false`입니다.
+
+## GET /health — 개발 준비 상태
+
+모델 metadata, 현재 Gallery version/등록 수, 서버 instance ID, 시작 구간 시간,
+고정 threshold policy와 알려진 평가 사진 보호 목록 수를 반환합니다.
+`development_only=true`, `push_integration_enabled=false`입니다.
+`GET /health?verify_model=true`는 모델 상태와 고정 artifact SHA 전체를 추가 검증합니다.
+모델·base·코드 SHA/런타임 또는 DB 무결성 확인에 실패하면 시작/요청을 성공으로 가장하지 않습니다.
+
+## 기존 항공편 경로
+
+- `GET /flight?flight_no=KE123`: 기존 항공편 상세·수취대 조회
+- `GET /arrivals`: 기존 도착편 목록
+
+이 두 경로는 기존 `secret.py`의 인증키·외부 API 응답에 의존합니다. 사진 등록·검색과 별도 기능입니다.
+연동 실패는503으로 처리하며 이번 문서가 실외부 API 성공을 보장하지 않습니다.
+
+## 오류 응답
+
+대부분 오류는 `detail` 문구를 반환하며, 서비스 검증 오류는 `reason` 코드도 제공합니다.
+FastAPI 입력 검증422의 `detail`은 배열일 수 있습니다.
+
+| 상태 | 예 |
+| --- | --- |
+| 400 | 잘못된 Content-Length |
+| 404 | 없는 캐리어·target·검색 판단 |
+| 405 | 전체 삭제 비활성화 |
+| 409 | 검색 도중 Gallery 변경 |
+| 413 | 파일/전체 요청 용량 초과 |
+| 422 | 사진 수·각도 확인·중복/손상/미지원·보호 사진·잘못된 입력 |
+| 501 | `/register_video` 비활성화 |
+| 503 | MPS 대기/메모리 한도·저장소/무결성·외부 항공편 API 문제 |
+
+원본/v2 Lock/모델을 바꾸거나 보호 Test로 재학습·추론·튜닝하지 않습니다.
+알려진 raw/pixel 보호는 변형 사진이나 source ID가 미매핑된 실물3개까지 자동 제외함을 입증하지 않습니다.

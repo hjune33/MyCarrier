@@ -221,3 +221,13 @@ __marimo__/
 carriers.db
 
 secret.py
+# Local service runtime/state and private payloads
+*.db-*
+*.sqlite*
+service-data/
+uploads/
+*.pt
+*.pth
+*.safetensors
+*.npz
+.env.*

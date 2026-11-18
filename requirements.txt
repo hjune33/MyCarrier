@@ -1,9 +1,15 @@
-fastapi
-uvicorn
-requests
-numpy
-opencv-python
-pillow
-python-multipart
-torch
-torchvision
+# Tested Phase11 local MPS service; fixed model runtime matches research Phase7.
+fastapi==0.163.2
+starlette==1.10.0
+uvicorn==0.54.0
+python-multipart==0.0.34
+httpx==0.28.1
+pydantic==2.14.3
+requests==2.34.2
+numpy==2.3.5
+Pillow==12.3.0
+pillow-heif==1.8.1
+torch==2.8.0
+transformers==4.57.1
+safetensors==0.8.0
+pytest==9.2.0

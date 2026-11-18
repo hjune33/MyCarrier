@@ -1,138 +1,201 @@
-"""
-main.py — MyCarrier 백엔드 API
-  POST /register  : 캐리어 등록 (앱 → 서버)   사진 업로드 → 벡터 → DB 저장
-  GET  /carriers  : 매칭용 갤러리 (정주③ → 서버)  등록된 캐리어+벡터 목록
-  POST /notify    : 매칭 결과 알림 (정주③ → 서버)
-  GET  /flight    : 편명으로 수취대/도착시간 조회 (공공데이터 실연동)
-
-실행: uvicorn main:app --reload
-문서: http://127.0.0.1:8000/docs
-"""
+"""MyCarrier local two-photo registration and fixed Last2 search API."""
+from contextlib import asynccontextmanager
+from pathlib import Path
+import json
 import os
-os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"   # 맥 OpenMP 충돌(torch+cv2) 회피
-os.environ["OMP_NUM_THREADS"] = "1"           # OpenMP 스레드 1개 → 충돌로 멈추는 것 방지
+import sqlite3
+import time
+import uuid
 
-import tempfile
-from typing import List
-import numpy as np
-import cv2
 import requests
-from fastapi import FastAPI, UploadFile, File, Form
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, UploadFile, File, Form, HTTPException
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 
 import db
-from register import register_carrier, extract_frames
+from carrier_ops import register_photos, search_photo
+from embedder import (DEFAULT_LIMITS, RESEARCH_ROOT, ImageValidationError, ModelBusyError,
+                      ModelResourceError, ModelError, get_embedder, ProtectedImagePolicy,
+                      DevelopmentPolicy)
 
-# 공공데이터 인증키 (secret.py 에서 불러옴 — 깃에 안 올라감)
 try:
     from secret import SERVICE_KEY
 except ImportError:
-    SERVICE_KEY = "여기에_인증키"   # secret.py 없을 때 자리표시
-
-app = FastAPI(title="MyCarrier API")
-
-# 개발용 CORS (어느 출처에서든 호출 허용). 배포 땐 출처 제한 권장.
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-
+    SERVICE_KEY = "여기에_인증키"
 FLIGHT_URL = "http://apis.data.go.kr/B551177/statusOfBaggageClaimDesk/getFltArrivalsBaggageClaimDesk"
+APP_DIR=Path(__file__).resolve().parent
+MAX_REQUEST_BYTES=2*DEFAULT_LIMITS.max_bytes+256*1024
 
 
-@app.on_event("startup")
-def _startup():
-    db.init_db()   # 서버 뜰 때 테이블 보장
+class UploadBodyLimit:
+    """Bound multipart bodies before parsing, including chunked uploads."""
+    def __init__(self, app, maximum=MAX_REQUEST_BYTES):
+        self.app=app;self.maximum=maximum
+
+    async def __call__(self, scope, receive, send):
+        if scope['type']!='http' or scope.get('method')!='POST' or scope.get('path') not in {'/register','/search'}:
+            return await self.app(scope,receive,send)
+        lengths=[v for k,v in scope.get('headers',[]) if k.lower()==b'content-length']
+        if len(lengths)>1:
+            return await JSONResponse({'detail':'잘못된 요청 크기입니다.','reason':'invalid_content_length'},400)(scope,receive,send)
+        if lengths:
+            try:length=int(lengths[0])
+            except (ValueError,OverflowError):length=-1
+            if length<0:
+                return await JSONResponse({'detail':'잘못된 요청 크기입니다.','reason':'invalid_content_length'},400)(scope,receive,send)
+            if length>self.maximum:
+                return await JSONResponse({'detail':'업로드 크기 제한을 초과했습니다.','reason':'request_too_large'},413)(scope,receive,send)
+        chunks=[];count=0
+        while True:
+            message=await receive()
+            if message['type']=='http.disconnect':return
+            body=message.get('body',b'');count+=len(body)
+            if count>self.maximum:
+                return await JSONResponse({'detail':'업로드 크기 제한을 초과했습니다.','reason':'request_too_large'},413)(scope,receive,send)
+            chunks.append(message)
+            if not message.get('more_body',False):break
+        index=0
+        async def replay():
+            nonlocal index
+            if index<len(chunks):
+                result=chunks[index];index+=1;return result
+            return await receive()
+        return await self.app(scope,replay,send)
 
 
-# ---------- 앱 화면 (프론트) ----------
-@app.get("/")
-def home():
-    """http://127.0.0.1:8000/ 열면 앱 화면이 뜸"""
-    return FileResponse("index.html")
-
-
-# ---------- ① 등록 ----------
-@app.post("/register")
-async def register(
-    flight_no: str = Form(""),          # 편명 선택 (없어도 등록 가능)
-    files: List[UploadFile] = File(...),
-):
-    """캐리어 사진들 업로드 → 품질 선별 → 벡터 → DB 저장"""
-    images = []
-    for f in files:
-        data = await f.read()
-        arr = np.frombuffer(data, np.uint8)
-        img = cv2.imdecode(arr, cv2.IMREAD_COLOR)   # BGR
-        if img is not None:
-            images.append(img)
-
-    if not images:
-        return {"success": False, "message": "유효한 이미지가 없습니다."}
-
-    return register_carrier(flight_no, images)
-
-
-# ---------- ①-2 등록 (영상) ----------
-@app.post("/register_video")
-async def register_video(
-    flight_no: str = Form(""),          # 편명 선택 (없어도 등록 가능)
-    file: UploadFile = File(...),
-):
-    """캐리어 영상 업로드 → 프레임 추출 → 품질 선별 → 벡터 → DB 저장"""
-    data = await file.read()
-    # cv2.VideoCapture는 파일 경로가 필요해서 임시 파일로 저장
-    suffix = os.path.splitext(file.filename or "")[1] or ".mp4"
-    with tempfile.NamedTemporaryFile(suffix=suffix, delete=False) as tmp:
-        tmp.write(data)
-        tmp_path = tmp.name
+def _read_upload(upload):
     try:
-        frames = extract_frames(tmp_path, every_n=10, max_frames=30)
-    finally:
-        os.remove(tmp_path)
-
-    if not frames:
-        return {"success": False, "message": "영상에서 프레임을 읽지 못했습니다."}
-
-    return register_carrier(flight_no, frames)
+        raw=upload.file.read(DEFAULT_LIMITS.max_bytes+1)
+        if len(raw)>DEFAULT_LIMITS.max_bytes:
+            raise ImageValidationError('사진 용량 제한을 초과했습니다.',code='image_too_large')
+        return raw
+    finally:upload.file.close()
 
 
-# ---------- ② 갤러리 ----------
-@app.get("/carriers")
-def carriers():
-    """등록된 캐리어 전체 (매칭용). 정주③가 이걸로 매칭."""
-    return db.get_carriers()
+def create_app(*, embedder_factory=None, protection_policy=None, database_path=None, operating_point=None):
+    @asynccontextmanager
+    async def lifespan(api):
+        started=time.perf_counter()
+        api.state.model=(embedder_factory or get_embedder)()
+        api.state.policy=DevelopmentPolicy(RESEARCH_ROOT,operating_point=operating_point or os.environ.get('MYCARRIER_DEV_OPERATING_POINT','fpir5'))
+        api.state.protection=protection_policy or ProtectedImagePolicy.load(RESEARCH_ROOT)
+        api.state.database=db.init_db(database_path or os.environ.get('MYCARRIER_DB_PATH',APP_DIR/'carriers.db'),api.state.model.metadata)
+        api.state.instance_id=uuid.uuid4().hex
+        api.state.startup_ms=(time.perf_counter()-started)*1000
+        try:yield
+        finally:
+            api.state.shutdown_verification=api.state.model.verify_unchanged()
 
+    api=FastAPI(title='MyCarrier API',version='0.11.0',lifespan=lifespan)
+    api.add_middleware(UploadBodyLimit)
+    origins=[s.strip() for s in os.environ.get('MYCARRIER_ALLOWED_ORIGINS','').split(',') if s.strip()]
+    if origins:
+        api.add_middleware(CORSMiddleware,allow_origins=origins,allow_methods=['GET','POST','DELETE'],allow_headers=['Content-Type'])
 
-@app.delete("/carriers/{carrier_id}")
-def delete_carrier(carrier_id: int):
-    """캐리어 1개 삭제"""
-    n = db.delete_carrier(carrier_id)
-    return {"success": n > 0, "remaining": db.count_carriers()}
+    @api.exception_handler(ImageValidationError)
+    async def image_error(request,exc):
+        status=413 if exc.code=='image_too_large' else 422
+        messages={'two_photos_required':'등록 사진은 정확히 2장이어야 합니다.',
+          'different_angles_confirmation_required':'서로 다른 각도의 사진인지 확인해주세요.',
+          'duplicate_registration_photos':'같은 사진 대신 서로 다른 사진 2장을 선택해주세요.',
+          'protected_image':'보호된 평가용 사진은 서비스 검증에 사용할 수 없습니다.'}
+        return JSONResponse({'detail':messages.get(exc.code,'사진 형식·크기·손상 여부를 확인해주세요.'),'reason':exc.code},status)
 
+    @api.exception_handler(ModelError)
+    async def model_error(request,exc):
+        reason='model_busy' if isinstance(exc,ModelBusyError) else 'model_resource_limit' if isinstance(exc,ModelResourceError) else 'model_unavailable'
+        return JSONResponse({'detail':'모델이 요청을 처리할 수 없습니다. 잠시 후 다시 시도해주세요.','reason':reason},503)
 
-@app.delete("/carriers")
-def delete_all_carriers():
-    """전체 삭제 (테스트 정리용)"""
-    db.delete_all_carriers()
-    return {"success": True, "remaining": 0}
+    @api.exception_handler(db.GalleryChangedError)
+    async def gallery_changed(request,exc):
+        return JSONResponse({'detail':'검색 중 등록 목록이 바뀌었습니다. 다시 검색해주세요.','reason':'gallery_changed'},409)
 
+    @api.exception_handler(db.StorageIntegrityError)
+    async def storage_error(request,exc):
+        return JSONResponse({'detail':'저장 데이터 검증에 실패했습니다. 복원 상태를 확인해주세요.','reason':'storage_integrity'},503)
 
-# ---------- ③ 알림 ----------
-@app.post("/notify")
-def notify(carrier_id: int = Form(...),
-           similarity: float = Form(...),
-           confidence: str = Form(...)):
-    """매칭 결과로 주인에게 알림. confidence: high/medium/low"""
-    owner = db.get_user_by_carrier(carrier_id)
-    if owner is None:
-        return {"success": False, "message": "해당 캐리어 없음"}
+    @api.exception_handler(sqlite3.OperationalError)
+    async def db_error(request,exc):
+        return JSONResponse({'detail':'저장소가 사용 중이거나 접근할 수 없습니다.','reason':'storage_unavailable'},503)
 
-    if confidence == "high":
-        # TODO: 실제 푸시 발송 (지금은 로그/응답으로 대체)
-        print(f"[알림] user {owner['user_id']} (편명 {owner['flight_no']}) "
-              f"→ 캐리어 {carrier_id} 도착! (유사도 {similarity})")
-        return {"success": True, "notified": True, "user_id": owner["user_id"]}
+    @api.get('/')
+    def home():return FileResponse(APP_DIR/'index.html')
 
-    return {"success": True, "notified": False, "reason": f"신뢰도 낮음({confidence})"}
+    @api.get('/health')
+    def health(verify_model:bool=False):
+        return {'status':'ready','instance_id':api.state.instance_id,'model':api.state.model.metadata,
+            'threshold_policy':api.state.policy.metadata,'gallery_version':db.gallery_version(),
+            'carriers':db.count_carriers(),'startup_ms':api.state.startup_ms,
+            'model_integrity':api.state.model.verify_unchanged() if verify_model else None,
+            'protection':api.state.protection.summary,'development_only':True,'push_integration_enabled':False}
+
+    @api.post('/register')
+    def register(files:list[UploadFile]=File(...),flight_no:str=Form(''),display_name:str=Form(''),
+                 different_angles_confirmed:bool=Form(False)):
+        if len(files)!=2:
+            for file in files:file.file.close()
+            raise ImageValidationError('Exactly two photos required',code='two_photos_required')
+        if len(flight_no)>32 or len(display_name)>80:raise HTTPException(422,'이름 또는 편명이 너무 깁니다.')
+        try:
+            return register_photos([_read_upload(file) for file in files],api.state.model,api.state.protection,
+                flight_no=flight_no,display_name=display_name,different_angles_confirmed=different_angles_confirmed)
+        except ValueError as exc:
+            if isinstance(exc,(ImageValidationError,db.StorageIntegrityError,db.GalleryChangedError)):raise
+            raise HTTPException(422,str(exc)) from exc
+        finally:
+            for file in files:file.file.close()
+
+    @api.post('/search')
+    def search(file:UploadFile=File(...),target_carrier_id:int|None=Form(None)):
+        try:return search_photo(_read_upload(file),api.state.model,api.state.protection,
+                                api.state.policy,target_carrier_id=target_carrier_id)
+        except LookupError as exc:raise HTTPException(404,str(exc)) from exc
+        except ValueError as exc:
+            if isinstance(exc,(ImageValidationError,db.StorageIntegrityError,db.GalleryChangedError)):raise
+            raise HTTPException(422,str(exc)) from exc
+
+    @api.get('/carriers')
+    def carriers():return db.get_carriers(api.state.model.metadata,include_embeddings=True)
+
+    @api.get('/carriers/{carrier_id}')
+    def carrier(carrier_id:int):
+        value=db.get_carrier(carrier_id,api.state.model.metadata,include_embeddings=False)
+        if value is None:raise HTTPException(404,'해당 캐리어가 없습니다.')
+        return value
+
+    @api.delete('/carriers/{carrier_id}')
+    def delete_carrier(carrier_id:int):
+        count=db.delete_carrier(carrier_id)
+        if not count:raise HTTPException(404,'해당 캐리어가 없습니다.')
+        return {'success':True,'remaining':db.count_carriers(),'gallery_version':db.gallery_version()}
+
+    @api.delete('/carriers')
+    def delete_all_carriers():
+        raise HTTPException(405,'전체 삭제 대신 캐리어별 삭제를 사용해주세요.')
+
+    @api.post('/notify')
+    def notify(search_id:str=Form(...)):
+        value=db.get_search_decision(search_id,api.state.model.metadata)
+        if value is None:raise HTTPException(404,'서버 검색 판단이 없습니다.')
+        return {'success':True,'search_id':search_id,'notification_recommended':value['notification_recommended'],
+            'is_stale':value['is_stale'],'notified':False,'push_sent':False,
+            'reason':value['stale_reason'] if value['is_stale'] else value['reason'],
+            'message':'알림 판단만 제공합니다. 실제 푸시는 전송하지 않습니다.'}
+
+    @api.post('/register_video')
+    def register_video():
+        raise HTTPException(501,'현재 개발 서비스는 사진 2장 등록만 지원합니다.')
+
+    @api.get('/flight')
+    def flight_route(flight_no:str):
+        try:return get_flight(flight_no)
+        except (requests.RequestException,ValueError,KeyError,TypeError):raise HTTPException(503,'항공편 정보를 확인할 수 없습니다.')
+
+    @api.get('/arrivals')
+    def arrivals_route():
+        try:return arrivals()
+        except (requests.RequestException,ValueError,KeyError,TypeError):raise HTTPException(503,'도착편 정보를 확인할 수 없습니다.')
+    return api
 
 
 # ---------- ④ 항공편 (실연동) ----------
@@ -140,7 +203,6 @@ def _fmt_time(t):   # "202611100032" → "00:32"
     return f"{t[8:10]}:{t[10:12]}" if t and len(t) >= 12 else None
 
 
-@app.get("/arrivals")
 def arrivals():
     """현재 인천공항 도착 편명 목록 (앱에서 편명 몰라도 골라서 조회)"""
     params = {"serviceKey": SERVICE_KEY, "type": "json", "numOfRows": 30, "pageNo": 1}
@@ -178,7 +240,6 @@ def _bag_status(belt, bag_remark, first, estimated, scheduled):
     return f"수취대 미배정 · 도착예정 {t}" if t else "수취대 아직 미배정"
 
 
-@app.get("/flight")
 def get_flight(flight_no: str):
     """편명 → 수취대·수하물·항공편 상세 (인천공항공사 공공데이터)"""
     params = {"serviceKey": SERVICE_KEY, "flightId": flight_no.upper(),
@@ -212,3 +273,6 @@ def get_flight(flight_no: str):
         "arrival_gate": item.get("gateNo"),          # 게이트
         "exit": item.get("exit"),                    # 출구
     }
+
+
+app=create_app()
