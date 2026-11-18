@@ -180,3 +180,5 @@ GitHub에는 코드·작은 결과/프로토콜·해시 증빙을 반영하며 �
 
 다음 작업은 실물3개 매핑과 실제 독립 촬영 자료 확보다. 충분한 Known/Unknown 실물·출처·촬영 세션을
 확보하고 사전 고정한 기준으로2장 등록의 이득과 미등록 거절을 검증한다. 현재 FPIR5% 운영 보장을 주장하지 않는다.
+
+GitHub payload `55284a9e80d54e510189965e9c20274c4676d5f4`를 기존 비공개 작업 브랜치에 Push했고 원격 SHA 일치를 확인했다. main은 불변이다. [Push 검증 영수증](../experiments/phase9-multigallery-2026-11-18/git-push-verification.json)을 따른다.

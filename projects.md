@@ -646,3 +646,5 @@ Unknown은60장·17 Proxy ID·16 leakage group이다. cap5/10에서 양쪽수락
 [최종보고서](docs/phase9_multigallery_validation_2026-11-18.md) · [독립평가프로토콜](docs/phase9_independent_evaluation_protocol.md) · [운영점](experiments/phase9-multigallery-2026-11-18/results-v1/operating-points.csv) · [등록정책Lock](experiments/phase9-multigallery-2026-11-18/development-registration-policy-lock.json) · [준비상태](experiments/phase9-multigallery-2026-11-18/independent-preparation/operational-readiness.json). 재현명령은보고서와execution-commands.json을따르며,기존출력을덮어쓰지않고새경로를사용한다.
 
 Phase9 보존 최종검증: 기존2,073파일SHA일치,AGENTS.md/projects.md/.gitignore원래본문prefix보존,보호파일누락/변경0건이다. raw이미지는이번에다시읽지않았으며과거raw/pixel검증과이번metadata/복원벡터검증을구분한다.
+
+Phase 9 GitHub 반영 확인: payload `55284a9e80d54e510189965e9c20274c4676d5f4`를 기존 비공개 `codex/head-only-finetuning-20261105`에 Push하고 GitHub connector 원격 SHA 일치를 확인했다. main은 `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`로 불변이다. 코드·작은 결과·프로토콜47파일(기존 문서 포함1,040,371bytes)을 전송했고 원본·모델·NPZ·ZIP은 제외했다. 후속 영수증 커밋은 실험 수치를 변경하지 않는다.

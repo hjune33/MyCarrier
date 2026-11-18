@@ -1,0 +1,18 @@
+{
+  "schema": "phase9-github-push-verification-v1",
+  "repository": "wnsdn822/MyCarrier",
+  "repository_private": true,
+  "owner_admin_push_permission_verified": true,
+  "branch": "codex/head-only-finetuning-20261105",
+  "payload_commit": "55284a9e80d54e510189965e9c20274c4676d5f4",
+  "github_connector_branch_sha": "55284a9e80d54e510189965e9c20274c4676d5f4",
+  "remote_matches_payload": true,
+  "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "published_payload_files": 47,
+  "payload_tracked_file_bytes": 1040371,
+  "raw_images_models_npz_or_archives_published": false,
+  "credential_signature_scan_hits": 0,
+  "tests_passed": 200,
+  "test_or_model_training_executed": false,
+  "note": "A follow-up receipt commit records this verified payload push; no research metrics or weights change."
+}
