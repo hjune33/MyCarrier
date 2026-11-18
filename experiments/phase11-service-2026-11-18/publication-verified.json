@@ -1,0 +1,30 @@
+{
+  "schema": "phase11-publication-verification-v1",
+  "verified_at": "2026-11-18T13:47:02.597212+00:00",
+  "repositories": [
+    {
+      "repository": "wnsdn822/MyCarrier",
+      "branch": "codex/head-only-finetuning-20261105",
+      "payload_commit": "e8caa39133ac8ddadd79b46dca71d66d320cd15b",
+      "local_tree_sha1": "8dc797c27f19f01a08413d2efbd909be54850816",
+      "remote_tree_sha1": "8dc797c27f19f01a08413d2efbd909be54850816",
+      "remote_branch_matches": true,
+      "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4"
+    },
+    {
+      "repository": "hjune33/MyCarrier",
+      "branch": "codex/phase11-carrier-service",
+      "payload_commit": "4a8742023c8ee4d5a1f78d8e257acbdb43dac557",
+      "local_tree_sha1": "e39b4087e14dceec4c1ce06cb14fc351ad5a882a",
+      "remote_tree_sha1": "e39b4087e14dceec4c1ce06cb14fc351ad5a882a",
+      "remote_branch_matches": true,
+      "main_unchanged_sha": "71b5cf1fe04af1a483339e57b42ef35b416b7ed2"
+    }
+  ],
+  "research_payload_files": 28,
+  "research_payload_bytes": 349131,
+  "app_payload_files": 12,
+  "uploaded_raw_images_models_DB_embeddings": false,
+  "local_model_and_DB_restore_verified_separately": true,
+  "app_draft_pull_request": "https://github.com/hjune33/MyCarrier/pull/1"
+}
