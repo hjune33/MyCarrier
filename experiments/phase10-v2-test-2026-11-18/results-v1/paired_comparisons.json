@@ -1,0 +1,40 @@
+[
+  {
+    "validation_fpir_target": 0.05,
+    "cohort_id": "2c3caec0e1af33de2d564776d0aa4fa2fd267e038e9e2e07757299db17200c68",
+    "known_queries": 102,
+    "unknown_queries": 59,
+    "known_correct_both": 43,
+    "known_rescued_by_mean2": 20,
+    "known_lost_by_mean2": 4,
+    "known_failed_both": 35,
+    "unknown_accepted_both": 2,
+    "unknown_rejected_both": 57,
+    "unknown_rescued_by_mean2": 0,
+    "unknown_newly_accepted_by_mean2": 0,
+    "unknown_top1_gallery_changed": 26,
+    "known_correct_accept_count_delta": 16,
+    "unknown_accept_count_delta": 0,
+    "fnir_delta_mean2_minus_single": -0.1568627450980392,
+    "fpir_delta_mean2_minus_single": 0.0
+  },
+  {
+    "validation_fpir_target": 0.1,
+    "cohort_id": "2c3caec0e1af33de2d564776d0aa4fa2fd267e038e9e2e07757299db17200c68",
+    "known_queries": 102,
+    "unknown_queries": 59,
+    "known_correct_both": 46,
+    "known_rescued_by_mean2": 24,
+    "known_lost_by_mean2": 6,
+    "known_failed_both": 26,
+    "unknown_accepted_both": 2,
+    "unknown_rejected_both": 56,
+    "unknown_rescued_by_mean2": 1,
+    "unknown_newly_accepted_by_mean2": 0,
+    "unknown_top1_gallery_changed": 26,
+    "known_correct_accept_count_delta": 18,
+    "unknown_accept_count_delta": -1,
+    "fnir_delta_mean2_minus_single": -0.17647058823529413,
+    "fpir_delta_mean2_minus_single": -0.01694915254237288
+  }
+]

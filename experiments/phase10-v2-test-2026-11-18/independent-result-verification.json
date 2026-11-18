@@ -1,0 +1,343 @@
+{
+  "schema": "phase10-independent-result-verification-v1",
+  "read_only_audit": true,
+  "new_model_inference_calls": 0,
+  "new_threshold_fitting_calls": 0,
+  "original_image_reads": 0,
+  "model_checkpoint_and_frozen_code_pins_match": true,
+  "v2_lock_and_exact_test_membership_verified": true,
+  "old_phase5_and_C09_C10_source_ids_excluded": true,
+  "physical_reservation_limitation": "Other3 remain unmapped; globalphysicalexclusionnotproven",
+  "sealed_protocol_file_sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a",
+  "stable_one_shot_guards_verified": 2,
+  "inference_event_counts": {
+    "inference_started": 1,
+    "batch_saved": 37,
+    "inference_completed": 1
+  },
+  "shard_count": 37,
+  "consolidated_embeddings_equal_ordered_shards": true,
+  "test_embedding_shape": [
+    289,
+    128
+  ],
+  "stored_result_recomputation": {
+    "stored_results_verified": true,
+    "results_sha256": "da964554f579466947a93b2a4e5f8d2edf4489525092e66dfbc06d48beef79e7",
+    "model_inference_calls": 0,
+    "threshold_tuning_calls": 0
+  },
+  "all_exported_artifact_hashes_match": true,
+  "direct_cosine_matrix_acceptance_counts": [
+    {
+      "gallery_protocol": "reduced_single",
+      "validation_fpir_target": 0.05,
+      "tp": 47,
+      "fp": 7,
+      "fn": 55,
+      "tn": 57,
+      "known_misidentified": 5,
+      "unknown_accepted": 2,
+      "f1": 0.6025641025641025,
+      "fpir": 0.03389830508474576,
+      "fnir": 0.5392156862745098
+    },
+    {
+      "gallery_protocol": "reduced_single",
+      "validation_fpir_target": 0.1,
+      "tp": 52,
+      "fp": 10,
+      "fn": 50,
+      "tn": 56,
+      "known_misidentified": 7,
+      "unknown_accepted": 3,
+      "f1": 0.6341463414634146,
+      "fpir": 0.05084745762711865,
+      "fnir": 0.49019607843137253
+    },
+    {
+      "gallery_protocol": "reduced_mean2",
+      "validation_fpir_target": 0.05,
+      "tp": 63,
+      "fp": 3,
+      "fn": 39,
+      "tn": 57,
+      "known_misidentified": 1,
+      "unknown_accepted": 2,
+      "f1": 0.75,
+      "fpir": 0.03389830508474576,
+      "fnir": 0.38235294117647056
+    },
+    {
+      "gallery_protocol": "reduced_mean2",
+      "validation_fpir_target": 0.1,
+      "tp": 70,
+      "fp": 3,
+      "fn": 32,
+      "tn": 57,
+      "known_misidentified": 1,
+      "unknown_accepted": 2,
+      "f1": 0.8,
+      "fpir": 0.03389830508474576,
+      "fnir": 0.3137254901960784
+    }
+  ],
+  "direct_paired_counts": [
+    {
+      "validation_fpir_target": 0.05,
+      "known_rescued_by_mean2": 20,
+      "known_lost_by_mean2": 4,
+      "unknown_rescued_by_mean2": 0,
+      "unknown_newly_accepted_by_mean2": 0
+    },
+    {
+      "validation_fpir_target": 0.1,
+      "known_rescued_by_mean2": 24,
+      "known_lost_by_mean2": 6,
+      "unknown_rescued_by_mean2": 1,
+      "unknown_newly_accepted_by_mean2": 0
+    }
+  ],
+  "saved_error_case_counts_and_ids": [
+    {
+      "gallery_protocol": "reduced_single",
+      "validation_fpir_target": 0.05,
+      "categories": {
+        "known_rejected": 50,
+        "unknown_accepted": 2,
+        "known_misidentified": 5
+      },
+      "unknown_accepted": [
+        {
+          "source_label": "C262",
+          "predicted_id": "C348",
+          "top1_score": 0.7368844381929195,
+          "relative_path": "C262/session01/s-l1600 (2).webp"
+        },
+        {
+          "source_label": "C489",
+          "predicted_id": "C509",
+          "top1_score": 0.7094768486296676,
+          "relative_path": "C489/session01/m48667422566_1.jpg"
+        }
+      ],
+      "known_misidentified": [
+        {
+          "source_label": "C289",
+          "predicted_id": "C434",
+          "top1_score": 0.7309094708399494,
+          "relative_path": "C289/session01/s-l1600 (4).webp"
+        },
+        {
+          "source_label": "C339",
+          "predicted_id": "C239",
+          "top1_score": 0.7656966870768799,
+          "relative_path": "C339/session01/m89970918082_8.avif"
+        },
+        {
+          "source_label": "C382",
+          "predicted_id": "C180",
+          "top1_score": 0.7156162644637715,
+          "relative_path": "C382/session01/1791432554634yxV_UwjHZ.webp"
+        },
+        {
+          "source_label": "C390",
+          "predicted_id": "C425",
+          "top1_score": 0.7149145547770959,
+          "relative_path": "C390/session01/17918778410864HX_ONO7T.webp"
+        },
+        {
+          "source_label": "C445",
+          "predicted_id": "C208",
+          "top1_score": 0.8163261494012937,
+          "relative_path": "C445/session01/421895022_2_1784999311 2.webp"
+        }
+      ]
+    },
+    {
+      "gallery_protocol": "reduced_single",
+      "validation_fpir_target": 0.1,
+      "categories": {
+        "known_rejected": 43,
+        "unknown_accepted": 3,
+        "known_misidentified": 7
+      },
+      "unknown_accepted": [
+        {
+          "source_label": "C210",
+          "predicted_id": "C239",
+          "top1_score": 0.6927723994144119,
+          "relative_path": "C210/session01/s-l1600 (1).webp"
+        },
+        {
+          "source_label": "C262",
+          "predicted_id": "C348",
+          "top1_score": 0.7368844381929195,
+          "relative_path": "C262/session01/s-l1600 (2).webp"
+        },
+        {
+          "source_label": "C489",
+          "predicted_id": "C509",
+          "top1_score": 0.7094768486296676,
+          "relative_path": "C489/session01/m48667422566_1.jpg"
+        }
+      ],
+      "known_misidentified": [
+        {
+          "source_label": "C234",
+          "predicted_id": "C273",
+          "top1_score": 0.6891982329486451,
+          "relative_path": "C234/session01/s-l1600 (2).webp"
+        },
+        {
+          "source_label": "C289",
+          "predicted_id": "C434",
+          "top1_score": 0.7309094708399494,
+          "relative_path": "C289/session01/s-l1600 (4).webp"
+        },
+        {
+          "source_label": "C339",
+          "predicted_id": "C239",
+          "top1_score": 0.7656966870768799,
+          "relative_path": "C339/session01/m89970918082_8.avif"
+        },
+        {
+          "source_label": "C382",
+          "predicted_id": "C180",
+          "top1_score": 0.7156162644637715,
+          "relative_path": "C382/session01/1791432554634yxV_UwjHZ.webp"
+        },
+        {
+          "source_label": "C390",
+          "predicted_id": "C425",
+          "top1_score": 0.7149145547770959,
+          "relative_path": "C390/session01/17918778410864HX_ONO7T.webp"
+        },
+        {
+          "source_label": "C445",
+          "predicted_id": "C208",
+          "top1_score": 0.8163261494012937,
+          "relative_path": "C445/session01/421895022_2_1784999311 2.webp"
+        },
+        {
+          "source_label": "C469",
+          "predicted_id": "C509",
+          "top1_score": 0.6965405574247878,
+          "relative_path": "C469/session01/67d91ebd-7f16-4a76-9809-e7ec57debc0f.webp"
+        }
+      ]
+    },
+    {
+      "gallery_protocol": "reduced_mean2",
+      "validation_fpir_target": 0.05,
+      "categories": {
+        "known_rejected": 38,
+        "unknown_accepted": 2,
+        "known_misidentified": 1
+      },
+      "unknown_accepted": [
+        {
+          "source_label": "C262",
+          "predicted_id": "C343",
+          "top1_score": 0.774663540947729,
+          "relative_path": "C262/session01/s-l1600 (2).webp"
+        },
+        {
+          "source_label": "C489",
+          "predicted_id": "C509",
+          "top1_score": 0.759078079761376,
+          "relative_path": "C489/session01/m48667422566_1.jpg"
+        }
+      ],
+      "known_misidentified": [
+        {
+          "source_label": "C390",
+          "predicted_id": "C425",
+          "top1_score": 0.7643906599691724,
+          "relative_path": "C390/session01/17918778410864HX_ONO7T.webp"
+        }
+      ]
+    },
+    {
+      "gallery_protocol": "reduced_mean2",
+      "validation_fpir_target": 0.1,
+      "categories": {
+        "known_rejected": 31,
+        "unknown_accepted": 2,
+        "known_misidentified": 1
+      },
+      "unknown_accepted": [
+        {
+          "source_label": "C262",
+          "predicted_id": "C343",
+          "top1_score": 0.774663540947729,
+          "relative_path": "C262/session01/s-l1600 (2).webp"
+        },
+        {
+          "source_label": "C489",
+          "predicted_id": "C509",
+          "top1_score": 0.759078079761376,
+          "relative_path": "C489/session01/m48667422566_1.jpg"
+        }
+      ],
+      "known_misidentified": [
+        {
+          "source_label": "C390",
+          "predicted_id": "C425",
+          "top1_score": 0.7643906599691724,
+          "relative_path": "C390/session01/17918778410864HX_ONO7T.webp"
+        }
+      ]
+    }
+  ],
+  "thresholds_unchanged": {
+    "locked_single": [
+      {
+        "fpir_target": 0.05,
+        "score_threshold": 0.7094194513137506,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      },
+      {
+        "fpir_target": 0.1,
+        "score_threshold": 0.6890006260622897,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      }
+    ],
+    "reduced_single": [
+      {
+        "fpir_target": 0.05,
+        "score_threshold": 0.7094194513137506,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      },
+      {
+        "fpir_target": 0.1,
+        "score_threshold": 0.6890006260622897,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      }
+    ],
+    "reduced_mean2": [
+      {
+        "fpir_target": 0.05,
+        "score_threshold": 0.7254211227258719,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      },
+      {
+        "fpir_target": 0.1,
+        "score_threshold": 0.7070059653125683,
+        "margin_threshold": 0.0,
+        "method": "score_only"
+      }
+    ]
+  },
+  "interpretation": [
+    "At target5 observedUnknown acceptance2/59 both; noFPIRcountreduction",
+    "At target10 observedUnknown3/59 to2/59; onefewerfalseaccept only, notrobust operatingguarantee",
+    "PairedKnown correctaccept20rescued/4lost and24rescued/6lost; net16/18",
+    "NoTestmodelreplay,noTestcalibration,oldPhase5model/feature/resultfilesunusedbythisaudit"
+  ]
+}

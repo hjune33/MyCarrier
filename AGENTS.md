@@ -104,3 +104,4 @@
 - `scripts/phase10_evaluate.py`는 복원 Validation 확인 후 dualguard를 획득하고 각 Test 이미지를1회 추론한다. 재개는 `experiments/phase10-v2-test-2026-11-18/one-shot-guard.json`과 `datasets/.locked-v2-test-519976768737ef8fd27e0e9c2.json`을 함께 확인한다. guard·원래 v2 Lock·기존 ledger/결과를 삭제하거나 초기화하지 않는다.
 - 중단 후에는 완전히 저장된 임베딩의 SHA/행 coverage를 검증한 분석만 허용한다. 누락 벡터 재생성·같은 Test의 재추론은 하지 않는다. 성능이 나빠도 모델·threshold·등록 규칙을 바꾸지 않는다.
 - 로컬 MPS만 사용하며 유료 GPU를 사용하지 않는다. Proxy 미사용 Test와 독립 실물/공항 성능을 구분하고 실물3개 미매핑 한계를 유지한다. 재개 전에 Phase10 프로토콜·최종 결과·완료 표식·SHA를 확인한다.
+- 실제 289장1회 추론과 고정 운영점 평가가 완료됐다. **v2 Test는 사용 완료**다. 원래 v2 Lock/config의 `new_test_inference_executed=false`/`test_inference=false`는 과거 상태로 보존했으므로 미평가로 해석하지 않는다. 현재 guard·완료 marker와 `docs/phase10_v2_test_results_2026-11-18.md`가 실제 상태다. 후속 작업은 저장 결과 검산만 허용하고 Test를 다시 모델에 넣거나 이 결과로 모델/threshold/Gallery를 튜닝하지 않는다.

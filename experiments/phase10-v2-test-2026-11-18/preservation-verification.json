@@ -1,0 +1,39 @@
+{
+  "schema": "phase10-post-test-preservation-v1",
+  "baseline_git_commit": "f24a7831ed2ecba4524bb26d770e47d2f648c77a",
+  "baseline_files": 2121,
+  "unchanged_old_files": 2118,
+  "original_document_prefixes_preserved": {
+    ".gitignore": true,
+    "AGENTS.md": true,
+    "projects.md": true
+  },
+  "missing_or_changed_protected_files": [],
+  "sealed_inference_evaluation_code_unchanged": {
+    "scripts/phase10_evaluate.py": true,
+    "scripts/phase10_protocol.py": true,
+    "scripts/phase10_ledger.py": true,
+    "scripts/phase10_results.py": true,
+    "scripts/phase9_multigallery.py": true,
+    "scripts/phase8_open_set.py": true,
+    "scripts/verify_phase7_checkpoint.py": true,
+    "dinov2-carrier-baseline/dinov2_features.py": true,
+    "dinov2-carrier-baseline/v2_data.py": true,
+    "dinov2-carrier-baseline/local_finetuning.py": true,
+    "dinov2-carrier-baseline/image_training.py": true,
+    "dinov2-carrier-baseline/head_training.py": true,
+    "dinov2-carrier-baseline/retrieval_metrics.py": true
+  },
+  "test_raw_files_post_checked": 289,
+  "test_raw_sha_unchanged": true,
+  "pretest_raw_and_pixel_checked": 289,
+  "model_training_steps": 0,
+  "fixed_dataset_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "old_phase5_test_ledger_preserved": true,
+  "original_dataset_lock_flags_are_historical": true,
+  "current_v2_test_state": "consumed_one_pass",
+  "test_reinference_allowed": false,
+  "physical_reservations": 5,
+  "unmapped_physical_slots": 3
+}

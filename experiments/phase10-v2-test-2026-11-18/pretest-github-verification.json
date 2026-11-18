@@ -1,0 +1,12 @@
+{
+  "schema": "phase10-pretest-github-verification-v1",
+  "repository": "wnsdn822/MyCarrier",
+  "repository_private": true,
+  "owner_push_permission_verified": true,
+  "branch": "codex/head-only-finetuning-20261105",
+  "pretest_commit": "cdc9e49f5d6f51e206248cdc1908ec7ab6a8732e",
+  "connector_remote_branch_sha": "cdc9e49f5d6f51e206248cdc1908ec7ab6a8732e",
+  "verified_before_actual_Test_inference": true,
+  "protocol_sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a",
+  "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4"
+}

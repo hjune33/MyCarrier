@@ -1,0 +1,26 @@
+{
+  "locked_single": {
+    "independent_cosine_matrix_verified": true,
+    "independent_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "query_count": 225,
+    "known_query_count": 166,
+    "independent_fixed_threshold_counts_verified": true
+  },
+  "reduced_single": {
+    "independent_cosine_matrix_verified": true,
+    "independent_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "query_count": 161,
+    "known_query_count": 102,
+    "independent_fixed_threshold_counts_verified": true
+  },
+  "reduced_mean2": {
+    "independent_cosine_matrix_verified": true,
+    "independent_identity_ranking_verified": true,
+    "known_only_reciprocal_rank_mAP_verified": true,
+    "query_count": 161,
+    "known_query_count": 102,
+    "independent_fixed_threshold_counts_verified": true
+  }
+}

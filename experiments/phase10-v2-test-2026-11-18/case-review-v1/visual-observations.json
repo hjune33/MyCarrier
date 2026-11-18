@@ -1,0 +1,73 @@
+{
+  "schema": "phase10-selected-visual-observations-v1",
+  "method": "assistant visual inspection of all three saved contact sheets",
+  "selected_case_count": 9,
+  "unique_test_images_decoded_for_display": 28,
+  "scope": "Selected deterministic examples; not full Test image-quality review, causal ablation, physical identity or source independence proof",
+  "case_list_sha256": "e14b71de063fad3b469e409084de98e1f5e4c03e8e0890dc15362526ba15d896",
+  "reviewed_sheets_sha256": {
+    "contact-sheet-01.png": "167afd059a55b67d256c512556bc15a2b90e0e0fb08636a4461d6837d754d5e4",
+    "contact-sheet-02.png": "ee6285e8d5f9fcaa36b36b83e309aa517999cddeaa41cd48f307b93378d20cc9",
+    "contact-sheet-03.png": "1a7fd7cd480fc931b97fcf9d0f64f82acd94b766ecfed0b00483e84aa85ef64a"
+  },
+  "observations": [
+    {
+      "source_label": "C262",
+      "category": "unknown_false_accept",
+      "observed": "Query and false Gallery candidates are dark soft-sided upright cases with front pocket structures. The predicted identity changes C348→C343 while both fixed operating targets still accept.",
+      "hypothesis": "Shared coarse shape/material/pocket cues could contribute; no feature attribution or causal evidence was produced."
+    },
+    {
+      "source_label": "C489",
+      "category": "unknown_false_accept",
+      "observed": "Query and false candidate C509 are dark hard-shell cases. Query is upright; candidate photos show the case sideways and a close side/lock view. Both targets remain false accepts.",
+      "hypothesis": "Coarse hard-shell shape/color may be insufficient for rejection in this example; cause is unverified."
+    },
+    {
+      "source_label": "C210",
+      "category": "unknown_rescued_at10",
+      "observed": "A narrow brown side-view Query is accepted as C239 with one registration at target10, but rejected after the two-photo pipeline predicts C251 at lower score.",
+      "hypothesis": "Gallery-view coverage changes the selected candidate and similarity; this single example does not establish general Unknown rejection improvement."
+    },
+    {
+      "source_label": "C195",
+      "category": "known_rescued_at5",
+      "observed": "Query is a front view of a dark soft case; original registration is narrow side-on, and the added registration supplies a front-facing view. Fixed-pipeline score changes .6165→.8677 with correct ID retained.",
+      "hypothesis": "Additional view coverage is consistent with recovery, but backgrounds and source-session independence are not established."
+    },
+    {
+      "source_label": "C289",
+      "category": "known_rescued_at5",
+      "observed": "The silver ridged Query is upright/oblique. Original registration shows it on its side; the added registration includes an upright broad view. Score .6733→.7966 crosses the fixed threshold.",
+      "hypothesis": "View/orientation coverage may contribute; no isolated causal ablation."
+    },
+    {
+      "source_label": "C217",
+      "category": "known_rescued_at10",
+      "observed": "Query and added registration are visually very similar blue/black side views against a similar wall/floor. Original registration is a front view. Prediction changes C195→C217 and becomes accepted at target10 only.",
+      "hypothesis": "Close view coverage can explain an easier proxy match, but distinct locked view groups do not prove independent capture sessions or physical generalization."
+    },
+    {
+      "source_label": "C245",
+      "category": "known_lost_at5",
+      "observed": "Patterned Query is side-on; registrations include front and rear broad views. Top1 stays correct C245, but .7136 is below the fixed mean2 target5 threshold; it is accepted at target10.",
+      "hypothesis": "Prototype score change and different Validation-fixed thresholds jointly determine this loss; visual review cannot attribute it solely to the extra photo."
+    },
+    {
+      "source_label": "C251",
+      "category": "known_lost_at10",
+      "observed": "Blue front-view Query matches the original front registration; added registration is a narrow rear/extended-handle view. Top1 stays C251; mean2 score .7068432144 is .0001627509 below the frozen target10 threshold.",
+      "hypothesis": "An example near the fixed decision boundary; threshold was not retuned and no robustness guarantee follows."
+    },
+    {
+      "source_label": "C390",
+      "category": "persistent_known_misidentification",
+      "observed": "The dark hard-shell Query and false C425 registrations share upright views and vertical rib structures. True C390 registration is oriented sideways. Both methods accept the wrong ID C425 at both targets.",
+      "hypothesis": "View/orientation and coarse rib structure may contribute to confusion; physical identity, source independence and causal attribution remain unverified."
+    }
+  ],
+  "original_images_or_labels_modified": false,
+  "model_inference_calls": 0,
+  "training_calls": 0,
+  "threshold_or_gallery_policy_changes": 0
+}

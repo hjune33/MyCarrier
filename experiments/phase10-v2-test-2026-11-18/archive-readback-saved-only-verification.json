@@ -1,0 +1,16 @@
+{
+  "schema": "phase10-local-archive-saved-result-restore-v1",
+  "archive_sha256": "2f85c350284ac2f2205cdaa57789ff80c0e6c2e50f476f18221e0bfbaf3697d2",
+  "fresh_temporary_extraction_and_new_process": true,
+  "verification": {
+    "stored_results_verified": true,
+    "results_sha256": "da964554f579466947a93b2a4e5f8d2edf4489525092e66dfbc06d48beef79e7",
+    "model_inference_calls": 0,
+    "threshold_tuning_calls": 0
+  },
+  "raw_images_used": false,
+  "model_weights_used": false,
+  "model_inference_calls": 0,
+  "threshold_tuning_calls": 0,
+  "external_backup_verified": false
+}

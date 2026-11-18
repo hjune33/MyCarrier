@@ -659,3 +659,27 @@ Phase 9 GitHub 반영 확인: payload `55284a9e80d54e510189965e9c20274c4676d5f4`
 최종자동테스트251개통과,Test289장raw/pixel검증성공이다. 동시이벤트생성회귀에서발견한오류는Test추론전에고쳤고구준비JSON도보존했다. Validation복원/고정수락판단검증후dualguard로각Test사진1회만추론한다. 실행중단시누락행재추론을금지하고전체저장벡터에한해SHA/coverage검증분석만허용한다. ProxyTest와독립실물/공항성능은구분하고실물3미매핑한계도유지한다. 아직Test결과완료를주장하지않으며아래후속기록을따른다.
 
 [사전프로토콜](docs/phase10_v2_test_protocol_2026-11-18.md) · [최종봉인JSON](experiments/phase10-v2-test-2026-11-18/sealed-v2/evaluation-protocol.json) · [사전테스트](experiments/phase10-v2-test-2026-11-18/pretest-final-tests.xml)
+
+
+### Phase 10 최종 결과 — v2 Proxy Test 1회 완료
+
+봉인된protocol/모델/Validationthreshold로MacStudio MPS(batch8,float32)에서289장각1회추론했다. 37shard와전체289×128벡터를보존했고dualguard·완료marker를남겼다. 모델전후상태SHA `e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0`일치,학습0/추가튜닝0/기존Phase5Test사용0/유료GPU0이다. 실행구간12.10초,관측MPSdriver최대1.424GiB/RSS최대.948GiB,관측swap증가0이다. 사전Validation282복원은벡터·두등록방식의고정수락판단이오차0으로일치했다.
+
+동일Known102/Unknown59(G64ID)주비교결과:
+
+| 등록 | Top-1 | mAP | 5%목표 F1 / 실제FPIR / FNIR | 10%목표 F1 / 실제FPIR / FNIR |
+| --- | ---: | ---: | ---: | ---: |
+| 1장 |77.45%|0.859252|0.602564 / 3.39% / 53.92%|0.634146 / 5.08% / 49.02%|
+| 2장평균 |90.20%|0.948529|0.750000 / 3.39% / 38.24%|0.800000 / 3.39% / 31.37%|
+
+두방식모두5/10%목표를충족했다. FNIR감소는15.69/17.65%p다. pairedKnown은5%20구제/4손실(순+16),10%24구제/6손실(순+18)이고Unknown은5%2→2,10%3→2(기존1거절/새오수락0)다. 2장등록이모든Query를개선한것은아니며오탐감소는10%운영점한건이다. Unknown59장17ProxyID/17알려진sourcegroup의관측수치이며미래FPIR/독립실물/공항성능보장이아니다. Test결과로10%운영점을사후선택하거나threshold를바꾸지않았다.
+
+남는Unknown오수락은C262/C489,2장Known오인식은C390→C425다. C210의1장10%오수락이2장에서거절됐다. 2장Known거절38/31건중C503은5/4건이다. 사전정한sourceID/path순서의9사례/고유사진28장을표시용검토했으며추가모델호출0이다. 추가등록이정면/세운뷰를보완하는예와실패예를기록했고,C217의Query/추가등록구도·배경이매우유사해별도viewgroup만으로독립촬영을주장하지않았다. 임의제외/보충/라벨변경/원인성확정은없다.
+
+원래Test는81ID289장이다. 두번째등록으로Known이남지않는12ID는Gallery에유지하고주Known지표에포함되지않는사유를기록했다.원래Known166 context와Known102차이를등록효과로계산하지않았다. v2Lock과그false필드는당시상태로보존했으며**현재v2Test는사용완료**다. guard/완료marker가현재상태이며재추론·정책변경·후속튜닝에사용하지않는다. 실물5개예약/3미매핑의기계적전체제외한계도유지했다.
+
+최종자동테스트262개통과(추론전251개+사례검토회귀포함). 별도검증자가저장shard→전체NPZ완전일치,두guard,코드13pin·모델·Lock·결과SHA,별도cosine/수락mask/이벤트수와paired변화를검산했다. 기존2118파일SHA/원래문서3개본문prefix가보존됐고Test289rawSHA추론후일치다. rawpixel도사전검증했다. 새결과ZIP은1,301,305bytes/SHA `2f85c350284ac2f2205cdaa57789ff80c0e6c2e50f476f18221e0bfbaf3697d2`,CRC/내부94파일SHA일치(96entries)다. 새임시경로에풀고새프로세스에서저장벡터만으로전체결과일치도확인했다. 사진/모델은ZIP에포함하지않았고로컬보존이며새외부결과백업완료는아니다. 기존모델외부백업은그대로다.
+
+다음은이미Phase9에서선정한2장등록+Score-only를로컬서비스prototype으로구현하고,등록품질/거절표현/모델·Gallery버전저장/검색API/batch1지연·동시요청·복원검증을진행하는것이다. 실물3개매핑과새독립촬영/Unknown평가를분리하고cosinescore를정답확률로표시하지않는다. 서비스운영점은Test결과에맞춰고르지않는다.
+
+[최종보고서](docs/phase10_v2_test_results_2026-11-18.md) · [고정운영점](experiments/phase10-v2-test-2026-11-18/results-v1/metrics.csv) · [별도결과검산](experiments/phase10-v2-test-2026-11-18/independent-result-verification.json) · [완료marker](experiments/phase10-v2-test-2026-11-18/test-inference-completed.json) · [로컬보존](experiments/phase10-v2-test-2026-11-18/local-result-preservation.json). 이후검증은저장결과만읽는다. GitHub최종결과반영은후속실제원격SHA확인을따른다.

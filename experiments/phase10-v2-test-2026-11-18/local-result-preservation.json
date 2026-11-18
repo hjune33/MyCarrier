@@ -1,0 +1,15 @@
+{
+  "schema": "phase10-local-result-preservation-v1",
+  "archive_path": "/Users/junu/MyCarrier/checkpoints/mycarrier-phase10-v2-test-20261118-results-v1.zip",
+  "archive_sha256": "2f85c350284ac2f2205cdaa57789ff80c0e6c2e50f476f18221e0bfbaf3697d2",
+  "archive_bytes": 1301305,
+  "manifested_files": 94,
+  "zip_entries": 96,
+  "CRC_and_all_manifested_member_SHA_verified": true,
+  "includes_saved_Test_vectors": true,
+  "raw_images_or_model_weights_included": false,
+  "external_backup_verified": false,
+  "scope": "Local independent copy of one-pass vectors/frozen conditions/receipts/code/results, not complete original data/model backup",
+  "standalone_saved_result_verification_recipe": "README-PHASE10-RESULTS.md",
+  "source_manifest_sha256": "ac7dc21d1b49910f1d1a18b4f4ff503dbbd70caed41b67ed485583030540ed92"
+}

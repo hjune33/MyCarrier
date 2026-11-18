@@ -1,0 +1,1404 @@
+[
+  {
+    "gallery_protocol": "locked_single",
+    "validation_fpir_target": 0.05,
+    "unknown_queries": 59,
+    "unknown_accepted": 2,
+    "micro_fpir": 0.03389830508474576,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.058823529411764705,
+    "macro_source_group_fpir": 0.058823529411764705,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C348",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  },
+  {
+    "gallery_protocol": "locked_single",
+    "validation_fpir_target": 0.1,
+    "unknown_queries": 59,
+    "unknown_accepted": 3,
+    "micro_fpir": 0.05084745762711865,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.07352941176470588,
+    "macro_source_group_fpir": 0.07352941176470588,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 1,
+        "fpir": 0.25
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 1,
+        "fpir": 0.25
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C239",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      },
+      {
+        "gallery_id": "C348",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  },
+  {
+    "gallery_protocol": "reduced_single",
+    "validation_fpir_target": 0.05,
+    "unknown_queries": 59,
+    "unknown_accepted": 2,
+    "micro_fpir": 0.03389830508474576,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.058823529411764705,
+    "macro_source_group_fpir": 0.058823529411764705,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C348",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  },
+  {
+    "gallery_protocol": "reduced_single",
+    "validation_fpir_target": 0.1,
+    "unknown_queries": 59,
+    "unknown_accepted": 3,
+    "micro_fpir": 0.05084745762711865,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.07352941176470588,
+    "macro_source_group_fpir": 0.07352941176470588,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 1,
+        "fpir": 0.25
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 1,
+        "fpir": 0.25
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C239",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      },
+      {
+        "gallery_id": "C348",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.3333333333333333
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  },
+  {
+    "gallery_protocol": "reduced_mean2",
+    "validation_fpir_target": 0.05,
+    "unknown_queries": 59,
+    "unknown_accepted": 2,
+    "micro_fpir": 0.03389830508474576,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.058823529411764705,
+    "macro_source_group_fpir": 0.058823529411764705,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C343",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  },
+  {
+    "gallery_protocol": "reduced_mean2",
+    "validation_fpir_target": 0.1,
+    "unknown_queries": 59,
+    "unknown_accepted": 2,
+    "micro_fpir": 0.03389830508474576,
+    "unknown_proxy_ids": 17,
+    "unknown_source_groups": 17,
+    "macro_proxy_id_fpir": 0.058823529411764705,
+    "macro_source_group_fpir": 0.058823529411764705,
+    "per_proxy_id": [
+      {
+        "source_label": "C210",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C211",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C228",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C236",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C240",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C241",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C262",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C287",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C293",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C306",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C323",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C342",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C355",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C472",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C489",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "source_label": "C504",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "source_label": "C505",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "per_source_group": [
+      {
+        "leakage_group": "v2-source:0b06d35e2b621be6361b",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:288a08a4b4d6d408160d",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:2a2a1fdc11593be01690",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:36e72ebd00297d09f47e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:3d584c88299d04e9300e",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:409b94c45394fae1c2a9",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:55642365077fc5bac6cc",
+        "queries": 2,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:82e1db920389954748bc",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:9e98d81e83e818a278a9",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:a87880d41958c3f5f154",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:d8e39c4af53c290128b6",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:dd98eaa9a5ac5ff60462",
+        "queries": 2,
+        "accepted": 1,
+        "fpir": 0.5
+      },
+      {
+        "leakage_group": "v2-source:e8388e892a6356f30e73",
+        "queries": 4,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:ee394e4b2e6a0c9d71a4",
+        "queries": 6,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f1e0794165617f4be914",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f41ea4b1abd6672527bf",
+        "queries": 3,
+        "accepted": 0,
+        "fpir": 0.0
+      },
+      {
+        "leakage_group": "v2-source:f95f0957248172735a00",
+        "queries": 5,
+        "accepted": 0,
+        "fpir": 0.0
+      }
+    ],
+    "accepted_gallery_concentration": [
+      {
+        "gallery_id": "C343",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      },
+      {
+        "gallery_id": "C509",
+        "unknown_accepted": 1,
+        "accepted_share": 0.5
+      }
+    ],
+    "scope": "locked proxy labels and declared source graph; not verified physical/source independence"
+  }
+]

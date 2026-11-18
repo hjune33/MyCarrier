@@ -1,0 +1,22 @@
+{
+  "schema": "phase10-execution-commands-v1",
+  "working_directory": "/Users/junu/MyCarrier",
+  "protocol_sha256": "d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a",
+  "commands_started": [
+    ".venv-phase7/bin/python scripts/phase10_evaluate.py prepare --output /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/sealed-v2",
+    ".venv-phase7/bin/python scripts/phase10_evaluate.py preflight --protocol /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/sealed-v2/evaluation-protocol.json --protocol-sha256 d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a --output /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/model-preflight-v1",
+    ".venv-phase7/bin/python scripts/phase10_evaluate.py infer --protocol /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/sealed-v2/evaluation-protocol.json --protocol-sha256 d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a --preflight /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/model-preflight-v1/model-restoration.json",
+    ".venv-phase7/bin/python scripts/phase10_evaluate.py analyze --protocol /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/sealed-v2/evaluation-protocol.json --protocol-sha256 d9a3379413bd5b17f3689cf6aa49ddb0422d0c63fdbe7d915de4900bd959f54a --output /Users/junu/MyCarrier/experiments/phase10-v2-test-2026-11-18/results-v1",
+    ".venv-phase7/bin/python experiments/phase10-v2-test-2026-11-18/summarize-results.py",
+    ".venv-phase7/bin/python -m pytest scripts/tests/test_phase10_protocol.py scripts/tests/test_phase10_ledger.py scripts/tests/test_phase10_results.py scripts/tests/test_phase10_evaluate.py scripts/tests/test_review_phase10_cases.py scripts/tests/test_verify_phase7_checkpoint.py dinov2-carrier-baseline/tests/test_image_training.py dinov2-carrier-baseline/tests/test_retrieval_metrics.py dinov2-carrier-baseline/tests/test_v2_data.py --junitxml=experiments/phase10-v2-test-2026-11-18/final-tests.xml -q",
+    ".venv-phase7/bin/python experiments/phase10-v2-test-2026-11-18/preserve-results.py"
+  ],
+  "notes": [
+    "prepare-v1 superseded before Test after concurrentevent regression fix; original preparation preserved",
+    "MPS commands use authorized local sandbox escalation; no paid compute",
+    "actual success/results must follow completion markers, not this command inventory",
+    "infer is consumed after claim: never rerun, even with changed output",
+    "analyze/recover-analysis only load persisted vectors, never infer missing rows"
+  ],
+  "saved_archive_recovery_verification_receipt": "archive-readback-saved-only-verification.json"
+}
