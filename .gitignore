@@ -103,3 +103,4 @@ experiments/phase8-local-2026-11-18/external-backup/*.json
 !experiments/phase8-local-2026-11-18/external-backup/all-selected-models-external-backup-verified.json
 !experiments/phase8-local-2026-11-18/external-backup/phase7-parts-index.json
 !experiments/phase8-local-2026-11-18/external-backup/phase8-parts-index.json
+experiments/phase8-local-2026-11-18/external-backup/helper-tests.xml

@@ -199,3 +199,5 @@ SHA `014d1d00cb71a4af6e97bc8343ad4227a63d97037df72b8446036349afeb3360`)도 함�
 현재 결과는 세 seed의 Validation 개발 비교다. 통계적 유의성·완전 수렴·독립 Test·실사용 품질 검증 완료를 주장하지 않는다.
 
 외부 백업 최종 확인: 두 ZIP의 13개 조각·인덱스2개를 원격 raw fetch로 다시 받았고, 각 SHA·재조립 ZIP SHA·CRC·내부461파일 SHA가 일치했다. 원격15파일의 사용자 소유·비공유 상태를 재확인했다. 선택9개 모델과 base의 외부 백업 완료이며, 전체 epoch 체크포인트·원본 데이터 전체 백업 완료로 확대하지 않는다. `model-preservation.json`의 외부false는 패키징 당시 로컬 snapshot이고 현재 상태는 [전체 외부 검증 영수증](../experiments/phase8-local-2026-11-18/external-backup/all-selected-models-external-backup-verified.json)을 따른다.
+
+GitHub 확인: payload `31d856fbf84b76cc6762705a6e010d2838506052`를 기존 비공개 Head-only 브랜치에 Push하고 원격 SHA 일치를 확인했다. main은 그대로다. [Push 영수증](../experiments/phase8-local-2026-11-18/git-push-verification.json)을 따른다.

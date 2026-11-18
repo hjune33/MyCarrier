@@ -1,0 +1,13 @@
+{
+  "repository": "wnsdn822/MyCarrier",
+  "branch": "codex/head-only-finetuning-20261105",
+  "payload_commit": "31d856fbf84b76cc6762705a6e010d2838506052",
+  "github_connector_branch_sha": "31d856fbf84b76cc6762705a6e010d2838506052",
+  "payload_push_verified": true,
+  "main_sha_unchanged": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "private_repository_and_admin_push_permissions_verified": true,
+  "raw_images_model_binaries_npz_zip_or_parts_uploaded_to_git": false,
+  "selected_models_external_drive_backup_verified": 9,
+  "followup_receipt_commit_only": true,
+  "verified_at_utc": "2026-11-18T07:30:16.673884+00:00"
+}
