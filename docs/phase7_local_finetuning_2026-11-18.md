@@ -150,3 +150,5 @@ MPS 학습을 별도로 다시 수행한 비트 동일성, 긴 학습의 CLI 자
 optimizer/RNG 함수 복원 테스트와 CLI resume는 구분한다. 이 결과를 검증된 물리적 ID·
 독립 인터넷 출처·공항 현장 성능 또는 사용자 실물5개 평가로 확대하지 않는다.
 새 Test는 별도 승인 없이 실행하거나 이번 결과로 수정하지 않는다.
+
+GitHub 후속 확인: payload `6fa47e4d736b60b1d9a978524842ef6bd9ae3355`를 기존 비공개 Head-only 브랜치에 Push하고 원격 SHA를 확인했다. main은 그대로다. 상세 복원 명세·Drive 영수증·로그68개는 로컬에 남겼고 코드·요약 증빙만 전송했다. [원격 확인 영수증](../experiments/phase7-local-2026-11-18/git-push-verification.json)을 따른다.
