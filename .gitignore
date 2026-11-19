@@ -39,3 +39,18 @@ ios/Flutter/Flutter.podspec
 # ===== 기타 =====
 .DS_Store
 *.log
+
+# 가상환경
+MyCarrier/modelenv/
+**/modelenv/
+MyCarrier/dinoenv/
+**/dinoenv/
+
+# 준우 모델 가중치 (용량 큼 - GitHub 제외)
+MyCarrier/carrier_model/weights/
+**/weights/
+
+# 테스트 이미지
+MyCarrier/a1.jpg
+MyCarrier/a2.jpg
+MyCarrier/b1.jpg

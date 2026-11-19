@@ -1,14 +1,15 @@
-# 클라우드 배포용 (Hugging Face Spaces / Docker)
-# torch는 CPU 버전으로 (용량·호환성)
---extra-index-url https://download.pytorch.org/whl/cpu
+# === 준우 파인튜닝 모델(CarrierEmbedder) 고정 버전 — 반드시 정확히 이 버전! ===
+# (패키지가 실행 시 버전을 검사해서, 다르면 에러를 냄)
+torch==2.8.0
+transformers==4.57.1
+numpy==2.3.5
+Pillow==12.3.0
+pillow-heif==1.8.1
+safetensors==0.8.0
 
+# === 백엔드 공통 ===
 fastapi
 uvicorn[standard]
 requests
-numpy<2
-opencv-python-headless
-pillow
-pillow-heif
 python-multipart
-torch
-torchvision
+opencv-python-headless

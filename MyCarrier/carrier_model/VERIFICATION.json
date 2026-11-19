@@ -1,0 +1,333 @@
+{
+  "schema": "mycarrier-standalone-equivalence-v1",
+  "status": "passed",
+  "phase11_mps_embeddings_equal": true,
+  "phase11_cpu_embeddings_equal": true,
+  "all_preprocessing_tensors_equal": true,
+  "path_and_PIL_equal": true,
+  "cases": 11,
+  "Train_photos": 7,
+  "synthetic_inputs": 4,
+  "embedder_sha256": "f9bffde88704a7f4127806059c7cba344bf154af85bc1efa947b750fd07e45bd",
+  "config_sha256": "d8a6862ccb8129eb325a98b79a41b1b4b0c642851f1754b1e7e76f5ccccc0f26",
+  "device_results": {
+    "cpu": {
+      "startup_ms": 757.7566243708134,
+      "cases": [
+        {
+          "name": "train-00.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000232242812
+        },
+        {
+          "name": "train-01.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.9999999709652984
+        },
+        {
+          "name": "train-02.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000407491088
+        },
+        {
+          "name": "train-03.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.000000021227974
+        },
+        {
+          "name": "train-04.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.000000033940447
+        },
+        {
+          "name": "train-05.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000337655381
+        },
+        {
+          "name": "train-06.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.000000053975439
+        },
+        {
+          "name": "synthetic-rgb.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.999999971988245
+        },
+        {
+          "name": "synthetic-alpha.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000004269827
+        },
+        {
+          "name": "synthetic-gray.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000060123209
+        },
+        {
+          "name": "synthetic-exif6.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000136019715
+        }
+      ],
+      "metadata": {
+        "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+        "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+        "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+        "backbone_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "backbone_config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "embedding_dimension": 128,
+        "device": "cpu",
+        "dtype": "float32",
+        "attention_implementation": "eager",
+        "preprocessing": {
+          "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+          "resize_short_edge": 256,
+          "resize_rounding": "python_round",
+          "resample": "PIL_BICUBIC",
+          "center_crop": [
+            224,
+            224
+          ],
+          "input_mode": "RGB",
+          "scale": "divide_by_255",
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "augmentation": false
+        },
+        "runtime_versions": {
+          "torch": "2.8.0",
+          "transformers": "4.57.1",
+          "numpy": "2.3.5",
+          "Pillow": "12.3.0",
+          "pillow-heif": "1.8.1",
+          "safetensors": "0.8.0"
+        },
+        "scope": "embedding_only_no_probability_or_threshold",
+        "network_downloads": false,
+        "automatic_device_failure_fallback": false
+      },
+      "integrity_after": {
+        "model_state_unchanged": true,
+        "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+        "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+        "local_artifacts_verified": true
+      }
+    },
+    "mps": {
+      "startup_ms": 781.6660832613707,
+      "cases": [
+        {
+          "name": "train-00.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000261077573
+        },
+        {
+          "name": "train-01.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.9999999919116908
+        },
+        {
+          "name": "train-02.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000070259838
+        },
+        {
+          "name": "train-03.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.9999999809123808
+        },
+        {
+          "name": "train-04.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000525272148
+        },
+        {
+          "name": "train-05.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.999999980331073
+        },
+        {
+          "name": "train-06.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000435247107
+        },
+        {
+          "name": "synthetic-rgb.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000225706405
+        },
+        {
+          "name": "synthetic-alpha.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 0.9999999881472188
+        },
+        {
+          "name": "synthetic-gray.png",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000166451048
+        },
+        {
+          "name": "synthetic-exif6.jpg",
+          "bitwise_equal_to_phase11": true,
+          "max_absolute_difference": 0.0,
+          "path_and_PIL_equal": true,
+          "preprocessing_tensor_equal": true,
+          "l2_norm": 1.0000000544833112
+        }
+      ],
+      "metadata": {
+        "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+        "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+        "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+        "backbone_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+        "backbone_config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+        "embedding_dimension": 128,
+        "device": "mps",
+        "dtype": "float32",
+        "attention_implementation": "eager",
+        "preprocessing": {
+          "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+          "resize_short_edge": 256,
+          "resize_rounding": "python_round",
+          "resample": "PIL_BICUBIC",
+          "center_crop": [
+            224,
+            224
+          ],
+          "input_mode": "RGB",
+          "scale": "divide_by_255",
+          "mean": [
+            0.485,
+            0.456,
+            0.406
+          ],
+          "std": [
+            0.229,
+            0.224,
+            0.225
+          ],
+          "augmentation": false
+        },
+        "runtime_versions": {
+          "torch": "2.8.0",
+          "transformers": "4.57.1",
+          "numpy": "2.3.5",
+          "Pillow": "12.3.0",
+          "pillow-heif": "1.8.1",
+          "safetensors": "0.8.0"
+        },
+        "scope": "embedding_only_no_probability_or_threshold",
+        "network_downloads": false,
+        "automatic_device_failure_fallback": false
+      },
+      "integrity_after": {
+        "model_state_unchanged": true,
+        "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+        "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+        "local_artifacts_verified": true
+      }
+    }
+  },
+  "cross_device_max_absolute_difference": 1.6391277313232422e-06,
+  "cuda": {
+    "available": false,
+    "torch_cuda_build": null,
+    "actually_executed": false,
+    "unavailable_device_error": "Requested CUDA device is unavailable"
+  },
+  "actual_device_for_auto": "mps",
+  "network_connections_blocked": true,
+  "fresh_process_isolated": true,
+  "test_or_physical_evaluation_inputs": 0,
+  "training_or_threshold_tuning": false,
+  "fresh_environment": {
+    "fresh_venv": true,
+    "python_version": "3.12.14",
+    "architecture": "arm64",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "include_system_site_packages": false,
+    "external_site_packages": false,
+    "external_pth_paths": false,
+    "versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "numpy": "2.3.5",
+      "Pillow": "12.3.0",
+      "pillow-heif": "1.8.1",
+      "safetensors": "0.8.0"
+    }
+  },
+  "scope": "Standalone inference equivalence only; Train7 + generated4; no independent recognition accuracy claim"
+}

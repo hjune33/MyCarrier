@@ -1,0 +1,56 @@
+{
+  "schema_version": "mycarrier-carrier-embedder-v1",
+  "embedding_dimension": 128,
+  "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "backbone_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "backbone_config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+  "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+  "preprocessing": {
+    "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+    "resize_short_edge": 256,
+    "resize_rounding": "python_round",
+    "resample": "PIL_BICUBIC",
+    "center_crop": [
+      224,
+      224
+    ],
+    "input_mode": "RGB",
+    "scale": "divide_by_255",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "augmentation": false
+  },
+  "runtime_versions": {
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "pillow-heif": "1.8.1",
+    "safetensors": "0.8.0"
+  },
+  "model": {
+    "family": "last2",
+    "seed": 42,
+    "epoch": 3,
+    "backbone_id": "facebook/dinov2-base",
+    "backbone_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "head": {
+      "architecture": "linear",
+      "input_dim": 768,
+      "output_dim": 128
+    }
+  },
+  "dtype": "float32",
+  "attention_implementation": "eager",
+  "weights_location": "weights",
+  "training_or_threshold_tuning": false,
+  "scope": "standalone embedding only; no probability or service threshold"
+}

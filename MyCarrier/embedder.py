@@ -1,49 +1,38 @@
 """
-embedder.py — 이미지 → 특징 벡터 (ResNet18, 백엔드용)
-  · torchvision ResNet18, fc=Identity → 512차원
-  · base(아나콘다) 환경에서 가볍고 빠르게 동작
-  · DINOv2 검증은 embedder_dino.py / test_dino.py 로 따로 진행
+embedder.py — 백엔드용 임베더 (준우 파인튜닝 모델 래퍼)
 
-백엔드(main.py)가 import 하는 건 이 파일이다.
+준우가 준 독립 패키지(CarrierEmbedder, DINOv2 Last2, 128차원)를 그대로 사용.
+  · 기존 백엔드 인터페이스 유지: embed(img_bgr) → 128차원 L2정규화 float32 numpy
+  · main.py / register.py 는 전혀 수정 안 해도 됨 ("from embedder import embed" 그대로)
+
+전제:
+  · 준우 패키지 폴더를 MyCarrier/carrier_model/ 로 넣어둔다
+    (그 안에 embedder.py, config.json, weights/ 가 그대로 있어야 함)
+  · carrier_model/ 안에 빈 __init__.py 가 있어야 패키지로 import 됨
+  · 환경 버전이 패키지 요구 버전과 정확히 일치해야 함 (requirements.txt 참고)
 """
+import os
 import numpy as np
 
-_model = None
-_tf = None
+_embedder = None
+# 장치: 서버/클라우드는 "cpu" 권장. 맥에서 빠르게 하려면 "auto"(→mps) 가능.
+EMBED_DEVICE = os.environ.get("EMBED_DEVICE", "cpu")
 
 
 def _load():
-    global _model, _tf
-    if _model is not None:
+    global _embedder
+    if _embedder is not None:
         return
-    import torch
-    import torchvision
-    from torchvision import transforms
-    torch.set_num_threads(1)
-    m = torchvision.models.resnet18(
-        weights=torchvision.models.ResNet18_Weights.DEFAULT
-    )
-    m.fc = torch.nn.Identity()   # 분류층 제거 → 512차원 특징 벡터
-    m.eval()
-    _model = m
-    _tf = transforms.Compose([
-        transforms.ToPILImage(),
-        transforms.Resize((224, 224)),
-        transforms.ToTensor(),
-        transforms.Normalize([0.485, 0.456, 0.406],
-                             [0.229, 0.224, 0.225]),
-    ])
+    from carrier_model.embedder import CarrierEmbedder
+    _embedder = CarrierEmbedder(device=EMBED_DEVICE)
 
 
 def embed(img_bgr):
-    """BGR 이미지(numpy, HxWx3) → L2 정규화된 벡터(numpy float32, 512차원)"""
-    import torch
+    """cv2 BGR 이미지(numpy HxWx3) → 128차원 L2정규화 벡터(numpy float32)"""
     import cv2
+    from PIL import Image
     _load()
-    img = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
-    x = _tf(img).unsqueeze(0)
-    with torch.no_grad():
-        vec = _model(x)[0]
-    vec = vec.cpu().numpy().astype(np.float32)
-    norm = np.linalg.norm(vec)
-    return vec / norm if norm > 0 else vec
+    rgb = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
+    pil = Image.fromarray(rgb)                 # 준우 임베더는 PIL 입력을 받음
+    vec = _embedder.embed(pil)                 # 이미 L2 정규화된 128차원
+    return np.asarray(vec, dtype=np.float32)
