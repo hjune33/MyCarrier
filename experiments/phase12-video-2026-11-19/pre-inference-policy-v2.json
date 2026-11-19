@@ -1,0 +1,69 @@
+{
+  "schema": "phase12-pre-inference-policy-v2",
+  "scope": "same-video exploratory functionality; no independent accuracy claim",
+  "source_file_names": [
+    "IMG_4182.mov",
+    "IMG_4183.mov",
+    "IMG_4366.mov",
+    "IMG_4367.mov"
+  ],
+  "detector": {
+    "name": "YOLO11n",
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "class_id": 28,
+    "class_name": "suitcase",
+    "sample_fps": 5,
+    "imgsz": 960,
+    "conf": 0.25,
+    "tracker": "class-aware IoU + Hungarian",
+    "iou_threshold": 0.3,
+    "max_missed": 5
+  },
+  "temporal_protocol": {
+    "schema": "phase12-temporal-selection-v2",
+    "registration_gap_seconds": 0.5,
+    "query_gap_seconds": 1.0,
+    "near_hash_distance": 4,
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "thresholds": {
+      "fpir5": 0.7254211227258719,
+      "fpir10": 0.7070059653125683
+    },
+    "hash_near_rule": "pHash64 OR dHash64 Hamming distance <= limit; conservative heuristic, not physical identity",
+    "query_time_rule": "timestamp >= registration_end_seconds + query_gap_seconds",
+    "timing_scope": "same_video_temporal_proxy_not_independent_capture",
+    "selection_uses_model_scores": false,
+    "threshold_tuning_allowed": false,
+    "label_scope": "same_video_observed_object_continuity_proxy",
+    "independent_physical_identity_verified": false
+  },
+  "selection": "Visually verified object passages; earliest distinct eligible registration pair. Query >=1s after registration cutoff; no reg/Query exact or near duplicate. Track IDs never define truth.",
+  "visual_review_required_before_Last2_scores": true,
+  "reviewer_kind": "assistant_visual_review",
+  "single_multi_comparison": "Common reviewed windows/endpoints; single uses latest frame, multi mean uses two or three distinct crops separated by>=0.5s. No reg crop or near-duplicate reg crop in Query.",
+  "multi_max_frames": 3,
+  "multi_min_frames": 2,
+  "query_window_max_seconds": 2.0,
+  "query_sample_gap_seconds": 0.5,
+  "thresholds": {
+    "fpir5": 0.7254211227258719,
+    "fpir10": 0.7070059653125683
+  },
+  "primary_operating_point": "fpir5",
+  "model_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "weights_training_threshold_changes_allowed": false,
+  "Phase5_or_Phase10_Test_allowed": false,
+  "API_UI_or_existing_training_code_changes_allowed": false,
+  "paid_GPU_allowed": false,
+  "render_output": "silent H264 portrait <=720x1280, processed-frame5fps, timing note for VFR",
+  "code_sha256": {
+    "video_reid/detection.py": "f5d60b6871836e2f2f14641bd97fcfc9aaeb683fcc99b259060e24a562d102ea",
+    "video_reid/protocol.py": "3a57197576572e369129884fcd840167e25439876a13e5819fa4b6c5deab0d5e"
+  },
+  "previous_policy_sha256": "3976c35fe7f4268788a4b1ed4e68a521fa92984ad85d0dca0f58a483aea21284",
+  "amendment_before_Last2_inference": {
+    "previous_min_query_gap_seconds": 3.0,
+    "new_min_query_gap_seconds": 1.0,
+    "reason": "Actual four videos show3-5s individual object passages, and full-body registration/query with3s separation is unavailable. Preserve >=1s (~30sourceframes), >=.5s registration and strict raw/pixel/pHash/dHash near-duplicate exclusions. No Last2 score has been observed and no model/acceptance threshold changes."
+  }
+}

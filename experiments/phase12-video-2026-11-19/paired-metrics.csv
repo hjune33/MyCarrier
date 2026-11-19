@@ -1,0 +1,5 @@
+operating_point,method,f1,fn,fnir,fp,fpir,known_misidentified,known_rejected,known_windows,mAP,query_windows,tn,top1,tp,unknown_accepted,unknown_windows
+fpir10,single,1.0,0,0.0,0,0.0,0,0,3,1.0,20,17,1.0,3,0,17
+fpir10,mean2,1.0,0,0.0,0,0.0,0,0,3,1.0,20,17,1.0,3,0,17
+fpir5,single,1.0,0,0.0,0,0.0,0,0,3,1.0,20,17,1.0,3,0,17
+fpir5,mean2,1.0,0,0.0,0,0.0,0,0,3,1.0,20,17,1.0,3,0,17

@@ -115,3 +115,12 @@
 - 서버 검색 ID와 모델/Gallery revision으로 알림 권장만 판단한다. 모델·Gallery 변경 후 과거 판단을 재사용하지 않는다. `push_sent=false`를 유지한다. 실제 푸시/영상 통합은 별도 단계다.
 - 알려진 평가 자료 raw/pixel 보호는 metadata-only pinned 목록으로 수행한다. 변형된 사진·미매핑 실물3개까지 자동 보호가 입증된 것으로 확대하지 않는다. 기능 실측은 명시된 Train 사진에만 수행하며 독립 정확도와 구분한다.
 - 로컬 DB·사진·썸네일·prototype 원문·모델은 Git 밖 `service-data` 등에 보존한다. 작은 영수증은 사진/embedding을 제거해 Git에 기록한다. 프로세스 재시작 복원과 외부 백업은 구분한다. 상세 결과·재개는 `docs/phase11_carrier_service_2026-11-18.md`를 먼저 읽는다.
+
+
+## Phase 12 영상 예비 기능 연속성 — 2026-11-19
+
+- 사용자승인으로영상4개를로컬MPS에서탐지·기하추적·두관찰물체의2장등록·고정Last2검색까지실제실행했다. 최신Git요약은docs/phase12_video_reid_summary_2026-11-19.md와aggregate-public-results.json이다. 상세영상/JSON/시각증거는로컬carrier-runs/phase12-video-2026-11-19및실험폴더에보존한다.
+- API/UI·기존학습코드·Last2seed42epoch3가중치/전처리/Score-onlythreshold·v2Lock유지,새학습/보호Test추론/유료GPU/실제push0이다. 원래3초gap을Last2점수전1초로봉인했고v1을보존했다. 최소30원본frame/근접중복차단은독립세션증거가아니다.
+- TrackID는시각정답이아니다. assistant의연속영상시각proxy와현장사람의실물정답을구분한다. 사전공통20창과사후28수락오류사건을분리한다. 공통비교판정개선0,사후19→14는14multiN/A때문에오탐감소로비교금지다. 새multi수락9중1개는다른물체혼합이다.
+- 후속검토는저장벡터/JSON/원본SHA에서재개하고추론/threshold튜닝으로대체하지않는다. raw track_failures의메타필드와실제cohort소속차이는기존검산한계를따른다. 전체추적정답/모든창시각검토/공항성능은미검증이다.
+- 비공개영상파생상세프레임/크롭기록GitHub전송은자동승인검토에서거절됐다. 브랜치에는일반코드와집계만참조하고로컬상세자료를인코딩/우회전송하지않는다. 초기일부비참조Git객체와최종브랜치내용은구분한다. 영상/사진/가중치/NPZ는Git제외,새외부영상백업완료주장없다.

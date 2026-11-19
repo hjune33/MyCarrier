@@ -1,0 +1,16 @@
+# Phase 12 local video experiment; separate venv, no training or paid compute.
+# Preserve the fixed Last2 Re-ID runtime.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+numpy==2.3.5
+Pillow==12.3.0
+pillow-heif==1.8.1
+safetensors==0.8.0
+# Official PyPI compatibility metadata checked on 2026-11-19.
+# YOLO11n pretrained COCO detection; no detector fine-tuning.
+ultralytics==8.4.215
+opencv-python==5.1.0.95
+scipy==1.18.1
+# Synthetic pipeline/guardrail validation in the isolated environment.
+pytest==9.2.0

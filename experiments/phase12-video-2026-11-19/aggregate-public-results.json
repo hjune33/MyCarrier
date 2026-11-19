@@ -1,0 +1,207 @@
+{
+  "schema": "phase12-aggregate-results-for-GitHub-v1",
+  "scope": "same-video preliminary functionality, no independent airport accuracy claim",
+  "privacy_scope": "aggregate metrics and generic source only; no per-frame visual review/crop annotations/video frames/embeddings",
+  "source_videos_count": 4,
+  "source_decoded_frames": 10461,
+  "processed_at_5fps_frames": 1746,
+  "detections": 746,
+  "track_segments_not_physical_identities": 125,
+  "registered_observed_objects": 2,
+  "registration_photos_per_object": 2,
+  "last2_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "thresholds": {
+    "fpir5": 0.7254211227258719,
+    "fpir10": 0.7070059653125683
+  },
+  "protocol_amendment_before_Last2_scores": {
+    "initial_query_gap_seconds": 3.0,
+    "final_query_gap_seconds": 1.0,
+    "reason": "individual passages too short for initial full-body timing; old policy preserved, no score/threshold tuning"
+  },
+  "gallery_query_duplicate_count": 0,
+  "minimum_same_video_query_source_frame_gap": 30,
+  "last2_inference_calls": 481,
+  "eligible_query_crops": 477,
+  "mean2_windows": 298,
+  "fixed_paired_cohort": {
+    "known_windows": 3,
+    "known_observed_objects": 2,
+    "unknown_windows": 17,
+    "unknown_visual_keys": 9,
+    "fully_reviewed_both_members_windows": 12,
+    "prior_member_unreviewed_unknown_windows": 8
+  },
+  "fixed_paired_metrics": [
+    {
+      "operating_point": "fpir10",
+      "method": "single",
+      "f1": 1.0,
+      "fn": 0,
+      "fnir": 0.0,
+      "fp": 0,
+      "fpir": 0.0,
+      "known_misidentified": 0,
+      "known_rejected": 0,
+      "known_windows": 3,
+      "mAP": 1.0,
+      "query_windows": 20,
+      "tn": 17,
+      "top1": 1.0,
+      "tp": 3,
+      "unknown_accepted": 0,
+      "unknown_windows": 17
+    },
+    {
+      "operating_point": "fpir10",
+      "method": "mean2",
+      "f1": 1.0,
+      "fn": 0,
+      "fnir": 0.0,
+      "fp": 0,
+      "fpir": 0.0,
+      "known_misidentified": 0,
+      "known_rejected": 0,
+      "known_windows": 3,
+      "mAP": 1.0,
+      "query_windows": 20,
+      "tn": 17,
+      "top1": 1.0,
+      "tp": 3,
+      "unknown_accepted": 0,
+      "unknown_windows": 17
+    },
+    {
+      "operating_point": "fpir5",
+      "method": "single",
+      "f1": 1.0,
+      "fn": 0,
+      "fnir": 0.0,
+      "fp": 0,
+      "fpir": 0.0,
+      "known_misidentified": 0,
+      "known_rejected": 0,
+      "known_windows": 3,
+      "mAP": 1.0,
+      "query_windows": 20,
+      "tn": 17,
+      "top1": 1.0,
+      "tp": 3,
+      "unknown_accepted": 0,
+      "unknown_windows": 17
+    },
+    {
+      "operating_point": "fpir5",
+      "method": "mean2",
+      "f1": 1.0,
+      "fn": 0,
+      "fnir": 0.0,
+      "fp": 0,
+      "fpir": 0.0,
+      "known_misidentified": 0,
+      "known_rejected": 0,
+      "known_windows": 3,
+      "mAP": 1.0,
+      "query_windows": 20,
+      "tn": 17,
+      "top1": 1.0,
+      "tp": 3,
+      "unknown_accepted": 0,
+      "unknown_windows": 17
+    }
+  ],
+  "fixed_paired_decision_changes": {
+    "known_rescued": 0,
+    "known_lost": 0,
+    "unknown_false_accept_rescued": 0,
+    "new_unknown_false_accept": 0
+  },
+  "posthoc_fpir5_acceptance_incidents": {
+    "single_accepted": 19,
+    "multi_accepted": 14,
+    "both_accepted": 5,
+    "single_only_union_members": 14,
+    "multi_only_union_members": 9,
+    "union_selected_acceptance_incidents": 28,
+    "single_accepted_multi_unavailable": 14,
+    "single_accepted_multi_available_rejected": 0
+  },
+  "posthoc_visual_findings": {
+    "all_union_acceptances_visually_different_from_gallery": 28,
+    "multi_only_new_acceptances": 9,
+    "mixed_object_multi_window": 1,
+    "same_dominant_unknown_multi_only_windows": 8
+  },
+  "posthoc_is_score_selected_not_an_accuracy_denominator": true,
+  "raw19_to14_is_not_comparable_because14_multi_unavailable": true,
+  "detection_call_timing_ms": {
+    "median": 20.300020929425955,
+    "p95": 38.59158302657306
+  },
+  "detection_total_wall_seconds": 59.15245212521404,
+  "crop_total_wall_seconds": 28.355924792587757,
+  "reid_timing": {
+    "image_inference_median_ms": 21.044417284429073,
+    "image_inference_p95_ms": 24.968208745121956,
+    "image_total_median_ms": 43.24949998408556,
+    "image_total_p95_ms": 48.67724981158972,
+    "image_total_scope": "existing embedder call: queue/preprocess/inference/resource checks; excludes PNG decode/fingerprints, ranking and aggregation",
+    "model_load_seconds": 4.985851749777794,
+    "preflight_seconds": 3.985243124887347,
+    "wall_seconds": 33.995834749192
+  },
+  "reid_resource_peaks": {
+    "mps_current_bytes": 348104192,
+    "mps_driver_bytes": 388366336,
+    "mps_recommended_bytes": 26800603136,
+    "process_peak_rss_bytes": 1058979840,
+    "swap_bytes": 7153584701,
+    "swap_growth_bytes": 0
+  },
+  "rendered_videos": 4,
+  "render_format": "silent H264/yuv420p/720x1280/5fps",
+  "saved_result_render_only_after_label_layout_fix": true,
+  "additional_model_calls_for_audit_and_rerender": 0,
+  "tests": {
+    "passed": 197,
+    "failed": 0,
+    "skipped": 0
+  },
+  "independent_saved_vector_verification": {
+    "embedding_shape": [
+      481,
+      128
+    ],
+    "recomputed_decisions": 1550,
+    "cosine_max_absolute_error": 2.220446049250313e-16,
+    "sealed_selection_matches": true,
+    "model_state_before_after_identical": true
+  },
+  "preservation": {
+    "baseline_files": 794,
+    "exact_SHA_files": 792,
+    "append_only_documents": 2,
+    "protected_artifacts": 10,
+    "app_unchanged_and_clean": true,
+    "prior_package_work_preserved": true
+  },
+  "existing_API_UI_training_code_weights_thresholds_lock_changed": false,
+  "training_or_protected_Test_inference_or_paid_GPU_used": false,
+  "raw_model_video_crop_embedding_files_in_Git": false,
+  "limits": [
+    "assistant visual continuity proxy, not external physical-ID ground truth",
+    "no complete detection/track ground truth; no recall/IDF1 overall rate",
+    "known objects from short same-video passages; supplemental unknown clips have no absolute capture chronology claim",
+    "not all multi windows have both constituent objects visually reviewed",
+    "fixed small-cohort same decisions; no demonstrated false-accept improvement",
+    "posthoc errors include partial crops and track-switch object mixing",
+    "not a real-time end-to-end service benchmark",
+    "no service push/API/UI extension or new external video backup"
+  ],
+  "next": [
+    "Improve and independently evaluate ROI quality and track identity continuity under a new preregistered protocol",
+    "Prepare different-session enrollment/query videos and diverse unknown carriers with human physical-ID annotation before service integration"
+  ]
+}

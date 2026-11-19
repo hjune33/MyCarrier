@@ -705,3 +705,16 @@ modelSHA `97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973`,mode
 Phase11 보존 확인: 기존2,208파일 중2,205개exactSHA일치,허용문서3개원래본문prefix보존,모델/base/v2Lock/Phase5·10guard등보호10SHA일치다. 앱기존원본11파일과이력을유지하고legacy3코드바이트동일을확인했다. 최종코드·영수증manifestSHA `860220ebdeaac8a88b20be6c14ad657b8455c5f252395ba302515532c75c0209`,앱payloadcommit `4a8742023c8ee4d5a1f78d8e257acbdb43dac557`이다. 마지막고정모델재시작에서도Gallery4/등록2개·두Query cosine오차0·서버검색ID기반알림판단을확인했다. 최종코드와측정receipt는manifest로연결하며사진/벡터원문은포함하지않는다.
 
 Phase11 GitHub 반영 확인: 연구payload `e8caa39133ac8ddadd79b46dca71d66d320cd15b`(28파일349,131bytes),앱payload `4a8742023c8ee4d5a1f78d8e257acbdb43dac557`(12파일)을각비공개브랜치에Push하고실제branch SHA와commit이참조한tree SHA의로컬/원격일치를확인했다. 연구main `d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4`,앱main `71b5cf1fe04af1a483339e57b42ef35b416b7ed2`는불변이다. 앱[Draft PR #1](https://github.com/hjune33/MyCarrier/pull/1)을생성했고병합/배포는하지않았다. 모델/사진/DB/임베딩원문/인증정보업로드0이다. publication-verified.json이원격검증영수증이며후속영수증커밋은구현/측정조건을변경하지않는다.
+
+
+## 2026-11-19 — Phase 12 영상 Re-ID 예비 기능 실제 실행
+
+지정Drive영상4개를로컬MacStudio MPS에서YOLO11n suitcase탐지→IoU/Hungarian추적→관찰물체2개각2장등록→고정Last2후속검색으로실행했다. 10,461원본frame순차디코딩/5fps1,746처리frame/746box/125Track구간이며Track수는실물수나정답이아니다. API/UI·기존학습코드·모델/전처리/threshold·v2Lock불변,새학습/두보호Test추론/유료GPU/실제push0이다.
+
+Last2seed42epoch3 SHA97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973,고정Score-only fpir5/10=0.7254211227258719/0.7070059653125683을사용했다. 초기3초gap으로충분한관찰뷰가없어Last2점수전1초/최소30원본frame으로봉인,raw/pixel/pHash/dHash등록Query중복0을검증했고v1도보존했다. 짧은동일영상통과실험이며독립촬영/공항정확도가아니다. TrackID대신연속영상의외형을assistant가검토한시각proxy정답을사용했다.
+
+481모델호출/477Query/mean2창298개에서사전공통20창(K3/U17,2Known/9Unknown시각key)을비교했다. 두방법·두운영점모두Top1=3/3,mAP1,F1=1,FPIR0/17,FNIR0/3으로판정개선0이다. 별도사후fpir5수락시각검토는single19/multi14/합집합28오수락사건이다. single19중14는multi창N/A로19→14를개선으로세지않는다. 공통수락5유지/새multi수락9중1개는다른물체평균이었다. 새정확도분모/실물수로계산하거나사전cohort·threshold를바꾸지않았다.
+
+탐지median20.30/p9538.59ms,Last2forward21.04/24.97ms,embedder43.25/48.68ms다. 탐지wall59.15초/crop28.36초/ReID34.00초,Last2 peakRSS0.986GiB/MPSdriver0.362GiB/swap증가0이다. 실시간서비스전체측정이아니다. 최종자동테스트197통과,저장벡터만1550판정재검산cosine오차최대2.22e-16/모델상태전후동일이다. 기존792SHA+문서2개prefix/보호10SHA/앱clean·기존패키지미커밋보존을확인했다.
+
+[GitHub용요약](docs/phase12_video_reid_summary_2026-11-19.md)·[집계JSON](experiments/phase12-video-2026-11-19/aggregate-public-results.json)·[최종테스트](experiments/phase12-video-2026-11-19/final-tests.xml). 상세영상·전체JSON·시각증거·상세보고서는로컬에보존한다. 비공개영상프레임/크롭별상세기록전송은자동승인검토거절로GitHub브랜치에참조하지않고일반코드/집계만반영한다. 초기일부비참조Git객체는최종브랜치내용과구분해publication영수증에기록한다. 다음은ROI/추적ID전환/부분뷰를새사전프로토콜에서검증하고다른촬영세션·사람실물정답·미등록다양성을준비하는것이다.
