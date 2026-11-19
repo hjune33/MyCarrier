@@ -231,3 +231,8 @@ uploads/
 *.safetensors
 *.npz
 .env.*
+
+# 영상 파트 (video/): 모델 가중치·영상·결과물은 Git 에 넣지 않음
+*.pt
+*.mp4
+video_results/
