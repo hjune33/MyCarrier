@@ -718,3 +718,6 @@ Last2seed42epoch3 SHA97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988
 탐지median20.30/p9538.59ms,Last2forward21.04/24.97ms,embedder43.25/48.68ms다. 탐지wall59.15초/crop28.36초/ReID34.00초,Last2 peakRSS0.986GiB/MPSdriver0.362GiB/swap증가0이다. 실시간서비스전체측정이아니다. 최종자동테스트197통과,저장벡터만1550판정재검산cosine오차최대2.22e-16/모델상태전후동일이다. 기존792SHA+문서2개prefix/보호10SHA/앱clean·기존패키지미커밋보존을확인했다.
 
 [GitHub용요약](docs/phase12_video_reid_summary_2026-11-19.md)·[집계JSON](experiments/phase12-video-2026-11-19/aggregate-public-results.json)·[최종테스트](experiments/phase12-video-2026-11-19/final-tests.xml). 상세영상·전체JSON·시각증거·상세보고서는로컬에보존한다. 비공개영상프레임/크롭별상세기록전송은자동승인검토거절로GitHub브랜치에참조하지않고일반코드/집계만반영한다. 초기일부비참조Git객체는최종브랜치내용과구분해publication영수증에기록한다. 다음은ROI/추적ID전환/부분뷰를새사전프로토콜에서검증하고다른촬영세션·사람실물정답·미등록다양성을준비하는것이다.
+
+
+Phase12 GitHub 집계 반영 확인: private codex/phase12-video-pilot에21파일405,326bytes, payload a98e326b05bcb265cfba8a22df7661719bc51cdf/tree63d9ff1f0fdea30ca428f466fcd1faa22d9fac23를생성하고모든blobSHA/원격집계JSON실제바이트일치를확인했다. [Draft PR #3](https://github.com/wnsdn822/MyCarrier/pull/3),main과기존연구브랜치불변이다. 자동승인검토가비공개프레임/크롭상세기록전송을거절해브랜치에는일반코드/집계만참조했다. 거절전초기15개비참조metadata객체가생성된사실은최종브랜치내용과구분하며삭제됐다고주장하지않는다. publication-verified.json을따른다. 후속영수증커밋은실험조건을바꾸지않는다.

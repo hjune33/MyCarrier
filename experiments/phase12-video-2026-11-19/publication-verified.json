@@ -1,0 +1,142 @@
+{
+  "schema": "phase12-GitHub-publication-verification-v1",
+  "verified_payload_commit": "a98e326b05bcb265cfba8a22df7661719bc51cdf",
+  "repository": "wnsdn822/MyCarrier",
+  "visibility": "private",
+  "branch": "codex/phase12-video-pilot",
+  "base_branch": "codex/head-only-finetuning-20261105",
+  "base_branch_unchanged_sha": "53186124149eb01df7df194d581da5628caee598",
+  "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "prepared_index_tree_sha1": "63d9ff1f0fdea30ca428f466fcd1faa22d9fac23",
+  "remote_tree_sha1": "63d9ff1f0fdea30ca428f466fcd1faa22d9fac23",
+  "payload_file_count": 21,
+  "payload_bytes": 405326,
+  "all_payload_blob_sha1_matches": true,
+  "aggregate_JSON_remote_readback_byte_identical": true,
+  "pr_url": "https://github.com/wnsdn822/MyCarrier/pull/3",
+  "pr_draft": true,
+  "merged_or_deployed": false,
+  "publication_scope": "generic source, synthetic tests, aggregate metrics and experiment limitations",
+  "detailed_private_video_frame_crop_visual_records_referenced_in_final_branch": false,
+  "raw_images_videos_models_crops_embeddings_uploaded": false,
+  "auto_review_rejected_detailed_visual_metadata_transfer": true,
+  "rejection_reason_summary": "Generic request to update GitHub was considered insufficient authorization for the complete detailed private-video frame/crop visual-review payload.",
+  "safer_aggregate_scope_published": true,
+  "prior_unreferenced_metadata_blob_objects_created": 15,
+  "prior_objects_not_claimed_deleted": true,
+  "prior_detailed_attempt_index_record_local_only": "carrier-runs/phase12-video-2026-11-19/publication-attempt-local.json",
+  "prior_objects_do_not_mean_final_branch_contains_their_contents": true,
+  "api_ui_app_code_unchanged": true,
+  "app_head_unchanged": "4a8742023c8ee4d5a1f78d8e257acbdb43dac557",
+  "tests_passed": 197,
+  "additional_model_inference_for_publication": 0,
+  "follow_up_receipt_commit_changes_experiment_conditions": false,
+  "local_git_note": "GitHub CLI/git credentials are unavailable; connected GitHub tools created remote commits. Local prepared index tree matches the payload tree. Exact remote raw commit object was not restored locally; existing files and staged changes remain intact.",
+  "payload_files": [
+    {
+      "path": "AGENTS.md",
+      "blob_sha1": "5ed10638abb0d83218afd18a849de2bad4980325",
+      "bytes": 26641
+    },
+    {
+      "path": "docs/phase12_video_reid_summary_2026-11-19.md",
+      "blob_sha1": "146c834005ac3bb77a4028190f42d60cdebe5b60",
+      "bytes": 5181
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/aggregate-public-results.json",
+      "blob_sha1": "faa4c35523cca9edb2e919f3e9dbbfdeb562fc18",
+      "bytes": 6863
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/final-tests.xml",
+      "blob_sha1": "b5b76797af5dca0710742231995a79df6d2274e5",
+      "bytes": 27104
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/paired-metrics.csv",
+      "blob_sha1": "07e433f09d6300a2b0a2264af6b8431063e4d669",
+      "bytes": 377
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/pre-inference-policy-v2.json",
+      "blob_sha1": "49fe055dfc1ef7b6d129be7bb600e8077d602f54",
+      "bytes": 3299
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/pre-inference-policy.json",
+      "blob_sha1": "0150b5e2f76ed4e9531534e72ed5532b88efa3d4",
+      "bytes": 2734
+    },
+    {
+      "path": "experiments/phase12-video-2026-11-19/video-processing.csv",
+      "blob_sha1": "a36ce7ca3af122563260f9561f32bd66efbf99a1",
+      "bytes": 607
+    },
+    {
+      "path": "projects.md",
+      "blob_sha1": "fb6a64d232fd85c4354268bf16ff78bb2484c8be",
+      "bytes": 133312
+    },
+    {
+      "path": "scripts/download_phase12_sources.py",
+      "blob_sha1": "17aca534572a6913cc60902e4e47840a8c5ec732",
+      "bytes": 2705
+    },
+    {
+      "path": "video_reid/crops.py",
+      "blob_sha1": "ff7de0d8121c5d94d03807977e52ea7f6e8f374e",
+      "bytes": 16348
+    },
+    {
+      "path": "video_reid/detection.py",
+      "blob_sha1": "bdc35892a66386f0887e829fc3c0eae55bd35c08",
+      "bytes": 25252
+    },
+    {
+      "path": "video_reid/protocol.py",
+      "blob_sha1": "581fbac583a8d441da3df1eaafc925683ffa9029",
+      "bytes": 23175
+    },
+    {
+      "path": "video_reid/reidentify.py",
+      "blob_sha1": "e171adad851e14dcf9dfef926e3c3032e47c7850",
+      "bytes": 34273
+    },
+    {
+      "path": "video_reid/render.py",
+      "blob_sha1": "b6c8e40a442591e13147422e16c5823ab786e6fb",
+      "bytes": 22874
+    },
+    {
+      "path": "video_reid/requirements.txt",
+      "blob_sha1": "467b7cec34bd460f2d4b6d0392dbd122d3280e2f",
+      "bytes": 509
+    },
+    {
+      "path": "video_reid/tests/test_crops.py",
+      "blob_sha1": "a0eeff53f1a776d1c3b667fa0a97b76a4df76c8f",
+      "bytes": 12846
+    },
+    {
+      "path": "video_reid/tests/test_detection.py",
+      "blob_sha1": "ce89d76e096a930d8a896fc31ad1fe208f47a6c2",
+      "bytes": 16728
+    },
+    {
+      "path": "video_reid/tests/test_protocol.py",
+      "blob_sha1": "462438805fa098f83813c67a3db83da56a9000a9",
+      "bytes": 13483
+    },
+    {
+      "path": "video_reid/tests/test_reidentify.py",
+      "blob_sha1": "67ca0c05bb67d6b24a2c3445e6c99ba59226f61b",
+      "bytes": 18048
+    },
+    {
+      "path": "video_reid/tests/test_render.py",
+      "blob_sha1": "6a5aa2da21b68aab615624c67dc4fdc5e5b8d595",
+      "bytes": 12967
+    }
+  ]
+}
