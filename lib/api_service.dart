@@ -3,17 +3,31 @@
 
 import 'dart:async';
 import 'dart:convert';
-import 'dart:typed_data';
+import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 class ApiService {
   // baseUrl 자동 결정:
   //   · 배포(클라우드 웹) → 웹앱이 열린 그 주소 그대로 (백엔드가 같이 서빙)
   //   · 로컬 개발        → http://127.0.0.1:8000
-  // ※ 안드로이드 에뮬레이터로 로컬 테스트 시에만 아래를 10.0.2.2:8000 로 바꾸기
   static final String baseUrl = _resolveBaseUrl();
 
+  // 빌드 시 서버 주소 지정 (모바일 앱은 이걸로 배포 서버 주소를 넣음):
+  //   flutter build apk --dart-define=API_BASE_URL=https://xxx.hf.space
+  static const String _envBaseUrl = String.fromEnvironment('API_BASE_URL');
+
   static String _resolveBaseUrl() {
+    if (_envBaseUrl.isNotEmpty) return _envBaseUrl;
+
+    // 모바일 앱(안드로이드/iOS): Uri.base가 웹 주소가 아니므로 따로 처리
+    if (!kIsWeb) {
+      // 안드로이드 에뮬레이터에서 맥의 localhost = 10.0.2.2
+      if (defaultTargetPlatform == TargetPlatform.android) {
+        return 'http://10.0.2.2:8000';
+      }
+      return 'http://127.0.0.1:8000';   // iOS 시뮬레이터
+    }
+
     final host = Uri.base.host;
     if (host.isEmpty || host == 'localhost' || host == '127.0.0.1') {
       return 'http://127.0.0.1:8000';   // 로컬 개발
