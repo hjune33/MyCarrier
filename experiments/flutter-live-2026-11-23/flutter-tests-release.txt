@@ -1,0 +1,9 @@
+00:00 +0: loading /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart
+00:00 +0: Original five tabs and branded home survive authentication
+00:00 +1: Expired session returns to login and does not show protected home
+00:00 +2: ROI proposal requires explicit confirmation and preserves original source coordinates
+00:01 +3: HTTP rejection is not reported as successful registration
+00:01 +4: Unauthorized response expires the current UI session
+00:01 +5: Photo API rejects incomplete two-photo registration before network access
+00:01 +6: Discovery banner stays inside the original app and repeated event does not create another banner
+00:01 +7: All tests passed!

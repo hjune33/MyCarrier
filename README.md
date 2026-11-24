@@ -1,5 +1,19 @@
 # MyCarrier
 
+## 2026-11-24 현재 웹 데모
+
+기존 Flutter 화면을 유지한 **사진 5방향 등록·안내 자동 촬영·ROI 검색·웹 알림** 소스가 포함되어 있습니다.
+실행 준비·확인한 테스트·실제 기기 검증 한계는 [웹 데모 인계 문서](docs/web_demo_handoff_2026-11-24.md)를 먼저 확인하세요.
+
+- 웹앱: [apps/mycarrier-flutter](apps/mycarrier-flutter)
+- FastAPI 서버: [apps/mycarrier-app](apps/mycarrier-app)
+- 로컬 실행기: [scripts/run_live_demo.py](scripts/run_live_demo.py)
+
+모델·사진·DB·암호·완성 빌드는 별도 보존합니다. 이 저장소만 내려받아 실제 모델 서버가 바로 실행되지는 않습니다.
+
+---
+
+
 DINOv2 기반 공항 수하물 재식별 캡스톤 프로젝트입니다. 2026-10-14에 iCloud `Mycarrier`의 소스와 연구 기록을 가져왔습니다.
 
 - [프로젝트 정의와 진행 기록](projects.md)

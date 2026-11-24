@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "path": "/Users/junu/MyCarrier/carrier-runs/flutter-live-2026-11-23/mycarrier-flutter-live-source-20261123.zip",
+  "bytes": 474394,
+  "sha256": "a8d28b244b7af60b1b3c1a03243202a6ff13660a63c238575be4d551dce2fff6",
+  "source_files": 176,
+  "ZIP_CRC_and_member_SHA_verified": true,
+  "models_photos_DB_credentials_SDK_excluded": true,
+  "external_backup": false
+}

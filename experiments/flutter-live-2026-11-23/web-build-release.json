@@ -1,0 +1,172 @@
+{
+  "path": "/Users/junu/MyCarrier/carrier-runs/flutter-live-2026-11-23/web-v2",
+  "files": {
+    "assets/AssetManifest.bin": {
+      "bytes": 117,
+      "sha256": "00af55ad3d6f21898fe77e0ff092d1a1cda52c941b6860e9928d45c8af8c095d"
+    },
+    "assets/AssetManifest.bin.json": {
+      "bytes": 158,
+      "sha256": "8460b5f4299ca1ed677c5a54c8038ae9cf1f26f6e91966b1b767ca6cb6d2e5d2"
+    },
+    "assets/FontManifest.json": {
+      "bytes": 284,
+      "sha256": "c5bc89fffa25a6106de80133db5eaa5a0a2d2ecba8d765349b67e5649736252f"
+    },
+    "assets/NOTICES": {
+      "bytes": 1380267,
+      "sha256": "7ec7abba6b80a1a99a620db49653555aa20a7d334f238643753e49d2b653dfd0"
+    },
+    "assets/fonts/MaterialIcons-Regular.otf": {
+      "bytes": 3484,
+      "sha256": "64fe81123423556025ae563c77017ce824d51616a7705866e8c0b6e9d1337fc6"
+    },
+    "assets/fonts/fallback/Roboto-Regular.ttf": {
+      "bytes": 171676,
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95"
+    },
+    "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": {
+      "bytes": 844,
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0"
+    },
+    "assets/shaders/ink_sparkle.frag": {
+      "bytes": 8890,
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026"
+    },
+    "assets/shaders/stretch_effect.frag": {
+      "bytes": 6737,
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220"
+    },
+    "canvaskit/canvaskit.js": {
+      "bytes": 87031,
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c"
+    },
+    "canvaskit/canvaskit.js.symbols": {
+      "bytes": 1363368,
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722"
+    },
+    "canvaskit/canvaskit.wasm": {
+      "bytes": 7315452,
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c"
+    },
+    "canvaskit/chromium/canvaskit.js": {
+      "bytes": 86270,
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160"
+    },
+    "canvaskit/chromium/canvaskit.js.symbols": {
+      "bytes": 1242746,
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372"
+    },
+    "canvaskit/chromium/canvaskit.wasm": {
+      "bytes": 5463539,
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f"
+    },
+    "canvaskit/skwasm.js": {
+      "bytes": 63987,
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643"
+    },
+    "canvaskit/skwasm.js.symbols": {
+      "bytes": 1550388,
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a"
+    },
+    "canvaskit/skwasm.wasm": {
+      "bytes": 3612593,
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7"
+    },
+    "canvaskit/skwasm_heavy.js": {
+      "bytes": 64100,
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15"
+    },
+    "canvaskit/skwasm_heavy.js.symbols": {
+      "bytes": 1682276,
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3"
+    },
+    "canvaskit/skwasm_heavy.wasm": {
+      "bytes": 5232730,
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b"
+    },
+    "canvaskit/webparagraph/canvaskit.js": {
+      "bytes": 76114,
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073"
+    },
+    "canvaskit/webparagraph/canvaskit.js.symbols": {
+      "bytes": 967481,
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4"
+    },
+    "canvaskit/webparagraph/canvaskit.wasm": {
+      "bytes": 3753480,
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e"
+    },
+    "canvaskit/wimp.js": {
+      "bytes": 59634,
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4"
+    },
+    "canvaskit/wimp.js.symbols": {
+      "bytes": 1810678,
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a"
+    },
+    "canvaskit/wimp.wasm": {
+      "bytes": 3604775,
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd"
+    },
+    "favicon.png": {
+      "bytes": 917,
+      "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015"
+    },
+    "flutter.js": {
+      "bytes": 13169,
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f"
+    },
+    "flutter_bootstrap.js": {
+      "bytes": 13985,
+      "sha256": "910537ccc1098aa724f31a08ce8f9eaee90b48a03cfe1f34d6f46137d4a7ea1e"
+    },
+    "flutter_service_worker.js": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "icons/Icon-192.png": {
+      "bytes": 5292,
+      "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3"
+    },
+    "icons/Icon-512.png": {
+      "bytes": 8252,
+      "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe"
+    },
+    "icons/Icon-maskable-192.png": {
+      "bytes": 5594,
+      "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c"
+    },
+    "icons/Icon-maskable-512.png": {
+      "bytes": 20998,
+      "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929"
+    },
+    "index.html": {
+      "bytes": 1544,
+      "sha256": "02578cd60621c76cceda93582d8e1e33327294c6ec508690acf5deb7eb04bc45"
+    },
+    "main.dart.js": {
+      "bytes": 2876495,
+      "sha256": "f65fd89af1c0511a1728592a9da1a5dbfbb5cab9e01431c37b28fe9f240156c4"
+    },
+    "manifest.json": {
+      "bytes": 916,
+      "sha256": "cd6272eafa2f23ef9574695d670979295a6ca442d340aea5bc198f8d776cd325"
+    },
+    "version.json": {
+      "bytes": 90,
+      "sha256": "cdb69f04500324c23f8c0d51a2d46142d8afe55cd845d0bd56b22972ec1c5244"
+    }
+  },
+  "source_maps_and_build_marker_excluded": true,
+  "sdk": "Flutter 3.50.1 / Dart 3.14.0",
+  "source_sha256": {
+    "lib/api_service.dart": "7d9538a67315fd1528775190eb53c576750bb9fef471190d8f106a8728542bb5",
+    "lib/browser_panel.dart": "83b938c435b18f5c36869788844bb95af684f0f69b182f976967f3e6324040ef",
+    "lib/browser_panel_stub.dart": "4dfbdc232bcf1712a106d98baa7801d4f161605772d51487a20b21cfe2994061",
+    "lib/browser_panel_web.dart": "09886a72a37c7dd118a9fc4c809707f629a6e83bed4737a8580021a27b6981e2",
+    "lib/carrier_screens.dart": "2b2a142eaecee3bec1744086b867ccdbec666fa467847b79ef892e3c62e29fa8",
+    "lib/main.dart": "e1496ab79ef47807933a66e934507177ad23090a22bcc5b641f8912ac1642f08",
+    "lib/roi_editor.dart": "a17093d7366acfb6c79256a7b5ca5ca9578054ee657a5c71683e502852581daa"
+  }
+}

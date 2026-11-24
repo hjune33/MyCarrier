@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>내캐리어 실시간 확인</title><link rel="stylesheet" href="/static/flutter-camera.css"></head><body>
+<header id="standalone_header" hidden><a href="/#/confirm" aria-label="캐리어 확인 탭으로 돌아가기">‹ 확인으로</a><strong>내캐리어</strong><span>실시간 확인</span></header>
+<div id="connection_error" role="alert" hidden></div>
+<section id="camera_section" aria-label="실시간 카메라">
+<h2>아이폰을 수취대 카메라로</h2><p class="muted">캐리어 전체가 보이도록 고정해주세요.<br>같은 후보가 여러 번 확인되면 알림 탭에 표시해요.</p>
+<div class="camera-stage"><video id="camera_video" autoplay muted playsinline aria-label="후면 카메라 미리보기"></video><canvas id="camera_overlay" aria-hidden="true"></canvas></div>
+<div class="actions"><button id="camera_start" type="button" disabled>촬영 시작</button><button id="camera_stop" type="button" class="secondary" disabled>종료</button></div>
+<div id="camera_status" role="status" aria-live="polite"></div>
+<p class="hint">이 화면을 열어둔 동안 촬영해요. 화면 잠금이나 다른 앱으로 이동하면 멈추며, 돌아온 뒤 촬영 재개를 눌러주세요.</p>
+<p class="hint">카메라가 열리지 않으면 아이폰 설정 → 앱 → Chrome → 카메라를 허용하고 이 사이트의 권한을 확인해주세요. 촬영 시작은 직접 눌러야 해요.</p>
+<div class="notice">영상 환경에서는 아직 검증 중이에요. 후보를 발견해도 같은 실물인지 직접 확인해주세요.</div>
+</section>
+<section id="viewer_section" aria-label="실시간 알림">
+<h2>내 캐리어를 기다리고 있어요</h2><p class="muted">촬영 카메라와 내 캐리어를 골라 알림을 연결하세요.</p>
+<div class="card"><label for="live_sessions">촬영 카메라</label><div class="select-row"><select id="live_sessions"><option value="">촬영 중인 카메라 선택</option></select><button id="live_refresh" type="button" class="secondary" aria-label="카메라 목록 새로고침">↻</button></div>
+<label for="live_target">알림 받을 캐리어</label><select id="live_target"><option value="">알림 받을 캐리어 선택</option></select>
+<div class="actions"><button id="live_watch" type="button">알림 연결</button><button id="live_unwatch" type="button" class="secondary" disabled>연결 종료</button></div><div id="live_status" role="status" aria-live="polite"></div></div>
+<h3>발견 기록</h3><p id="history_empty" class="muted">아직 발견 기록이 없어요.</p><div id="live_notifications" aria-label="발견 기록" aria-live="polite" aria-relevant="additions"></div>
+<p class="hint">공용 데모의 기록이에요. 오래된 기록은 새 알림으로 띄우지 않아요. 실제 푸시 알림은 보내지 않아요.</p>
+</section>
+<script src="/static/live-camera.js"></script><script src="/static/flutter-camera.js"></script>
+</body></html>

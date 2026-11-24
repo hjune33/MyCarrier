@@ -1,0 +1,2203 @@
+{
+  "repository": "wnsdn822/MyCarrier",
+  "base_commit": "e850ba3efa53713195d60c5805320dd6432990b6",
+  "base_tree": "09c4b6105450ce06573859a6fbd92a1aa956ea75",
+  "files": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2fb2f8b611c4c814f55453e7b9718323b5699090",
+      "sha256": "c948006c5813b773b55c45dafb794c9ffb7cd190844a110f75435f674cfb1202",
+      "bytes": 5308
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c9d23f6f4bf791d933c79a60ef75103721e3e0c4",
+      "sha256": "0e30ae9f268b607cc12605069785958d2ebe2a9ae8ab397e810e9a6423576c68",
+      "bytes": 3728
+    },
+    {
+      "path": "apps/mycarrier-app/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "28a0781f06c682df0199df7893ab40fe98332ca3",
+      "sha256": "fc4c84f7ac5e41746f60c4df547bdcfb1d81e8f4bbf1c84d15af7635188490b1",
+      "bytes": 4863
+    },
+    {
+      "path": "apps/mycarrier-app/API.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "af723881bc66b84ef9d292efb386aefd9d6810f2",
+      "sha256": "aa1078cd6d05d2469d03b7cdb8b80eb1faa87069b9b3e5067252e6a7df3b86e0",
+      "bytes": 13116
+    },
+    {
+      "path": "apps/mycarrier-app/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "7d793070a46c1db49f99b1f6bcc8f827ada99d24",
+      "sha256": "39081111df52b862823096cf603f9add9c4f97f0318d79dc3cedcfadb81a5154",
+      "bytes": 12161
+    },
+    {
+      "path": "apps/mycarrier-app/carrier_ops.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "08ab1809bf0350cad8d58bf23dc8d44d47dcc48a",
+      "sha256": "88df1ad8735b49bb8fe10e6a25aedc42059823096915307113f43726c4911bbf",
+      "bytes": 9761
+    },
+    {
+      "path": "apps/mycarrier-app/check.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "1412c7241cfce9a3e1732de9fcf317a5858c0fd2",
+      "sha256": "a032cb471b7835f9e194091a18461eea989dc42fa1b3069772e84cf16c97e03a",
+      "bytes": 300
+    },
+    {
+      "path": "apps/mycarrier-app/db.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "95b509d524199007e87343656d3df13f53e68dce",
+      "sha256": "ae805a6968f0c9076281cd255b6b0e81f29655e8a394686bc9eadf2bf28e8ad5",
+      "bytes": 24172
+    },
+    {
+      "path": "apps/mycarrier-app/demo_auth.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b1118cbafde8761cbc0d8517242e610727089068",
+      "sha256": "57e8cd07fbb4715d8d997e2383df18616a562d43241b44e2a50988c868e16e3f",
+      "bytes": 8576
+    },
+    {
+      "path": "apps/mycarrier-app/embedder.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "9df6aa5fc71b93050971d8d5e4a5be9baed665ce",
+      "sha256": "3049299c6998c6f044cf6a913e375d8c431e175fbe1bee0afa2af231cec48070",
+      "bytes": 1628
+    },
+    {
+      "path": "apps/mycarrier-app/flutter_frontend.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b43659b349681d1eca1b8b223a14a961b25a8f7a",
+      "sha256": "cad6d53afe73b8e9ca7956ba65e7db1d5dfe15a35ed73a7efc88ffbf2054e7bc",
+      "bytes": 2474
+    },
+    {
+      "path": "apps/mycarrier-app/guided_registration.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ae8dc6e060e9ff5adfb7f2bf1f57b1d1777bd1e9",
+      "sha256": "8d2acd7fb5e3ace84182de0eae41495761bccffb66e46dcdebe8856ca6746532",
+      "bytes": 9113
+    },
+    {
+      "path": "apps/mycarrier-app/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "581c3fb05194184d3197b5ce19451667a1b7b207",
+      "sha256": "b6a70b878d37e50601c248b037d848739f545b6b58cbb79fb981c9c9f91b2e1e",
+      "bytes": 32018
+    },
+    {
+      "path": "apps/mycarrier-app/live_routes.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d9636096782a29069a19a2412c05159f676dd5fd",
+      "sha256": "5b29333998909c68e56d3be0e8184c35c55583b588803ce15c4001cdee9d0382",
+      "bytes": 14684
+    },
+    {
+      "path": "apps/mycarrier-app/live_store.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5376622c0fbdf72627bfc30da88a109adb758422",
+      "sha256": "960ed11248dcd6465ef39e4fae2a2423d94fb279dd67861d7dcc3913f8159aad",
+      "bytes": 16432
+    },
+    {
+      "path": "apps/mycarrier-app/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2e2546bc145f975ed54d43a188a22f583be67ef0",
+      "sha256": "0add530b8e6a3071ee444cf8a3e151d0100bc00b3a6571432af3ff14bf6a9fc0",
+      "bytes": 22637
+    },
+    {
+      "path": "apps/mycarrier-app/quality.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6f8c8ae27f2d0bb24091e3c4de53ae7ead2212d4",
+      "sha256": "14da8920657971231bfe91005c1c31b55502221b8ef81001cced18ab8c7d9add",
+      "bytes": 1640
+    },
+    {
+      "path": "apps/mycarrier-app/register.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e828731b4292f96397637485b2819c9b463871e1",
+      "sha256": "a171556760274286321461a6a5ce425d87709737960fafc3cace89b1021677e5",
+      "bytes": 6267
+    },
+    {
+      "path": "apps/mycarrier-app/registration_policy.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "495752d200a23582f3ab7746c78a46f2b33283b3",
+      "sha256": "b6fd54392526bb01322971d637560efbc4b6430e118426430451d586f593e121",
+      "bytes": 1889
+    },
+    {
+      "path": "apps/mycarrier-app/requirements-live.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f0d000c2cb915ef0015d82fa21e42e566fbb5f1c",
+      "sha256": "da8794c5e03cf48486eaf6b899ec074fe2bf9e97666c7539b6558467ddfc13d6",
+      "bytes": 196
+    },
+    {
+      "path": "apps/mycarrier-app/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "23f95aeac3f050825b4a5d0a97f9bd41688865cf",
+      "sha256": "499ac56dfa7a61c2e3112f1fa48f46ab9e582e4e00b5b89664e86e248f6c54b2",
+      "bytes": 319
+    },
+    {
+      "path": "apps/mycarrier-app/static/demo.css",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e84507d137f08aee1b5d5f9fa2cc9c4ff41396f1",
+      "sha256": "1292351b35e1e769c1dd880a03e410d917ad2fcdbff1bf4a0067158b19721217",
+      "bytes": 1272
+    },
+    {
+      "path": "apps/mycarrier-app/static/flutter-camera.css",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c8de5e0b99dd036ee4022e49303190e1942bca4e",
+      "sha256": "1e3fecf88be4a167dd96f93d07186d33f9179795caf5816046675c88ed6ea66b",
+      "bytes": 2445
+    },
+    {
+      "path": "apps/mycarrier-app/static/flutter-camera.html",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3e367ec1aebf32f65a0ebd0971e34d88213b9f4e",
+      "sha256": "72829dec98dad08ccfcfa23eda219ee33ee44a3d70392ae0e3a097f6cf989862",
+      "bytes": 3122
+    },
+    {
+      "path": "apps/mycarrier-app/static/flutter-camera.js",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "1ce111a7551183aeba8d844eea832014c3e5cbfe",
+      "sha256": "389e9819fdf80fa61ed327e2d2eaa96597ddf9ef51dd33067a05c51b44798eff",
+      "bytes": 3854
+    },
+    {
+      "path": "apps/mycarrier-app/static/live-camera.js",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "58ab4b10714201d54b561b11dbb2dedf80e74fec",
+      "sha256": "fbda17a0e1f685cf353c5badb40984c92968f11e93a13652d94ef776f315d517",
+      "bytes": 24634
+    },
+    {
+      "path": "apps/mycarrier-app/static/roi-editor.js",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "524d7212ccb73de4013d42c50429e6073dd65cf5",
+      "sha256": "d8f7c909e3a5e8fb327ff1fdb92178e5d1bd7c78668c1cf5b0543729f4e12a36",
+      "bytes": 9966
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_api.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f9ec6be9f40e7ea1315eb557a151f64760d62912",
+      "sha256": "537bed3fe12862ea7d5ee0f6056908d9ee87e434524d436f6c7abf094351d868",
+      "bytes": 18404
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_db.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "a596b5160f0a7c9a518d0c5dec00e10ad5897eb2",
+      "sha256": "420e1a4d748aa845258bd821439a8a8e6c47774faa4f1a73b821034ca3b2fe19",
+      "bytes": 14192
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_demo_integration.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "163b67e43388c1473c8ce00a1366543e1c1bf293",
+      "sha256": "75eda461da8deac072175753cf7cc393cf990d7134e6341afb0b8ccc172021a6",
+      "bytes": 9381
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_flutter_frontend.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "a2a2acb138aa9e3304f0885e6a80322a1dc00b40",
+      "sha256": "20844b1361134308bfc9faf1e9fb18d1709778a4ed69ba42a32f1ac7da938aa8",
+      "bytes": 5418
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_guided_registration.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d0a967c2d5ae28f41fa87a172ee2b1c0f08296f4",
+      "sha256": "50df1be74160f136ab36827fa88c2a86c51cfb0a56970a8a04e2acb72e8a833f",
+      "bytes": 9452
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_live.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5bf14584b51e1175508273e0397845120171e0f0",
+      "sha256": "bbd65a5c81557d331bd4526523be8c68b8cf82df9e1c67f9de5cb3c954a95e76",
+      "bytes": 26034
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_live_ui.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ae049dda926e7a956eeea7f033bd0b3ecb68e9da",
+      "sha256": "33b6318626c86c735541a8dee5e33b7e486c675703bca929ab21ec27ce49febc",
+      "bytes": 15624
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_photo_five.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3d2e841579142a247d13207162c9bba4975c8be5",
+      "sha256": "7e918dba3aacf53559cfc527554892ff50611ccca17cbda571f5b8beded9e3a2",
+      "bytes": 2922
+    },
+    {
+      "path": "apps/mycarrier-app/tests/test_ui_contract.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "87270f78a4eeaa5d2ea000f441848509cbbf7f7c",
+      "sha256": "ae145ecc55af365a4a6363c73c6e7e1e2afbefad95d9091452f6c803180e7264",
+      "bytes": 6461
+    },
+    {
+      "path": "apps/mycarrier-flutter/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5ede54a61eb1eaff1b3e821a1812c4d1d803d42c",
+      "sha256": "44f972e0da037ef09d518afa4fcbedd06bce52ae2896c339734106f68c31a157",
+      "bytes": 936
+    },
+    {
+      "path": "apps/mycarrier-flutter/.metadata",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3602f1dd187ad5972028f32448158e9b26c2515d",
+      "sha256": "92fccb36fd2adf74177322be2f4b406958adaa53c25f6b924c7bc925852e1db6",
+      "bytes": 1706
+    },
+    {
+      "path": "apps/mycarrier-flutter/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d8b85de628d8f4d5519e061fd83b4e27c227a7ec",
+      "sha256": "e3b7bd504cbe3b7b59377d21aad35b6ae8e9a5a63f7fce1deeab609eeca89f56",
+      "bytes": 4954
+    },
+    {
+      "path": "apps/mycarrier-flutter/analysis_options.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "cedcc10f57b0f665b94ca9e90b75802c54b3a024",
+      "sha256": "d6702eea40def1dc7143adfcf5a3fdf59b8f83ac2ca298857c502775830813a7",
+      "bytes": 1547
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "be3943c96d8eed92e2a329ce8327616d5e7dc440",
+      "sha256": "b027c9de1011765c015e5819bf857c0d75bfcd0886fb01721c091159012e50f1",
+      "bytes": 253
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/build.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ac2e5404a457d947f630c1a4b678f7e1e948ce7a",
+      "sha256": "fed38db33e4a9839cc613a5ef21b8592c1496f34a5f96158ebe6074f44c26beb",
+      "bytes": 1770
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/debug/AndroidManifest.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "399f6981d5d35475eb18e6068ae67cdd7c731978",
+      "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+      "bytes": 378
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/AndroidManifest.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "66bafaae00c1a7df7c755566058bb2efdfa15ed8",
+      "sha256": "98be81f21dba4b577693c102778d0c56416a9dd571f422f162e02dd468403f0e",
+      "bytes": 2405
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/kotlin/com/example/naecarrier/MainActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e4afea76134ef16e06e2a64306938ec681ce7a85",
+      "sha256": "0d76e671285d07d7f0e8790c60a77c6e5468476ed3eed0cbbfc8b347bea2bc7d",
+      "bytes": 124
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/drawable/launch_background.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "304732f8842013497e14bd02f67a55f2614fb8f7",
+      "sha256": "94433756fe10005ddd6fc55cc5c0b1e9f3c10b66a08ceac795ece6713d34e28a",
+      "bytes": 434
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/drawable-v21/launch_background.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f74085f3f6a2b995f8ad1f9ff7b2c46dc118a9e0",
+      "sha256": "7ca6d5cec2169c5a98661a119db23a6f3399c8fef2256ff04f3a642831282478",
+      "bytes": 438
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "db77bb4b7b0906d62b1847e87f15cdcacf6a4f29",
+      "sha256": "6a7c8f0d703e3682108f9662f813302236240d3f8f638bb391e32bfb96055fef",
+      "bytes": 544
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "17987b79bb8a35cc66c3c1fd44f5a5526c1b78be",
+      "sha256": "c7c0c0189145e4e32a401c61c9bdc615754b0264e7afae24e834bb81049eaf81",
+      "bytes": 442
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "09d4391482be68e9e4a07fab769b5de337d16eb1",
+      "sha256": "e14aa40904929bf313fded22cf7e7ffcbf1d1aac4263b5ef1be8bfce650397aa",
+      "bytes": 721
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "d5f1c8d34e7a88e3f88bea192c3a370d44689c3c",
+      "sha256": "4d470bf22d5c17d84edc5f82516d1ba8a1c09559cd761cefb792f86d9f52b540",
+      "bytes": 1031
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "4d6372eebdb28e45604e46eeda8dd24651419bc0",
+      "sha256": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180",
+      "bytes": 1443
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/values/styles.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "cb1ef88056edd1caf99a935e434e7ff6943a0ef6",
+      "sha256": "937d7c82f539c72eb94fd3a3773f29b3d3fef1997213c92cb632298cedf4bda9",
+      "bytes": 996
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/main/res/values-night/styles.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "06952be745f9fa6fa75196e830d9578eb2ee631d",
+      "sha256": "8c5bad5152f217e837519f9c15211d19f39bd45f5f67faf6dd81cb4b299e518f",
+      "bytes": 995
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/app/src/profile/AndroidManifest.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "399f6981d5d35475eb18e6068ae67cdd7c731978",
+      "sha256": "30b0832ed8b92dfbd6ae2abfa939ccf26333d37600056b1572bd4a397a18a74b",
+      "bytes": 378
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/build.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dbee657bb5b9158516486b3a1b47ef8b6fc72a2a",
+      "sha256": "6a26dba2cb8dfba1e74f540b0d17a89d96c1301d3c3bfda14348bed257fddcba",
+      "bytes": 537
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/gradle/wrapper/gradle-wrapper.properties",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "76d4386de74b096e1a86b9d0090b0f8c118f0e49",
+      "sha256": "b6af85f4d33860b32baaa0b95368061157e4374b190b81cb658f8757b2db88df",
+      "bytes": 202
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/gradle.properties",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e96108cfe4c4d200adab58b532e95774c88e485b",
+      "sha256": "0f82b18017fba6bb5ce3aa4b2d1a00c9382fc8aae7b1d9326e44b18abd66d80b",
+      "bytes": 300
+    },
+    {
+      "path": "apps/mycarrier-flutter/android/settings.gradle.kts",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b88c625a50930ac44275644cfa116a18f723552f",
+      "sha256": "a4b5e2c0a9b1b28eb08854e97706146542c7d950b77dd1290d0cc9d26f4369b8",
+      "bytes": 770
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "7a7f9873ad7dceb4dc17087fb06c800fa0191376",
+      "sha256": "37380775aeb2499662b7aca80f4ac4c95ae827c3ba2bfa179aa3e9af4812c623",
+      "bytes": 569
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Flutter/AppFrameworkInfo.plist",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "391a902b2bebe1a3df1b090312fd85029dd99308",
+      "sha256": "da12038f9b2688a8a26160fea2609fa8fcb11421448c109f09c0f573efe7698d",
+      "bytes": 720
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Flutter/Debug.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "592ceee85b89bd111b779db6116b130509ab6d4b",
+      "sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "bytes": 30
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Flutter/Release.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "592ceee85b89bd111b779db6116b130509ab6d4b",
+      "sha256": "a82d7765b37116ee4821d2cd1d65942febf8032353757ffb0826eabde785b4a6",
+      "bytes": 30
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/AppDelegate.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c30b367ec0a99a3f38e09477c49ba6b5adeb352d",
+      "sha256": "451c6d9ba0a2b3ff43092ea349c60fa79a91f1158b915eb29dbdd357cb95d7b8",
+      "bytes": 539
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d36b1fab2d9dea668a4f83df94d525897d9e68dd",
+      "sha256": "3b1e214f466ffedff74baa5598ad5c4421130eea6bc8d57b8fe23435e8280ae4",
+      "bytes": 2519
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "dc9ada4725e9b0ddb1deab583e5b5102493aa332",
+      "sha256": "7770183009e914112de7d8ef1d235a6a30c5834424858e0d2f8253f6b8d31926",
+      "bytes": 10932
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "7353c41ecf9ca08017312dc233d9830079b50717",
+      "sha256": "cab10a0d391ec5bc09ef50ce49e8ad401cee7ef03707ec0923a222c5c2b3d212",
+      "bytes": 295
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "797d452e458972bab9d994556c8305db4c827017",
+      "sha256": "b9ad02cf6576a04d1b6806ac02a2431481b448dd0c2e505ce25842d1f7c4730b",
+      "bytes": 406
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "6ed2d933e1120817fe9182483a228007b18ab6ae",
+      "sha256": "c6e6d3b215ae744a9c391f4c4d44157eff5e739d6ad6c39f9bfa5df66dddd267",
+      "bytes": 450
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "4cd7b0099ca80c806f8fe495613e8d6c69460d76",
+      "sha256": "5dee24dc104ac76dc162e42ae0beb163d426bf365562ee28ba7b3ad368559a60",
+      "bytes": 282
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "fe730945a01f64a61e2235dbe3f45b08f7729182",
+      "sha256": "a9b21eb6f4271385655a8771f76e29eef8c1107d7879cbcfc567e6619d1f716a",
+      "bytes": 462
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "321773cd857a8a0f0c9c7d3dc3f5ff4fb298dc10",
+      "sha256": "e677d701ffe4af7bc2935098d6b3984cc9ab7ace573e6900955a5535b12410cf",
+      "bytes": 704
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "797d452e458972bab9d994556c8305db4c827017",
+      "sha256": "b9ad02cf6576a04d1b6806ac02a2431481b448dd0c2e505ce25842d1f7c4730b",
+      "bytes": 406
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "502f463a9bc882b461c96aadf492d1729e49e725",
+      "sha256": "7c61c42fc7b657d9cf314d32a4ec458f0647c3aaf360be1b9377857266ec2499",
+      "bytes": 586
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "0ec303439225b78712f49115768196d8d76f6790",
+      "sha256": "19be171481dc71a0b2803ebcd01dd8b0c5fd5778dee34c0a3cabc948c225f24e",
+      "bytes": 862
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "0ec303439225b78712f49115768196d8d76f6790",
+      "sha256": "19be171481dc71a0b2803ebcd01dd8b0c5fd5778dee34c0a3cabc948c225f24e",
+      "bytes": 862
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "e9f5fea27c705180eb716271f41b582e76dcbd90",
+      "sha256": "4209a49e44a92ec40a327d3455eb1b1c153ee83d75de1c2be0a12ab18b2ff9de",
+      "bytes": 1674
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "84ac32ae7d989f82d5e46a60405adcc8279e8001",
+      "sha256": "836c918cb613249eba0483a6b02fa3df3c1c0a89a315ee4d3b88509b83c7ab73",
+      "bytes": 762
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "8953cba09064923c5daf2d37e7c3c836ccdd794b",
+      "sha256": "41c7d42f6e61f8fe7f30b1ffa2256aecbc9682be06d18c4a3062043e1a2e547c",
+      "bytes": 1226
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "0467bf12aa4d28f374bb26596605a46dcbb3e7c8",
+      "sha256": "5d7e5bdf01b93802bc973345b3a78c038907147625035952a08a115a563b7f81",
+      "bytes": 1418
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0bedcf2fd46788ae3a01a423467513ff59b5c120",
+      "sha256": "ccc7950fd5f5b82067c85f667940a9d59189151460761ece8098ca78daa19469",
+      "bytes": 391
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "9da19eacad3b03bb08bbddbbf4ac48dd78b3d838",
+      "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+      "bytes": 68
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "9da19eacad3b03bb08bbddbbf4ac48dd78b3d838",
+      "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+      "bytes": 68
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "9da19eacad3b03bb08bbddbbf4ac48dd78b3d838",
+      "sha256": "93ae7d494fad0fb30cbf3ae746a39c4bc7a0f8bbf87fbb587a3f3c01f3c5ce20",
+      "bytes": 68
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "89c2725b70f1882be97f5214fafe22d27a0ec01e",
+      "sha256": "a985b626c4f7546a8ba392d135e9226c3547c8e2b46895f5f2bdf40d7b14ef9f",
+      "bytes": 336
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Base.lproj/LaunchScreen.storyboard",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f2e259c7c9390ff69a6bbe1e0907e6dc366848e7",
+      "sha256": "857e61203b3deafb05766d8fcda898b86a7cb6f3d5e385ecc9926c4d698215e9",
+      "bytes": 2377
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Base.lproj/Main.storyboard",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f3c28516fb38e64d88cfcf5fb1791175df078f2f",
+      "sha256": "fd367b6c43006d61b730f674970dd48b9f662c8f2264e52ffc1558102a2c9f2d",
+      "bytes": 1605
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Info.plist",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0c3a251550c2b72d90633027216f9481517ee296",
+      "sha256": "674019de25409ad73786904faf2f3160d4560fa4a30abe88ca8a88a40f3a7513",
+      "bytes": 2683
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/Runner-Bridging-Header.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "308a2a560b42f17aaf3c36e4e9c8cd07182fbb7e",
+      "sha256": "1a8d11d01d1cc92c650c9c9ed35299240052d4683a15a719a2315ef44185e074",
+      "bytes": 38
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner/SceneDelegate.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b9ce8ea2b2adb8d8061af09c75d2480999773ac3",
+      "sha256": "add68b905971dedfcc0d0b5b7118030de5925ba8c081ad9815463699e3a444ad",
+      "bytes": 76
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner.xcodeproj/project.pbxproj",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "4cab1457ab106564598de4742cea66d82b94518d",
+      "sha256": "4a03b0ff64e639f81d8a1711fc9b3678800e5d0736bbdfa2aebccea8f0380cb9",
+      "bytes": 25749
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c3fedb29c990d9c5a66b9f4ffb198b0ca3ce2ce5",
+      "sha256": "9fbce429f56243561dd437a527136c9f9ed77165e3b271b923faf236cfcd0484",
+      "bytes": 4717
+    },
+    {
+      "path": "apps/mycarrier-flutter/ios/RunnerTests/RunnerTests.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "86a7c3b1b6119f7dbdb8cec74f1b5b3e076bf949",
+      "sha256": "5e8f4908dacea6f29b2a790e4d38bf5fded69096063f9a27a2f21584d62b30c0",
+      "bytes": 285
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/api_service.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e01af6d6b98d0f55e52bb4158dd36a5f4f8be2a6",
+      "sha256": "a9b6962dc144405245c70d1ca0275707eb08fbfbd40bbae16a6a061928e2417a",
+      "bytes": 7841
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/browser_panel.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e303451b7689f0dbf2a0ccc777774496ef414512",
+      "sha256": "83b938c435b18f5c36869788844bb95af684f0f69b182f976967f3e6324040ef",
+      "bytes": 92
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/browser_panel_stub.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "da0c16bda2b4d506254d9adbf46b3b5ec7ff3a8c",
+      "sha256": "4dfbdc232bcf1712a106d98baa7801d4f161605772d51487a20b21cfe2994061",
+      "bytes": 314
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/browser_panel_web.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ec8d717f609be6f675cc0f56b8416bf643f21de9",
+      "sha256": "4220a8bc13e6b7aeb7a4019b1878c059b5c0c130e39ea2e168b66b87d99001c6",
+      "bytes": 1162
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/capture_device.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3dac29bbcf3c1d008da227e05ce50d7ee5a0d765",
+      "sha256": "69d8ba7759782f5ccec9dbca99aaddffae3c0f41a10c11d590c26d78c99185aa",
+      "bytes": 130
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/capture_device_stub.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2fcceaa22153a9c6f3f2062c5464cce89dd3774a",
+      "sha256": "013c1b8fe02ac01c1ee38490f6c0f090d71ce18a7f56af6fd40e77fc02479979",
+      "bytes": 613
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/capture_device_types.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f69b652ca620d15fe6e7445a4378661a2d9e887d",
+      "sha256": "0b46073e60abc60eca20dbcb50697bb71424ebed19268e94b595eebd7e5e9256",
+      "bytes": 798
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/capture_device_web.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e58df4d2b67e0d2843cf2efdcf2dd8a5cc1f19a5",
+      "sha256": "e62829cbebe91fe7d6cc79abbc4733858bb2fe3bd1a88649e5ec40f49f670504",
+      "bytes": 5873
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/carrier_screens.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b1792e36ecf619062c8ea1eea6a1a537bf29f40f",
+      "sha256": "865faef4629d58e59f462eed9fcf2447397528f004cc7383bd59ccfa1d8192ea",
+      "bytes": 27543
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/guided_capture_gate.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "1e558ed4f284521b62e1ba1d4bd5da189ed601ca",
+      "sha256": "9549bc955cce98c0c82d31c5b50da77e6a8043cd9402b04aca5e289b9202ae8d",
+      "bytes": 2241
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/guided_registration_screen.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2080a26762ef106066ce224d264e78cd4cce6824",
+      "sha256": "e38d39a661635c5c33f967cb8e98e114f9c49eda2a98be76de1bb93e34262e8d",
+      "bytes": 20334
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/main.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "72931317b4537b128d9308c87554421e5175969f",
+      "sha256": "41f9701733d3eec115911335ab441e999648aa040e384c4b7d8f73e5f4ac8d2c",
+      "bytes": 39833
+    },
+    {
+      "path": "apps/mycarrier-flutter/lib/roi_editor.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "bf7a4790fc3f02abd99e09f9bee45fb47a994f74",
+      "sha256": "311cecd1d2f27868b2a32e4109304abc9d581af3606457dcb1cffe5e2fcc6e99",
+      "bytes": 10551
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d3896c98444fbe7288d434169a28c532258a4466",
+      "sha256": "5ded4f1a9d10d34bf6ee5beb0711d88ee2ef07b0f07ace9ed77935a246e8eb82",
+      "bytes": 18
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "019eb575d5ba6d0f73a290a2e34feea7653c05d6",
+      "sha256": "30ac459095af6a58a4e3aa0c42a54e3b4a2af76b46e5b4a493ea9b8061330fc3",
+      "bytes": 4759
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/flutter/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d5bd01648a96d50136b2a97c8bb9aa5b711f6c39",
+      "sha256": "787189e2623313cfee590a0b553338eb9fc68b3af922ddd77c5d39c75f989aeb",
+      "bytes": 2815
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/flutter/generated_plugin_registrant.cc",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "64a0ecea40dc5300640959f69629a6276d3b6931",
+      "sha256": "cf105e8ce1d7b7a3103b1f0cfa9b4d4a4abf69c6c4aad0a549f2774e32f7dcb9",
+      "bytes": 440
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/flutter/generated_plugin_registrant.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e0f0a47bc08f30b550b47b01de4c9206b6824dd9",
+      "sha256": "00f93bb5b1faefdede8f6065df327522900fb0b8efee86bacf424fd947ed14bb",
+      "bytes": 303
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/flutter/generated_plugins.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2db3c22ae2281f57cb3ccd2ec6dfd408fbcaa8b2",
+      "sha256": "99ae7ff3be78108cbb1edbe24c09b432e14ecd99395742033f89770434355974",
+      "bytes": 761
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/runner/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e97dabc7028e16c6d9ec74f1e2fb677a93ba81b5",
+      "sha256": "8cdcfd911e770fd7d511c97c7bce6559486a815352a47c953f7ef632e236d2cc",
+      "bytes": 974
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/runner/main.cc",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e7c5c54370372a4cdde7288a32733998d87bd767",
+      "sha256": "ea23f7cdf74091d63bba29ef60486370b766157b848f0cfe62bd8b1c1695a0c1",
+      "bytes": 180
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/runner/my_application.cc",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "550c9169502b81eb6e5be608c2d28f538aca1677",
+      "sha256": "7b64cb5b94d5e149dd3f51b201affc186b0a0dbd171ae855a3ce14723b4777a1",
+      "bytes": 5459
+    },
+    {
+      "path": "apps/mycarrier-flutter/linux/runner/my_application.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "db16367a77d061e7c4b63e46b8aea134ade776d4",
+      "sha256": "a4218d7ac0db8a9a6716daf216b2d4fc6bdc7ac647e3183078b2c962ebdfcf70",
+      "bytes": 451
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "746adbb6b9e14b7e685c91e280a4d37a672afbd8",
+      "sha256": "ffec1a0bbd70547186b82ad4e49089bafab2de309b89de97c776d70debb179fa",
+      "bytes": 89
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Flutter/Flutter-Debug.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c2efd0b608ba84712fb3e1d01122468a50c7fba1",
+      "sha256": "62290ad8e938bf410206d8c7e131262696b58a6df110d39faf3399396ffe61b1",
+      "bytes": 48
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Flutter/Flutter-Release.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c2efd0b608ba84712fb3e1d01122468a50c7fba1",
+      "sha256": "62290ad8e938bf410206d8c7e131262696b58a6df110d39faf3399396ffe61b1",
+      "bytes": 48
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Flutter/GeneratedPluginRegistrant.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "14b5f7c7e70dddaae7c740808c688a5059fb4d85",
+      "sha256": "d2c0fecd80bbd5498c1d99e5a4285b77507b93799ef2c2ffa47909e0482427b6",
+      "bytes": 263
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/AppDelegate.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b3c176141221dbe2b40d3e36942b15068ba48677",
+      "sha256": "ce9dbe45a57c59e85519da50a26c471615b9c8cdd85a8f4a39d2e480e62a4af4",
+      "bytes": 311
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "a2ec33f19f110ebff51a23342d7bc29ec9a1aaa6",
+      "sha256": "bc6ba8105ca69651aeeb77358851590de295dca04681a1d58c0f449641c242f3",
+      "bytes": 1291
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "82b6f9d9a33e198f5747104729e1fcef999772a5",
+      "sha256": "6232e5815af17e25e0268b2fec7aea9e068cc92ec709e9605c2b31df4ff2a313",
+      "bytes": 102994
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "13b35eba55c6dabc3aac36f33d859266c18fa0d0",
+      "sha256": "15591f03f31313af6fd644ed0512106cc04365130b8b73244f1cfa6dddfb4400",
+      "bytes": 5680
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "0a3f5fa40fb3d1e0710331a48de5d256da3f275d",
+      "sha256": "cc6928b5adfc00dbf526192e2705dd9af641cdf20ab4c6c7ca7cd4936dca59f0",
+      "bytes": 520
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "bdb57226d5f2bd20f11934f4903f16459cf52379",
+      "sha256": "416efd77cde932d42ef34168da24dd428a495b1f4f34bbbd125a18d2add186a2",
+      "bytes": 14142
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "f083318e09ca1b6b8484b1694a149f0c5d5cac1d",
+      "sha256": "ae8c4458e41f1e28b1e851ed87d3268d4a0351ceea427fa2a84cc94ddfb6d4c5",
+      "bytes": 1066
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "326c0e72c9d820600887813b3b98d0dd69c5d4e8",
+      "sha256": "0a91c6c1bf242e54ee179e34629e9ef3e8a6d286c0fce01e302280a8be9277e6",
+      "bytes": 36406
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "2f1632cfddf3d9dade342351e627a0a75609fb46",
+      "sha256": "6ad229623498e5f1277800db3ab7cb11faf85eb2569e1213f7d8e55003c07b42",
+      "bytes": 2218
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Base.lproj/MainMenu.xib",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "80e867a4e06b4dc26d0a2b327cbd54041addc50a",
+      "sha256": "be9e9ef8469d3262370e0f0b855ed163cbf9c8362c59e330b2ffe63b86fa42f4",
+      "bytes": 23729
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Configs/AppInfo.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3c9204e0168490de16fcb013b7516a3c82af6402",
+      "sha256": "0b4f34b7343ee5a76f776d9353dc96002ce51edb7e7f1bb2d871cab7a3f87986",
+      "bytes": 607
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Configs/Debug.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "36b0fd9464f45b33f482e64bea579787e142affa",
+      "sha256": "8067d533ef6593760baad9a9855a786a7a77470fcc3f0925ec04fe43bc1ac4b0",
+      "bytes": 77
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Configs/Release.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dff4f49561c816f70eaea557d889d31cf63447ac",
+      "sha256": "7a6a4b4d973a23052fa0a0388dd261e32d311d7b66ba1bfc3b914b361808ac61",
+      "bytes": 79
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Configs/Warnings.xcconfig",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "42bcbf4780b187e80025b7917058bcb882012aa1",
+      "sha256": "0e341a392b16ad302d12890aa3dac9257a6c10ece685437604259a85341645a3",
+      "bytes": 580
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/DebugProfile.entitlements",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dddb8a30c851e7ef5b16a9108934bd1217b6b43f",
+      "sha256": "ebaab2b9992173de422c33e1fbab7f6e31acaa2213956097ac8cefd894a91ac8",
+      "bytes": 348
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Info.plist",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "4789daa6a443eefa7f3f729164a18351e06e9800",
+      "sha256": "f253e89c512b3a9a81bc5cdd7a14bf932470f835f261654a808ea4549cd94aad",
+      "bytes": 1060
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/MainFlutterWindow.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3cc05eb23491684aae1c51ce94668a142bad5125",
+      "sha256": "65c9613c11bcedfa51416b16c975d8ba6ff12b405fc19d60db8755d92e86d9fe",
+      "bytes": 388
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner/Release.entitlements",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "852fa1a4728ae4789e3bca55dd07caef3b41f2a5",
+      "sha256": "b746c74b201e6af4e0864fbd1f4f629f96156a7ec4b7208bc995d0a5089bb592",
+      "bytes": 240
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner.xcodeproj/project.pbxproj",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "01129ea401181947efaa51d64c6e2bc61cf62713",
+      "sha256": "06a3435f95a96d571ed165d2c14d13f008ae4129be78dcd21cfa16739b7a7747",
+      "bytes": 27880
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "553c4877f077185bca33849240d884c4435732b2",
+      "sha256": "e7b9e9fbff7d5442fa7b5aca161c7c0f78eb0a4db35882e21d64681cbdb2f944",
+      "bytes": 4580
+    },
+    {
+      "path": "apps/mycarrier-flutter/macos/RunnerTests/RunnerTests.swift",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "61f3bd1fc504c3b78271416d8cfd14faa1dae2b4",
+      "sha256": "6bc180bc77c7def7a21d197233e25dff42cc493ab9d294632edafc18fdf0ac44",
+      "bytes": 290
+    },
+    {
+      "path": "apps/mycarrier-flutter/pubspec.lock",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "db2b7b4f02b78f1e12f2abc130501c5866644281",
+      "sha256": "81d670d87a7118591d8ffb3f22f612fce696f33e4b5b5e97bae670914e7ce028",
+      "bytes": 11328
+    },
+    {
+      "path": "apps/mycarrier-flutter/pubspec.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2f2081f04872d7bb95bf68c335e64564fbba089a",
+      "sha256": "56529ff809b29e62bcf0170f8ca35de15eee7da5d890d8df0b34f370312ec39f",
+      "bytes": 3889
+    },
+    {
+      "path": "apps/mycarrier-flutter/test/guided_capture_test.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "106c7f2da4e326be9ea0ae0daa832e8e517314c4",
+      "sha256": "2ba864ff01d21207ab6f685b23e8afdda2208ae14c2c5a35a24a98033a7d77f6",
+      "bytes": 8698
+    },
+    {
+      "path": "apps/mycarrier-flutter/test/widget_test.dart",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6a5e19734aa6a86eb948812cd2ce494d2b7cae9b",
+      "sha256": "af474352a2f49d8f550989f2b6aba3ffefa3dd12e09422464a74944940edd837",
+      "bytes": 9502
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/favicon.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "8aaa46ac1ae21512746f852a42ba87e4165dfdd1",
+      "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+      "bytes": 917
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/icons/Icon-192.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "b749bfef07473333cf1dd31e9eed89862a5d52aa",
+      "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+      "bytes": 5292
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/icons/Icon-512.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "88cfd48dff1169879ba46840804b412fe02fefd6",
+      "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+      "bytes": 8252
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/icons/Icon-maskable-192.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "eb9b4d76e525556d5d89141648c724331630325d",
+      "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+      "bytes": 5594
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/icons/Icon-maskable-512.png",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "d69c56691fbdb0b7efa65097c7cc1edac12a6d3e",
+      "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+      "bytes": 20998
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b54efb69e0751757036ea5a7a0c05abfb45f814a",
+      "sha256": "2cc6cbf085750cd6618d9d16c4b4177a59c608879e041110fb271d9fce3ca400",
+      "bytes": 1550
+    },
+    {
+      "path": "apps/mycarrier-flutter/web/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5dde5477f496619b74da76836be29a58e7a15fa0",
+      "sha256": "cd6272eafa2f23ef9574695d670979295a6ca442d340aea5bc198f8d776cd325",
+      "bytes": 916
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d492d0d98c8fdc9f93ad2543bb4f531803e9df72",
+      "sha256": "96345475f1a3c66bd32d28178fba151ab1506b35b1f7857b8f7651863093ea11",
+      "bytes": 291
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ad0f8e7d46130a527419910c037a7d6aa10c18d0",
+      "sha256": "7486fd7bb7b425a682e47fd6270d79b8721785f845df3ff60f7e718319a3c88d",
+      "bytes": 4156
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/flutter/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "903f4899d6fced0eb941e159f7322b21b320c40c",
+      "sha256": "1fe418971b6f41bb35ceb3d64113a835f3f6f171ecaa707bf232492b57a588d6",
+      "bytes": 3742
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/flutter/generated_plugin_registrant.cc",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "77ab7a09ab661056e3b5d6de85afe973987e4b2f",
+      "sha256": "ed1440005df088855d121daf68d8f40764797f63a4f0604d4d6d0740549466de",
+      "bytes": 328
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/flutter/generated_plugin_registrant.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dc139d85a93101cc0f6e9db03a3e1a9f68e8dd7e",
+      "sha256": "dbc11635d7b1ba1887adf40df5b83d634e9c3ab0bee34510c71528bb4d73602a",
+      "bytes": 302
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/flutter/generated_plugins.cmake",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "a423a02476a243a87183aa9cfde50aef0bf03e9b",
+      "sha256": "8af6ece289183272e49888eb5bf6bfb457f82187a09b369859b147e666a8eae6",
+      "bytes": 767
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "394917c053a04daa76d8b94f0a02db0bd99e1034",
+      "sha256": "34119ec122e36940235ef4bc245fcfb43b6960ed443e28af1a8d833a81209b9e",
+      "bytes": 1796
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/Runner.rc",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e39fac3c5a00094dfea05d5cfb0c534fb1a07e47",
+      "sha256": "07f7cfc52aceb6b7d1af7c70e197c2efcd78b42641b57f2cb7efa4c413b3de73",
+      "bytes": 3037
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/flutter_window.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "955ee3038f988929fac2dedb6a307ebd45dfcfd7",
+      "sha256": "dd185884c0b5301d400b58f12ebb36b1c8b326531597e531b40e44a6eeb0e943",
+      "bytes": 2122
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/flutter_window.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6da0652f05f28fc6950cec20ebdfbae89b665479",
+      "sha256": "38e0fcd3a0b83895852ec295cb70d90179c0dcd40d58f065eb5232a4ecd84898",
+      "bytes": 928
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/main.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "53c582aa1377379dc5aa8be8acd294f9aef6b487",
+      "sha256": "ff112eece6701d4a63ff4a9152ed754864be0d6399853a767ccece7e1ab09ebd",
+      "bytes": 1263
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/resource.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "66a65d1e4a79f230031ec0e0959a721039e7282f",
+      "sha256": "1fa98588b04561590ba1cf0521ab86a9db4a878312f21c9d5861d965ddd8d1ae",
+      "bytes": 432
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/resources/app_icon.ico",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "base64",
+      "sha": "c04e20caf6370ebb9253ad831cc31de4a9c965f6",
+      "sha256": "c098d3fc85cacff98b8e69811b48e9f0d852fcee278132d794411d978869cbf8",
+      "bytes": 33772
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/runner.exe.manifest",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "153653e8d67f81b901d28257a65908f3278e058d",
+      "sha256": "825d243e9fa1542619909c1b72d09b3ed7c1f3b225bb8367c125835e5dc3f8aa",
+      "bytes": 602
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/utils.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3cb71466549c0c087512f3465765191e4f7507be",
+      "sha256": "6c2c87106b4b29d534c7edcafb3b7f7b9079caa3cdafa7e56671ad2adf5a2543",
+      "bytes": 2168
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/utils.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3879d54755798567f0f318d63340508d5668eb96",
+      "sha256": "95a7f7dddb832997cefa937a96f89472332277e75734a5de553610760b744b03",
+      "bytes": 672
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/win32_window.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "60608d0fe5bff3a7a7e05d5a232944a1a8effe5f",
+      "sha256": "9065f31ccf746cf8b390121f958f9e959033af864aed779597066625ed56bc36",
+      "bytes": 8534
+    },
+    {
+      "path": "apps/mycarrier-flutter/windows/runner/win32_window.h",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e901dde684ea8ba25c50ea5dc7d5900da31a30d4",
+      "sha256": "7dd03746b19dcf3542829b2f6e8ed40a2714ce5f2cb3b0e23f0118a2fcf62d62",
+      "bytes": 3522
+    },
+    {
+      "path": "docs/flutter_live_demo_2026-11-23.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "16b5267bd0dd99af820633b3e6491f169d37d1aa",
+      "sha256": "265a453e082a183eff4740dcff6332f6f4c42e427da9553ef1f0965603ee2f75",
+      "bytes": 30963
+    },
+    {
+      "path": "docs/live_camera_demo_2026-11-23.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "20ac17de51c04373dbe10f9ff36dfb6b6472af47",
+      "sha256": "6bc19a2fa63d6f1b4f73319d0408b15e5a1904438fe0853c9d9d090c37e424ac",
+      "bytes": 12752
+    },
+    {
+      "path": "docs/web_demo_handoff_2026-11-24.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "58139534dcf130e524cd188b48e632f20388f804",
+      "sha256": "8a5252b9b47280f2a28f4378d12484f02b67f154731f04c9e2f3354770d96819",
+      "bytes": 6540
+    },
+    {
+      "path": "experiments/camera-fix-2026-11-24/app-regression-tests-final.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dbf3069f8a27d86caae7ae8428d6907246240076",
+      "sha256": "306621d81c4ca6ff1d425605fc04a4b68106aa150d6b59cf7b6e101985824151",
+      "bytes": 23526
+    },
+    {
+      "path": "experiments/camera-fix-2026-11-24/preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "ae6a60be0ab7349160b54c22bf4b28ac6d9159bc",
+      "sha256": "5684ad9c1341e98898ec97d72dc4126da1a902fb4c656fdf1b2d8a0b811102d0",
+      "bytes": 487
+    },
+    {
+      "path": "experiments/demo-recovery-2026-11-24/https-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "506bf1fea437dee870b8d6e56112cf500e69f744",
+      "sha256": "d8be4d2e441c746aa2fe51187bbba3a8ed8ddc99a60509403a505cdda4dd3275",
+      "bytes": 954
+    },
+    {
+      "path": "experiments/demo-recovery-2026-11-24/recovery-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b66ae14d20811b655e78fc463209a1ed318fb473",
+      "sha256": "e810956a7fc5a6e46bec226867b492297f7debad1ebc4f1e34a8858fc5a2aad5",
+      "bytes": 772
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/all-backend-tests-final.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "58af01e23faa1c22523e3941ab1d07681287e4b7",
+      "sha256": "3a3e0c14a2e465a958a04ebfda73230883aea38132e1c5fce95455d9f1d9d33e",
+      "bytes": 63742
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/desktop-ui-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6172d44324286c4977c7871e24b4d66c7d9f1b0b",
+      "sha256": "dc6c072b0b3e7919d8bb37ee2b79faeda1244d75381c4892abe8ab5c2dfb0b9e",
+      "bytes": 1647
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/extended-preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2f1667c8bd3c8cb620ef63d1d78887f0a9cb24f4",
+      "sha256": "d143b87cb6a68c82bcd679f727498120a2b5a0bf9ff6acc07fc4fd6b1418f70a",
+      "bytes": 722
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/final-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "29d030d36170c310b6da81c1ae76c413d26232a4",
+      "sha256": "0f05500a40baa10c3a3e9c480bf9de8827ffc1fd56d19f0916231820e7d7eadc",
+      "bytes": 1372
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/flight-api-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "78ee2ded59b1478e5378c771832013eaa90430ac",
+      "sha256": "927fa43e8e4ec46229271ab8ded3ba3e3e8bda8827a5d0cb8a07319876916c3b",
+      "bytes": 250
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/flutter-analyze-release.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2031b6c3bbc82ab3902567c826f00b3d12c51e0a",
+      "sha256": "ea43695c849b1b007ce636326c7f24c3266d25a1df9f330f2a7d269ea5ddf952",
+      "bytes": 1324
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/flutter-build-release.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0653898448d3cc539471d17253a4da5e84562ceb",
+      "sha256": "97ea1eeea66caaab4a8f06c004f0c7df1daeb780c9e5f21619e59a6c783fd6ba",
+      "bytes": 959
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/flutter-tests-release.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2a639d84bf84432254c1e923950091caf5cc37e1",
+      "sha256": "5f59ef8d471a4b7535fd611ef402c4d3d4ac803dcce49be3bac87b19aea784df",
+      "bytes": 676
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/https-release-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "f32e05ee6b2d03da3c383715bf7ac01af1e420a8",
+      "sha256": "f5d659c337403843e16cb4459a02f8499b3fe02607f360b1b48d528ecbb3129f",
+      "bytes": 947
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6ccd152fc4465ee38a91f168ae0d191ec9d159d3",
+      "sha256": "073ef1398e53893ad8baf01f50d42fdb18059bbc1d8073b4baaaa6f289ab5175",
+      "bytes": 543
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/publication-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "1cbb199a0429f188e2f80922b64d7a0af0158eb7",
+      "sha256": "5c2d0e6bdab230737eabe208146d10eb636e63f9a7f61e2f7f6255c958731704",
+      "bytes": 630
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/safari-display-limitation.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "bce6b2d0e60a5cc4cd523e9441eae73712cf73d3",
+      "sha256": "bc16202e549a25d2901eb1fd09144d8e73210eb140459ad6fec3ce5c11a6c069",
+      "bytes": 984
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/source-snapshot-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2fd87680999381efc00b9083c7be4ebb7f14a599",
+      "sha256": "e1205a170e072db8422641ed25f8e94714623d2d0554eaedcb8619b297d29bdc",
+      "bytes": 386
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/synthetic-live-event.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "321230405f06e38a008017e1981da83538e6ffac",
+      "sha256": "903dbc134a3ca273bf40ee00b11616d38134eda1e6e1472ba2baa53a7003ceca",
+      "bytes": 487
+    },
+    {
+      "path": "experiments/flutter-live-2026-11-23/web-build-release.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6f5dcb8052046803f2dcf4dcdfdbb76141842c6b",
+      "sha256": "a9bf8b34d8fb57aca01b9b664e9f32fb98fa4ff20c8dbcd03b0b613cb8c1f333",
+      "bytes": 6658
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/backend-tests-release.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "566e235d179455c164f163c411949b4d5dc33e86",
+      "sha256": "cefb653c00c664ebafd5796902bc9eb649dee47939bad946a3c02f5ec9f97bbb",
+      "bytes": 42900
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/desktop-ui-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6b75766089c15ae6d8b6288ed30dcdcef43c5856",
+      "sha256": "8c2b826351df449572b69b24bde9aea4260745ecdf2b808a64b5bbc45de3efa8",
+      "bytes": 1002
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/flutter-analysis-v2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "4429e59d891c51758a4771994ef7a75065a7dd6a",
+      "sha256": "9db33065435fc4c309a58455605f833d5efc178a18812317ab42143e7c2c129f",
+      "bytes": 1327
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/flutter-tests-v2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "3b3441d32ad9cd53a135d243d1b22b690ac5ca5d",
+      "sha256": "05ab2d412fdd33398b1ad91cea08d91a42a06e1300c150524a2fe2f294a0335d",
+      "bytes": 2663
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/flutter-web-build-v2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "9bcca20e1f07b5cbbc87342438b680df49183027",
+      "sha256": "70b08b463911806aa06924be60493a27064a4d94a58801106ad06989a7afb267",
+      "bytes": 794
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/https-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "efcadb8240a6a32e95786dbd17a03544bf7b9a79",
+      "sha256": "daf0eadad0f995779e7890bb29668ac9a54faa4410236d283a8549cf184b507a",
+      "bytes": 941
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c4310d336bf886528e2a7ca7344f4cd93c7518e9",
+      "sha256": "7ed9e29c4158b3e997be912f4c59264a0ecf333b834be863b441a21e3c7b9b75",
+      "bytes": 185
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/production-migration-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "89c8fcc4a53aa8c59c591cabbf63a9a7d879dcf8",
+      "sha256": "12f8c68e2bd73d8963ee8cf58116c8fd3159aecf64098203487bbac7dc5030ed",
+      "bytes": 447
+    },
+    {
+      "path": "experiments/guided-registration-2026-11-24/real-mps-synthetic-smoke.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2958580e29334b199eab159d4e22cd85f8fe78cf",
+      "sha256": "e2c3ca33ec5f507d6ec51c0c776d45f5e492f9bccc0d7ae89e66d95ae6f61e67",
+      "bytes": 1079
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/all-tests-final.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "fb367951ea04ebf3221ef167d2d87eeee1962078",
+      "sha256": "f7169403859d54eca2b28d9ecf183461052b5a245c10b20cc39ddcc222e34d86",
+      "bytes": 62024
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/desktop-ui-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "75e765368f41aef98fe7c2b7278391c7e55245c5",
+      "sha256": "bb028f7c1df0850a68a103da5359b7b71b7563beafe34ad7ec60de6fdf16f6e9",
+      "bytes": 2946
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/environment-freeze.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e59f09b0ef45d4531fad9e2b63c5aa8e1c94767a",
+      "sha256": "d2f69860fb827d61942e4bcd4ca62339b59ad823dffb67abbc72999f88306bd0",
+      "bytes": 1171
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/external-approval.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "cefebeeae48045f6466cc6a15e8d152d5f1b2b3d",
+      "sha256": "7ee9d614dfd7b5687338d95802ec3216b19a2892869caa88c94c7533a90860ff",
+      "bytes": 777
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/external-https-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "faae1b190af0a55c235b12cb5fd1dabf0a4667cb",
+      "sha256": "9424d53f10393ece45e461a191e1ad0c5d94ca170b1917dc96772717172b7fd3",
+      "bytes": 2659
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/final-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "c90806705b7d0f026c9c7a5a6a22a251de619492",
+      "sha256": "0e93175891644cfa1335a91daf74577812e72cfd24aaf288520e0f6141e3d7ba",
+      "bytes": 469
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/iphone-acceptance-protocol.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "9cff34e06e8fc1aaf621fcbd1f4b261bb566f069",
+      "sha256": "1b7bbb2e30bc33c082605a7151613d9bbd0dbc676c50c956a83c164f6940e86e",
+      "bytes": 2398
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/iphone-evaluation-template.csv",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2e73b951d3a0f1e0bd51c5029c2fc52ddb9e6de7",
+      "sha256": "d8bde4ffbd632b4d674178368c26a3372df0e216860029659c75aa726a1ace7b",
+      "bytes": 297
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/launcher-tests-final.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "a4db21436e9630a1cf854fd80a19409f2dc1c55a",
+      "sha256": "57aa52c134f5b82bda6620d0a776eead4d0d096852e1809c5af59272405bc773",
+      "bytes": 783
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5fe1008cdb4250c8cc291b828e4f8f72be3667b3",
+      "sha256": "436aa450e8cb0e24315dacce8e5d00898991c4720ebc2704d067bed8a2ae1902",
+      "bytes": 889
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/publication-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6f7d744df10ee53a1bbc369bfe71e0fc7315f5f4",
+      "sha256": "28342cf1417255075dbd032f8fc0091441d70991bfcf941a824f84f2897a6a34",
+      "bytes": 755
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/runtime-soak-15min.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "dc82a6c2aa2cad6c7164433b49a826f4da1593b1",
+      "sha256": "3c2497fe38071e540754a3fe471fc117078474db91cbe572617d254641aeb7be",
+      "bytes": 7350
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/test-summary.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e872bbf5a0dc06395516359654cd32168664825f",
+      "sha256": "4646706832e5912b9336761c4d2580fe94b50188ef77d15f8844381365f37c12",
+      "bytes": 566
+    },
+    {
+      "path": "experiments/live-demo-2026-11-23/tunnel-binary-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "bc28487154a6a33deaab4c9ef9923f8a5d447f57",
+      "sha256": "2c422335917fa72c7f8a145341deac268d762502e646da3e2e3788b6b57e85e5",
+      "bytes": 480
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/backend-tests-final.xml",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "61e41a7723e9b85c248efe3253f3e6ed12374709",
+      "sha256": "736b69995420f63ca5f9c39f956d982ea9f10f87c6b446961596849a5521765a",
+      "bytes": 43665
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/carrier-count-status.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "311dd49b39bfd6fc801b4bbec855a94f9deb70f1",
+      "sha256": "cb0b7e5c1e2642dc6765af15b6265d4def90f549df1f08ddab3c7aada3f64f4b",
+      "bytes": 358
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/desktop-ui-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "9194ec7fa896954e88bff628066063c827f5cfa1",
+      "sha256": "d27689118613b8004574aee0817c04ea992f6ebd0922b8c80ed720fbb078fc2b",
+      "bytes": 454
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/final-audit.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "6ff50d052eb023520bd52a122c6224c9ef267d9d",
+      "sha256": "ffc42ac036bdd11137b96e2f857624cb5432811f86bb052e6c3002d9ad73e250",
+      "bytes": 691
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/flutter-analysis.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d62e219495b9b0bce1573a634b7b567464bf5a38",
+      "sha256": "118398e4f6e6d7a1ef4e6b0aecf927f7af150c4a15930f141fc4a0a2cfbc6185",
+      "bytes": 1687
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/flutter-tests.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "126d17ade194893617d6e65b4986a8a33e38b41e",
+      "sha256": "9f70526766c071f98c2e5b572c1f6473ce7ee8a1b5bbbba811bfa7ce5acd3d20",
+      "bytes": 2826
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/flutter-web-build.txt",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "92759f651c69e65cd384cd13f8bd4f1842cbcb23",
+      "sha256": "d13271539f87d1a5aa6312f79a740565fb2076a21050ab255acb685ba17e9186",
+      "bytes": 794
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/https-verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0645f4e3b9a76444ff81b9c1159e0e4a7fa23af4",
+      "sha256": "6c3ee65defc6b397c6b9666cffc4c24b3d72b26f8d858c38351233e8cff0c94e",
+      "bytes": 940
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/preservation-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "de1da70c7ef847d59d8b869a204518bb7357c95a",
+      "sha256": "080916a57357a0a16da0b181eb3c8c125f7444df8b5ea507f594e5a0336a7e88",
+      "bytes": 157
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/source-snapshot-verified.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "4be0bb84de4aed009deda00a0a36e16da459a409",
+      "sha256": "fc038d28b2850cc287d32ed86e7d9c26cba52e7ab46cd45465e6a282c96b6222",
+      "bytes": 303
+    },
+    {
+      "path": "experiments/photo-five-2026-11-24/web-build-release.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "9707e6a95ba3a64360f876515bbb7fbe479b05b1",
+      "sha256": "9e6660b6789e1f5e58c70b41bdf1378062e5c827c1f65e20a4b283eb45f7217f",
+      "bytes": 5697
+    },
+    {
+      "path": "experiments/web-source-publication-2026-11-24/source-provenance.json",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0d77087e51d5213b06f0a6b16ea745b87a196be2",
+      "sha256": "09d5dd47c09a0ab34b0ce77f2db153893e142ec5b28851293a5a54386ca9ece3",
+      "bytes": 713
+    },
+    {
+      "path": "projects.md",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "935a75582ca6c5fd561adc171c1450d96f33c030",
+      "sha256": "6f147f23b2dda3699f31e6eb295a234fa8297dab29631ac17c5ca355ab3f4c82",
+      "bytes": 158004
+    },
+    {
+      "path": "scripts/run_live_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "2e1c27c789c54134b5e0c6565bedddda84bb15b8",
+      "sha256": "7d24f18c6015db5629e94546c650e3922c614d12aa8c47fc2805136cb30b19c1",
+      "bytes": 4433
+    },
+    {
+      "path": "scripts/run_live_ui_fixture.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "8ec217db0f3e1deb0cb0941c92bbd33a6795f453",
+      "sha256": "f3feab9506cb228ac6795d9722efe725f0eab8e74bdd166447e17e1d8d1b84e0",
+      "bytes": 3281
+    },
+    {
+      "path": "scripts/soak_live_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "46cb58965d7e830ea667715a22bccd11baad08c2",
+      "sha256": "8229a80671186c4381fc735c2b26d0cbf5ff3ff6ef7d5f2b59e373f1a0810931",
+      "bytes": 5757
+    },
+    {
+      "path": "scripts/tests/test_live_launcher.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "0f56b452a74d2e7d11e1317ab1efaeeee9a766da",
+      "sha256": "5880f3d54b97d1a99a797bbcd9ec247f0f7162bab325c6c991ddbc0f215faad6",
+      "bytes": 3092
+    },
+    {
+      "path": "scripts/verify_flutter_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "caa2cf9bb8cc04864a147c86dd4014d67003e13e",
+      "sha256": "38202675ef9732c6cd5559ab4acfb1b26202425d53b5903e1a478fd7681480b3",
+      "bytes": 5294
+    },
+    {
+      "path": "scripts/verify_guided_registration.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "474f80c0b055d20ff95abe0b89a089e970443a90",
+      "sha256": "f0300468e39533a7dc957332684a50a71300bb03e70e2c3dbb3e25d8a08160d5",
+      "bytes": 6992
+    },
+    {
+      "path": "scripts/verify_live_demo.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e737489820e9971d786057be839247853501e675",
+      "sha256": "1ef5d62a1a52d50de2cdc843ef08a76d5951ecc9fe3ff707bc4202d497a5b0d2",
+      "bytes": 12328
+    },
+    {
+      "path": "scripts/verify_live_events.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "19bdda97b0a9f2adfb217935983fe3ef8a0933ca",
+      "sha256": "aa61cdb6f7d7645e953f8bdc894a1fabde37eb27fb50277607c4be8e250922c7",
+      "bytes": 5677
+    },
+    {
+      "path": "scripts/verify_live_https.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "e563edb7ff70d4b18c06b2ce711d0cf59f7c561c",
+      "sha256": "8886bc942a22513d7214ff1cafed878dd2dd2e60e426feb489417386a8d87f96",
+      "bytes": 5945
+    },
+    {
+      "path": "services/carrier_service/detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "5dc0725f31ba13ca6beac00ac2ff99a32eb1f67a",
+      "sha256": "83a2870a90f9ccfefd67b3bb8e482f195e53a2d0741d3a23148df17c546f80cf",
+      "bytes": 6658
+    },
+    {
+      "path": "services/carrier_service/roi.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "49bad2edcde8626a9874932e3d7bd9fa74598905",
+      "sha256": "f3768c06a59c4d6e0d548c19f52f8d00bac00651d69c27bd6cbec4594a979ade",
+      "bytes": 6359
+    },
+    {
+      "path": "services/carrier_service/scheduler.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "43388ff76be630bbdef9325566ae9b3575b73e1d",
+      "sha256": "f0844e231639522e5f1e6589d6ede5645c269279fd1241109e50a09ee43397db",
+      "bytes": 4507
+    },
+    {
+      "path": "services/tests/test_detector.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "d5838088965c61ba189ac481f2bcc15c5232389d",
+      "sha256": "113772109052f520daff21631fb801ba0caf16cc9d0c705bd795c85ff36db76e",
+      "bytes": 6605
+    },
+    {
+      "path": "services/tests/test_roi.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "efc978059bfb0f535e462e3e9e0fd3da350ed445",
+      "sha256": "5c0f01cd3ca831f933ee4a08389fcf2a10324d4362688315175d45dab0cfb3c7",
+      "bytes": 7129
+    },
+    {
+      "path": "services/tests/test_scheduler.py",
+      "mode": "100644",
+      "type": "blob",
+      "encoding": "utf-8",
+      "sha": "b4709fdcaff2271e28d6cdb761ca3f8b4eded4ad",
+      "sha256": "34bf6b8ef2cc0838db71e90e1f34806a2cc10fc773fc0bfe64aa37df0ac386f2",
+      "bytes": 4537
+    }
+  ],
+  "source_data_credentials_excluded": true,
+  "only_binary_additions": "Flutter template public icons",
+  "source_working_trees_and_staged_changes_untouched": true,
+  "publication_copy_adaptations": [
+    "README.md navigation",
+    "apps/**/README.md current release notice",
+    "projects.md: remote history plus current web entries only",
+    ".gitignore: version source without runtime data"
+  ]
+}

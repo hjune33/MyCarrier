@@ -1,0 +1,12 @@
+{
+  "environment": "Desktop Chrome 390x844, loopback synthetic service/model/images",
+  "actual_iPhone_verified": false,
+  "checks": [
+    "five labeled photo slots and guidance",
+    "native chooser selected five synthetic PNGs",
+    "front-side-back-top-bottom ROI dialogs explicitly confirmed",
+    "5/5 prepared thumbnails and final confirmation",
+    "server registration success: carrier1/image_count5"
+  ],
+  "independent_accuracy_claim": false
+}

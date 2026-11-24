@@ -1,0 +1,13 @@
+{
+  "source_repository": "hjune33/MyCarrier",
+  "flutter_observed_branch": "jeongju/mobile-app",
+  "flutter_observed_commit": "7d297b6cc85d317b4b36c1af973dad0d89777f77",
+  "backend_base_branch": "codex/phase11-carrier-service",
+  "backend_local_base_commit": "4a8742023c8ee4d5a1f78d8e257acbdb43dac557",
+  "source_acquisition": "Authenticated browser Download ZIP; local working copies extended for this demo",
+  "original_downloads_preserved": true,
+  "source_origin_commit_remote_blob_identity_independently_verified": false,
+  "import_style": "ordinary source folders, not gitlinks or nested repositories",
+  "generated_machine_paths_and_credentials_excluded": true,
+  "native_install_builds_verified": false
+}

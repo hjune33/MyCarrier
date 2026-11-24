@@ -1,0 +1,25 @@
+{
+  "schema": "live-demo-original-preservation-v1",
+  "status": "passed",
+  "verified_at_utc": "2026-11-23T09:55:10.047657+00:00",
+  "baseline_files": 5877,
+  "baseline_bytes": 6102641841,
+  "unchanged_exact_SHA_files": 5868,
+  "authorized_source_and_document_changes": [
+    ".gitignore",
+    "apps/mycarrier-app/.gitignore",
+    "apps/mycarrier-app/API.md",
+    "apps/mycarrier-app/README.md",
+    "apps/mycarrier-app/carrier_ops.py",
+    "apps/mycarrier-app/db.py",
+    "apps/mycarrier-app/index.html",
+    "apps/mycarrier-app/main.py"
+  ],
+  "projects_original_prefix_preserved": true,
+  "existing_staged_diff_and_index_byte_identical": true,
+  "research_and_app_HEAD_unchanged": true,
+  "missing_or_unauthorized_changes": [],
+  "Test_data_only_byte_hashed_never_inferred_or_used_for_tuning": true,
+  "models_dataset_lock_old_experiments_preserved": true,
+  "new_commit_push": false
+}

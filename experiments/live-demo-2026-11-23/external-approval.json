@@ -1,0 +1,23 @@
+{
+  "schema": "live-demo-explicit-external-approval-v1",
+  "recorded_at_utc": "2026-11-23T09:45:43.914720+00:00",
+  "user_answer": "Cloudflare 임시 HTTPS 공개 허용",
+  "provider": "Cloudflare Quick Tunnel",
+  "public_domain": "temporary trycloudflare.com HTTPS",
+  "local_origin": "http://127.0.0.1:8033",
+  "allowed_payload": [
+    "new registration photographs",
+    "new iPhone JPEG frames",
+    "demo login requests",
+    "registered thumbnails and metadata",
+    "matching and web notification results"
+  ],
+  "excluded_payload": [
+    "model weights",
+    "existing research/Test datasets",
+    "raw embedding vectors"
+  ],
+  "app_password_required": true,
+  "paid_GPU_or_training": false,
+  "prior_auto_review_rejection_resolved_by_explicit_user_approval": true
+}

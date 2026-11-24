@@ -1,0 +1,19 @@
+{
+  "existing_sources_changed": [
+    "apps/mycarrier-app/carrier_ops.py",
+    "apps/mycarrier-app/db.py",
+    "apps/mycarrier-app/main.py",
+    "apps/mycarrier-app/registration_policy.py",
+    "apps/mycarrier-flutter/lib/api_service.dart",
+    "apps/mycarrier-flutter/lib/carrier_screens.dart",
+    "apps/mycarrier-flutter/lib/roi_editor.dart",
+    "apps/mycarrier-flutter/test/widget_test.dart",
+    "docs/flutter_live_demo_2026-11-23.md",
+    "projects.md"
+  ],
+  "only_intended_files_changed": true,
+  "Git_HEAD_and_staged_changes_preserved": true,
+  "projects_previous_content_preserved": true,
+  "carrier_count_policy_unchanged": true,
+  "actual_iPhone_photo_picker_verified": false
+}

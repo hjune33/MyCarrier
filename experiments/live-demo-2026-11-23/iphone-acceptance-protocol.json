@@ -1,0 +1,68 @@
+{
+  "schema": "live-demo-iPhone-acceptance-protocol-v1",
+  "date_seoul": "2026-11-23",
+  "status": "PREPARED_NOT_EXECUTED",
+  "new_iPhone_photos": 0,
+  "new_iPhone_pass_events": 0,
+  "protected_Phase5_Phase10_Test_use": false,
+  "protected_real_carriers_reserved": 5,
+  "unmapped_reserved_real_carriers": 3,
+  "planned_known_passes": 10,
+  "planned_unknown_passes": 20,
+  "planned_enrolled_demo_carriers": 2,
+  "actual_unique_physical_IDs_and_repeat_counts_must_be_recorded_separately": true,
+  "ground_truth": "human visual physical carrier annotations, never Track ID",
+  "model": "Last2 seed42 epoch3",
+  "threshold": 0.7254211227258719,
+  "roi_policy_sha256": "3a914f79729f4e3cd5da715105df92fb1a777de808cc9de481bc3211b880a62d",
+  "score_tuning_allowed": false,
+  "initial_engineering_acceptance_targets": {
+    "known_notifications_min": 8,
+    "unknown_false_notifications_max": 0,
+    "duplicate_notifications_max": 0,
+    "frame_http_p95_ms_max": 1000,
+    "first_valid_observation_to_browser_notification_p95_ms_max": 3000,
+    "continuous_seconds": 900
+  },
+  "cases": [
+    "known",
+    "unknown",
+    "similar_unknown",
+    "crossing",
+    "occlusion",
+    "frame_boundary",
+    "empty_scene",
+    "WiFi_cellular_switch",
+    "background_resume",
+    "permission_denied",
+    "server_restart"
+  ],
+  "report_separately": [
+    "detector_miss",
+    "track_switch",
+    "correct_top1_rejected",
+    "wrong_ID_accepted",
+    "unknown_accepted",
+    "duplicate_notification",
+    "end_to_end_known_miss"
+  ],
+  "statistical_limit": "Even 0/20 false notifications does not establish a future FPIR<=5%; repeated passes are correlated",
+  "external_https_status": "EXPLICITLY_APPROVED_AND_HTTPS_WSS_VERIFIED",
+  "external_provider_proposed": "Cloudflare Quick Tunnel, temporary trycloudflare.com HTTPS, app password required",
+  "external_payload_proposed": [
+    "new_user_registration_photos",
+    "new_iPhone_JPEG_frames",
+    "registered_thumbnails_and_metadata",
+    "similarity_and_notification_results"
+  ],
+  "excluded_from_external_API": [
+    "model_weights",
+    "research_dataset",
+    "Test_data",
+    "embedding_vectors"
+  ],
+  "separate_explicit_external_publication_approval_required": false,
+  "external_https_receipt": "external-https-verification.json",
+  "external_publication_receipt": "publication-verified.json",
+  "external_approval_receipt": "external-approval.json"
+}

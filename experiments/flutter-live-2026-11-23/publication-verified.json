@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "url": "https://everything-producer-three-tumor.trycloudflare.com",
+  "local_origin": "http://127.0.0.1:8033",
+  "pid": 57510,
+  "frontend": "carrier-runs/flutter-live-2026-11-23/web-v2",
+  "existing_password_and_database_retained": true,
+  "old_URL_retired": "https://operated-routing-dark-clone.trycloudflare.com",
+  "user_approval": "existing explicit Cloudflare temporary HTTPS approval; same destination provider and payload scope",
+  "model_weights_research_Test_images_raw_embeddings_exposed": false,
+  "HTTPS_Flutter_SHA_auth_and_WSS_verified": true,
+  "actual_iPhone_accuracy_verified": false
+}

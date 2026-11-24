@@ -1,0 +1,19 @@
+{
+  "protected_files_hashed": 5452,
+  "protected_bytes": 6089124166,
+  "missing": [],
+  "changed": [],
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "git": {
+    ".": {
+      "head_preserved": true,
+      "staged_diff_preserved": true
+    },
+    "apps/mycarrier-app": {
+      "head_preserved": true,
+      "staged_diff_preserved": true
+    }
+  },
+  "Test_read_mode": "byte_hash_only_no_model_inference",
+  "training_threshold_tuning": false
+}

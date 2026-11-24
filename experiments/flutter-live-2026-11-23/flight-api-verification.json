@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "read_only_existing_deployed_flight_api": "http://16.178.148.78:8000",
+  "arrivals_count": 30,
+  "flight_detail_success": true,
+  "HTTP_elapsed_ms": 3445.9293745458126,
+  "gallery_model_or_camera_payload_forwarded": false
+}

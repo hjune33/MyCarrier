@@ -1,0 +1,13 @@
+{
+  "question_only_no_carrier_limit_change": true,
+  "registration_count_related_functions_source_identical": [
+    "register_carrier_record",
+    "get_carriers",
+    "count_carriers",
+    "save_user",
+    "save_carrier"
+  ],
+  "shared_demo_not_personal_accounts": true,
+  "observed_gallery_count_before_change": 0,
+  "search_returns_top1_per_query": true
+}

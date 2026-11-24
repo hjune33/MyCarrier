@@ -1,0 +1,29 @@
+{
+  "status": "implemented_built_and_HTTPS_published",
+  "Python_tests": 531,
+  "Flutter_tests": 7,
+  "related_camera_UI_tests_rerun_not_additive": 23,
+  "Flutter_analysis_errors": 0,
+  "Flutter_analysis_warnings": 0,
+  "Flutter_analysis_deprecation_infos": 4,
+  "sdk": "Flutter 3.50.1 / Dart 3.14.0",
+  "public_url": "https://everything-producer-three-tumor.trycloudflare.com",
+  "same_original_five_tab_Flutter_UI": true,
+  "model_checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "threshold": 0.7254211227258719,
+  "compiled_js_sha256": "f65fd89af1c0511a1728592a9da1a5dbfbb5cab9e01431c37b28fe9f240156c4",
+  "build_path": "/Users/junu/MyCarrier/carrier-runs/flutter-live-2026-11-23/web-v2",
+  "old_EC2_deployment_changed": false,
+  "new_commit_push_or_source_external_backup": false,
+  "training_Test_execution_threshold_tuning_paid_GPU": false,
+  "actual_iPhone_camera_verified": false,
+  "Desktop_Safari_display_verified": false,
+  "Chrome_synthetic_registration_search_and_WS_event_verified": true,
+  "HTTPS_auth_compiled_SHA_and_WSS_verified": true,
+  "known_limits": [
+    "Desktop Safari showed blank for both new and unchanged old app; unconfirmed cause",
+    "real iPhone camera and unknown false acceptance unverified",
+    "native Android/iOS builds not run",
+    "temporary link requires Mac and process running"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "live-demo-approved-external-HTTPS-WSS-v1",
+  "url": "https://operated-routing-dark-clone.trycloudflare.com",
+  "provider": "Cloudflare Quick Tunnel",
+  "explicit_approval": "external-approval.json",
+  "TLS_certificate_validation_enabled": true,
+  "research_or_Test_media_uploaded": false,
+  "raw_embedding_vectors_uploaded": false,
+  "actual_iPhone_test": false,
+  "home_status": 200,
+  "unauthenticated_private_routes": {
+    "/health": 401,
+    "/carriers": 401,
+    "/docs": 401,
+    "/openapi.json": 401
+  },
+  "secure_login_verified": true,
+  "origin_rejection_verified": true,
+  "gallery_count": 0,
+  "raw_vectors_absent": true,
+  "model": {
+    "model_version": "last2-seed42-epoch3-97ad652a78d76bfa",
+    "family": "last2",
+    "seed": 42,
+    "epoch": 3,
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "base_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "base_config_sha256": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "config_sha256": "2defcc0370d8d07cc5a3d7b8884c472c1351947bd679682ac8f194d4312a147e",
+    "model_state_sha256": "e36719f95d8ea80207e377f568510fe2ddf44a66bcbd824aa8c55897976430d0",
+    "preprocessing": {
+      "version": "legacy-dinov2-resize256-centercrop224-imagenet-v1",
+      "resize_short_edge": 256,
+      "resize_rounding": "python_round",
+      "resample": "PIL_BICUBIC",
+      "center_crop": [
+        224,
+        224
+      ],
+      "input_mode": "RGB",
+      "scale": "divide_by_255",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "augmentation": false
+    },
+    "preprocessing_sha256": "c2ce7bb782f5d96a62150e91d464c799ba6e13a438fe7143671c73ef50535127",
+    "versions": {
+      "torch": "2.8.0",
+      "transformers": "4.57.1",
+      "numpy": "2.3.5",
+      "Pillow": "12.3.0",
+      "pillow-heif": "1.8.1"
+    },
+    "embedding_dimension": 128,
+    "dimension": 128,
+    "device": "mps",
+    "dtype": "float32",
+    "batch_size": 1,
+    "scope": "development_service_fixed_model",
+    "cpu_fallback": false
+  },
+  "model_integrity": {
+    "model_state_unchanged": true,
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973"
+  },
+  "frame_and_WS_probe": {
+    "status": "passed",
+    "wss_authenticated_heartbeat": true,
+    "generated_blank_JPEG_only": true,
+    "frame_status": "gallery_empty",
+    "detections": 0,
+    "new_notifications": 0,
+    "external_frame_HTTP_ms": 845.5437915399671
+  },
+  "logout_revoked": true,
+  "status": "passed"
+}

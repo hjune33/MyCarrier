@@ -1,0 +1,29 @@
+{
+  "scope": "generated synthetic JPEGs through actual fixed Last2/MPS, loopback only",
+  "research_Test_images_used": false,
+  "actual_phone_or_physical_angle_validation": false,
+  "training_threshold_tuning": false,
+  "independent_accuracy_evaluation": false,
+  "initial": {
+    "device": "mps",
+    "fixed_model_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "registration_ms": 501.36175006628036,
+    "search_ms": 56.82879127562046,
+    "synthetic_query_cosine": 0.9988840525692113,
+    "accepted": true,
+    "image_embeddings": 5,
+    "quality_policy_sha256": "43c50316a50a1561b9729fe8914c7d8998e25bb0ba215408d690bbb0ea60da7e",
+    "saved_photo_SHAs_verified": 5,
+    "model_state_unchanged": true,
+    "process_RSS_MiB": 663.25
+  },
+  "restart": {
+    "device": "mps",
+    "fixed_model_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "saved_photo_SHAs_verified": 5,
+    "model_state_unchanged": true,
+    "process_RSS_MiB": 684.140625
+  },
+  "restored_prototype_SHA_verified": true,
+  "status": "passed"
+}

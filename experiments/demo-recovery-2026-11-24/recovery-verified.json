@@ -1,0 +1,20 @@
+{
+  "date_seoul": "2026-11-24",
+  "initial_local": "connection_refused",
+  "initial_public": "DNS resolution failed",
+  "original_server_and_tunnel_processes_found": false,
+  "original_exec_session": "no longer available",
+  "termination_root_cause": "unknown",
+  "restored_url": "https://forwarding-examine-elliott-elimination.trycloudflare.com",
+  "pid": 22906,
+  "parent_pid_verified": 1,
+  "new_session_and_process_group": true,
+  "existing_password_unchanged": true,
+  "existing_gallery_count_preserved": 0,
+  "same_Flutter_release_SHA": true,
+  "HTTPS_login_and_WSS_verified": true,
+  "model_state_unchanged": true,
+  "application_source_changed": false,
+  "training_Test_images_or_frames_uploaded": false,
+  "auto_start_or_permanent_deployment_configured": false
+}

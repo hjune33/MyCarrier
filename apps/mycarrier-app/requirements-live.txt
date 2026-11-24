@@ -1,0 +1,7 @@
+# Add to the unchanged Phase 11 model/server requirements in a separate venv.
+-r requirements.txt
+torchvision==0.23.0
+ultralytics==8.4.215
+opencv-python==5.1.0.95
+scipy==1.18.1
+websockets==15.0.1

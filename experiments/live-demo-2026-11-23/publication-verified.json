@@ -1,0 +1,16 @@
+{
+  "schema": "live-demo-external-publication-verified-v1",
+  "verified_at_utc": "2026-11-23T09:53:51.193192+00:00",
+  "url": "https://operated-routing-dark-clone.trycloudflare.com",
+  "status": "approved_and_verified",
+  "local_origin": "http://127.0.0.1:8033",
+  "app_password_required": true,
+  "TLS_HTTPS_login_verified": true,
+  "WSS_authenticated_heartbeat_verified": true,
+  "Origin_attack_blocked": true,
+  "unauthenticated_private_API_routes_blocked": true,
+  "sensitive_data_in_verification": "Fresh demo login only; generated blank JPEG; no research/Test media or embedding",
+  "actual_iPhone_verification": false,
+  "tunnel_lifetime": "Temporary; stops when this Mac or launcher process stops",
+  "source_or_model_uploaded_to_GitHub": false
+}

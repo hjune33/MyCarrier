@@ -122,9 +122,38 @@ experiments/phase10-v2-test-2026-11-18/results-v1/similarities.json
 experiments/phase10-v2-test-2026-11-18/logs/
 
 # Separate application checkout and local service state are not research payloads.
-apps/
+apps/*
+!apps/mycarrier-app/
+!apps/mycarrier-flutter/
 service-data/
 .venv-service/
 
 # Phase 11 local inventory; compact service receipts are tracked.
 experiments/phase11-service-2026-11-18/preservation-before.json
+
+# Web/service source handoff: runtime data and generated files remain local.
+.venv-live/
+**/secret.py
+**/demo-password.txt
+*.db
+*.db-*
+*.sqlite*
+*.demo-secret*
+apps/mycarrier-flutter/.dart_tool/
+apps/mycarrier-flutter/.flutter-plugins*
+apps/mycarrier-flutter/build/
+apps/mycarrier-flutter/MyCarrier/
+apps/mycarrier-flutter/**/*.iml
+apps/mycarrier-flutter/android/local.properties
+apps/mycarrier-flutter/android/.gradle/
+apps/mycarrier-flutter/ios/Pods/
+apps/mycarrier-flutter/ios/Flutter/Generated.xcconfig
+apps/mycarrier-flutter/ios/Flutter/flutter_export_environment.sh
+apps/mycarrier-flutter/**/ephemeral/
+# Flutter public template icons are source assets, not carrier photographs.
+!apps/mycarrier-flutter/web/favicon.png
+!apps/mycarrier-flutter/web/icons/*.png
+!apps/mycarrier-flutter/android/app/src/main/res/mipmap-*/*.png
+!apps/mycarrier-flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/*.png
+!apps/mycarrier-flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/*.png
+!apps/mycarrier-flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/*.png

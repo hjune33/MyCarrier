@@ -1,0 +1,53 @@
+{
+  "schema": "flutter-native-browser-synthetic-verification-v1",
+  "browser": "Desktop Chrome via native CUA",
+  "actual_model": false,
+  "synthetic_fixtures_only": true,
+  "source": "downloaded original Flutter mobile-app branch",
+  "verified": [
+    "password login",
+    "original branded home and five tabs",
+    "native file chooser selecting front and side PNG",
+    "two explicit ROI confirmations",
+    "manual ROI height slider increment",
+    "different-angle confirmation required",
+    "successful two-photo registration",
+    "separate query PNG file chooser and ROI confirmation",
+    "photo search candidate #1 and decimal cosine 1.0000",
+    "same original confirm tab camera panel",
+    "camera permission denied and visible recovery message",
+    "original notifications tab and registered carrier selector"
+  ],
+  "registration_count": 1,
+  "registered_roi_boxes": [
+    [
+      [
+        20.0,
+        20.0,
+        160.0,
+        177.2
+      ],
+      [
+        20.0,
+        20.0,
+        160.0,
+        160.0
+      ]
+    ]
+  ],
+  "unverified": [
+    "real iPhone camera",
+    "physical identity accuracy",
+    "drag adjustment under Chrome accessibility overlay",
+    "final contained banner layout visually recheck pending; widget test required"
+  ],
+  "synthetic_cosine_is_not_Last2_accuracy": true,
+  "camera_permission_granted": false,
+  "Test_or_research_images_in_browser": false,
+  "additional_browser_verification": [
+    "selected team camera and registered carrier #1",
+    "WebSocket connected",
+    "synthetic candidate card received exactly once",
+    "discovery banner and 알림 확인 action observed"
+  ]
+}

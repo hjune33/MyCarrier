@@ -1,0 +1,22 @@
+{
+  "environment": "Desktop Chrome, 390x844 viewport, loopback synthetic service",
+  "checks": {
+    "original_five_tabs_visible": true,
+    "two_photo_selection_preserved": true,
+    "guided_registration_button_visible": true,
+    "guided_front_prompt_progress_and_camera_stage_visible": true,
+    "permission_wait_deadline_and_retry_button_observed": true,
+    "close_returns_to_registration": true,
+    "confirm_tab_photo_search_retained_camera_connection_removed": true
+  },
+  "camera_permissions_granted": false,
+  "actual_camera_frames_uploaded": 0,
+  "physical_iPhone_camera_verified": false,
+  "all_five_automatic_capture_sequence": "separate Flutter synthetic camera test, not CUA physical capture",
+  "build_observed": "web-v1; final v2 only changes startup error handoff/status and style, covered by additional widget test",
+  "screenshots": [
+    "registration-tab-desktop-mobile-size.jpg",
+    "guided-front-timeout-desktop.jpg",
+    "confirm-without-camera-desktop-mobile-size.jpg"
+  ]
+}

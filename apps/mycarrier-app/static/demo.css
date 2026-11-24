@@ -1,0 +1,12 @@
+[hidden]{display:none!important}
+input[type=password]{width:100%;background:#0f1d30;border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:11px 12px;font:inherit;margin-bottom:14px;min-height:44px}
+#demo_logout{margin-bottom:16px}
+.roi-editors{margin:12px 0 18px}.roi-editors details{border:1px solid var(--line);border-radius:10px;padding:10px}
+.roi-editors summary{font-size:14px;min-height:34px;color:var(--fg)}
+.roi-canvas{display:block;width:100%;height:auto;border:2px solid var(--line);border-radius:9px;touch-action:none;cursor:crosshair;outline-offset:3px;background:#0f1d30}
+.roi-canvas:focus-visible{outline:3px solid #a6d3ff}
+.roi-crop-preview{display:block;width:128px;height:128px;margin:10px auto;border-radius:8px;border:1px solid var(--line)}
+.roi-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 16px}
+.search-roi{margin-bottom:16px}.camera-stage{position:relative;border-radius:10px;overflow:hidden;background:#07101e;min-height:120px}
+.camera-stage video{display:block;width:100%;height:auto;min-height:120px}.camera-stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#live_refresh{margin-bottom:16px}#live_notifications h3{margin-top:10px}#live_notifications p{line-height:1.6}

@@ -1,0 +1,29 @@
+{
+  "schema": "flutter-live-HTTPS-release-verification-v1",
+  "url": "https://everything-producer-three-tumor.trycloudflare.com",
+  "research_Test_images_uploaded": false,
+  "frames_uploaded": 0,
+  "model_Gallery_threshold_changes": false,
+  "actual_iPhone_camera_test": false,
+  "WSS_authenticated_heartbeat": true,
+  "status": "passed",
+  "compiled_Flutter_SHA_verified": true,
+  "public_source_maps_absent": true,
+  "protected_routes": {
+    "/health": 401,
+    "/carriers": 401,
+    "/notifications": 401,
+    "/docs": 401,
+    "/openapi.json": 401
+  },
+  "secure_cookie_and_CSRF": true,
+  "wrong_origin_rejected": true,
+  "logout_revoked": true,
+  "model_state_unchanged": true,
+  "model_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "fixed_threshold": 0.7254211227258719,
+  "gallery_count": 0,
+  "saved_history_count": 0,
+  "existing_camera_session_untouched": true,
+  "no_raw_embeddings_in_web_API": true
+}

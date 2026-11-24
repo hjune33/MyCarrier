@@ -1,0 +1,19 @@
+00:00 +0: loading /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart
+00:00 +0: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return and notification links select only known tabs
+00:00 +1: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Three fresh stable observations spanning 900ms trigger capture
+00:00 +2: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +3: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +4: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +5: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +6: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +7: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +8: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Camera return tab survives the asynchronous login check
+00:00 +9: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:00 +10: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:00 +11: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:01 +12: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:01 +13: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:01 +14: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:01 +15: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/guided_capture_test.dart: Synthetic automatic flow captures five directions, reviews and submits once
+00:01 +16: /Users/junu/MyCarrier/apps/mycarrier-flutter/test/widget_test.dart: Discovery banner stays inside the original app and repeated event does not create another banner
+00:01 +17: All tests passed!

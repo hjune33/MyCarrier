@@ -1,0 +1,18 @@
+{
+  "schema": "live-demo-final-automated-tests-v1",
+  "tests": 521,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "scope": "Synthetic unit/API/DB/UI contracts plus existing service and offline-video regressions; excludes iPhone recognition accuracy",
+  "baseline_before_implementation": 208,
+  "xml": [
+    "all-tests-final.xml",
+    "launcher-tests-final.xml"
+  ],
+  "warning": "Existing Starlette/httpx TestClient deprecation; no failed tests",
+  "components": {
+    "service_app_offline_video_regressions": 517,
+    "local_port_reservation_launcher": 4
+  }
+}

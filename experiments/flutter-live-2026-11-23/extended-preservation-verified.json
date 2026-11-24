@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "baseline": "prior live-demo preimplementation manifest; same protected artifacts",
+  "baseline_files": 5877,
+  "baseline_bytes": 6102641841,
+  "unchanged_SHA_files": 5868,
+  "authorized_UI_service_ignore_document_changes": [
+    ".gitignore",
+    "apps/mycarrier-app/.gitignore",
+    "apps/mycarrier-app/API.md",
+    "apps/mycarrier-app/README.md",
+    "apps/mycarrier-app/carrier_ops.py",
+    "apps/mycarrier-app/db.py",
+    "apps/mycarrier-app/index.html",
+    "apps/mycarrier-app/main.py",
+    "projects.md"
+  ],
+  "missing_or_unauthorized_changes": [],
+  "all_preexisting_dataset_model_cache_Test_guard_result_bytes_preserved": true,
+  "raw_images_byte_hash_only_not_Test_inference": true
+}

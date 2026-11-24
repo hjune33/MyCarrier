@@ -1,0 +1,14 @@
+{
+  "schema": "live-demo-final-deliverable-verification-v1",
+  "status": "passed",
+  "tests": 521,
+  "report_links_verified": true,
+  "prior_files_preserved": true,
+  "models_dataset_lock_and_old_experiments_unchanged": true,
+  "code_manifest_members": 65,
+  "secret_scan_passed": true,
+  "external_HTTPS_WSS_verified": true,
+  "actual_iPhone_camera_accuracy_verified": false,
+  "new_training_Test_evaluation_or_paid_GPU": false,
+  "Git_commit_push_performed": false
+}

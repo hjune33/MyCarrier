@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내캐리어 · MyCarrier</title>
+<link rel="stylesheet" href="/static/demo.css">
+<style>
+  :root{--bg:#0f1b2d;--card:#17263d;--line:#2e4561;--fg:#eaf1fb;--muted:#a4b7cf;
+    --accent:#3b9eff;--accent2:#1f6fd0;--ok:#63deb0;--bad:#ff9191}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo",sans-serif;
+    background:linear-gradient(180deg,#0c1626,#0f1b2d 40%);color:var(--fg);min-height:100vh}
+  .wrap{max-width:520px;margin:0 auto;padding:16px}
+  header{display:flex;gap:12px;align-items:center;padding:14px 4px 20px}
+  .logo{font-size:30px}h1{font-size:21px;margin:0;letter-spacing:-.3px}header p{margin:4px 0;font-size:12px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}
+  .card h2{font-size:16px;margin:0 0 12px}.hint,.muted{font-size:12px;line-height:1.6;color:var(--muted)}
+  .hint{margin:0 0 14px}label{display:block;font-size:13px;color:var(--muted);margin:0 0 6px}
+  input[type=text],input[type=file],select{width:100%;background:#0f1d30;border:1px solid var(--line);color:var(--fg);
+    border-radius:10px;padding:11px 12px;font-size:14px;margin-bottom:14px;min-height:44px}
+  input[type=file]{padding:9px 8px;font-size:12px}input[type=checkbox]{width:19px;height:19px;flex:none;margin:2px 0}
+  input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a6d3ff;outline-offset:3px}
+  button{width:100%;background:linear-gradient(180deg,var(--accent),var(--accent2));color:white;border:0;border-radius:10px;
+    padding:12px;font-family:inherit;font-size:14px;font-weight:600;min-height:44px;cursor:pointer}
+  button:active{transform:translateY(1px)}button:disabled{opacity:.5;cursor:default}.secondary{background:#294363}.danger{background:#542e3a}
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.photo-slot{min-width:0}.preview{height:135px;display:flex;align-items:center;
+    justify-content:center;background:#0f1d30;border:1px dashed var(--line);border-radius:10px;margin-bottom:10px;overflow:hidden}
+  .preview img{width:100%;height:100%;object-fit:contain}.preview span{padding:10px;font-size:12px;line-height:1.5;color:var(--muted);text-align:center}
+  fieldset{padding:0;border:0;margin:0}legend{font-size:13px;color:var(--muted);margin-bottom:10px}
+  .check{display:flex;gap:10px;align-items:flex-start;color:var(--fg);font-size:13px;line-height:1.6;margin:0 0 16px}
+  .result{margin-top:14px;font-size:13px;line-height:1.6;overflow-wrap:anywhere}.result:empty{margin:0}
+  .pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .pill.ok{background:#173f3b;color:var(--ok)}.pill.bad{background:#472e3c;color:var(--bad)}.pill.neutral{background:#294363;color:#c7ddf8}
+  .kv{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:7px 12px;margin:12px 0 0;
+    padding:12px;background:#0f1d30;border:1px solid var(--line);border-radius:10px}.kv dt{color:var(--muted);font-size:12px}.kv dd{margin:0;text-align:right;overflow-wrap:anywhere}
+  .carrier{border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:12px}.carrier-head{display:flex;align-items:center;gap:12px}
+  .thumb{width:65px;height:65px;object-fit:contain;background:#0f1d30;border-radius:8px}.carrier h3{font-size:14px;margin:0 0 4px}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}details{margin-top:12px}summary{cursor:pointer;font-size:12px;color:var(--muted)}
+  .belt{font-size:32px;font-weight:800;color:var(--accent);text-align:center;margin:10px 0}.empty{margin:12px 0 0;color:var(--muted)}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid #ffffff55;border-top-color:white;border-radius:50%;
+    animation:spin .7s linear infinite;vertical-align:-2px;margin-right:6px}@keyframes spin{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){.spin{animation:none}button:active{transform:none}}
+  @media(max-width:350px){.wrap{padding:10px}.card{padding:14px}.photos{gap:8px}.preview{height:110px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header><div class="logo" aria-hidden="true">🧳</div><div><h1>내캐리어</h1><p>MyCarrier · 사진으로 등록하고 검색하기</p><span class="pill neutral">로컬 개발용</span></div></header>
+  <section class="card" id="demo_login" aria-labelledby="demo-login-title">
+    <h2 id="demo-login-title">팀 데모 접속</h2>
+    <p class="hint">공유받은 접속 암호를 입력해주세요. 등록 목록과 발견 알림은 팀이 함께 사용하는 공간이에요.</p>
+    <form id="demo_login_form"><label for="demo_password">접속 암호</label>
+      <input id="demo_password" type="password" autocomplete="current-password" required>
+      <button id="demo_login_btn" type="submit">접속하기</button></form>
+    <div id="demo_login_result" class="result" role="status" aria-live="polite"></div>
+  </section>
+  <button id="demo_logout" class="secondary" type="button" hidden>데모에서 나가기</button>
+  <section class="card" data-demo-content hidden aria-labelledby="register-title">
+    <h2 id="register-title">📷 캐리어 등록</h2>
+    <p class="hint">같은 캐리어를 서로 다른 각도에서 찍어주세요. 정면 1장과 옆면 또는 뒷면 1장을 권장해요.</p>
+    <form id="reg_form">
+      <label for="reg_name">캐리어 이름 <span class="muted">(선택)</span></label>
+      <input class="registration-input" id="reg_name" name="display_name" type="text" maxlength="80" placeholder="예: 파란 여행 캐리어">
+      <label for="reg_flight">편명 <span class="muted">(선택)</span></label>
+      <input class="registration-input" id="reg_flight" name="flight_no" type="text" maxlength="16" placeholder="예: KE123" autocomplete="off">
+      <fieldset><legend>등록 사진 2장</legend><div class="photos">
+        <div class="photo-slot"><label for="reg_front">사진 1 · 정면</label><div class="preview" id="front_preview"><span>캐리어 전체가 보이게</span></div>
+          <input class="registration-input" id="reg_front" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/avif" capture="environment" required></div>
+        <div class="photo-slot"><label for="reg_side">사진 2 · 옆면 / 뒷면</label><div class="preview" id="side_preview"><span>첫 사진과 다른 각도</span></div>
+          <input class="registration-input" id="reg_side" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/avif" capture="environment" required></div>
+      </div></fieldset>
+      <p class="hint">사진마다 캐리어 영역을 확인해주세요. 테두리를 끌어 이동하거나 모서리로 크기를 조절할 수 있어요.</p>
+      <div class="roi-editors"><details open><summary>사진 1 영역</summary><div id="front_roi"></div></details>
+      <details open><summary>사진 2 영역</summary><div id="side_roi"></div></details></div>
+      <label class="check"><input class="registration-input" id="reg_angles" type="checkbox" required><span>같은 캐리어를 서로 다른 각도에서 찍은 사진 2장임을 확인했어요.</span></label>
+      <button id="reg_btn" type="submit" disabled>사진 2장 등록하기</button>
+    </form>
+    <div id="reg_result" class="result" role="status" aria-live="polite"></div>
+  </section>
+  <section class="card" data-demo-content hidden aria-labelledby="search-title">
+    <h2 id="search-title">🔎 캐리어 검색</h2>
+    <p class="hint">검색할 사진 1장을 올려주세요. 사진이 비슷해도 같은 실물인지 직접 확인해주세요.</p>
+    <form id="search_form">
+      <label for="search_mode">검색할 등록 방식</label>
+      <select id="search_mode" aria-controls="search_roi search_target">
+        <option value="roi" selected>영역 지정 등록 캐리어</option>
+        <option value="legacy">기존 사진 등록 캐리어</option>
+      </select>
+      <p id="search_mode_hint" class="hint">캐리어 영역을 확인한 등록 사진과 비교해요.</p>
+      <label for="search_file">검색 사진</label><input id="search_file" type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/avif" capture="environment" required>
+      <div id="search_roi" class="search-roi"></div>
+      <label for="search_target">알림 확인 대상 <span class="muted">(선택)</span></label>
+      <select id="search_target"><option value="">지정하지 않음</option></select>
+      <p class="hint">대상을 지정하면 그 캐리어로 판단된 경우에만 알림 후보로 안내해요. 실제 푸시는 전송하지 않아요.</p>
+      <button id="search_btn" type="submit" disabled>사진으로 검색하기</button>
+    </form>
+    <div id="search_result" class="result" role="status" aria-live="polite"></div>
+  </section>
+  <section class="card" data-demo-content hidden aria-labelledby="camera-title">
+    <h2 id="camera-title">아이폰 카메라</h2>
+    <p class="hint">아이폰을 고정하고 후면 카메라로 촬영해주세요. 이 화면을 켜둔 상태에서 캐리어를 확인해요. 화면 잠금·다른 앱 이동 시 촬영이 멈춥니다.</p>
+    <div class="camera-stage"><video id="camera_video" autoplay muted playsinline aria-label="후면 카메라 미리보기"></video><canvas id="camera_overlay" aria-hidden="true"></canvas></div>
+    <div class="actions"><button id="camera_start" type="button">촬영 시작</button><button id="camera_stop" class="secondary" type="button" disabled>촬영 종료</button></div>
+    <div id="camera_status" class="result" role="status" aria-live="polite"><span class="pill neutral">카메라가 꺼져 있어요.</span></div>
+  </section>
+  <section class="card" data-demo-content hidden aria-labelledby="live-title">
+    <h2 id="live-title">실시간 발견 알림</h2>
+    <p class="hint">촬영 중인 아이폰을 선택하고 찾을 캐리어를 지정해주세요. 같은 감시에서 캐리어당 한 번만 알려드려요. 원래 등록한 사진의 영역을 확인하지 않았다면 사진 2장을 다시 등록해주세요.</p>
+    <label for="live_sessions">촬영 카메라</label><select id="live_sessions"><option value="">촬영 중인 카메라 선택</option></select>
+    <button id="live_refresh" class="secondary" type="button">카메라 목록 새로고침</button>
+    <label for="live_target">알림 받을 캐리어</label><select id="live_target"><option value="">알림 받을 캐리어 선택</option></select>
+    <div class="actions"><button id="live_watch" type="button">알림 연결</button><button id="live_unwatch" class="secondary" type="button" disabled>연결 종료</button></div>
+    <div id="live_status" class="result" role="status" aria-live="polite"></div>
+    <div id="live_notifications" aria-label="발견 기록" aria-live="polite" aria-relevant="additions"></div>
+    <p class="hint">발견 알림은 개발용 유사도 판정이에요. 같은 실물인지 직접 확인해주세요. 실제 푸시는 전송하지 않아요.</p>
+  </section>
+  <section class="card" data-demo-content hidden aria-labelledby="carriers-title"><h2 id="carriers-title">📋 등록된 캐리어</h2>
+    <button class="secondary" id="list_btn" type="button">목록 새로고침</button>
+    <div id="ca_result" class="result" role="status" aria-live="polite"></div>
+  </section>
+  <section class="card" data-demo-content hidden aria-labelledby="flight-title"><h2 id="flight-title">🛬 수취대 조회</h2>
+    <form id="flight_form"><label for="fl_flight">편명</label><input id="fl_flight" type="text" maxlength="16" placeholder="예: TW250" autocomplete="off" required>
+      <button id="fl_btn" type="submit">조회하기</button></form>
+    <div id="fl_result" class="result" role="status" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/static/live-camera.js"></script>
+<script src="/static/roi-editor.js"></script>
+<script>
+(() => {
+  'use strict';
+  const imageTypes = new Set(['image/jpeg','image/png','image/webp','image/heic','image/heif','image/avif']);
+  const imageSuffix = /\.(jpe?g|png|webp|hei[cf]|avif)$/i;
+  function validateImage(file) {
+    if (!file || (file.size !== undefined && file.size <= 0)) return '사진을 선택해주세요.';
+    if (file.type ? !imageTypes.has(file.type.toLowerCase()) : !imageSuffix.test(file.name || '')) return 'JPEG, PNG, WebP, HEIC 또는 AVIF 사진을 선택해주세요.';
+    return '';
+  }
+  function validateRegistration(files, confirmed) {
+    if (!Array.isArray(files) || files.length !== 2 || files.some(file => !file)) return '사진을 정확히 2장 선택해주세요.';
+    for (const file of files) { const error = validateImage(file); if (error) return error; }
+    if (confirmed !== true) return '서로 다른 각도의 사진인지 확인해주세요.';
+    return '';
+  }
+  function createLatestRequestGate() {
+    let generation = 0;
+    return {next: () => ++generation, invalidate: () => ++generation, current: token => token === generation};
+  }
+  function errorMessage(payload) {
+    if (!payload || typeof payload !== 'object') return '요청을 처리하지 못했어요. 잠시 후 다시 시도해주세요.';
+    if (typeof payload.message === 'string' && payload.message) return payload.message.slice(0,500);
+    if (typeof payload.detail === 'string' && payload.detail) return payload.detail.slice(0,500);
+    if (payload.detail && typeof payload.detail.message === 'string') return payload.detail.message.slice(0,500);
+    if (Array.isArray(payload.detail)) return payload.detail.map(item => typeof item.msg === 'string' ? item.msg : '').filter(Boolean).join(' / ').slice(0,500) || '입력값을 확인해주세요.';
+    return '요청을 처리하지 못했어요. 입력 사진과 서버 연결을 확인해주세요.';
+  }
+  function searchPresentation(data, selectedTarget) {
+    if (!data || typeof data !== 'object' || typeof data.accepted !== 'boolean') throw new Error('검색 응답을 확인할 수 없어요. 다시 시도해주세요.');
+    if (data.push_sent === true) throw new Error('예상하지 못한 푸시 응답이에요. 서버 설정을 확인해주세요.');
+    if (data.top1_id == null && data.similarity == null) {
+      if (data.accepted) throw new Error('검색 후보와 판정 응답이 일치하지 않아요.');
+      return {empty:true,title:'검색할 캐리어가 없어요',tone:'neutral',message:'먼저 사진 2장으로 캐리어를 등록해주세요.',notification:false};
+    }
+    if (!Number.isInteger(data.top1_id) || data.top1_id < 1 || !Number.isFinite(data.similarity) || data.similarity < -1.000001 || data.similarity > 1.000001) throw new Error('검색 점수 형식이 올바르지 않아요.');
+    const target = selectedTarget === '' || selectedTarget == null ? null : Number(selectedTarget);
+    const targetMatches = target !== null && target === data.top1_id;
+    const notification = data.accepted === true && targetMatches && data.notification_recommended === true;
+    if (!data.accepted) return {empty:false,title:'일치 판단 보류',tone:'bad',message:'등록 사진과 충분히 일치한다고 판단하지 못했어요. 각도와 조명을 바꿔 다시 촬영해보세요.',notification:false};
+    if (target !== null && !targetMatches) return {empty:false,title:'다른 등록 캐리어 후보',tone:'neutral',message:'선택한 알림 대상과 다른 후보라 알림을 보류했어요. 사진을 직접 확인해주세요.',notification:false};
+    return {empty:false,title:'확인할 캐리어 후보가 있어요',tone:'ok',message:'개발용 기준을 통과한 후보예요. 같은 실물인지 직접 확인해주세요.',notification};
+  }
+  function searchableForMode(carrier,mode) {
+    if(!carrier || carrier.compatible_model!==true)return false;
+    if(mode==='roi')return carrier.live_compatible===true;
+    if(mode==='legacy')return carrier.live_compatible!==true && Array.isArray(carrier.image_metadata) && carrier.image_metadata.length===2 && carrier.image_metadata.every(image=>!image.roi);
+    return false;
+  }
+  function defaultSearchMode(current,userChosen,items){
+    if(userChosen)return current;
+    return !items.some(item=>searchableForMode(item,'roi')) && items.some(item=>searchableForMode(item,'legacy'))?'legacy':'roi';
+  }
+  const exported = {validateImage,validateRegistration,createLatestRequestGate,errorMessage,searchPresentation,searchableForMode,defaultSearchMode};
+  if (typeof module === 'object' && module.exports) module.exports = exported;
+  if (typeof document === 'undefined') return;
+
+  const $ = id => document.getElementById(id);
+  const listGate = createLatestRequestGate(), searchGate = createLatestRequestGate();
+  const previewUrls = new Map();
+  const state = {registerBusy:false,searchBusy:false,mutating:false,carriers:[],searchModeChosen:false,lastAppliedMode:null};
+  const roiEditors = new Map();
+  function node(tag,text,className) {
+    const element=document.createElement(tag);
+    if(text!==undefined) element.textContent=String(text);
+    if(className) element.className=className;
+    return element;
+  }
+  function status(out,text,tone='neutral',busy=false) {
+    out.replaceChildren();
+    const pill=node('span',text,'pill '+tone);
+    if(busy){ const spin=node('span',undefined,'spin');spin.setAttribute('aria-hidden','true');pill.prepend(spin); }
+    out.append(pill);out.setAttribute('aria-busy',String(busy));
+  }
+  function kv(rows) {
+    const list=node('dl',undefined,'kv');
+    for(const [key,value] of rows)list.append(node('dt',key),node('dd',value ?? '—'));
+    return list;
+  }
+  function details(parent,rows,title='등록 정보') {
+    const box=node('details');box.append(node('summary',title),kv(rows));parent.append(box);
+  }
+  function safeThumbnail(value) {
+    return typeof value==='string' && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=\r\n]+$/.test(value) ? value : null;
+  }
+  async function api(url,options={}) {
+    let response;
+    try{response=await window.CarrierDemo.fetch(url,options);}catch(error){throw new Error(error.message || '서버에 연결하지 못했어요. 서버가 실행 중인지 확인해주세요.');}
+    let data;
+    try{data=await response.json();}catch{throw new Error('서버 응답을 읽지 못했어요. 잠시 후 다시 시도해주세요.');}
+    if(!response.ok || data?.success===false)throw new Error(errorMessage(data));
+    return data;
+  }
+  function registrationFiles(){return [$('reg_front').files[0],$('reg_side').files[0]];}
+  function updateRegisterButton(){$('reg_btn').disabled=state.registerBusy || state.mutating || !!validateRegistration(registrationFiles(),$('reg_angles').checked) || !roiEditors.get('reg_front')?.spec() || !roiEditors.get('reg_side')?.spec();}
+  function updateSearchButton(){$('search_btn').disabled=state.searchBusy || state.mutating || ($('search_mode').value==='roi' && !roiEditors.get('search_file')?.spec());}
+  function applySearchMode(){
+    const mode=$('search_mode').value,roiMode=mode==='roi',editor=roiEditors.get('search_file');
+    $('search_roi').hidden=!roiMode;
+    $('search_mode_hint').textContent=roiMode?'캐리어 영역을 확인한 등록 사진과 비교해요.':'기존 사진 등록 캐리어는 영역을 지정하지 않고 원본 사진 방식으로 검색해요.';
+    if(state.lastAppliedMode!==mode){
+      editor?.invalidate();invalidateSearch();state.lastAppliedMode=mode;
+      const file=$('search_file').files[0];if(roiMode&&file&&!validateImage(file))editor?.load(file);
+    }
+    updateSearchButton();
+  }
+  function updateControls(){
+    updateRegisterButton();updateSearchButton();
+    for(const button of document.querySelectorAll('.carrier-delete'))button.disabled=state.mutating;
+  }
+  function invalidateSearch(message){
+    searchGate.invalidate();
+    if(message)status($('search_result'),message);else $('search_result').replaceChildren();
+  }
+  function preview(inputId,previewId){
+    const file=$(inputId).files[0],out=$(previewId),old=previewUrls.get(inputId);
+    if(old)URL.revokeObjectURL(old);
+    previewUrls.delete(inputId);out.replaceChildren();
+    if(!file){out.append(node('span','사진을 선택해주세요'));return;}
+    if(validateImage(file)){out.append(node('span','지원하는 사진을 선택해주세요'));return;}
+    const url=URL.createObjectURL(file);previewUrls.set(inputId,url);
+    const img=node('img');img.alt=inputId==='reg_front'?'정면 등록 사진 미리보기':'다른 각도 등록 사진 미리보기';img.src=url;
+    img.addEventListener('error',()=>out.replaceChildren(node('span','이 사진 형식은 미리보기를 지원하지 않을 수 있어요.')),{once:true});
+    out.append(img);
+  }
+  function carrierName(carrier){return typeof carrier.display_name==='string' && carrier.display_name ? carrier.display_name : '캐리어 #'+carrier.carrier_id;}
+  function metadataRows(carrier){
+    return [['캐리어 ID','#'+carrier.carrier_id],['등록 사진',String(carrier.image_count ?? '—')+'장'],
+      ['임베딩 차원',carrier.dimension ?? (Array.isArray(carrier.embedding)?carrier.embedding.length:'—')],
+      ['모델 버전',carrier.model_version ?? '이전 모델'],['Gallery 버전',carrier.gallery_version ?? '—'],['편명',carrier.flight_no || '미입력']];
+  }
+  function renderCarriers(items,preferred){
+    const out=$('ca_result');out.replaceChildren();state.carriers=items;window.CarrierLive?.setCarriers(items);
+    $('search_mode').value=defaultSearchMode($('search_mode').value,state.searchModeChosen,items);
+    applySearchMode();
+    const selected=preferred ?? $('search_target').value,select=$('search_target');select.replaceChildren();
+    const none=node('option','지정하지 않음');none.value='';select.append(none);
+    if(!items.length){out.append(node('p','아직 등록된 캐리어가 없어요.','empty'));return;}
+    out.append(node('span',items.length+'개 등록됨','pill neutral'));
+    for(const carrier of items){
+      const id=carrier.carrier_id;if(!Number.isInteger(id))continue;
+      const compatible=carrier.compatible_model!==false,card=node('article',undefined,'carrier');
+      const head=node('div',undefined,'carrier-head'),thumb=safeThumbnail(carrier.thumbnail);
+      if(thumb){const img=node('img',undefined,'thumb');img.src=thumb;img.alt=carrierName(carrier)+' 등록 사진';head.append(img);}
+      const title=node('div');title.append(node('h3',carrierName(carrier)),node('div',compatible?(carrier.live_compatible===true?'사진 '+(carrier.image_count??2)+'장 · 영상 감시 가능':'사진 '+(carrier.image_count??2)+'장 · 영상 감시는 영역 확인 후 재등록'):'이전 모델 · 사진 2장으로 재등록 필요','muted'));
+      head.append(title);card.append(head);
+      const info=node('div');info.hidden=true;
+      const actions=node('div',undefined,'actions'),show=node('button','상세 보기','secondary');show.type='button';
+      show.addEventListener('click',async()=>{
+        if(!info.hidden){info.hidden=true;show.textContent='상세 보기';return;}
+        show.disabled=true;
+        try{const data=await api('/carriers/'+id);info.replaceChildren(kv(metadataRows(data.carrier || data)));info.hidden=false;show.textContent='상세 닫기';}
+        catch(error){status(info,error.message,'bad');info.hidden=false;}finally{show.disabled=false;}
+      });
+      const remove=node('button','삭제','danger carrier-delete');remove.type='button';remove.disabled=state.mutating;
+      remove.addEventListener('click',()=>deleteCarrier(carrier));
+      actions.append(show,remove);card.append(actions,info);out.append(card);
+      if(searchableForMode(carrier,$('search_mode').value)){const option=node('option',carrierName(carrier));option.value=String(id);select.append(option);}
+    }
+    if(Array.from(select.options).some(option=>option.value===String(selected)))select.value=String(selected);
+  }
+  async function refreshCarriers(preferred){
+    const token=listGate.next(),button=$('list_btn');button.disabled=true;
+    status($('ca_result'),'등록 목록을 불러오는 중…','neutral',true);
+    try{
+      const data=await api('/carriers');if(!listGate.current(token))return;
+      const items=Array.isArray(data)?data:data.carriers;
+      if(!Array.isArray(items))throw new Error('등록 목록 형식이 올바르지 않아요.');
+      renderCarriers(items,preferred);
+    }catch(error){if(listGate.current(token))status($('ca_result'),error.message,'bad');}
+    finally{if(listGate.current(token))button.disabled=false;}
+  }
+  async function register(event){
+    event.preventDefault();
+    const files=registrationFiles(),error=validateRegistration(files,$('reg_angles').checked);
+    if(error){status($('reg_result'),error,'bad');return;}
+    const rois=['reg_front','reg_side'].map(id=>roiEditors.get(id)?.spec());
+    if(rois.some(roi=>!roi)){status($('reg_result'),'두 사진의 캐리어 영역을 먼저 확인해주세요.','bad');return;}
+    if(state.registerBusy||state.mutating)return;
+    state.registerBusy=state.mutating=true;listGate.invalidate();invalidateSearch('등록 목록을 갱신하고 있어요.');
+    for(const item of document.querySelectorAll('.registration-input'))item.disabled=true;
+    updateControls();status($('reg_result'),'사진 2장을 확인하고 등록하는 중…','neutral',true);
+    try{
+      const body=new FormData();for(const file of files)body.append('files',file);body.append('rois',JSON.stringify(rois));
+      body.append('flight_no',$('reg_flight').value.trim());body.append('display_name',$('reg_name').value.trim());body.append('different_angles_confirmed','true');
+      const data=await api('/register',{method:'POST',body});
+      status($('reg_result'),'등록 완료','ok');$('reg_result').append(kv([['캐리어 ID','#'+data.carrier_id],['등록 사진',String(data.image_count??2)+'장']]));
+      details($('reg_result'),[['모델 버전',data.model_version??'—'],['Gallery 버전',data.gallery_version??'—']]);
+      await refreshCarriers(String(data.carrier_id));invalidateSearch();
+    }catch(error){status($('reg_result'),error.message,'bad');invalidateSearch('등록 상태를 확인한 뒤 검색해주세요.');await refreshCarriers();}
+    finally{state.registerBusy=state.mutating=false;for(const item of document.querySelectorAll('.registration-input'))item.disabled=false;updateControls();}
+  }
+  async function deleteCarrier(carrier){
+    if(state.mutating)return;
+    if(!window.confirm(carrierName(carrier)+'의 등록 정보를 삭제할까요?'))return;
+    state.mutating=true;listGate.invalidate();invalidateSearch('등록 목록이 바뀌어 검색 결과를 지웠어요.');updateControls();
+    try{await api('/carriers/'+carrier.carrier_id,{method:'DELETE'});await refreshCarriers();}
+    catch(error){status($('ca_result'),error.message,'bad');$('list_btn').disabled=false;}
+    finally{state.mutating=false;updateControls();}
+  }
+  async function search(event){
+    event.preventDefault();if(state.searchBusy||state.mutating)return;
+    const file=$('search_file').files[0],error=validateImage(file);
+    if(error){status($('search_result'),error,'bad');return;}
+    const roiMode=$('search_mode').value==='roi',roi=roiMode?roiEditors.get('search_file')?.spec():null;if(roiMode&&!roi){status($('search_result'),'검색 사진의 캐리어 영역을 먼저 확인해주세요.','bad');return;}
+    const target=$('search_target').value,token=searchGate.next();state.searchBusy=true;updateSearchButton();
+    status($('search_result'),'등록된 캐리어와 비교하는 중…','neutral',true);
+    try{
+      const body=new FormData();body.append('file',file);if(roiMode)body.append('roi',JSON.stringify(roi));if(target)body.append('target_carrier_id',target);
+      const data=await api('/search',{method:'POST',body});if(!searchGate.current(token))return;
+      const view=searchPresentation(data,target);status($('search_result'),view.title,view.tone);$('search_result').append(node('p',view.message));
+      if(!view.empty){
+        $('search_result').append(kv([['가장 비슷한 등록 ID','#'+data.top1_id],['코사인 유사도',data.similarity.toFixed(4)],['알림 판단',view.notification?'사용자 확인을 위한 알림 후보':'알림 보류']]));
+        $('search_result').append(node('p','유사도는 정답 확률이 아니에요. 이 개발 판정은 실제 푸시를 전송하지 않아요.','muted'));
+        details($('search_result'),[['판정 기준',data.operating_point??'개발용'],['Threshold',Number.isFinite(data.threshold)?data.threshold.toFixed(6):'—'],['모델 버전',data.model_version??'—'],['Gallery 버전',data.gallery_version??'—'],['비교한 캐리어',data.gallery_size??'—']],'개발 판정 정보');
+      }
+    }catch(error){if(searchGate.current(token))status($('search_result'),error.message,'bad');}
+    finally{state.searchBusy=false;updateSearchButton();}
+  }
+  async function flight(event){
+    event.preventDefault();const value=$('fl_flight').value.trim();
+    if(!value){status($('fl_result'),'편명을 입력해주세요.','bad');return;}
+    $('fl_btn').disabled=true;status($('fl_result'),'수취대 정보를 조회하는 중…','neutral',true);
+    try{
+      const data=await api('/flight?flight_no='+encodeURIComponent(value)),out=$('fl_result');out.replaceChildren(node('div',data.belt_no??'—','belt'));
+      out.append(kv([['편명',data.flight_no],['출발지',data.origin],['수하물 도착',data.bag_first_time??'아직'],['터미널',data.terminal],['게이트',data.arrival_gate]]));
+    }catch(error){status($('fl_result'),error.message,'bad');}finally{$('fl_btn').disabled=false;}
+  }
+  function init(){
+    for(const [inputId,previewId,editorId] of [['reg_front','front_preview','front_roi'],['reg_side','side_preview','side_roi'],['search_file',null,'search_roi']]){
+      const editor=new window.CarrierROI.ROIEditor($(editorId),()=>{updateControls();if(inputId==='search_file')invalidateSearch();});roiEditors.set(inputId,editor);
+      $(inputId).addEventListener('change',()=>{
+        const file=$(inputId).files[0];editor.invalidate();
+        if(inputId!=='search_file'){$('reg_angles').checked=false;preview(inputId,previewId);$('reg_result').replaceChildren();}
+        if(inputId!=='search_file'||$('search_mode').value==='roi'){if(!file||!validateImage(file))editor.load(file);else editor.message.textContent=validateImage(file);}
+        updateControls();
+      });
+    }
+    $('search_mode').addEventListener('change',()=>{state.searchModeChosen=true;applySearchMode();renderCarriers(state.carriers);});
+    applySearchMode();
+    $('reg_angles').addEventListener('change',updateRegisterButton);$('reg_form').addEventListener('submit',register);
+    $('search_form').addEventListener('submit',search);$('flight_form').addEventListener('submit',flight);
+    $('list_btn').addEventListener('click',()=>refreshCarriers());
+    for(const id of ['search_file','search_target'])$(id).addEventListener('change',()=>invalidateSearch());
+    window.addEventListener('beforeunload',()=>{for(const url of previewUrls.values())URL.revokeObjectURL(url);});
+    window.addEventListener('demo-auth-changed',event=>{if(event.detail.authenticated)refreshCarriers();else{state.carriers=[];window.CarrierLive?.setCarriers([]);$('ca_result').replaceChildren();invalidateSearch();}});
+    window.CarrierDemo.ready.then(()=>{const auth=window.CarrierDemo.auth;if(auth.authenticated || auth.auth_required===false)refreshCarriers();});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+</script>
+</body>
+</html>

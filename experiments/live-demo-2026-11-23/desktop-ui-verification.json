@@ -1,0 +1,82 @@
+{
+  "schema": "mycarrier-desktop-ui-verification-v1",
+  "date_seoul": "2026-11-23",
+  "recorded_at_utc": "2026-11-23T09:30:42.347093+00:00",
+  "scope": "Actual desktop Chrome interaction with synthetic local detector/model and generated images. Not real model Re-ID accuracy, iPhone Safari or external HTTPS verification.",
+  "browser_control": "CUA native Google Chrome AX (in-app browser unavailable)",
+  "url": "http://127.0.0.1:8035/",
+  "fixture_launcher": "scripts/run_live_ui_fixture.py",
+  "test_password_is_public_synthetic_fixture_only": true,
+  "observed_steps": [
+    "Login via actual form",
+    "Select two generated PNG files through native file picker",
+    "Display server ROI candidates and canonical previews",
+    "Move and resize first ROI using keyboard then explicitly confirm both ROIs",
+    "Register via UI; observe carrier ID1 and video-compatible list entry",
+    "Select separate generated query PNG, confirm ROI, search via UI; observe Top1 ID1, cosine1.0000 and notification candidate",
+    "Reload app and observe preserved two registrations",
+    "Explicitly select legacy registration search mode; ROI editor hidden",
+    "Legacy target selector contains legacy ID2 and excludes ROI ID1",
+    "Search legacy via UI without ROI confirmation; observe Top1 ID2 and cosine1.0000",
+    "Observe idle camera status correctly restored after successful authentication"
+  ],
+  "roi_and_legacy_records": [
+    {
+      "carrier_id": 1,
+      "display_name": "합성 UI 검증 캐리어",
+      "roi_boxes": [
+        [
+          21.0,
+          20.0,
+          162.0,
+          160.0
+        ],
+        [
+          20.0,
+          20.0,
+          160.0,
+          160.0
+        ]
+      ]
+    },
+    {
+      "carrier_id": 2,
+      "display_name": "합성 기존 사진 등록",
+      "roi_boxes": [
+        null,
+        null
+      ]
+    }
+  ],
+  "stored_searches": [
+    {
+      "top1_id": 1,
+      "accepted": 1,
+      "similarity": 1.0
+    },
+    {
+      "top1_id": 2,
+      "accepted": 1,
+      "similarity": 1.0
+    }
+  ],
+  "real_model_or_yolo_inference_count": 0,
+  "camera_capture_or_live_websocket_actual_browser_tested": false,
+  "iphone_safari_tested": false,
+  "external_connection_attempted": false,
+  "screenshot": {
+    "path": "/Users/junu/MyCarrier/carrier-runs/live-demo-2026-11-23/desktop-ui-legacy-search.png",
+    "bytes": 167264,
+    "sha256": "2dcdc428c30992a0fde63db458eeee020c799b06a4eb15ef67e9ab8acbbf9d5c"
+  },
+  "limitations": [
+    "No real webcam/iPhone camera permission was requested in this desktop fixture",
+    "No real image recognition accuracy or airport result can be inferred from synthetic vectors",
+    "External tunnel was not attempted by this agent"
+  ],
+  "source_changes_after_review": [
+    "Added explicit ROI versus legacy search selection and compatible target filtering",
+    "Restored idle camera status after successful authentication"
+  ],
+  "ui_automated_tests": 23
+}

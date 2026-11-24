@@ -721,3 +721,110 @@ Last2seed42epoch3 SHA97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988
 
 
 Phase12 GitHub 집계 반영 확인: private codex/phase12-video-pilot에21파일405,326bytes, payload a98e326b05bcb265cfba8a22df7661719bc51cdf/tree63d9ff1f0fdea30ca428f466fcd1faa22d9fac23를생성하고모든blobSHA/원격집계JSON실제바이트일치를확인했다. [Draft PR #3](https://github.com/wnsdn822/MyCarrier/pull/3),main과기존연구브랜치불변이다. 자동승인검토가비공개프레임/크롭상세기록전송을거절해브랜치에는일반코드/집계만참조했다. 거절전초기15개비참조metadata객체가생성된사실은최종브랜치내용과구분하며삭제됐다고주장하지않는다. publication-verified.json을따른다. 후속영수증커밋은실험조건을바꾸지않는다.
+
+
+## 2026-11-24 — 웹앱 소스 GitHub 인계 준비
+
+기존 원격 연구 기록을 보존하고 아래 웹 기능 기록을 추가했다. 연구 저장소에서 제외되던 Flutter와 FastAPI 작업 사본을 일반 소스 폴더로 포함한다. 모델·원본/사용자 사진·영상·DB·접속 암호·SDK·빌드는 제외한다. 상세 로컬 증빙 경로 중 일부는 공유하지 않으며 최신 재개·검증 범위는 [웹 데모 인계 문서](docs/web_demo_handoff_2026-11-24.md)를 따른다. 아래 과거 commit/push 없음 문구는 각 작업 완료 당시 상태다. 이번 업로드 결과는 원격 검증 후 별도 영수증으로 기록한다.
+
+## 2026-11-23 — ROI 등록·아이폰 실시간 Re-ID 데모 구현
+
+사용자확정계획에따라현재앱(hjune33/MyCarrier,로컬Phase11 checkout)을확장했다. 고정Last2seed42epoch3·2장unit평균Prototype·기존Score-only기본0.7254211227258719/선택0.7070059653125683은유지했다. 새학습·Phase5/10Test평가·유료GPU·실제push·commit/push는0이다. 모델SHA97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973,baseSHA d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841,v2Lock519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3는보존했다.
+
+구현은YOLOROI후보·수동그리기/이동/크기/키보드/확인→5%여백Crop·긴변224·흰256패딩→기존pinnedprocessor,원본SHA/ROI/Crop/입력SHAprovenance,기존fullframe/현재ROI/구형ROI의Gallery분리,기존사진검색모드보존이다. ROI정책SHA3a914f79729f4e3cd5da715105df92fb1a777de808cc9de481bc3211b880a62d는모델preprocessSHA와별도로관리한다. 원본이없는기존등록은썸네일로재임베딩하지않고원사진재업로드안내를한다.
+
+영상은카메라1개·JPEG최대2fps/긴변1280/1MiB·singleinflight/최신대기1개·2초server ticket·segment/sequence·보수적IoU모호성보류·같은Track3관측/2초확인을구현했다. Query벡터단순평균을복사하지않았고,TrackID는정답으로쓰지않는다. WebSocket이벤트·재전달·stale·원자저장과세션당캐리어고유키로Gallery/Track/재접속변화에도중복을막는다. 공용암호·Secure/HttpOnly쿠키·CSRF/Origin·로그아웃/암호변경회수·로그인제한을추가했고인증된웹응답에임베딩원문을내보내지않는다. 로그인은팀공용데모권한이며개인별소유권시스템은아니다.
+
+새.venv-live로기존학습/서비스환경을보존했다. 기존208개사전통과후최종자동테스트517개통과/실패·오류·skip0(기존httpxStarlette예고경고1)다. 실제MacMPS의승인된Train C01/C03사진ROI검색은기대ID1/2·cosine .893904/.914912였지만Train기능확인이지독립정확도가아니다. 사진HTTP10회중앙174.41/p95 181.59ms,동시4건중앙338.63/p95 413.43ms다.
+
+YOLO는C01등록옆으로놓인사진0에서미탐했고C03Query에서는위쪽배경후보를냈다. 등록/새Last2점수전에중단·기록후assistant시각ROI를고정해계속했으며threshold를고치지않았다. 별도Query장면6프레임은3박스모호성으로모두보류/알림0인실패도보존했다. 전달기능만은등록사진의의도적재사용6프레임으로검증: YOLO→Last2→3관측→실제WebSocket알림1/중복0,약1.503초생성,frameHTTP중앙123.40/p95 197.97ms다. 실제아이폰·영상정확도로해석하지않는다.
+
+15분실제MPS루프백연속부하900.07초/1,730프레임/1.922fps,오류0·복구0·해당세션알림1·중복0이다. HTTP중앙116.50/p95 122.29ms/최대1277.75ms,프로세스RSS최대497.06MiB(총MPS메모리와구분),모델state불변이다. 최종코드재시작후PrototypeSHA·Galleryrevision·로그인·이벤트복원과기존알림의실제재확인6프레임추가0을확인했다. DesktopChrome에서는합성모델/사진으로실제파일선택·ROI수정·등록·ROI/legacy검색을관찰했다. 실제iPhone0대/새영상0/독립실물평가0이며Known10/Unknown20등평가프로토콜은준비만했다.
+
+외부HTTPS는미공개다. CloudflareQuickTunnel실행이자동승인검토에서구체적목적지/payload명시승인부족으로거절됐다. 우회·대체외부공개는하지않았다. 공식cloudflared2026.11.1assetSHA02fe4bcf08f2c09699cff30658228a739a0c47fb75f3653d1b8772a27ade4462와실행버전은검증했지만다운로드/지원코드와실제HTTPS검증은구분한다. 다음은새등록사진·아이폰JPEG·썸네일·판정의Cloudflare경유범위를명시승인받은후공개·실제Safari/외부망/새Unknown을검증하는것이다. 연구데이터/모델가중치/기존Test/embedding원문은제공하지않는다. 예약실물5개/3미매핑보호유지다.
+
+기존5,877파일(6,102,641,841bytes)중허용앱/문서/ignore8개및projects원본문prefix외5,868파일SHA일치,기존staged/index/rootHEAD·앱HEAD보존이다. 기존Phase12/패키지/등록수/FNIR실험을수정하지않았다. 새소스/작은증거만Git대상이며원본·모델·DB·암호·쿠키·미리보기는Git밖이다.
+
+[상세보고서](docs/live_camera_demo_2026-11-23.md) · [자동테스트](experiments/live-demo-2026-11-23/test-summary.json) · [실제HTTP](experiments/live-demo-2026-11-23/runtime-initial.json) · [실제웹이벤트](experiments/live-demo-2026-11-23/runtime-live-event.json) · [15분부하](experiments/live-demo-2026-11-23/runtime-soak-15min.json) · [최종복원](experiments/live-demo-2026-11-23/runtime-final-restart.json) · [복원후중복0](experiments/live-demo-2026-11-23/runtime-final-dedupe.json) · [Desktop합성UI](experiments/live-demo-2026-11-23/desktop-ui-verification.json) · [보존](experiments/live-demo-2026-11-23/preservation-verified.json) · [미실행iPhone평가준비](experiments/live-demo-2026-11-23/iphone-acceptance-protocol.json)
+
+```sh
+/Users/junu/MyCarrier/.venv-live/bin/python /Users/junu/MyCarrier/scripts/run_live_demo.py --port 8033
+```
+
+새DB/암호는service-data/live-demo-2026-11-23에보존하며암호내용은기록하지않는다. 기존Test/같은영상/Train반복을독립평가로재사용하지않고,성능목표미달은그대로기록한다. 다카메라·WebRTC/30fps·개인계정·native background·실제push는후속이다.
+
+
+### 2026-11-23 후속 — 명시 승인 후 임시 HTTPS/WSS 공개 확인
+
+앞선자동승인거절후사용자가Cloudflare목적지와새등록사진·촬영JPEG·로그인요청·썸네일·판정결과의중계범위를명시승인했다. 이후암호보호된[https://operated-routing-dark-clone.trycloudflare.com](https://operated-routing-dark-clone.trycloudflare.com)를실행하고HTTPS로그인·Secure/HttpOnly쿠키·미인증API/문서401·Origin공격403·WSS인증heartbeat·로그아웃회수를실제확인했다. 외부테스트는생성한빈JPEG1개/탐지0/Galleryempty/알림0이며HTTP약845.54ms다. 연구/Test사진·모델가중치·embedding원문은외부에보내지않았다. 실제iPhone촬영정확도검증은아직0이며이연결확인을대신하지않는다.
+
+동일포트의기존다른서비스가실수로공개되지않도록실행기에독점소켓예약을추가했다. 이미사용중이면모델/상태파일/터널이시작되지않고중단하며,예약소켓의실제UvicornHTTP서빙도확인했다. 추가4테스트통과로현재합계521개(517+4)/실패·오류·skip0이다. 기존517영수증은보존했다. 별도모델/원본추가업로드나유료GPU·학습·Test평가·Gitcommit/push는없다.
+
+[명시승인](experiments/live-demo-2026-11-23/external-approval.json) · [외부HTTPS/WSS검증](experiments/live-demo-2026-11-23/external-https-verification.json) · [공개완료](experiments/live-demo-2026-11-23/publication-verified.json) · [포트보호4테스트](experiments/live-demo-2026-11-23/launcher-tests-final.xml). 임시주소는Mac/프로세스종료시닫히며재실행때달라질수있다. 암호는로컬service-data/live-demo-2026-11-23/demo-password.txt에서만확인하고Git/보고서에기록하지않는다.
+
+
+## 2026-11-23 — 기존 Flutter UI 유지·실시간 데모 통합
+
+사용자 요청으로 인증된 Safari에서 `hjune33/MyCarrier`의 main·jeongju/mobile-app·jeongju/video-track-search를 Code/Download ZIP으로 확보했다. 최신 모바일 브랜치의 Flutter 원본 화면을 별도 `apps/mycarrier-flutter`에 복사해 홈/등록/항공편/알림/확인의 5개 탭, 남색 헤더·카드·배경을 유지했다. 다운로드 원본과 이전 HTML 앱을 보존했으며 관찰 commit과 파일별 SHA는 source-acquisition.json에 있다. 브라우저 로그인 정보를 추출하거나 권한을 변경하지 않았다.
+
+사진2장 선택→서버 자동 ROI 후보→사용자 수정·명시확인→다른각도 체크→기존 Last2 normalized mean 등록, 동일 ROI 사진검색, 기존 확인 탭의 실시간 카메라, 기존 알림 탭의 카메라/대상 선택·WSS·history·중복 방지와 앱 내부 발견 배너를 연결했다. 카메라/추적/투표는 앞선 실시간 서비스와 JS를 재사용했다. 유사도는 % 정답 확률로 표시하지 않는다. 기존 EC2 배포/DB는 수정하지 않았고 항공편 목록·상세만 제한된 읽기 relay로 재사용해30편/상세success를 확인했다. 사진·Gallery·임베딩은 EC2로 보내지 않는다.
+
+Python 전체531통과+Flutter7통과=중복없는538테스트다. 마지막 카메라 UI23개 재통과는 추가 집계하지 않는다. Flutter3.50.1/Dart3.14.0 전용 SDK로 release 빌드 성공, 분석error/warning0·기존Material 사용중단 안내4개다. 기존 시스템 SDK는 바꾸지 않았다. DesktopChrome에서 실제 파일선택·합성사진 ROI높이 수정저장·2장등록·별도Query검색, 권한거부 안내를 확인했다. 합성6 JPEG→이벤트1/중복0→Flutter WebSocket 카드·전역배너 수신도 관찰했다. cosine1.0은가짜모델결과다. 최종 배너는 앱폭 안·메뉴 위·자동닫힘을 widget test로 확인했다.
+
+실제 Last2/MPS는 이전에 승인된Train C01/C03 사진6장·사전고정ROI만 새격리DB에서 재사용했고 모두loopback으로만 보냈다. 검색ID1/2·cosine .8939042164/.9149124793, HTTP10회중앙173.07/p95 177.30ms, 동시4건중앙331.11/p95 402.17ms다. 반복 Query전체장면6프레임은모호탐지로알림0인실패도보존했다. 새프로세스에서 Prototype SHA·Galleryrevision·로그인·세션·모델불변복원을확인했다. 학습0/Test추론0/threshold튜닝0/유료GPU0/실제push0이다. 모델SHA97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973와기존개발threshold .7254211227258719를유지했다. 독립정확도/아이폰속도/영상FPIR검증이아니다.
+
+기존공용DB·암호·기록을 로컬비공개 before-flutter 백업 후 같은8033서비스에 최종Flutter web-v2를 적용했다. 현재 [최종HTTPS데모](https://everything-producer-three-tumor.trycloudflare.com)다. 이전 operated-routing-dark-clone 주소는종료했다. 사용자기승인Cloudflare목적지/payload범위와동일하며 암호도유지했다. compiled JS SHA f65fd89af1c0511a1728592a9da1a5dbfbb5cab9e01431c37b28fe9f240156c4가외부HTTPS다운로드와일치, 미인증API401·쿠키·CSRF·Origin공격403·로그아웃회수·실제WSS heartbeat를확인했다. 이공개검증의사진/프레임전송0, 기존카메라세션변경0이다. Chrome에서새HTTPS의최종로그인화면도관찰했다. 모델/연구/Test파일/embedding원문은공개하지않는다.
+
+DesktopSafari26.5는 새앱과 변경하지않은기존EC2앱 모두빈화면으로관찰됐다. 소프트웨어CanvasKit대조도동일했고CUA noWindowsAvailable도있어원인은확정하지못했다. 진단파일은제거했고renderer변경은적용하지않았다. Safari표시성공/실제iPhone촬영/새Unknown거절/네이티브빌드검증완료를주장하지않는다. 다음은실제iPhone Safari에서화면표시→2장등록→전경카메라→다른기기알림·잠금/재접속·Unknown을점검하는것이다. 현재임계값이나사용완료Test로원인튜닝하지않는다.
+
+기존모델/데이터/캐시/Testguard/실험의5,877파일6,102,641,841bytes를과거보존manifest와다시비교해허용된서비스/문서/ignore외5,868SHA일치다. 이번작업전991파일도허용된3소스와projects추가외987SHA일치, GitHEAD/stageddiff보존이다. `projects.md`는기존본문뒤에추가한다. commit/push/외부소스백업없다. 작은소스snapshot은로컬보존하며외부백업완료로표시하지않는다.
+
+[상세보고서](docs/flutter_live_demo_2026-11-23.md) · [최종검증](experiments/flutter-live-2026-11-23/final-verification.json) · [원본소스](experiments/flutter-live-2026-11-23/source-acquisition.json) · [실제MPS](experiments/flutter-live-2026-11-23/runtime-mps-initial.json) · [복원](experiments/flutter-live-2026-11-23/runtime-mps-restart.json) · [HTTPS/WSS](experiments/flutter-live-2026-11-23/https-release-verification.json) · [Safari한계](experiments/flutter-live-2026-11-23/safari-display-limitation.json) · [확장보존검증](experiments/flutter-live-2026-11-23/extended-preservation-verified.json).
+
+재개명령:
+
+```sh
+/Users/junu/MyCarrier/.venv-live/bin/python /Users/junu/MyCarrier/scripts/run_live_demo.py --port 8033 --frontend /Users/junu/MyCarrier/carrier-runs/flutter-live-2026-11-23/web-v2 --flight-api-base http://16.178.148.78:8000 --tunnel
+```
+
+Flutter 소스 인계 보존: `carrier-runs/flutter-live-2026-11-23/mycarrier-flutter-live-source-20261123.zip`에176개 소스 파일474,394bytes를 보존했고, SHA `a8d28b244b7af60b1b3c1a03243202a6ff13660a63c238575be4d551dce2fff6`와CRC/member SHA전수일치다. 모델·사진·DB·암호·SDK는제외하며로컬snapshot일뿐외부백업이아니다. [검증](experiments/flutter-live-2026-11-23/source-snapshot-verified.json).
+
+
+## 2026-11-24 — 임시 HTTPS 접속 복구
+
+사용자의 접속 불가 신고 후 127.0.0.1:8033 연결거절·이전 everything-producer-three-tumor 주소의 DNS실패·서버/터널 프로세스부재를 확인했다. 이전 실행 세션도 남아있지 않아 종료 원인은 확정하지 못했다. 기존 기승인Cloudflare범위·web-v2·DB·암호·고정MPS모델로 다시 실행했다. 새 프로세스는 start_new_session으로 실행창과 분리했고 parent PID1/독립processgroup을 확인했다. 로그인·WSS·compiledFlutter SHA·모델상태불변·암호불변·Gallery수량0유지를 실제 확인했다. 사진/프레임전송0·학습/Test0·앱소스수정0이며 부팅자동실행/고정URL배포는 구성하지 않았다. 현재 [복구HTTPS주소](https://forwarding-examine-elliott-elimination.trycloudflare.com)를 사용한다. 기존 임시 주소의 지속성을 보장하지 않으며 Mac/프로세스 종료시 다시 끊길 수 있다. [복구 영수증](experiments/demo-recovery-2026-11-24/recovery-verified.json) · [실제 HTTPS 검증](experiments/demo-recovery-2026-11-24/https-verification.json).
+
+
+## 2026-11-24 — 아이폰 Chrome 확인 탭 카메라 수정·웹 재빌드
+
+사용자 환경은 아이폰 Chrome이다. 카메라 시작 코드의 무한 대기 가능성을 확인해 권한20초/미리보기8초 timeout·실패 후 재시도·늦은 stream 정리를 구현했다. 아이폰의 확인 → 실시간 카메라 → 카메라 연결은 같은 HTTPS의 직접 촬영 화면을 열며 기존 영상 처리/Last2/판정/알림을 재사용한다. 세션 접속 실패 재확인과 명확한 Chrome 권한 안내를 추가했다. 실제 기기의 권한 상태나 iframe이 직접 원인이었는지는 미확정이다.
+
+실제 UI 검증에서 확인 탭 복귀가 홈으로 가는 문제를 추가 발견해 원래 탭을 로그인 확인 전에 보존하도록 수정했다. 별도 loopback 합성 서버의 Desktop Chrome에서 최종 복귀를 확인했다. Python 앱 회귀161개/Flutter9개 통과, Flutter 웹 release 성공, 분석 error/warning0·기존 info4다. 앞선 부분/중간 테스트는 중복 합산하지 않는다. 실제 iPhone 카메라·실물 검색 성공은 미검증이며 native iOS/Android 설치 파일 생성과도 구분한다.
+
+최종 웹 빌드 `/Users/junu/MyCarrier/carrier-runs/camera-fix-2026-11-24/web-v4`의 compiled JS SHA는 `1b8218d924e136556536016946ad8667fafb19cfd4e9d18c57dc7ba28aec8c1c`다. 기존 web-v2와 중간 v3를 보존했다. 승인된 [새 HTTPS 데모](https://hopes-costs-fare-nice.trycloudflare.com)에 반영하고 기존 암호/DB를 유지했다. HTTPS compiled/static SHA·보안 로그인·WSS heartbeat·고정 MPS 모델 확인의 실제 영수증을 아래 상세 보고서에 연결한다. 검증 사진0/프레임0이며 실제 기기 결과를 대신하지 않는다. 모델/데이터/기존 결과5,452개·6,089,124,166bytes SHA 일치, v2 Lock/두Test/양쪽Git HEAD/staged 변경 보존을 확인했다. 학습·Test추론·threshold조정·유료GPU·실제push·commit/push는 없다.
+
+[상세 결과와 실행 명령](docs/flutter_live_demo_2026-11-23.md) · [최종 테스트](experiments/camera-fix-2026-11-24/app-regression-tests-final.xml) · [보존](experiments/camera-fix-2026-11-24/preservation-verified.json). 다음은 사용자의 아이폰 Chrome에서 HTTPS 접속 후 카메라 권한 허용·미리보기·재개·잠금/네트워크 중단을 확인하는 것이다. 실제 영상 정확도와 native 카메라/인증 연결은 별도로 검증한다. 실행 프로세스/Mac 종료 시 임시 HTTPS도 종료되고 재시작 때 주소가 바뀔 수 있다.
+
+
+## 2026-11-24 — 등록 탭 5방향 자동 촬영·사진 보존 구현
+
+사용자가 영상 파일 저장 대신 정면/측면/후면/상단/하단 사진5장을 **조건 충족 시 자동 촬영**하도록 확정했다. 기존 확인 탭의 카메라 연결을 제거하고 사진 검색·알림을 유지했다. 사진2장 등록/ROI 확인은 보존하고 등록 탭에 ‘영상 등록 · 5방향 자동 촬영’을 추가했다. 카메라는 별도 페이지/iframe이 아닌 기존 Flutter 웹의 촬영 화면에서 실제 버튼 동작에 연결된다. 품질/box/화면 여유·연속3관측/900ms 안정성·장면 전환/2초 대기·오래된 응답 차단을 적용하고 부족하면 재촬영/재연결을 안내한다. 상단/하단 미탐에는 기존 수동 ROI 편집기를 재사용한다. **시점/실물 동일성은 사용자 확인이며 자동 각도 판별은 아니다.** 품질40/밝기40~220 등은 기존 개발 기준 재사용이고 실제 iPhone 검증 전이다.
+
+새 `guided-five-v1` 정책은 각 사진 unit128 임베딩을 평균 후 정규화한다. Last2seed42epoch3/기존2장 경로/ROI 전처리/Score-only0.7254211227258719는 유지했다. SQLite schema3의 별도 사진 테이블에 JPEG5장·시점·SHA를 원자적으로 저장하고 원본 조회·재시작 검증·삭제 cascade를 구현했다. 등록2장은 재작성하지 않는다. production 갱신 전 online backup/integrity check,0건/schema2→0건/schema3와 암호 보존을 확인했다. 로컬 백업이며 외부 백업과 구분한다.
+
+Python353개+Flutter17개=**370개 통과**, 분석error/warning0·info4, 최종 web release 성공이다. 자동5단계·반려·최종 확인 후1회5장 저장은 합성 카메라 widget test다. 실제 MPS/고정 모델은 생성한 JPEG5장과 수동 ROI/격리 DB/loopback으로 등록501.36ms·검색56.83ms·사진5장 SHA·재시작 Prototype 복원까지 확인했다. 실제 실물·각도·iPhone 촬영·독립 정확도 근거는 아니다. Desktop Chrome390×844에서 등록 선택/정면 안내/권한 timeout·재연결/복귀/카메라 제거를 관찰했고 실제 카메라 권한 허용/프레임 전송은0이다.
+
+현재 [등록 웹](https://guardian-are-utility-bind.trycloudflare.com)은 기존 암호를 사용한다. 빌드 `/Users/junu/MyCarrier/carrier-runs/guided-registration-2026-11-24/web-v2`, compiled JS SHA `81f2f4b3cda0ec3eabb1d3016d7ccdf43ea389cfdc5136bf0b232b70c1a6f43e`다. 외부 HTTPS 로그인·CSRF/Origin·WSS·새 등록/사진 API 보호·compiled SHA를 실제 확인했고 외부 사진/프레임은0이다. 보호 파일5,452개·6,089,124,166bytes SHA 일치. 모델/원본/v2 Lock/두Test/기존실험은 보존했으며 학습·Test 추론·threshold 튜닝·유료GPU·실제push·commit/push는 없다.
+
+[상세 구현·실행·한계](docs/flutter_live_demo_2026-11-23.md) · [테스트](experiments/guided-registration-2026-11-24/backend-tests-release.xml) · [실제 MPS 합성 기능 검증](experiments/guided-registration-2026-11-24/real-mps-synthetic-smoke.json) · [불변성](experiments/guided-registration-2026-11-24/preservation-verified.json). 다음은 사용자 아이폰 Chrome의 실제5방향 촬영/재촬영/저장/복구 확인, 별도 자료의 품질 오반려와5장 Gallery 검증이다. 품질 gate나 현재 threshold가 실물 방향/FPIR을 보장한다고 주장하지 않는다. native 설치 빌드/실제push는 이번 범위가 아니다. 임시 HTTPS는 Mac/프로세스 종료 시 닫히며 재시작 시 주소가 바뀔 수 있다.
+
+
+## 2026-11-24 — 사진 등록 5방향 선택·안내 변경 / 캐리어 개수는 조회만
+
+웹 사진 등록을 정면·측면·후면·상단·하단의 **정확히5장**으로 변경했다. 방향별 선택/교체 칸, 일괄5장 선택, 방향별 ROI 확인 제목과5/5 썸네일, 최종5방향 확인 문구를 적용했다. 기존 영상 자동 촬영5장은 유지한다. 서버는 `photo-five-v1`로 source-bound ROI/중복 검증→고정 Last2 unit128 평균/정규화→원본5장 저장을 지원하며 기존2장 API·기존 기록은 보존했다. PNG 원본 byte 동일성과 JPEG 미리보기, 불완전/중복/잘못된 순서의 저장 차단을 검증했다.
+
+Python359개+Flutter18개=377개 통과, 웹 release 빌드 성공, 분석error/warning0·info6다. 기존 body 제한 테스트가 발견한 custom 한도 덮어쓰기를 고쳐 기준을 유지했다. Desktop Chrome390×844/loopback 합성 모델·PNG5장에서 선택→각5방향 ROI확인→최종확인→등록완료/사진5장을 실제 확인했다. 실제 iPhone 파일 선택·실물 정확도는 미검증이며 이번 수정에서 실제 모델 사진 추론/학습/Test/threshold 튜닝을 새로 하지 않았다. 최종 HTTPS 인증/compiled SHA/WSS/고정MPS 상태를 확인했으며 외부검증 사진0/프레임0이다.
+
+등록 개수는 사용자 지시에 따라 **변경 없이 조회**했다. 코드상1개 제한이 없으며 여러 개 등록 가능하다. 현재 공용 데모 목록/개인계정별 분리 없음/Query당Top-1이다. 변경 전 조회0개였고, 등록·목록·개수 관련5개DB함수의 소스가 작업 전과 동일한 것을 검증했다. 기존 DB를 지우지 않고 online backup 후 유지했으며 보호파일5,452개 SHA도 일치했다. 원본·모델·v2 Lock·두Test·기존실험과 staged 변경을 유지하고 commit/push/유료GPU/실제push는 없다.
+
+현재 [수정한 웹](https://excellent-late-flu-herbs.trycloudflare.com), 기존 암호 그대로다. public빌드 `carrier-runs/photo-five-2026-11-24/web-v1`, JS SHA `0fed2fdba1c1fb6e1a2e13543e86bd4e5871238b633474c2593c7d151b3d83ca`. [상세·한계](docs/flutter_live_demo_2026-11-23.md) · [테스트](experiments/photo-five-2026-11-24/backend-tests-final.xml) · [등록개수 읽기검증](experiments/photo-five-2026-11-24/carrier-count-status.json) · [HTTPS](experiments/photo-five-2026-11-24/https-verification.json). 다음은 실제 iPhone에서5방향 선택/개별교체/저장·조회와 기존 안내 촬영의 회귀를 확인하는 것이다. 임시 주소는 Mac/프로세스 종료 시 닫힌다.

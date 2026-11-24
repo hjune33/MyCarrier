@@ -1,0 +1,19 @@
+{
+  "browser": "Desktop Safari 26.5 (21624.2.5.11.4)",
+  "new_HTTPS_Flutter": "blank capture and no application semantic nodes observed",
+  "original_unchanged_EC2_Flutter": "same blank capture and missing application semantic nodes observed",
+  "software_CanvasKit_control": "same observed result; not adopted",
+  "console": [
+    "expected 404 for excluded flutter.js.map",
+    "WebGL non-portable extension warning; no confirmed application exception"
+  ],
+  "native_CUA_error": "noWindowsAvailable during a coordinate action; app AX remained available",
+  "root_cause": "unconfirmed; cannot attribute to new app or automation surface",
+  "actual_iPhone_test": false,
+  "status": "not_verified",
+  "temporary_public_diagnostic_files_removed": true,
+  "diagnostic_SHA256": {
+    "safari-renderer-check.js": "b05d38c04d29a37d7d08fcea12707a03b620ba52f71b679d15bd78399ad227e8",
+    "safari-renderer-check.html": "3684df4a467845c81552b49bee2d7020607b39a40f71841e11f4dc670116fca6"
+  }
+}

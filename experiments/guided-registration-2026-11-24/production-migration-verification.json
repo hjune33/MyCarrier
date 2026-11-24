@@ -1,0 +1,16 @@
+{
+  "url": "https://guardian-are-utility-bind.trycloudflare.com",
+  "new_routes_require_auth": {
+    "/registration/guided/check": 401,
+    "/register/guided": 401
+  },
+  "original_photo_route_requires_auth": true,
+  "wrong_origin_rejected": true,
+  "registration_count_after_migration": 0,
+  "new_photos_uploaded": 0,
+  "frames_uploaded": 0,
+  "password_preserved": true,
+  "SQLite_integrity_check": "ok",
+  "schema_after": 3,
+  "old_count": 0
+}
