@@ -1,0 +1,58 @@
+{
+  "schema": "mycarrier-web-source-GitHub-publication-verification-v1",
+  "repository": "wnsdn822/MyCarrier",
+  "visibility": "private",
+  "branch": "codex/five-view-registration-20261124",
+  "base_branch": "codex/phase12-video-pilot",
+  "payload_commit": "1f4c1f9aa5fe00ef61042f2acb4ef257c541ad82",
+  "tree_sha1": "7dd56b1978f581ac49b39b1aadd43afe9358c533",
+  "payload_files": 244,
+  "payload_bytes": 1611192,
+  "entire_tree_files": 1031,
+  "all_payload_blobs_match": true,
+  "unchanged_historical_files": 787,
+  "selected_remote_readback_byte_identical": true,
+  "main_unchanged_sha": "d8f1ab535ed50ae4fccfb22a8b114756cf7f9bb4",
+  "base_branch_unchanged_sha": "e850ba3efa53713195d60c5805320dd6432990b6",
+  "pr": "https://github.com/wnsdn822/MyCarrier/pull/4",
+  "draft": true,
+  "merged_or_new_deployment": false,
+  "binary_additions": "36 public Flutter template icon paths; 32 distinct blobs",
+  "content_included": "Flutter UI, FastAPI service, five-view registration and guided capture, ROI/live shared modules, synthetic tests and compact validation records",
+  "excluded": [
+    "model/checkpoint weights",
+    "user and research images/videos/crops",
+    "embedding caches",
+    "SQLite databases",
+    "passwords/cookies/tokens/signing secrets",
+    "SDK/build/cache/generated machine configuration",
+    "detailed private-video per-frame visual records",
+    "unrelated uncommitted research studies"
+  ],
+  "source_runtime_bytes_match_working_copies": true,
+  "publication_copy_document_adaptations": [
+    "current release notices in README files",
+    "source/state ignore rules",
+    "preserved remote projects.md history plus current web entries only"
+  ],
+  "prepublication_checks": {
+    "service_app_tests_passed": 359,
+    "loopback_launcher_tests_passed": 4,
+    "flutter_tests_passed": 18,
+    "distinct_tests_passed": 381,
+    "flutter_web_release_build": "passed",
+    "first_restricted_loopback_attempt": "4 port-binding permission failures; same 4 tests passed with local-network execution permission; no source changes",
+    "model_inference_or_training": 0,
+    "Test_reevaluation_or_threshold_tuning": 0,
+    "actual_iPhone_camera_or_native_install_builds_verified": false
+  },
+  "local_preservation": {
+    "research_head": "53186124149eb01df7df194d581da5628caee598",
+    "backend_head": "4a8742023c8ee4d5a1f78d8e257acbdb43dac557",
+    "original_staged_diffs_preserved": true,
+    "original_sources_not_replaced_by_publication_copies": true
+  },
+  "fixed_model_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+  "v2_lock_sha256": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3",
+  "followup_receipt_commit_scope": "This receipt and the appended projects.md publication record; payload commit verification above remains independently referenced."
+}

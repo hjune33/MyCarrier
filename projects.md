@@ -828,3 +828,14 @@ Python359개+Flutter18개=377개 통과, 웹 release 빌드 성공, 분석error/
 등록 개수는 사용자 지시에 따라 **변경 없이 조회**했다. 코드상1개 제한이 없으며 여러 개 등록 가능하다. 현재 공용 데모 목록/개인계정별 분리 없음/Query당Top-1이다. 변경 전 조회0개였고, 등록·목록·개수 관련5개DB함수의 소스가 작업 전과 동일한 것을 검증했다. 기존 DB를 지우지 않고 online backup 후 유지했으며 보호파일5,452개 SHA도 일치했다. 원본·모델·v2 Lock·두Test·기존실험과 staged 변경을 유지하고 commit/push/유료GPU/실제push는 없다.
 
 현재 [수정한 웹](https://excellent-late-flu-herbs.trycloudflare.com), 기존 암호 그대로다. public빌드 `carrier-runs/photo-five-2026-11-24/web-v1`, JS SHA `0fed2fdba1c1fb6e1a2e13543e86bd4e5871238b633474c2593c7d151b3d83ca`. [상세·한계](docs/flutter_live_demo_2026-11-23.md) · [테스트](experiments/photo-five-2026-11-24/backend-tests-final.xml) · [등록개수 읽기검증](experiments/photo-five-2026-11-24/carrier-count-status.json) · [HTTPS](experiments/photo-five-2026-11-24/https-verification.json). 다음은 실제 iPhone에서5방향 선택/개별교체/저장·조회와 기존 안내 촬영의 회귀를 확인하는 것이다. 임시 주소는 Mac/프로세스 종료 시 닫힌다.
+
+
+## 2026-11-24 — 웹앱·5방향 등록 소스 GitHub 업로드 검증
+
+사용자가 지정한 비공개 `wnsdn822/MyCarrier`에 `codex/five-view-registration-20261124` 브랜치와 [Draft PR #4](https://github.com/wnsdn822/MyCarrier/pull/4)를 생성했다. 기존 Phase12 브랜치를 기반으로 Flutter·FastAPI 작업 사본을 일반 소스 폴더로 포함했다. 사진5장 선택/안내 자동 촬영·ROI 검색·웹 알림·자동 테스트·인계 문서를 함께 보존했다. 모델·원본/사용자 사진·영상·임베딩·DB·접속 암호·SDK·완성 빌드·개별 프레임 시각기록은 제외했다. 기존 원격 연구 기록을 보존하고 현재 웹 기능 기록만 추가했으며, 로컬 원본 `projects.md`의 다른 실험 이력은 유지했다.
+
+실제 payload commit `1f4c1f9aa5fe00ef61042f2acb4ef257c541ad82`, 전체 tree `7dd56b1978f581ac49b39b1aadd43afe9358c533`다. 244개 파일/1,611,192bytes의 원격 blob SHA 전수 일치, 선택 파일 실제 readback 바이트 일치, 기존787파일 SHA와 main/Phase12 브랜치 불변을 확인했다. 원격 전체 tree를 로컬 예상 tree와 비교했다. 기존 연구/서버 HEAD와 staged 변경은 유지하며 원본 작업 사본을 업로드 사본으로 덮어쓰지 않았다.
+
+업로드용 격리 사본에서 서버/공용 서비스359개·로컬 실행기4개·Flutter18개, 총381개 검사 통과와 웹 release 빌드 성공을 확인했다. 최초 실행기4개는 실행 환경의 로컬 포트 권한 부족으로 실패했고 같은 코드를 적절한 실행 권한으로 재검증해 통과했다. 실제 iPhone 촬영/5장 실물 정확도/native 설치 빌드 검증은 미완료다. 이번 업로드를 위해 모델 추론·학습·Test 재평가·threshold 조정·유료GPU·실제 푸시를 실행하지 않았다. PR 병합이나 새 배포 완료를 뜻하지 않는다.
+
+[원격 검증 영수증](experiments/web-source-publication-2026-11-24/publication-verified.json) · [소스 manifest](experiments/web-source-publication-2026-11-24/payload-manifest.json) · [실행·한계·다음 확인](docs/web_demo_handoff_2026-11-24.md). 다음은 실제 아이폰의5방향 등록/재촬영/저장/복구를 확인하고 PR을 검토하는 것이다.
