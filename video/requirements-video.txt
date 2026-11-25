@@ -1,0 +1,7 @@
+# 실시간 카메라 파트 추가 의존성 (서버 requirements.txt 와 별도).
+# 영상 클라이언트는 모델 가중치 없이 서버 /match 만 호출하므로 다른 PC에서도 실행 가능.
+ultralytics>=8.3
+lap>=0.5        # ByteTrack 추적에 필요 (없으면 ultralytics 가 실행 중 자동 설치 시도)
+opencv-python
+requests
+numpy
