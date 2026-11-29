@@ -1,5 +1,10 @@
 # 실시간 카메라 파트 추가 의존성 (서버 requirements.txt 와 별도).
-# 영상 클라이언트는 모델 가중치 없이 서버 /match 만 호출하므로 다른 PC에서도 실행 가능.
+# 서버 판정 모드는 모델 가중치 없이 서버 /match 만 호출하므로 다른 PC에서도 실행 가능.
+#
+# ※ torch 는 반드시 2.8.0 고정: ultralytics 를 그냥 설치하면 torch 가 최신으로 올라가는데,
+#   맥 판정 모드(--local-model)의 모델 패키지는 torch 2.8.0 이 아니면 실행을 거부한다.
+torch==2.8.0
+torchvision==0.23.0
 ultralytics>=8.3
 lap>=0.5        # ByteTrack 추적에 필요 (없으면 ultralytics 가 실행 중 자동 설치 시도)
 opencv-python

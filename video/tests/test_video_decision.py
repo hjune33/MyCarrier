@@ -162,3 +162,78 @@ def test_latest_frame_reader_skips_stale_frames_and_stops_at_end():
     while ok:
         ok, _ = r.read(timeout=2)
     assert not ok                        # 스트림 끝나면 False
+
+
+class SlowClient:
+    """판정에 시간이 걸리는 가짜 서버 클라이언트."""
+    def __init__(self, delay=0.2):
+        self.delay = delay
+
+    def search(self, jpeg, target):
+        import time
+        time.sleep(self.delay)
+        if jpeg == b"bad":
+            raise SearchError(200, "no_result", "이미지를 읽지 못했습니다.")
+        return {"top1_id": target, "similarity": 0.8, "accepted": True, "notification_recommended": True}
+
+    def notify(self, carrier_id, similarity):
+        return {"success": True, "notified": True}
+
+
+def test_async_judge_does_not_block_and_returns_results_later():
+    import time
+    from video.track_search import AsyncJudge
+    j = AsyncJudge(SlowClient(0.2), target=3, max_inflight=2)
+    t0 = time.perf_counter()
+    j.submit_search(1, b"jpg")
+    j.submit_search(2, b"bad")
+    assert time.perf_counter() - t0 < 0.05          # 제출은 바로 끝남 (기다리지 않음)
+    assert j.searches_full()                        # 동시 판정 2개 → 가득 참
+    assert j.poll() == []                           # 아직 안 끝남
+    out = sorted(j.close(timeout=2), key=lambda r: r[1])
+    assert [(k, tid) for k, tid, *_ in out] == [("search", 1), ("search", 2)]
+    assert out[0][2]["notification_recommended"] and out[0][3] is None
+    assert isinstance(out[1][3], SearchError)       # 오류는 결과로 전달 (메인 스레드에서 처리)
+    assert not j.searches_full()
+
+
+def _unit(v):
+    v = np.asarray(v, dtype=np.float32)
+    return v / np.linalg.norm(v)
+
+
+def _local(carriers, embed_vec, threshold=0.7254):
+    from video.local_matcher import LocalMatcher
+    s = FakeSession([FakeResponse(200, carriers) for _ in range(5)])
+    return LocalMatcher("http://x", lambda img: embed_vec, threshold, gallery_refresh=1e9, session=s), s
+
+
+def test_local_matcher_picks_top1_and_applies_threshold():
+    a, b = _unit(np.eye(128)[0]), _unit(np.eye(128)[1])
+    q = _unit(0.9 * np.eye(128)[0] + 0.1 * np.eye(128)[1])          # a 와 코사인 ≈ 0.994
+    m, _ = _local([{"carrier_id": 7, "embedding": a.tolist()},
+                   {"carrier_id": 8, "embedding": b.tolist()}], q)
+    assert m.health()["carrier_ids"] == [7, 8]
+    jpg = encode_crop(np.full((64, 64, 3), 128, np.uint8))
+    r = m.search(jpg, target_carrier_id=7)
+    assert r["top1_id"] == 7 and r["accepted"] and r["notification_recommended"]
+    assert r["similarity"] == pytest.approx(float(a @ q))
+    assert not m.search(jpg, target_carrier_id=8)["notification_recommended"]   # Top-1 이 남의 것
+    m.threshold = 0.999                                                          # 기준 미달
+    assert not m.search(jpg, target_carrier_id=7)["accepted"]
+
+
+def test_local_matcher_skips_other_model_vectors_and_errors_when_empty():
+    m, _ = _local([{"carrier_id": 1, "embedding": [0.1] * 512}], _unit(np.ones(128)))
+    h = m.health()
+    assert h["carriers"] == 0 and h["skipped_other_model"] == 1
+    with pytest.raises(SearchError) as e:
+        m.search(encode_crop(np.zeros((64, 64, 3), np.uint8)))
+    assert "등록된 캐리어가 없습니다" in e.value.detail
+
+
+def test_local_matcher_rejects_undecodable_image():
+    m, _ = _local([{"carrier_id": 1, "embedding": _unit(np.ones(128)).tolist()}], _unit(np.ones(128)))
+    with pytest.raises(SearchError) as e:
+        m.search(b"not a jpeg")
+    assert "이미지를 읽지 못했습니다" in e.value.detail

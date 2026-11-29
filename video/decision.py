@@ -35,6 +35,7 @@ class TrackState:
     best_similarity: Optional[float] = None
     best_crop: object = None
     best_conf: float = 0.0
+    inflight: bool = False                      # 서버 판정 요청이 진행 중 (트랙당 동시에 1개만)
 
     @property
     def hit_ratio(self):

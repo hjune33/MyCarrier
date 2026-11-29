@@ -18,6 +18,7 @@
 | `track_search.py` | 실행 스크립트: 탐지·추적, 크롭 선택, 서버 판정, 알림, 결과 저장 |
 | `decision.py` | 트랙 판정 순수 로직 (MATCH / reject, 쿨다운) |
 | `search_client.py` | 서버 `/health` `/carriers` `/match` `/notify` 클라이언트 |
+| `local_matcher.py` | 맥 판정 모드: 로컬 모델로 판정, 등록 목록·알림은 서버 |
 | `carrier_tracker.yaml` | 수취대 영상에 맞춘 ByteTrack 설정 (`track_buffer: 90` 등) |
 | `tests/test_video_decision.py` | YOLO·모델·서버 없이 도는 단위 테스트 |
 
@@ -62,6 +63,31 @@ python -m video.track_search --source 수취대.mp4
 실시간 소스(카메라·스트림)는 **항상 가장 최근 프레임만** 처리합니다.
 처리가 카메라보다 느려도 화면이 점점 과거로 밀리지 않습니다 (중간 프레임은 버림).
 
+## 판정 모드 두 가지
+
+| | 서버 판정 (기본) | 맥 판정 (`--local-model`) |
+| --- | --- | --- |
+| 판정하는 곳 | 서버 `/match` (AWS CPU, 1회 약 1.5초) | 이 PC의 MPS/GPU (1회 수십 ms) |
+| 필요한 것 | 서버 주소만 | 모델 가중치 (`MyCarrier/carrier_model/weights/`) |
+| 등록 목록 | 서버 | 서버 `/carriers` 를 받아와서 사용 (10초마다 새로고침) |
+| 알림 | 서버 `/notify` | 서버 `/notify` |
+
+탐지가 2~3초마다 끊기는 실시간 영상에서는, 판정이 빠른 **맥 판정 모드**가 한 트랙 안에서 표를 더 많이 모을 수 있습니다.
+판정은 서버와 **같은 모델 패키지, 같은 등록 벡터, 같은 디코딩 경로, 같은 threshold(0.7254)**를 씁니다.
+가짜 임베더로 같은 크롭 6개를 비교했을 때 서버 결과와 6/6 일치했습니다.
+
+```sh
+python -m video.track_search --source http://192.168.0.5:8080/video \
+    --server http://<서버주소>:8000 --target 3 --show --local-model
+```
+
+- 서버 threshold를 바꿨다면 `--threshold` 로 같은 값을 넣으세요.
+- 가중치 파일은 Git에 없습니다. 준우님 패키지 ZIP이나 서버의 `carrier_model/weights/` 를 복사하세요.
+- 모델 패키지는 `torch==2.8.0` 등 고정 버전이 아니면 실행을 거부합니다 (`requirements-video.txt` 참고).
+
+판정 요청은 어느 모드든 **백그라운드**에서 처리합니다. 판정을 기다리는 동안에도 화면·탐지·추적은 계속 돕니다.
+(`--max-inflight`: 동시에 진행할 판정 수, 가득 차면 그 프레임 크롭은 건너뜀. 화면의 `*` = 판정 진행 중)
+
 ## 판정 규칙
 
 - 크롭 1장에 대해 서버 `/match`가 **threshold 이상**이고 **Top-1이 `--target`**이면 **hit**입니다.
@@ -76,10 +102,9 @@ python -m video.track_search --source 수취대.mp4
 
 ## 검증 상태와 한계
 
-- 단위 테스트 13개 통과 (`python -m pytest video/tests`).
+- 단위 테스트 17개 통과 (`python -m pytest video/tests`).
 - 연결 테스트: 실제 `main.py` 서버 + **가짜 임베더(색 히스토그램)** + YOLO11n으로,
   탐지 → 추적 → `/match` → MATCH → `/notify` → 서버 알림 1건 저장까지 오류 없이 동작하는 것을 확인했습니다.
   **실제 Last2 모델과 실제 수취대 영상으로는 아직 검증하지 않았습니다.** 인식 정확도·threshold 적절성은 실측이 필요합니다.
-- 크롭을 동기 HTTP로 보내므로, 서버(AWS CPU)의 모델 처리 시간만큼 영상 처리가 멈춥니다. `--stride`로 판정 빈도를 조절하세요.
 - 등록은 정면/옆면 사진이고 수취대 카메라는 위에서 내려다보는 시점이라, 시점 차이로 유사도가 낮게 나올 수 있습니다.
 - COCO `suitcase`(28)·`handbag`(26)·`backpack`(24) 클래스로 탐지합니다. 캐리어가 탐지되지 않으면 `--conf`를 낮춰 보세요.
