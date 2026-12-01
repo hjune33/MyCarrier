@@ -58,7 +58,6 @@ class _HomeShellState extends State<HomeShell> {
       const RegisterCarrierScreen(), // 1 등록
       const FlightScreen(),          // 2 항공편(등록+현황 통합)
       const NotificationScreen(),    // 3 알림
-      const DetectCompareScreen(),   // 4 확인
     ];
     return Scaffold(
       backgroundColor: const Color(0xFFDDE1E8),
@@ -94,7 +93,6 @@ class _HomeShellState extends State<HomeShell> {
       (Icons.add_box_outlined, '등록'),
       (Icons.flight_outlined, '항공편'),
       (Icons.notifications_outlined, '알림'),
-      (Icons.verified_outlined, '확인'),
     ];
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 8),
