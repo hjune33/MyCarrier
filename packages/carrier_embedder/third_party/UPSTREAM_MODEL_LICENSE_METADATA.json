@@ -1,0 +1,33 @@
+{
+  "schema": "carrier-embedder-upstream-license-provenance-v1",
+  "verified_at_utc": "2026-11-19T01:26:02.357643+00:00",
+  "hf_model_id": "facebook/dinov2-base",
+  "hf_revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "hf_card_license": "apache-2.0",
+  "hf_api_url": "https://huggingface.co/api/models/facebook/dinov2-base/revision/f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "hf_model_card_url": "https://huggingface.co/facebook/dinov2-base/raw/f9e44c814b77203eaa57a6bdbbd535f21ede1415/README.md",
+  "hf_model_card_sha256": "a25f88d48fa60f0c82a6573285ce4f01d60411c986b2de03feb68cf65480eb18",
+  "hf_sibling_files": [
+    ".gitattributes",
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "preprocessor_config.json",
+    "pytorch_model.bin"
+  ],
+  "dinov2_repository": "facebookresearch/dinov2",
+  "dinov2_license_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "dinov2_license_url": "https://github.com/facebookresearch/dinov2/blob/7764ea0f912e53c92e82eb78a2a1631e92725fc8/LICENSE",
+  "dinov2_license_raw_sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7",
+  "dinov2_license_git_blob_sha1": "5471dc10377b76db85a2feca7a99a7eef4980ba8",
+  "dinov2_license_bytes": 11359,
+  "dinov2_readme_url": "https://github.com/facebookresearch/dinov2/blob/7764ea0f912e53c92e82eb78a2a1631e92725fc8/README.md",
+  "dinov2_readme_sha256": "d1bc2e9686522bbd66ed6123dc81eb36b3a98e8ea9a2ca97778f54a1c641c9e1",
+  "root_NOTICE_file_observed": false,
+  "notes": [
+    "Official root file listing contains LICENSE and model-specific CELL/XRAY license files but no root NOTICE. This artifact uses fixed facebook/dinov2-base, not those other models.",
+    "GitHub LICENSE text is preserved as exact source bytes; HF fixed-revision metadata and README both say apache-2.0.",
+    "Licenses for MyCarrier project-specific code/fine-tuning artifacts or source photographs are separate; no blanket project license is assigned by this receipt.",
+    "Model weights were not downloaded, modified, or executed for this check."
+  ]
+}
