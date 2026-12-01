@@ -1,0 +1,14 @@
+{
+  "source": "validation",
+  "fpir_limit": 0.05,
+  "thresholds": {
+    "front_rear_vs_opposite_obliques/epoch3/0": 0.6138479999856103,
+    "front_rear_vs_opposite_obliques/epoch3/1": 0.6295048508482792,
+    "front_rear_vs_opposite_obliques/epoch4/0": 0.6253450159827798,
+    "front_rear_vs_opposite_obliques/epoch4/1": 0.625844565341143,
+    "front_rear_vs_plus_oblique/epoch3/0": 0.6138479999856103,
+    "front_rear_vs_plus_oblique/epoch3/1": 0.6489107341634682,
+    "front_rear_vs_plus_oblique/epoch4/0": 0.6851374672965387,
+    "front_rear_vs_plus_oblique/epoch4/1": 0.6859582658994591
+  }
+}

@@ -850,3 +850,14 @@ Python359개+Flutter18개=377개 통과, 웹 release 빌드 성공, 분석error/
 동일 ID/Query의 2·3장 비교에서 Mean의 Val Top-1은 95.45%→100%, FNIR은 15.91%→20.45%였다. Proxy는 FPIR 2/36→0/36, FNIR 2/25→6/25였다. 2·3·4장 공통의 작은 집합에서는 Mean 4장이 Val FNIR 0/11, FPIR 2/60이었고 이미 본 Proxy에서 3장과 4장은 동일하게 0/11·0/36이었다. 방향을 지정한 A~E 공통에는 모델 평가 전 기준으로 ID당 7개 등록 뷰와 분리 Query가 필요하다. Val/Proxy 모두 가능한 ID가 0이고 하단 D/E 비교도 Val에서 0이다. 새 독립 사진 수는 0장이다. 실제 방향을 기록한 새 실물의 분리 촬영 Query와 Unknown으로 3장·하단 효과를 검증한 뒤 앱·운영 적용을 판단한다.
 
 [최종 보고서](docs/last2_multiview_study_2026-12-01.md) · [방식별 결과](experiments/last2-multiview-2026-12-01/metrics.csv) · [검산·해시](experiments/last2-multiview-2026-12-01/summary.json). `scripts/last2_multiview_study.py`의 `prepare` → `embed` → `analyze`로 실행했다. 로컬 `carrier-runs/last2-multiview-2026-12-01/run-v1`의 protocol SHA는 `07393cc171949dbe58580ec8a1361a688349d1cbc84accdd814a7f4317f8aa47`이다. pytest 107개와 별도 산식의 성능 48행·전체/그룹 threshold 24/120개·오류 전환 213행을 검증했다.
+
+
+## 2026-12-01 — 쌍별 촬영 방향 비교와 독립 실물 검증 준비
+
+기존 실험의 전체 공통 ID 조건을 세 비교별 공통 ID·Query로 바꿨다. Validation 33 ID·143장과 이미 본 Proxy 14 ID·67장을 SHA 대조 및 육안 검수했다. 임베딩은 기존 epoch 3·epoch 4 캐시를 사용했고 새 학습·추론·기존 Test 실행은 0회다.
+
+Validation G2/K2/U60에서 후보 epoch 4의 정면·후면 → 좌우 상단 사선 2장은 FNIR 0/2를 유지하고 FPIR 3/60→0/60이었다. 다른 G5/K6/U60의 정면·후면 → 상단 사선 추가 3장은 후보 FPIR 1/60→0/60, FNIR 2/6→1/6으로 정답 1위 거절 1건을 회복했다. 같은 3장 조건에서 두 모델은 FNIR 1/6·FPIR 0/60으로 같았다. 모두 Top-1 100%·mAP 1.0인 소규모 Validation이며 정책 선택 근거는 제한적이다. 후보의 3장 fit threshold는 0.6859582658994591이다. 개발 기준 2장 Mean Pooling의 기존 값 0.7319944576447217은 해당 기존 Gallery 기준으로 기록한다.
+
+4장 ↔ 하단 포함 5장은 기존 Proxy G2/K2/U36에서 epoch 4의 Top-1이 둘 다 2/2, mAP 1.0이었다. 같은 방향으로 임계값을 보정할 Validation ID가 0이어서 이 쌍의 FPIR·FNIR은 미산출이다. 새 독립 자료는 0개이며 실제 환경 모델 비교와 하단 정책 판단은 보류한다. 별도 촬영 세션의 미사용 실물·유사 미등록품과 통과 시작·종료 주석이 다음 입력이다. 통과 단위 계산과 촬영 편의성 항목을 문서에 정의했다.
+
+[방향 비교·촬영 목록](docs/last2_physical_validation_2026-12-01.md) · [성능 및 임계값](experiments/last2-physical-validation-2026-12-01/metrics.csv) · [검증 집계](experiments/last2-physical-validation-2026-12-01/summary.json). `scripts/last2_directional_study.py prepare` → `analyze`로 실행했다. 봉인 SHA `ddbe5de8b090dfffa81f247b18d78a9c574077aaa9da047ced4e73261c6ba64e`. 24개 파일 SHA, 성능 10행 및 임계값 8개를 검산했다. `scripts/last2_passage_metrics.py`의 누락 통과·프레임 집계와 Validation 전용 보정 경계를 포함한 pytest 101개가 통과했다.

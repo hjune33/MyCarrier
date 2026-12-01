@@ -1,0 +1,11 @@
+scope,pair,model,arm,angles,gallery_ids,known_queries,unknown_queries,top1,mAP,threshold,fpir,fnir,unknown_accepted,known_rejected,known_wrong_accepted
+validation,front_rear_vs_opposite_obliques,epoch3,0,front+rear,2,2,60,1.0,1.0,0.6138479999856103,0.016666666666666666,0.0,1,0,0
+validation,front_rear_vs_opposite_obliques,epoch3,1,upper_left+upper_right,2,2,60,1.0,1.0,0.6295048508482792,0.0,0.0,0,0,0
+validation,front_rear_vs_opposite_obliques,epoch4,0,front+rear,2,2,60,1.0,1.0,0.6253450159827798,0.05,0.0,3,0,0
+validation,front_rear_vs_opposite_obliques,epoch4,1,upper_left+upper_right,2,2,60,1.0,1.0,0.625844565341143,0.0,0.0,0,0,0
+validation,front_rear_vs_plus_oblique,epoch3,0,front+rear,5,6,60,1.0,1.0,0.6138479999856103,0.03333333333333333,0.16666666666666666,2,1,0
+validation,front_rear_vs_plus_oblique,epoch3,1,front+rear+upper_oblique,5,6,60,1.0,1.0,0.6489107341634682,0.0,0.16666666666666666,0,1,0
+validation,front_rear_vs_plus_oblique,epoch4,0,front+rear,5,6,60,1.0,1.0,0.6851374672965387,0.016666666666666666,0.3333333333333333,1,2,0
+validation,front_rear_vs_plus_oblique,epoch4,1,front+rear+upper_oblique,5,6,60,1.0,1.0,0.6859582658994591,0.0,0.16666666666666666,0,1,0
+proxy,four_vs_plus_bottom,epoch4,0,front+rear+side+top,2,2,36,1.0,1.0,,,,,,
+proxy,four_vs_plus_bottom,epoch4,1,front+rear+side+top+bottom,2,2,36,1.0,1.0,,,,,,
