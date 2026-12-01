@@ -1,0 +1,110 @@
+# 실시간 카메라: 캐리어 탐지·추적 → 서버 판정 → 알림 (`video/`)
+
+수취대 카메라 영상에서 캐리어를 찾아, 등록된 **내 캐리어**가 나오면 알림을 보냅니다.
+
+임베딩과 threshold 판정은 모두 **서버(`MyCarrier/main.py`)의 고정 Last2 DINOv2 모델**이 합니다.
+영상 쪽은 YOLO로 캐리어를 찾아 **캐리어 부분만 잘라서(크롭)** 서버에 보냅니다.
+모델 가중치가 없는 PC에서도 서버 주소만 알면 실행할 수 있습니다.
+
+```
+안드로이드 폰(IP 카메라) ─와이파이─▶ PC: YOLO11 + ByteTrack ─▶ 트랙별 크롭 ─▶ POST /match ─▶ 트랙 단위 투표 ─▶ POST /notify
+                                     (carrier_tracker.yaml)   (stride·conf·가장자리)  (서버 모델)   (decision.py)    (앱 알림 탭)
+```
+
+## 파일
+
+| 파일 | 역할 |
+| --- | --- |
+| `track_search.py` | 실행 스크립트: 탐지·추적, 크롭 선택, 서버 판정, 알림, 결과 저장 |
+| `decision.py` | 트랙 판정 순수 로직 (MATCH / reject, 쿨다운) |
+| `search_client.py` | 서버 `/health` `/carriers` `/match` `/notify` 클라이언트 |
+| `local_matcher.py` | 맥 판정 모드: 로컬 모델로 판정, 등록 목록·알림은 서버 |
+| `carrier_tracker.yaml` | 수취대 영상에 맞춘 ByteTrack 설정 (`track_buffer: 90` 등) |
+| `tests/test_video_decision.py` | YOLO·모델·서버 없이 도는 단위 테스트 |
+
+## 설치
+
+```sh
+pip install -r video/requirements-video.txt
+```
+
+처음 실행할 때 YOLO 가중치(`yolo11m.pt`, 약 40MB)를 자동으로 받습니다. 가벼운 모델은 `--yolo yolo11n.pt`.
+
+## 안드로이드 폰을 카메라로 쓰기
+
+1. 폰에 **IP Webcam** 앱(플레이스토어)을 설치하고 맨 아래 **서버 시작**을 누릅니다.
+2. 화면에 나오는 주소(예: `http://192.168.0.5:8080`)를 확인합니다. **PC와 같은 와이파이**여야 합니다.
+3. PC 브라우저에서 그 주소가 열리는지 먼저 확인합니다.
+4. 폰을 수취대 벨트가 잘 보이게 위쪽에 고정하고 충전기를 연결합니다.
+   - 해상도는 앱 설정에서 **1280×720** 정도면 충분합니다 (높을수록 느려짐).
+
+## 실행
+
+먼저 앱에서 내 캐리어를 등록하고 `carrier_id`를 확인합니다 (`GET /carriers`로도 확인 가능).
+
+```sh
+# 안드로이드 폰 실시간 (화면 표시)
+python -m video.track_search --source http://192.168.0.5:8080/video \
+    --server http://<서버주소>:8000 --target 3 --show
+
+# 녹화 영상으로 테스트 (결과 영상 저장)
+python -m video.track_search --source 수취대.mp4 --server http://<서버주소>:8000 --target 3 --save
+
+# 맥 웹캠
+python -m video.track_search --source 0 --target 3 --show --mac-notify
+
+# target 없이: 알림 없이 트랙별 후보만 집계 (모니터 모드)
+python -m video.track_search --source 수취대.mp4
+```
+
+`--show` 창에서 `q`를 누르면 종료합니다.
+결과는 `video_results/`에 저장됩니다: `summary.json`(트랙별 hit/검색 수, 유사도, 알림), `alerts/*.jpg`, `--save` 시 `track_search.mp4`.
+
+실시간 소스(카메라·스트림)는 **항상 가장 최근 프레임만** 처리합니다.
+처리가 카메라보다 느려도 화면이 점점 과거로 밀리지 않습니다 (중간 프레임은 버림).
+
+## 판정 모드 두 가지
+
+| | 서버 판정 (기본) | 맥 판정 (`--local-model`) |
+| --- | --- | --- |
+| 판정하는 곳 | 서버 `/match` (AWS CPU, 1회 약 1.5초) | 이 PC의 MPS/GPU (1회 수십 ms) |
+| 필요한 것 | 서버 주소만 | 모델 가중치 (`MyCarrier/carrier_model/weights/`) |
+| 등록 목록 | 서버 | 서버 `/carriers` 를 받아와서 사용 (10초마다 새로고침) |
+| 알림 | 서버 `/notify` | 서버 `/notify` |
+
+탐지가 2~3초마다 끊기는 실시간 영상에서는, 판정이 빠른 **맥 판정 모드**가 한 트랙 안에서 표를 더 많이 모을 수 있습니다.
+판정은 서버와 **같은 모델 패키지, 같은 등록 벡터, 같은 디코딩 경로, 같은 threshold(0.7254)**를 씁니다.
+가짜 임베더로 같은 크롭 6개를 비교했을 때 서버 결과와 6/6 일치했습니다.
+
+```sh
+python -m video.track_search --source http://192.168.0.5:8080/video \
+    --server http://<서버주소>:8000 --target 3 --show --local-model
+```
+
+- 서버 threshold를 바꿨다면 `--threshold` 로 같은 값을 넣으세요.
+- 가중치 파일은 Git에 없습니다. 준우님 패키지 ZIP이나 서버의 `carrier_model/weights/` 를 복사하세요.
+- 모델 패키지는 `torch==2.8.0` 등 고정 버전이 아니면 실행을 거부합니다 (`requirements-video.txt` 참고).
+
+판정 요청은 어느 모드든 **백그라운드**에서 처리합니다. 판정을 기다리는 동안에도 화면·탐지·추적은 계속 돕니다.
+(`--max-inflight`: 동시에 진행할 판정 수, 가득 차면 그 프레임 크롭은 건너뜀. 화면의 `*` = 판정 진행 중)
+
+## 판정 규칙
+
+- 크롭 1장에 대해 서버 `/match`가 **threshold 이상**이고 **Top-1이 `--target`**이면 **hit**입니다.
+  이때 `save_notification=false`로 보내서 크롭마다 알림이 쌓이지 않습니다.
+- 트랙의 hit가 `--min-votes`(기본 2)회 이상이고 hit 비율이 `--min-hit-ratio`(기본 0.5) 이상이면 **MATCH**입니다.
+- MATCH가 되면 `/notify`로 서버에 알림 **1건**을 저장합니다 → 주인 앱 **알림 탭**에 표시됩니다.
+- `--reject-after`(기본 6)회 판정해도 MATCH가 안 되면 reject, 그 트랙은 더 이상 판정하지 않습니다 (서버 부하 절약).
+- 알림 후 `--cooldown`(기본 30초) 동안은 다른 트랙이 MATCH돼도 알림을 생략합니다 (같은 캐리어인데 트랙 ID만 바뀐 경우).
+- 실제 푸시(FCM)는 아직 없습니다. 앱 알림 탭, 콘솔, macOS 알림(`--mac-notify`), webhook(`--webhook`)을 지원합니다.
+
+서버 threshold는 `MyCarrier/main.py`의 `MATCH_THRESHOLD`(기본 0.7254, 환경변수로 변경 가능)입니다.
+
+## 검증 상태와 한계
+
+- 단위 테스트 17개 통과 (`python -m pytest video/tests`).
+- 연결 테스트: 실제 `main.py` 서버 + **가짜 임베더(색 히스토그램)** + YOLO11n으로,
+  탐지 → 추적 → `/match` → MATCH → `/notify` → 서버 알림 1건 저장까지 오류 없이 동작하는 것을 확인했습니다.
+  **실제 Last2 모델과 실제 수취대 영상으로는 아직 검증하지 않았습니다.** 인식 정확도·threshold 적절성은 실측이 필요합니다.
+- 등록은 정면/옆면 사진이고 수취대 카메라는 위에서 내려다보는 시점이라, 시점 차이로 유사도가 낮게 나올 수 있습니다.
+- COCO `suitcase`(28)·`handbag`(26)·`backpack`(24) 클래스로 탐지합니다. 캐리어가 탐지되지 않으면 `--conf`를 낮춰 보세요.

@@ -54,3 +54,8 @@ MyCarrier/carrier_model/weights/
 MyCarrier/a1.jpg
 MyCarrier/a2.jpg
 MyCarrier/b1.jpg
+
+# 실시간 카메라 (video/): YOLO 가중치·영상·결과물은 Git 에 넣지 않음
+*.pt
+*.mp4
+video_results/

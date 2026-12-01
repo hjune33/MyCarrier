@@ -48,9 +48,12 @@ import db
 from register import register_carrier, extract_frames
 from embedder import embed   # 매칭(/match)에서 벨트 사진 임베딩용
 
-# 매칭 판정 임계값 (ResNet18 기준 임시값).
-#  · 준우 Re-ID 모델로 교체하면 더 높게(예: 0.8) 올릴 수 있음.
-MATCH_THRESHOLD = 0.7254
+# 매칭 판정 임계값 (코사인 유사도, top1 >= 이 값이면 "내 캐리어").
+#  · 0.7254 = 준우 Last2(seed42·epoch3) 모델의 Phase 10 Validation 개발값
+#    (사진 2장 평균 등록, 오인식률 FPIR 5% 목표, 64 ID Gallery 기준).
+#  · 실제 수취대 환경에서 같은 오인식률을 보장하지는 않음 → 실측 후 조정.
+#  · 환경변수 MATCH_THRESHOLD 로 덮어쓸 수 있음 (FPIR 10% 기준은 0.7070).
+MATCH_THRESHOLD = float(os.environ.get("MATCH_THRESHOLD", "0.7254211227258719"))
 
 # 공공데이터 인증키:
 #   1) 클라우드 배포 → 환경변수 SERVICE_KEY (HF Spaces secret 등)
@@ -76,6 +79,12 @@ def _startup():
 
 
 # (Flutter 웹앱 서빙은 파일 맨 아래에서 — 모든 API 라우트 뒤에 mount)
+
+
+@app.get("/health")
+def health():
+    """서버 상태 (실시간 카메라 클라이언트가 시작할 때 확인)."""
+    return {"ok": True, "threshold": MATCH_THRESHOLD, "carriers": db.count_carriers()}
 
 
 # ---------- ① 등록 ----------
@@ -145,11 +154,16 @@ def delete_all_carriers():
 
 # ---------- ②-2 매칭 (핵심: 벨트 사진 → 내 캐리어 판정) ----------
 @app.post("/match")
-async def match(file: UploadFile = File(...)):
+async def match(file: UploadFile = File(...),
+                save_notification: bool = Form(True)):
     """
     벨트(컨베이어)에서 찍은 사진 1장 업로드
       → 임베딩 → 등록된 모든 캐리어와 코사인 유사도 비교
       → 가장 비슷한 캐리어 + 판정(내 캐리어 맞음/아님) 반환
+
+    save_notification=false : 판정만 하고 알림은 저장하지 않음.
+      실시간 카메라(video/track_search.py)는 크롭마다 /match 를 여러 번 부르므로
+      false 로 보내고, 트랙 단위로 확정됐을 때만 /notify 로 알림을 1번 남긴다.
     """
     data = await file.read()
     img = _decode_image(data)                   # BGR (여러 포맷 지원)
@@ -178,7 +192,8 @@ async def match(file: UploadFile = File(...)):
         confidence, matched, verdict = "low", False, "내 캐리어가 아닌 것 같아요"
 
     # 주인 캐리어로 판정되면 알림 자동 생성 (공항: 카메라 감지 → 주인에게 알림)
-    if matched:
+    # save_notification=False: 실시간 카메라(video/)가 크롭 판정만 할 때 — 확정은 /notify 로 따로 보냄
+    if matched and save_notification:
         # 같은 캐리어는 최초 1회만 알림 (영상 연속 매칭 시 중복 방지)
         already = any(n["carrier_id"] == best["carrier_id"] for n in db.get_notifications())
         if not already:
