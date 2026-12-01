@@ -6,7 +6,8 @@
 서버와 '똑같이' 판정하도록 맞춘 것
   · 모델      : 서버와 같은 고정 Last2 패키지(MyCarrier/carrier_model, 가중치 SHA 검증)
   · 등록 벡터 : 서버 GET /carriers 의 embedding 을 그대로 사용 (주기적으로 새로고침)
-  · 전처리    : 크롭 JPEG → cv2.imdecode → RGB → PIL → embed  (서버 main.py /match 와 같은 경로)
+  · 전처리    : 크롭 JPEG → cv2.imdecode(IMREAD_REDUCED_COLOR_2, 1/2 축소) → RGB → PIL → embed
+                (서버 main.py _decode_image 와 같은 경로)
   · 판정      : top1 코사인 >= threshold  (기본값 = 서버 main.py 의 MATCH_THRESHOLD)
 
 서버에는 MATCH 확정 시 POST /notify 알림 1건만 보낸다 → 예전 서버여도 알림이 쌓이지 않음.
@@ -38,9 +39,10 @@ def load_embedder(model_dir=DEFAULT_MODEL_DIR, device="auto"):
 
 
 def decode_like_server(jpeg_bytes):
-    """서버 main.py /match 와 같은 디코딩: bytes → cv2 BGR → RGB PIL."""
+    """서버 main.py _decode_image 와 같은 디코딩: bytes → cv2 BGR(가로세로 1/2) → RGB PIL.
+    서버가 메모리 절약용으로 IMREAD_REDUCED_COLOR_2 를 쓰므로 똑같이 맞춘다. 서버가 바뀌면 같이 바꿀 것."""
     from PIL import Image
-    img = cv2.imdecode(np.frombuffer(jpeg_bytes, np.uint8), cv2.IMREAD_COLOR)
+    img = cv2.imdecode(np.frombuffer(jpeg_bytes, np.uint8), cv2.IMREAD_REDUCED_COLOR_2)
     if img is None:
         return None
     return Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))

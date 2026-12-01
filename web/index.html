@@ -33,6 +33,39 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+<style>
+#app-splash{position:fixed;inset:0;z-index:999999;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;background:#1E2A44;color:#fff;
+  font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  transition:opacity .45s ease}
+#app-splash.hide{opacity:0;pointer-events:none}
+#app-splash .logo{font-size:28px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px}
+#app-splash .tag{font-size:13px;color:#9FB0CE;margin-bottom:28px}
+#app-splash .spin{width:46px;height:46px;border:4px solid rgba(255,255,255,.22);
+  border-top-color:#fff;border-radius:50%;animation:splsp 1s linear infinite}
+#app-splash .load{margin-top:16px;font-size:12px;color:#8696b5}
+@keyframes splsp{to{transform:rotate(360deg)}}
+</style>
+<div id="app-splash">
+  <div class="logo">내캐리어</div>
+  <div class="tag">여행의 끝까지, 내 캐리어를 지켜드려요</div>
+  <div class="spin"></div>
+  <div class="load">불러오는 중...</div>
+</div>
+<script>
+(function(){
+  var sp=document.getElementById('app-splash');
+  function done(){ if(!sp)return; sp.classList.add('hide');
+    setTimeout(function(){ if(sp&&sp.parentNode) sp.parentNode.removeChild(sp); },500); }
+  var obs=new MutationObserver(function(){
+    if(document.querySelector('flutter-view, flt-glass-pane, flt-scene-host')){ obs.disconnect(); done(); }
+  });
+  obs.observe(document.body,{childList:true,subtree:true});
+  window.addEventListener('flutter-first-frame', done);
+  setTimeout(done, 25000);
+})();
+</script>
+
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
