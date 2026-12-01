@@ -4,7 +4,9 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'api_service.dart';
 import 'package:image_picker/image_picker.dart';
-import 'camera_web_embed.dart';
+// 웹: 서버 카메라 페이지(AI 자동촬영) / 안드로이드·iOS: 폰 카메라 3컷 촬영
+import 'camera_web_embed.dart'
+    if (dart.library.io) 'camera_native_capture.dart';
 
 void main() {
   runApp(const NaeCarrierApp());
