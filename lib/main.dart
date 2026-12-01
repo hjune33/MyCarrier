@@ -3,8 +3,11 @@ import 'dart:convert';
 import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'api_service.dart';
+import 'match_alert_service.dart';
 import 'package:image_picker/image_picker.dart';
-import 'camera_web_embed.dart';
+// 웹: 서버 카메라 페이지(AI 자동촬영) / 안드로이드·iOS: 폰 카메라 3컷 촬영
+import 'camera_web_embed.dart'
+    if (dart.library.io) 'camera_native_capture.dart';
 
 void main() {
   runApp(const NaeCarrierApp());
@@ -50,6 +53,15 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _index = 0;
   void _goTo(int i) => setState(() => _index = i);
+
+  @override
+  void initState() {
+    super.initState();
+    // 수취대 카메라가 내 캐리어를 찾으면 폰 알림 (알림 누르면 알림 탭으로)
+    MatchAlertService.start(onTap: () {
+      if (mounted) _goTo(3);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {

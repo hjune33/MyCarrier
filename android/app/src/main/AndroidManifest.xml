@@ -1,6 +1,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 백엔드 서버 통신 (릴리스 빌드에서 없으면 네트워크 차단됨) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="naecarrier"
+        android:label="내캐리어"
+        android:usesCleartextTraffic="true"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
