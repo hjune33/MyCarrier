@@ -24,7 +24,7 @@ def _decode_image(data: bytes):
     """업로드된 이미지 bytes → BGR numpy. jpg/png/webp/bmp/tiff/gif + HEIC까지.
     cv2가 못 읽으면 PIL로 폴백(HEIC는 pillow-heif 설치 시)."""
     arr = np.frombuffer(data, np.uint8)
-    img = cv2.imdecode(arr, cv2.IMREAD_COLOR)   # jpg/png/webp/bmp/tiff 등
+    img = cv2.imdecode(arr, cv2.IMREAD_REDUCED_COLOR_2)   # jpg/png/webp/bmp/tiff 등
     if img is not None:
         return img
     # cv2 실패(HEIC 등) → PIL 폴백
@@ -50,7 +50,7 @@ from embedder import embed   # 매칭(/match)에서 벨트 사진 임베딩용
 
 # 매칭 판정 임계값 (ResNet18 기준 임시값).
 #  · 준우 Re-ID 모델로 교체하면 더 높게(예: 0.8) 올릴 수 있음.
-MATCH_THRESHOLD = 0.60
+MATCH_THRESHOLD = 0.7254
 
 # 공공데이터 인증키:
 #   1) 클라우드 배포 → 환경변수 SERVICE_KEY (HF Spaces secret 등)
@@ -179,7 +179,10 @@ async def match(file: UploadFile = File(...)):
 
     # 주인 캐리어로 판정되면 알림 자동 생성 (공항: 카메라 감지 → 주인에게 알림)
     if matched:
-        db.save_notification(best["carrier_id"], best_sim, confidence)
+        # 같은 캐리어는 최초 1회만 알림 (영상 연속 매칭 시 중복 방지)
+        already = any(n["carrier_id"] == best["carrier_id"] for n in db.get_notifications())
+        if not already:
+            db.save_notification(best["carrier_id"], best_sim, confidence)
 
     return {
         "success": True,
