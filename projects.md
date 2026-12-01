@@ -839,3 +839,14 @@ Python359개+Flutter18개=377개 통과, 웹 release 빌드 성공, 분석error/
 업로드용 격리 사본에서 서버/공용 서비스359개·로컬 실행기4개·Flutter18개, 총381개 검사 통과와 웹 release 빌드 성공을 확인했다. 최초 실행기4개는 실행 환경의 로컬 포트 권한 부족으로 실패했고 같은 코드를 적절한 실행 권한으로 재검증해 통과했다. 실제 iPhone 촬영/5장 실물 정확도/native 설치 빌드 검증은 미완료다. 이번 업로드를 위해 모델 추론·학습·Test 재평가·threshold 조정·유료GPU·실제 푸시를 실행하지 않았다. PR 병합이나 새 배포 완료를 뜻하지 않는다.
 
 [원격 검증 영수증](experiments/web-source-publication-2026-11-24/publication-verified.json) · [소스 manifest](experiments/web-source-publication-2026-11-24/payload-manifest.json) · [실행·한계·다음 확인](docs/web_demo_handoff_2026-11-24.md). 다음은 실제 아이폰의5방향 등록/재촬영/저장/복구를 확인하고 PR을 검토하는 것이다.
+
+
+## 2026-12-01 — Last2 등록 사진 수와 Multi-View Matching
+
+12월 1일 선정한 Last2 `epoch-004.pt`(SHA `33bb8f5b8f478f1305f935c8f7ed624db1b925c9ba4dff938eb23e497719e87d`)를 동결했다. 기존 전처리로 v2 Validation 282장과 이미 본 Proxy 109장의 개별 unit128을 Mac Studio MPS에서 한 번 계산했다. 고정 v2 Lock과 두 Last2 모델의 SHA, 원래 연구 결과와 Git 인덱스를 확인했다. 학습·기존 Test·공항 영상 추론 0회다.
+
+2장 기준의 Validation G64/K94/U60과 Proxy G16/K41/U36에서 기존 Mean의 수치를 재현했다. Validation Mean은 Top-1 92.55%, mAP 0.940757, FPIR 5.00%, FNIR 27.66%, 임계값 0.7319944576447217이다. 봉인한 값으로 Proxy Top-1 100%, mAP 1.0, FPIR 0/36, FNIR 11/41(26.83%)을 확인했다. Proxy의 각 방식 FPIR/FNIR은 Max 2.78%/29.27%, Top-2 Mean 0%/39.02%, Mean+Max 0%/26.83%였다. Val 검색 p50은 Mean 3.71 µs, Max 6.71 µs, Top-2 Mean 10.42 µs, Mean+Max 11.21 µs였다. Mean을 개발 기준으로 사용한다. 출처 그룹 5-fold에서는 기준 2장 모두 FPIR 5%를 넘었다.
+
+동일 ID/Query의 2·3장 비교에서 Mean의 Val Top-1은 95.45%→100%, FNIR은 15.91%→20.45%였다. Proxy는 FPIR 2/36→0/36, FNIR 2/25→6/25였다. 2·3·4장 공통의 작은 집합에서는 Mean 4장이 Val FNIR 0/11, FPIR 2/60이었고 이미 본 Proxy에서 3장과 4장은 동일하게 0/11·0/36이었다. 방향을 지정한 A~E 공통에는 모델 평가 전 기준으로 ID당 7개 등록 뷰와 분리 Query가 필요하다. Val/Proxy 모두 가능한 ID가 0이고 하단 D/E 비교도 Val에서 0이다. 새 독립 사진 수는 0장이다. 실제 방향을 기록한 새 실물의 분리 촬영 Query와 Unknown으로 3장·하단 효과를 검증한 뒤 앱·운영 적용을 판단한다.
+
+[최종 보고서](docs/last2_multiview_study_2026-12-01.md) · [방식별 결과](experiments/last2-multiview-2026-12-01/metrics.csv) · [검산·해시](experiments/last2-multiview-2026-12-01/summary.json). `scripts/last2_multiview_study.py`의 `prepare` → `embed` → `analyze`로 실행했다. 로컬 `carrier-runs/last2-multiview-2026-12-01/run-v1`의 protocol SHA는 `07393cc171949dbe58580ec8a1361a688349d1cbc84accdd814a7f4317f8aa47`이다. pytest 107개와 별도 산식의 성능 48행·전체/그룹 threshold 24/120개·오류 전환 213행을 검증했다.
