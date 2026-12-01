@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'api_service.dart';
 import 'package:image_picker/image_picker.dart';
+import 'camera_web_embed.dart';
 
 void main() {
   runApp(const NaeCarrierApp());
@@ -643,76 +644,16 @@ class RegisterCarrierScreen extends StatefulWidget {
 }
 
 class _RegisterCarrierScreenState extends State<RegisterCarrierScreen> {
-  final _picker = ImagePicker();
-  List<XFile> _files = [];
-  bool _isVideo = false;
-  bool _loading = false;
   Map<String, dynamic>? _result;
-  String? _error;
 
-  Future<void> _pickImages() async {
-    final imgs = await _picker.pickMultiImage();
-    if (imgs.isEmpty) return;
-    setState(() {
-      _files = imgs;
-      _isVideo = false;
-      _result = null;
-      _error = null;
-    });
-  }
-
-  Future<void> _pickVideo() async {
-    final v = await _picker.pickVideo(source: ImageSource.gallery);
-    if (v == null) return;
-    setState(() {
-      _files = [v];
-      _isVideo = true;
-      _result = null;
-      _error = null;
-    });
-  }
-
-  Future<void> _submit() async {
-    if (_files.isEmpty) {
-      setState(() => _error = '사진 또는 영상을 선택하세요');
-      return;
-    }
-    setState(() {
-      _loading = true;
-      _error = null;
-      _result = null;
-    });
-    try {
-      Map<String, dynamic> d;
-      if (_isVideo) {
-        final f = _files.first;
-        d = await ApiService.registerVideo('', f.name, await f.readAsBytes());
-      } else {
-        final list = [
-          for (final f in _files) (name: f.name, bytes: await f.readAsBytes())
-        ];
-        d = await ApiService.registerImages('', list);
-      }
-      setState(() {
-        _loading = false;
-        _result = d;
-        if (d['success'] == true) {
-          AppState.carrierCount.value = AppState.carrierCount.value + 1;
-          _files = [];
-        } else {
-          _error = d['message'] ?? '등록 실패';
-        }
-      });
-    } on TimeoutException {
-      setState(() {
-        _loading = false;
-        _error = '응답이 너무 오래 걸려요. 백엔드가 켜져 있는지 확인하고 다시 시도해주세요.';
-      });
-    } catch (e) {
-      setState(() {
-        _loading = false;
-        _error = '서버 연결 실패 — 백엔드가 켜져 있는지, 주소(baseUrl)가 맞는지 확인하세요.';
-      });
+  Future<void> _openCamera() async {
+    final r = await Navigator.of(context).push<Map>(
+      MaterialPageRoute(builder: (_) => const CameraWebEmbed()),
+    );
+    if (r != null && r['type'] == 'carrier-registered') {
+      final list = await ApiService.getCarriers();
+      AppState.carrierCount.value = list.length;
+      if (mounted) setState(() => _result = Map<String, dynamic>.from(r));
     }
   }
 
@@ -728,139 +669,82 @@ class _RegisterCarrierScreenState extends State<RegisterCarrierScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text('캐리어를 등록하세요',
+                const Text('캐리어를 촬영해 등록하세요',
                     style:
                         TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 4),
-                const Text('캐리어 사진 여러 장 또는 영상 한 개를 올리면\n자동으로 특징을 추출해 등록합니다. (편명은 필요 없어요)',
+                const Text(
+                    '정면·측면·후면 3컷을 자동으로 촬영합니다.\n캐리어를 닫고 손잡이는 접은 상태로, 박스 안에 맞춰주세요.',
                     style: TextStyle(color: Colors.grey, fontSize: 13)),
-                const SizedBox(height: 20),
-                Row(
-                  children: [
-                    Expanded(
-                        child: _pickBtn(
-                            Icons.photo_library, '사진 선택', _pickImages)),
-                    const SizedBox(width: 10),
-                    Expanded(
-                        child:
-                            _pickBtn(Icons.videocam, '영상 선택', _pickVideo)),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                if (_files.isNotEmpty)
-                  Container(
+                const SizedBox(height: 24),
+
+                // 단 하나의 버튼: 사진 촬영하기
+                GestureDetector(
+                  onTap: _openCamera,
+                  child: Container(
                     width: double.infinity,
-                    padding: const EdgeInsets.all(14),
+                    padding: const EdgeInsets.symmetric(vertical: 30),
                     decoration: BoxDecoration(
-                      color: Colors.white,
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: kCardBorder),
+                      color: kBlue,
+                      borderRadius: BorderRadius.circular(16),
                     ),
-                    child: Row(
-                      children: [
-                        Icon(_isVideo ? Icons.videocam : Icons.image,
-                            color: kBlue),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: Text(
-                            _isVideo
-                                ? '영상 1개: ${_files.first.name}'
-                                : '사진 ${_files.length}장 선택됨',
-                            style: const TextStyle(fontSize: 13),
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                // 사진이 1장뿐이면 여러 각도 권장 안내
-                if (!_isVideo && _files.length == 1) ...[
-                  const SizedBox(height: 10),
-                  Container(
-                    width: double.infinity,
-                    padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: const Color(0xFFFFF7ED),
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: const Color(0xFFFCD9A5)),
-                    ),
-                    child: const Text(
-                        '📸 사진이 1장이에요. 앞·옆·손잡이 등 여러 각도로 2~3장 이상 올리면\n인식이 훨씬 정확해져요. (1장으로도 등록은 가능)',
-                        style: TextStyle(fontSize: 12, color: Color(0xFF92400E))),
-                  ),
-                ],
-                const SizedBox(height: 20),
-                primaryButton(_loading ? '등록 중...' : '등록하기',
-                    onTap: _loading ? () {} : _submit),
-                const SizedBox(height: 20),
-                if (_loading)
-                  const Center(
-                      child: Padding(
-                          padding: EdgeInsets.all(12),
-                          child: CircularProgressIndicator())),
-                if (_error != null) _errorBox(_error!),
-                if (_result != null &&
-                    _result!['success'] != true &&
-                    _result!['problems'] != null &&
-                    (_result!['problems'] as List).isNotEmpty)
-                  Padding(
-                    padding: const EdgeInsets.only(top: 8, left: 4),
                     child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        for (final p in (_result!['problems'] as List))
-                          Text('• $p',
-                              style: const TextStyle(
-                                  color: Colors.red, fontSize: 12)),
+                      children: const [
+                        Icon(Icons.camera_alt, color: Colors.white, size: 38),
+                        SizedBox(height: 12),
+                        Text('사진 촬영하기',
+                            style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold)),
+                        SizedBox(height: 4),
+                        Text('정면 → 측면 → 후면 · 박스에 맞추면 1.4초 뒤 자동 촬영',
+                            style: TextStyle(
+                                color: Colors.white70, fontSize: 12.5)),
                       ],
                     ),
                   ),
-                if (_result != null && _result!['success'] == true)
+                ),
+                const SizedBox(height: 20),
+
+                // 안내 체크리스트
+                Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(16),
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: kCardBorder),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: const [
+                      _Tip('캐리어를 완전히 닫고 손잡이를 접어주세요'),
+                      SizedBox(height: 8),
+                      _Tip('박스 안에 캐리어만 들어오게 (배경 최소화)'),
+                      SizedBox(height: 8),
+                      _Tip('정면·측면·후면 3장을 차례로 촬영합니다'),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 20),
+
+                if (_result != null && _result!['type'] == 'carrier-registered')
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
                       color: const Color(0xFFE7F7EC),
                       borderRadius: BorderRadius.circular(14),
                     ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(children: const [
-                          Icon(Icons.check_circle, color: kGreen, size: 20),
-                          SizedBox(width: 8),
-                          Text('등록 완료!',
-                              style: TextStyle(
-                                  fontWeight: FontWeight.bold,
-                                  color: kGreen,
-                                  fontSize: 15)),
-                        ]),
-                        const SizedBox(height: 12),
-                        Center(
-                            child: carrierThumb(_result!['thumbnail'],
-                                size: 140)),
-                        const SizedBox(height: 6),
-                        const Center(
-                            child: Text('↑ 등록된 캐리어 모습 (색·형태 확인용)',
-                                style: TextStyle(
-                                    color: Colors.black54, fontSize: 11))),
-                        if (_result!['color_name'] != null) ...[
-                          const SizedBox(height: 10),
-                          Center(
-                              child: colorChip(_result!['color_name'],
-                                  _result!['color_hex'])),
-                        ],
-                        const SizedBox(height: 10),
-                        _infoRow('캐리어 ID', '#${_result!['carrier_id']}'),
-                        _infoRow('사용 프레임', '${_result!['used_frames'] ?? '-'}장'),
-                        _infoRow('반려(흐림)', '${_result!['rejected_frames'] ?? 0}장'),
-                        if (_result!['note'] != null) ...[
-                          const SizedBox(height: 8),
-                          Text('💡 ${_result!['note']}',
-                              style: const TextStyle(
-                                  color: Colors.black54, fontSize: 12)),
-                        ],
-                      ],
-                    ),
+                    child: Row(children: [
+                      const Icon(Icons.check_circle, color: kGreen, size: 20),
+                      const SizedBox(width: 8),
+                      Text('등록 완료! 캐리어 ID #${_result!['carrier_id']}',
+                          style: const TextStyle(
+                              fontWeight: FontWeight.bold,
+                              color: kGreen,
+                              fontSize: 15)),
+                    ]),
                   ),
               ],
             ),
@@ -869,30 +753,25 @@ class _RegisterCarrierScreenState extends State<RegisterCarrierScreen> {
       ],
     );
   }
+}
 
-  Widget _pickBtn(IconData icon, String label, VoidCallback onTap) {
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 18),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: kCardBorder),
-        ),
-        child: Column(
-          children: [
-            Icon(icon, color: kBlue, size: 26),
-            const SizedBox(height: 6),
-            Text(label,
-                style: const TextStyle(
-                    fontSize: 13, fontWeight: FontWeight.w600)),
-          ],
-        ),
-      ),
+class _Tip extends StatelessWidget {
+  final String text;
+  const _Tip(this.text);
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Icon(Icons.check, color: kBlue, size: 16),
+        const SizedBox(width: 8),
+        Expanded(
+            child: Text(text, style: const TextStyle(fontSize: 13))),
+      ],
     );
   }
 }
+
 
 // ===================================================
 // 2. 항공편 (등록 + 현황 통합)
