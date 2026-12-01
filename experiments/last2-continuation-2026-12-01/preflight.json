@@ -1,0 +1,146 @@
+{
+  "date_seoul": "2026-12-01",
+  "status": "preflight_completed_training_and_independent_evaluation_pending",
+  "intake": {
+    "source_sha256": {
+      "current_listing": "c301e7fdd63a4d47f29f1d8c750479eba14556fe83a20f032dfce789d9ffc4a3",
+      "verified_drive_inventory": "3ac9269b8dc8739426c2d6e17cbd45737ca3dcc4a108e08e4f51d672365e3799",
+      "v2_lock": "519976768737ef8fd27e0e9c256cbc492140738b1e54e6beaea4f139f72db2e3"
+    },
+    "drive": {
+      "entries": 4291,
+      "files": 3050,
+      "images": 3046,
+      "videos": 4,
+      "no_metadata_delta": true,
+      "cross_manifest_unicode_normalization_matches": 4,
+      "v2_same_name_drive_id_aliases_verified": 2,
+      "remote_bytes_redownloaded_this_run": 0
+    },
+    "duplicate_scan": {
+      "raw_duplicate_groups": 0,
+      "pixel_duplicate_groups": 0,
+      "same_path_distinct_file_groups": 1,
+      "phash_candidates_at_most_6": 30,
+      "previous_existing_visual_reviews": {
+        "similar_repeat_view_not_confirmed_duplicate": 4,
+        "retain_distinct_view_or_object": 21,
+        "confirmed_transformed_copy": 2,
+        "possible_transformed_copy_not_confirmed": 1
+      }
+    },
+    "v2": {
+      "train": {
+        "ids": 254,
+        "images": 1254
+      },
+      "validation": {
+        "ids": 81,
+        "images": 282
+      },
+      "test": {
+        "ids": 81,
+        "images": 289
+      }
+    },
+    "protected": {
+      "known_source_ids": 194,
+      "drive_images_under_protected_ids": 1001,
+      "includes_old_validation_test_id_folders_and_preassignments": true,
+      "auxiliary_reserved": 5,
+      "auxiliary_unmapped": 3
+    },
+    "added": {
+      "folders": 104,
+      "images": 507,
+      "exact_links_to_known_protection": 0,
+      "phash_candidates_to_protected_at_most_6": 0,
+      "local_original_sha_verified": 507,
+      "independent_identity_verified": false,
+      "train_admitted": 0
+    },
+    "train_media_bytes_and_pixels_verified": 1254,
+    "validation_or_test_media_opened_by_this_script": 0,
+    "reid_inference_or_training_executed_by_this_script": false
+  },
+  "model_artifacts": {
+    "checkpoint_sha256": "97ad652a78d76bfa850163e5699145185ec8eb7461969940ff423b42988ae973",
+    "base_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "fixed_artifact_and_runtime_pins_match": true,
+    "detector_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "roi_policy_sha256": "3a914f79729f4e3cd5da715105df92fb1a777de808cc9de481bc3211b880a62d",
+    "auto_roi_policy": "single-suitcase-auto-v1"
+  },
+  "priority_label_review": {
+    "reviewed_images": 507,
+    "reviewed_folders": 104,
+    "priority_folders": 33,
+    "confirmed_provenance_for_new_groups": 0,
+    "trained_on_new_groups": 0
+  },
+  "known_airport_videos": {
+    "prior_media_sha_matches": 4,
+    "source_frames": 10461,
+    "contact_sheets_reviewed": 4,
+    "eligible_for_sealed_test": 0,
+    "frames_added_to_train": 0
+  },
+  "host": {
+    "machine": "Mac13,1",
+    "processor": "M1 Max",
+    "memory_bytes": 34359738368,
+    "os": "26.5.1",
+    "pytorch": "2.8.0",
+    "mps_synthetic_backward_passed": true,
+    "cpu_fallback_enabled": false
+  },
+  "roi_probe": {
+    "condition": "v2 Train only; pin-preserving ROI probe",
+    "device": "mps",
+    "images": 40,
+    "counts": {
+      "auto_roi_accepted": 10,
+      "auto_roi_not_found": 23,
+      "auto_roi_ambiguous": 7
+    },
+    "detector": {
+      "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "checkpoint_unchanged": true
+    },
+    "mps_driver_peak_sampled_bytes": 1239810048,
+    "swap_growth_bytes": 0,
+    "one_train_crop_last2_inference": true,
+    "optimizer_steps": 0,
+    "validation_test_images": 0,
+    "wall_seconds": 12.973623082973063
+  },
+  "independent_input": {
+    "status": "blocked",
+    "verified_test_media_count": 0,
+    "blocking_reasons": [
+      "calibration_known_unknown_enrollment_invalid",
+      "evaluation_known_unknown_enrollment_invalid",
+      "independent_media_readback_and_review_unverified",
+      "no_independent_media_manifest",
+      "physical_reservation_mapping_incomplete",
+      "protected_registry_coverage_unverified"
+    ]
+  },
+  "test_count_passed": 145,
+  "training_started": false,
+  "independent_test_executed": false,
+  "model_replaced": false,
+  "local_run_evidence_sha256": {
+    "intake-audit.json": "b6386487c1db6a2ed6c24a065f7e7ba7da12f7e78c71989f16874943410f7579",
+    "artifact-check.json": "43e3a5c707f86246eead6a957ef333a7036adc070df92d0c644ac8edfc2a291d",
+    "videos.json": "45a474e7bb36b744460821c71073063450f8c9afff3828b6b0a147bd6a373b34",
+    "roi-probe/summary.json": "8ecfb7ead6e9d7e2b13e8d5f5d50fe0fa70c12bfffd920089d9b275360aa7e65",
+    "label-review/group-review.json": "7de48354a59586d8a7d531be23211587a2e736371668d1b3acc054aa9a88c908",
+    "independent-readiness.json": "caee3e218a94fe140442bd074309baaebdaeee30bac751be4f8f9b297d359954"
+  },
+  "code_sha256": {
+    "scripts/last2_continuation_audit.py": "a6ac56ffee741efefa1c6a4dabf836fedec6802279bfc57d2923cfd9176c0b53",
+    "scripts/last2_continuation_roi_probe.py": "5a823341a7782ddbf90e2289320cdadb068ab93584cdb74bf102d178d1f70c5b",
+    "services/carrier_service/auto_roi.py": "9c09553bce248783dd4ea3897df17f5aa91bca690a150b2f9ef22a4beaf0f7ff"
+  }
+}
