@@ -326,6 +326,7 @@ def main(argv=None):
     n_search, n_skipped = 0, 0
     idx, start_wall = -1, time.perf_counter()
     judge = AsyncJudge(client, a.target, a.max_inflight)
+    empty_warned = [False]                             # 등록 목록이 비었다고 이미 알렸는지
     alert_by_tid = {}                                  # 서버 알림 결과를 로컬 알림 기록에 채워 넣기용
     print(f"처리 시작 (device={device}, 입력 {fps:.0f}fps, 동시 판정 {a.max_inflight}개)")
 
@@ -347,7 +348,11 @@ def main(argv=None):
             if isinstance(err, SearchError):
                 errors[err.reason] = errors.get(err.reason, 0) + 1
                 if "등록된 캐리어가 없습니다" in err.detail:
-                    raise SystemExit("서버에 등록된 캐리어가 없어졌습니다. 앱에서 다시 등록하세요.")
+                    # 끝내지 않고 기다림: 실시간 카메라(특히 브라우저 링크)는 끊기면 다시 연결하기 번거로움
+                    if not empty_warned[0]:
+                        print("⚠️ 서버에 등록된 캐리어가 없습니다. 앱에서 다시 등록하면 이어서 판정합니다.")
+                        empty_warned[0] = True
+                    continue
                 print(f"   서버 판정 실패(건너뜀): {err}")   # 이미지 디코딩 실패, 서버 5xx 등
                 continue
             if err is not None:
@@ -355,6 +360,9 @@ def main(argv=None):
                 print(f"   서버 요청 실패: {err}")
                 continue
             n_search += 1
+            if empty_warned[0]:
+                print("✅ 등록된 캐리어가 다시 생겼습니다. 판정을 이어갑니다.")
+                empty_warned[0] = False
 
             if apply_result(tr, res, cfg, a.target) == "MATCH":
                 if gate.allow(now_t):
