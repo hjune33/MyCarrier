@@ -39,8 +39,14 @@ pip install -r video/requirements-video.txt
 brew install cloudflared        # 최초 1회 (https 무료 터널)
 
 python -m video.track_search --source browser --server http://16.178.148.78:8000 \
-    --target 25 --local-model --show --mac-notify
+    --target latest --local-model --show --mac-notify
 ```
+
+- `--target latest`: **가장 최근 등록한 캐리어**를 자동으로 대상으로 삼습니다. 앱에서 새로 등록하면
+  5초 안에 대상이 바뀌므로 프로그램·링크를 다시 띄울 필요가 없습니다. (특정 번호 고정: `--target 27`)
+- 링크는 **프로그램이 켜져 있는 동안 계속 유효**합니다. 폰 창을 닫거나 [실험 종료]를 눌러도
+  같은 링크로 다시 열면 새 세션으로 이어집니다. 세션이 끝날 때마다 `summary.json`이 중간 저장됩니다.
+- 프로그램을 껐다 켜면 링크가 바뀝니다 (무료 터널 주소가 매번 새로 생성됨).
 
 1. 실행하면 터미널에 `https://xxxx.trycloudflare.com/?k=...` 링크가 나옵니다 (약 10~40초).
 2. 카메라로 쓸 폰에서 링크를 열고 **[카메라 시작]** → 카메라 권한 허용.
@@ -49,7 +55,8 @@ python -m video.track_search --source browser --server http://16.178.148.78:8000
 
 - 폰 브라우저는 **https 에서만** 카메라를 허용해서 터널을 씁니다. 링크는 실행할 때마다 바뀝니다.
 - 링크의 `k=` 키가 없거나 다르면 사진을 받지 않습니다 (403).
-- 폰이 30초 동안 사진을 안 보내면 끝난 것으로 보고 결과를 저장합니다.
+- 폰이 30초 동안 사진을 안 보내면 그 세션을 끝내고 결과를 저장합니다 (프로그램과 링크는 유지).
+- 완전히 끝낼 때는 PC 터미널에서 `Ctrl+C` → 전체 결과 저장.
 - 전송: 가로 960px JPEG(약 25KB), 와이파이에서 초당 10~20장.
 
 ## 안드로이드 폰을 카메라로 쓰기 (IP Webcam 앱)

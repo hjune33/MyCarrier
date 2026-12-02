@@ -23,6 +23,7 @@ import argparse
 import csv
 import json
 import os
+import signal
 import subprocess
 import sys
 import threading
@@ -50,8 +51,9 @@ def parse_args(argv=None):
     p.add_argument("--no-tunnel", action="store_true",
                    help="--source browser 에서 https 터널(cloudflared)을 쓰지 않음 (같은 와이파이 + localhost 테스트용)")
     p.add_argument("--server", default=os.environ.get("MYCARRIER_SERVER", "http://127.0.0.1:8000"))
-    p.add_argument("--target", type=int, default=None,
-                   help="알림 받을 등록 carrier_id (없으면 모니터 모드: 알림 없이 후보만 집계)")
+    p.add_argument("--target", default=None,
+                   help="알림 받을 등록 carrier_id, 또는 latest (가장 최근 등록한 캐리어를 자동으로 따라감). "
+                        "없으면 모니터 모드: 알림 없이 후보만 집계")
     p.add_argument("--yolo", default="yolo11m.pt")
     p.add_argument("--classes", type=int, nargs="+", default=COCO_LUGGAGE)
     p.add_argument("--conf", type=float, default=0.15, help="YOLO 탐지 신뢰도")
@@ -274,14 +276,17 @@ class JudgmentLog:
 
 
 class TargetWatch:
-    """실행 중 대상 캐리어가 서버에서 지워졌는지 주기적으로 확인 (백그라운드 스레드).
+    """서버 등록 목록을 주기적으로 확인한다 (백그라운드 스레드).
 
-    지워진 뒤에는 어떤 판정도 hit 가 될 수 없는데 화면상으론 티가 안 나서, 화면·폰·콘솔에 경고한다.
+    · 고정 대상(--target 26): 실행 중 지워지면 경고 (지워진 뒤엔 어떤 판정도 hit 가 될 수 없음)
+    · latest(--target latest): 가장 최근 등록 id 를 self.latest 에 갱신 → 메인 루프가 대상을 바꿈
+      (등록 캐리어가 바뀌어도 프로그램·링크를 다시 띄울 필요 없음)
     """
 
-    def __init__(self, server, target, every=10.0):
+    def __init__(self, server, target, every=5.0):
         self.url, self.target, self.every = f"{server.rstrip('/')}/carriers", target, every
         self.missing = False
+        self.latest = None
         self._stop = threading.Event()
         threading.Thread(target=self._loop, daemon=True).start()
 
@@ -291,6 +296,9 @@ class TargetWatch:
                 ids = [c["carrier_id"] for c in requests.get(self.url, timeout=5).json()]
             except Exception:
                 continue                                  # 서버 일시 오류는 무시
+            self.latest = max(ids) if ids else None       # carrier_id 는 등록 순서대로 커짐
+            if self.target is None:                       # latest 모드: 경고 대신 메인 루프가 대상 교체
+                continue
             missing = self.target not in ids
             if missing and not self.missing:
                 print(f"⚠️ 대상 캐리어 #{self.target} 가 서버에서 삭제됐습니다. 현재 등록: {ids}\n"
@@ -335,6 +343,7 @@ def open_browser_camera(a):
             cam.release()
             raise SystemExit(str(e))
     link = cam.link(base)
+    cam.public_link = link
     print("\n" + "=" * 70)
     print("  📱 카메라로 쓸 폰에서 아래 링크를 열고 [카메라 시작]을 누르세요")
     print(f"  {link}")
@@ -351,8 +360,15 @@ def open_browser_camera(a):
     return cam
 
 
+def _stop_by_signal(signum, frame):
+    raise KeyboardInterrupt                       # Ctrl+C 와 똑같이: 결과 저장 후 종료
+
+
 def main(argv=None):
     a = parse_args(argv)
+    # 백그라운드 실행(SIGINT 무시 상태)이나 kill(SIGTERM)로 끝내도 결과를 저장하도록
+    signal.signal(signal.SIGINT, _stop_by_signal)
+    signal.signal(signal.SIGTERM, _stop_by_signal)
     os.makedirs(a.out, exist_ok=True)
     if a.local_model:
         from video.local_matcher import DEFAULT_MODEL_DIR, DEFAULT_THRESHOLD, LocalMatcher, load_embedder
@@ -382,11 +398,21 @@ def main(argv=None):
         print(f"※ 다른 모델(128차원 아님)로 등록된 캐리어 {h['skipped_other_model']}개는 비교에서 제외합니다.")
     if thr is None:
         print("※ 서버에 /health 가 없는 예전 버전입니다. 크롭마다 알림이 저장될 수 있으니 서버를 업데이트하세요.")
-    if not h["carriers"]:
+    follow_latest = str(a.target).lower() == "latest"
+    if follow_latest:
+        a.target = max(h["carrier_ids"]) if h["carrier_ids"] else None
+        print(f"대상: 가장 최근 등록 캐리어를 자동으로 따라갑니다 → 지금은 "
+              f"{'#' + str(a.target) if a.target is not None else '없음 (등록하면 자동 시작)'}")
+    elif a.target is not None:
+        try:
+            a.target = int(a.target)
+        except ValueError:
+            raise SystemExit(f"--target 은 숫자나 latest 여야 합니다: {a.target}")
+    if not h["carriers"] and not follow_latest:
         raise SystemExit("등록된 캐리어가 없습니다. 앱에서 먼저 등록하세요.")
-    if a.target is not None and a.target not in h["carrier_ids"]:
+    if not follow_latest and a.target is not None and a.target not in h["carrier_ids"]:
         raise SystemExit(f"--target {a.target} 은 등록되지 않은 carrier_id 입니다. 등록 목록: {h['carrier_ids']}")
-    if a.target is None:
+    if a.target is None and not follow_latest:
         print("※ --target 미지정: 모니터 모드 (트랙별 Top-1 후보만 집계, 알림 없음)")
 
     from ultralytics import YOLO
@@ -421,7 +447,45 @@ def main(argv=None):
     judge = AsyncJudge(client, a.target, a.max_inflight)
     empty_warned = [False]                             # 등록 목록이 비었다고 이미 알렸는지
     jlog = JudgmentLog(a.out, save_crops=not a.no_crops)
-    watch = TargetWatch(a.server, a.target) if a.target is not None else None
+    watch = (TargetWatch(a.server, None) if follow_latest
+             else TargetWatch(a.server, a.target) if a.target is not None else None)
+    finished_rows, session = [], 1                     # 브라우저: 연결이 끊길 때마다 세션 결과를 모아 둠
+
+    def switch_target(new):
+        """latest 모드: 대상 캐리어가 바뀌면 판정 상태를 새로 시작한다."""
+        old, a.target, judge.target = a.target, new, new
+        tracks.clear()
+        gate.last_alert_t = None
+        if hasattr(client, "_refresh_gallery"):        # 맥 판정: 새 등록 벡터를 바로 받아옴
+            try:
+                client._refresh_gallery(force=True)
+            except Exception as e:
+                print(f"   등록 목록 새로고침 실패: {e}")
+        if is_browser:
+            cap.status["alert"] = None
+        print(f"🔄 대상 캐리어 변경: {'#' + str(old) if old is not None else '없음'} → "
+              f"{'#' + str(new) if new is not None else '없음 (등록하면 자동 시작)'}")
+
+    def track_rows(trs, sess=None):
+        return [{"session": sess, "track_id": t, "target": getattr(tr, "target", None), "state": tr.state,
+                 "searches": tr.queries, "hits": tr.hits, "best_similarity": tr.best_similarity,
+                 "mean_similarity": float(np.mean(tr.similarities)) if tr.similarities else None,
+                 "top1_candidate": tr.top_candidate(), "first_sec": round(tr.first_t, 2)}
+                for t, tr in trs.items() if tr.queries]
+
+    def write_summary(final):
+        rows = sorted(finished_rows + track_rows(tracks, session if is_browser else None),
+                      key=lambda r: -(r["best_similarity"] or -1))
+        ms = lambda v: float(np.mean(v) * 1000) if v else 0.0
+        summary = {"source": str(a.source), "server": a.server,
+                   "target": "latest" if follow_latest else a.target, "last_target": a.target,
+                   "judge": "local" if a.local_model else "server", "threshold": thr, "final": final,
+                   "frames": idx + 1, "searches": n_search, "skipped_busy": n_skipped, "errors": errors,
+                   "yolo_ms_mean": ms(t_yolo), "search_ms_mean": ms(t_search),
+                   "alerts": alerts, "tracks": rows}
+        with open(os.path.join(a.out, "summary.json"), "w", encoding="utf-8") as f:
+            json.dump(summary, f, ensure_ascii=False, indent=2)
+        return summary, rows, ms
     alert_by_tid = {}                                  # 서버 알림 결과를 로컬 알림 기록에 채워 넣기용
     print(f"처리 시작 (device={device}, 입력 {fps:.0f}fps, 동시 판정 {a.max_inflight}개)")
 
@@ -429,7 +493,6 @@ def main(argv=None):
         """백그라운드에서 끝난 판정·알림 결과를 트랙에 반영 (메인 스레드에서만 호출)."""
         nonlocal n_search
         for kind, tid, res, err, sec in results:
-            tr = tracks[tid]
             if kind == "notify":
                 check = res if err is None else {"success": False, "error": str(err)}
                 if err is not None:
@@ -438,6 +501,10 @@ def main(argv=None):
                     alert_by_tid[tid]["server_notify"] = check
                 continue
 
+            tr = tracks.get(tid)
+            if tr is None:                               # 대상 변경·세션 전환으로 트랙이 초기화됨
+                jlog.drop(tid)
+                continue
             tr.inflight = False
             t_search.append(sec)
             if err is not None:
@@ -457,6 +524,10 @@ def main(argv=None):
                 print(f"   서버 요청 실패: {err}")
                 continue
             n_search += 1
+            if a.target is not None:                     # 요청 중 대상이 바뀌었을 수 있음 → 현재 대상으로 판단
+                res = dict(res, notification_recommended=bool(res.get("accepted")
+                                                              and res.get("top1_id") == a.target))
+            tr.target = a.target
             prev_state = tr.state
             new_state = apply_result(tr, res, cfg, a.target, now_t)
             jlog.write(tid, tr, res, now_t, new_state if new_state != prev_state else "")
@@ -480,10 +551,23 @@ def main(argv=None):
     try:
         while True:
             ok, frame = reader.read()
+            if not ok and is_browser and cap.opened:
+                # 링크는 살려 둔다: 결과만 중간 저장하고, 같은 링크로 다시 열면 새 세션으로 이어감
+                why = "[실험 종료]를 눌렀습니다" if cap.stop_requested else "폰 연결이 끊겼습니다 (30초간 화면 없음)"
+                handle(judge.poll(), time.perf_counter() - start_wall)
+                _, rows_now, _ = write_summary(final=False)
+                print(f"\n■ 세션 {session} 끝: {why}. 결과 저장 → {os.path.join(a.out, 'summary.json')}")
+                print(f"  같은 링크로 다시 열면 이어서 합니다: {cap.public_link}\n  (프로그램 완전 종료: Ctrl+C)")
+                finished_rows.extend(track_rows(tracks, session))
+                tracks.clear()
+                gate.last_alert_t = None                 # 새 세션 = 새 실험: 쿨다운도 초기화
+                session += 1
+                cap.reset_session()
+                cap.wait_first_frame()
+                print(f"▶ 세션 {session} 시작 (폰 다시 연결됨)")
+                continue
             if not ok:
-                if is_browser and cap.stop_requested:
-                    print("폰에서 [실험 종료]를 눌렀습니다. 결과를 저장합니다.")
-                elif not is_file:
+                if not is_file:
                     print("카메라/스트림에서 프레임이 더 오지 않습니다 (연결 끊김?). 종료합니다.")
                 break
             if W == 0 or H == 0:                 # 일부 스트림은 크기를 미리 알려주지 않음
@@ -501,11 +585,16 @@ def main(argv=None):
                 dets = list(zip(r.boxes.xyxy.int().tolist(), r.boxes.id.int().tolist(),
                                 r.boxes.conf.tolist()))
 
+            if follow_latest and watch.latest != a.target and watch.latest is not None:
+                switch_target(watch.latest)
             target_gone = watch is not None and watch.missing
             if is_browser:
                 cap.status["tracks"] = len(dets)
+                cap.status["target"] = a.target
                 cap.status["warning"] = (f"대상 캐리어 #{a.target} 가 서버에서 삭제됨 — 재등록했다면 새 번호로 다시 실행"
-                                         if target_gone else None)
+                                         if target_gone else
+                                         "등록된 캐리어가 없습니다 — 앱에서 등록하면 자동으로 시작"
+                                         if a.target is None and follow_latest else None)
             handle(judge.poll(), video_t)                    # 그사이 끝난 판정 결과 반영 (기다리지 않음)
 
             for b, tid, c in dets:
@@ -550,30 +639,16 @@ def main(argv=None):
     cv2.destroyAllWindows()
 
     # ---- 요약
-    rows = sorted(({"track_id": t, "state": tr.state, "searches": tr.queries, "hits": tr.hits,
-                    "best_similarity": tr.best_similarity,
-                    "mean_similarity": float(np.mean(tr.similarities)) if tr.similarities else None,
-                    "top1_candidate": tr.top_candidate(),
-                    "first_sec": round(tr.first_t, 2)}
-                   for t, tr in tracks.items() if tr.queries),
-                  key=lambda r: -(r["best_similarity"] or -1))
-    ms = lambda v: float(np.mean(v) * 1000) if v else 0.0
-    summary = {"source": str(a.source), "server": a.server, "target": a.target,
-               "judge": "local" if a.local_model else "server", "threshold": thr,
-               "frames": idx + 1, "searches": n_search, "skipped_busy": n_skipped, "errors": errors,
-               "yolo_ms_mean": ms(t_yolo), "search_ms_mean": ms(t_search),
-               "alerts": alerts, "tracks": rows}
-    with open(os.path.join(a.out, "summary.json"), "w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False, indent=2)
+    summary, rows, ms = write_summary(final=True)
 
     print("\n===== 결과 =====")
     print(f"프레임 {idx + 1}개, 서버 판정 {n_search}회 (평균 {ms(t_search):.0f}ms, 서버 바빠서 건너뜀 {n_skipped}회), "
           f"YOLO 평균 {ms(t_yolo):.1f}ms, 오류 {errors or '없음'}")
-    print(f"{'트랙':>6} {'상태':>7} {'hit/검색':>8} {'최고유사도':>9} {'Top-1후보':>9}")
-    for r in rows[:15]:
+    print(f"{'세션':>4} {'트랙':>5} {'대상':>5} {'상태':>7} {'hit/검색':>8} {'최고유사도':>9} {'Top-1후보':>9}")
+    for r in rows[:20]:
         bs = f"{r['best_similarity']:.3f}" if r["best_similarity"] is not None else "-"
-        print(f"{r['track_id']:>6} {r['state']:>7} {r['hits']:>3}/{r['searches']:<4} {bs:>9} "
-              f"{str(r['top1_candidate']):>9}")
+        print(f"{str(r['session'] or '-'):>4} {r['track_id']:>5} {str(r['target'] or '-'):>5} {r['state']:>7} "
+              f"{r['hits']:>3}/{r['searches']:<4} {bs:>9} {str(r['top1_candidate']):>9}")
     print(f"알림 {len(alerts)}건 → {os.path.join(a.out, 'summary.json')}")
     return summary
 

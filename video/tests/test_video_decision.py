@@ -341,3 +341,29 @@ def test_browser_stop_button_ends_reading():
         assert not ok and cam.stop_requested
     finally:
         cam.release()
+
+
+def test_browser_session_reset_accepts_same_link_again():
+    import socket
+    import cv2
+    import requests
+    from video.browser_source import BrowserCamera
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+    cam = BrowserCamera(port=port, host="127.0.0.1", key="k2")
+    url = f"http://127.0.0.1:{port}"
+    jpeg = cv2.imencode(".jpg", np.zeros((40, 40, 3), np.uint8))[1].tobytes()
+    try:
+        requests.post(f"{url}/frame?k=k2", data=jpeg, timeout=3)
+        assert cam.read()[0]
+        requests.post(f"{url}/stop?k=k2", timeout=3)
+        assert cam.read()[0] is False                                 # 세션 1 끝
+        assert requests.post(f"{url}/frame?k=k2", data=jpeg, timeout=3).json().get("stopped")
+        cam.reset_session()                                           # 같은 서버·키 유지
+        assert not cam.wait_first_frame(timeout=0.2)                  # 아직 새 사진 없음
+        r = requests.post(f"{url}/frame?k=k2", data=jpeg, timeout=3).json()
+        assert not r.get("stopped") and cam.wait_first_frame(timeout=1)
+        assert cam.read()[0]                                          # 세션 2 이어서
+    finally:
+        cam.release()

@@ -42,6 +42,8 @@ PAGE = """<!doctype html>
  #err{color:#fca5a5}
  #warn{position:fixed;left:12px;right:12px;top:calc(max(10px,env(safe-area-inset-top)) + 44px);padding:10px 12px;
        border-radius:10px;background:#DC2626;font-size:14px;font-weight:600;display:none}
+ #again{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);font-size:20px;font-weight:700;
+        padding:16px 28px;border:0;border-radius:14px;background:#2563EB;color:#fff;display:none}
  #stop{position:fixed;right:12px;bottom:max(20px,env(safe-area-inset-bottom));padding:10px 14px;border:0;border-radius:10px;
        background:rgba(255,255,255,.18);color:#fff;font-size:14px;display:none}
 </style></head><body>
@@ -50,10 +52,11 @@ PAGE = """<!doctype html>
 <div id="warn"></div>
 <div id="alert"></div>
 <button id="stop">실험 종료</button>
+<button id="again" onclick="location.reload()">다시 시작</button>
 <div id="start">
   <div style="font-size:24px;font-weight:800">내캐리어 수취대 카메라</div>
   <p>폰을 세워 고정하고 시작을 누르세요.<br>카메라 화면이 PC로 전송되어 캐리어를 찾습니다.<br>
-     실험 중에는 이 화면을 켜 둔 채로 두세요.</p>
+     실험 중에는 이 화면을 켜 둔 채로 두세요.<br>창을 닫아도 같은 링크로 다시 열면 이어서 됩니다.</p>
   <button id="go">카메라 시작</button>
   <p id="err"></p>
 </div>
@@ -63,13 +66,15 @@ const KEY = new URLSearchParams(location.search).get('k') || '';
 const W = 960, Q = 0.8, MIN_GAP = 80;           // 전송 해상도(가로), JPEG 품질, 최소 간격(ms)
 const v = document.getElementById('v'), c = document.getElementById('c'), ctx = c.getContext('2d');
 let running = true;
-const warnEl = document.getElementById('warn'), stopBtn = document.getElementById('stop');
+const warnEl = document.getElementById('warn'), stopBtn = document.getElementById('stop'),
+      againBtn = document.getElementById('again');
 stopBtn.onclick = async () => {
   if (!confirm('실험을 끝낼까요? PC에서 결과를 저장합니다.')) return;
   running = false;
   try { await fetch('stop?k=' + encodeURIComponent(KEY), {method:'POST'}); } catch(e) {}
   if (v.srcObject) v.srcObject.getTracks().forEach(t => t.stop());
-  st.textContent = '■ 종료됨 — 이 탭을 닫아도 됩니다'; stopBtn.style.display = 'none';
+  st.textContent = '■ 종료됨 — 결과 저장. 다시 하려면 [다시 시작]'; stopBtn.style.display = 'none';
+  againBtn.style.display = 'block';
 };
 const st = document.getElementById('st'), fpsEl = document.getElementById('fps'), al = document.getElementById('alert');
 let sent = 0, t0 = performance.now(), wake = null;
@@ -109,9 +114,11 @@ async function loop(){
         const j = await res.json();
         sent++;
         st.textContent = res.ok ? '● 전송 중 · 탐지 ' + (j.tracks ?? 0) + '개' : '전송 거부: ' + (j.error || res.status);
+        const tg = j.target != null ? ' · 대상 #' + j.target : '';
+        if (res.ok) st.textContent = '● 전송 중' + tg + ' · 탐지 ' + (j.tracks ?? 0) + '개';
         if (j.alert) { al.textContent = '🧳 ' + j.alert; al.style.display = 'block'; }
         warnEl.textContent = j.warning ? '⚠️ ' + j.warning : ''; warnEl.style.display = j.warning ? 'block' : 'none';
-        if (j.stopped) { running = false; st.textContent = '■ PC에서 종료됨'; stopBtn.style.display = 'none'; }
+        if (j.stopped) { running = false; st.textContent = '■ 종료됨'; stopBtn.style.display = 'none'; againBtn.style.display = 'block'; }
       } catch(e) { st.textContent = '연결 끊김 — 재시도 중'; await new Promise(r => setTimeout(r, 1000)); }
     }
     const el = (performance.now() - t0) / 1000;
@@ -233,8 +240,17 @@ class BrowserCamera:
 
     # ---- 링크
     def wait_first_frame(self, timeout=None):
+        """새 세션의 첫 사진이 올 때까지 기다린다 (처음 연결 / 다시 연결 모두)."""
         with self.cond:
-            return self.cond.wait_for(lambda: self.seq > 0 or not self.opened, timeout=timeout)
+            return self.cond.wait_for(lambda: self.seq > self.read_seq or not self.opened, timeout=timeout)
+
+    def reset_session(self):
+        """[실험 종료]·연결 끊김 뒤 같은 링크로 다시 받을 준비. 서버·터널·키는 그대로 유지."""
+        with self.cond:
+            self.stop_requested = False
+            self.last_rx = None
+            self.read_seq = self.seq
+            self.status["alert"] = None
 
     def start_tunnel(self, timeout=40.0, dns_wait=90.0):
         """cloudflared 무료 터널을 열고 https 주소를 돌려준다.
