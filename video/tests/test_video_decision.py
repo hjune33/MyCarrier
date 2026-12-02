@@ -1,6 +1,7 @@
 """video/ 순수 로직 테스트 — YOLO·모델·서버 없이 실행된다."""
 from pathlib import Path
 import sys
+import time
 
 import numpy as np
 import pytest
@@ -237,3 +238,41 @@ def test_local_matcher_rejects_undecodable_image():
     with pytest.raises(SearchError) as e:
         m.search(b"not a jpeg")
     assert "이미지를 읽지 못했습니다" in e.value.detail
+
+
+# ---------------- 브라우저 카메라 입력 (--source browser)
+def test_browser_camera_receives_frames_and_checks_key():
+    import socket
+    import cv2
+    import numpy as np
+    import requests
+    from video.browser_source import BrowserCamera
+
+    with socket.socket() as s:                      # 빈 포트 찾기
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+    cam = BrowserCamera(port=port, host="127.0.0.1", key="secret", idle_timeout=1.0)
+    try:
+        base = f"http://127.0.0.1:{port}"
+        assert "카메라 시작" in requests.get(base + "/", timeout=3).text
+        img = np.zeros((90, 160, 3), np.uint8)
+        img[:, :80] = 255
+        jpeg = cv2.imencode(".jpg", img)[1].tobytes()
+
+        r = requests.post(base + "/frame?k=wrong", data=jpeg, timeout=3)
+        assert r.status_code == 403                 # 키가 다르면 거부
+        assert cam.seq == 0
+
+        cam.status["alert"] = "테스트 알림"
+        r = requests.post(base + "/frame?k=secret", data=jpeg, timeout=3)
+        assert r.status_code == 200 and r.json()["alert"] == "테스트 알림"
+        ok, frame = cam.read()
+        assert ok and frame.shape == (90, 160, 3)
+        assert (cam.get(cv2.CAP_PROP_FRAME_WIDTH), cam.get(cv2.CAP_PROP_FRAME_HEIGHT)) == (160, 90)
+
+        assert requests.post(base + "/frame?k=secret", data=b"not a jpeg", timeout=3).status_code == 400
+        t0 = time.perf_counter()
+        ok, _ = cam.read()                          # 새 사진이 idle_timeout 동안 없으면 종료
+        assert not ok and time.perf_counter() - t0 < 3
+    finally:
+        cam.release()

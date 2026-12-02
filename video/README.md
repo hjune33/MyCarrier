@@ -19,6 +19,7 @@
 | `decision.py` | 트랙 판정 순수 로직 (MATCH / reject, 쿨다운) |
 | `search_client.py` | 서버 `/health` `/carriers` `/match` `/notify` 클라이언트 |
 | `local_matcher.py` | 맥 판정 모드: 로컬 모델로 판정, 등록 목록·알림은 서버 |
+| `browser_source.py` | 브라우저 카메라 입력: 폰에서 링크를 열면 카메라가 됨 (https 터널) |
 | `carrier_tracker.yaml` | 수취대 영상에 맞춘 ByteTrack 설정 (`track_buffer: 90` 등) |
 | `tests/test_video_decision.py` | YOLO·모델·서버 없이 도는 단위 테스트 |
 
@@ -30,7 +31,28 @@ pip install -r video/requirements-video.txt
 
 처음 실행할 때 YOLO 가중치(`yolo11m.pt`, 약 40MB)를 자동으로 받습니다. 가벼운 모델은 `--yolo yolo11n.pt`.
 
-## 안드로이드 폰을 카메라로 쓰기
+## 아무 폰이나 링크로 카메라 쓰기 (`--source browser`, 추천)
+
+앱 설치·케이블·같은 와이파이 없이, **링크만 열면** 아이폰·갤럭시 모두 카메라가 됩니다.
+
+```sh
+brew install cloudflared        # 최초 1회 (https 무료 터널)
+
+python -m video.track_search --source browser --server http://16.178.148.78:8000 \
+    --target 25 --local-model --show --mac-notify
+```
+
+1. 실행하면 터미널에 `https://xxxx.trycloudflare.com/?k=...` 링크가 나옵니다 (약 10~40초).
+2. 카메라로 쓸 폰에서 링크를 열고 **[카메라 시작]** → 카메라 권한 허용.
+3. 폰을 세워 고정하고 **화면을 켜 둔 채** 둡니다 (브라우저를 내리면 전송이 멈춤).
+4. 내 캐리어로 판정되면 PC 알림 + 서버 알림(앱) + **카메라 폰 화면에도** 초록 배너가 뜹니다.
+
+- 폰 브라우저는 **https 에서만** 카메라를 허용해서 터널을 씁니다. 링크는 실행할 때마다 바뀝니다.
+- 링크의 `k=` 키가 없거나 다르면 사진을 받지 않습니다 (403).
+- 폰이 30초 동안 사진을 안 보내면 끝난 것으로 보고 결과를 저장합니다.
+- 전송: 가로 960px JPEG(약 25KB), 와이파이에서 초당 10~20장.
+
+## 안드로이드 폰을 카메라로 쓰기 (IP Webcam 앱)
 
 1. 폰에 **IP Webcam** 앱(플레이스토어)을 설치하고 맨 아래 **서버 시작**을 누릅니다.
 2. 화면에 나오는 주소(예: `http://192.168.0.5:8080`)를 확인합니다. **PC와 같은 와이파이**여야 합니다.

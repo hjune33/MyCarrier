@@ -43,7 +43,11 @@ COCO_LUGGAGE = [24, 26, 28]   # backpack, handbag, suitcase
 def parse_args(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--source", required=True,
-                   help="영상 파일 / 카메라 번호(0) / 스트림 URL (http://폰IP:8080/video, rtsp://...)")
+                   help="영상 파일 / 카메라 번호(0) / 스트림 URL (http://폰IP:8080/video, rtsp://...) / "
+                        "browser (아무 폰이나 링크를 열면 카메라가 됨)")
+    p.add_argument("--browser-port", type=int, default=8765, help="--source browser 일 때 이 PC에서 열 포트")
+    p.add_argument("--no-tunnel", action="store_true",
+                   help="--source browser 에서 https 터널(cloudflared)을 쓰지 않음 (같은 와이파이 + localhost 테스트용)")
     p.add_argument("--server", default=os.environ.get("MYCARRIER_SERVER", "http://127.0.0.1:8000"))
     p.add_argument("--target", type=int, default=None,
                    help="알림 받을 등록 carrier_id (없으면 모니터 모드: 알림 없이 후보만 집계)")
@@ -225,6 +229,37 @@ def draw(frame, dets, tracks, alerted):
                     cv2.FONT_HERSHEY_SIMPLEX, 1.2, (0, 230, 0), 3)
 
 
+def open_browser_camera(a):
+    """--source browser: 폰 브라우저용 페이지를 열고 https 링크를 보여준 뒤 첫 사진을 기다린다."""
+    from video.browser_source import BrowserCamera
+    cam = BrowserCamera(port=a.browser_port)
+    if a.no_tunnel:
+        base = f"http://127.0.0.1:{a.browser_port}"
+        print("※ --no-tunnel: 폰 브라우저는 https 가 아니면 카메라를 막습니다 (이 PC 브라우저 테스트용).")
+    else:
+        print("https 링크 만드는 중 (cloudflared)...")
+        try:
+            base = cam.start_tunnel()
+        except RuntimeError as e:
+            cam.release()
+            raise SystemExit(str(e))
+    link = cam.link(base)
+    print("\n" + "=" * 70)
+    print("  📱 카메라로 쓸 폰에서 아래 링크를 열고 [카메라 시작]을 누르세요")
+    print(f"  {link}")
+    print("=" * 70 + "\n")
+    with open(os.path.join(a.out, "camera_link.txt"), "w") as f:
+        f.write(link + "\n")
+    print("폰에서 첫 화면이 올 때까지 기다리는 중... (Ctrl+C 로 취소)")
+    try:
+        cam.wait_first_frame()
+    except KeyboardInterrupt:
+        cam.release()
+        raise SystemExit("취소했습니다.")
+    print(f"폰 카메라 연결됨: {cam.size[0]}x{cam.size[1]}")
+    return cam
+
+
 def main(argv=None):
     a = parse_args(argv)
     os.makedirs(a.out, exist_ok=True)
@@ -269,14 +304,19 @@ def main(argv=None):
     cfg = DecisionConfig(a.min_votes, a.min_hit_ratio, a.reject_after, a.cooldown)
     gate, notifier = AlertGate(a.cooldown), Notifier(a)
 
+    is_browser = str(a.source).lower() == "browser"
     src = int(a.source) if str(a.source).isdigit() else a.source
     is_file = isinstance(src, str) and os.path.isfile(src)
-    cap = cv2.VideoCapture(src)
+    if is_browser:
+        cap = open_browser_camera(a)
+    else:
+        cap = cv2.VideoCapture(src)
     if not cap.isOpened():
         raise SystemExit(f"영상을 열 수 없습니다: {a.source}")
     fps = cap.get(cv2.CAP_PROP_FPS) or 30
     W, H = int(cap.get(3)), int(cap.get(4))
-    reader = cap if is_file else LatestFrameReader(cap)   # 실시간이면 최신 프레임만
+    # 실시간이면 최신 프레임만 (브라우저 입력은 원래 최신 프레임만 보관)
+    reader = cap if (is_file or is_browser) else LatestFrameReader(cap)
     tracker = os.path.join(HERE, "carrier_tracker.yaml")
     writer = (cv2.VideoWriter(os.path.join(a.out, "track_search.mp4"),
                               cv2.VideoWriter_fourcc(*"mp4v"), fps, (W, H)) if a.save else None)
@@ -320,6 +360,9 @@ def main(argv=None):
                 if gate.allow(now_t):
                     # 로컬 알림(콘솔/맥/webhook)은 바로, 서버 알림 저장(앱 알림 탭)은 백그라운드로
                     payload = notifier.send(tid, tr, now_t, {"pending": True})
+                    if is_browser:                       # 카메라 폰 화면에도 표시
+                        cap.status["alert"] = (f"내 캐리어(#{a.target}) 감지! "
+                                               f"유사도 {(tr.best_similarity or 0) * 100:.1f}%")
                     alerts.append(payload)
                     alert_by_tid[tid] = payload
                     judge.submit_notify(tid, a.target, tr.best_similarity or 0)
@@ -347,6 +390,8 @@ def main(argv=None):
             dets = list(zip(r.boxes.xyxy.int().tolist(), r.boxes.id.int().tolist(),
                             r.boxes.conf.tolist()))
 
+        if is_browser:
+            cap.status["tracks"] = len(dets)
         handle(judge.poll(), video_t)                    # 그사이 끝난 판정 결과 반영 (기다리지 않음)
 
         for b, tid, c in dets:
