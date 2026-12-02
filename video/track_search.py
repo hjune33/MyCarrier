@@ -66,6 +66,9 @@ def parse_args(argv=None):
     p.add_argument("--reject-after", type=int, default=6, help="최소 이만큼 판정해야 reject 가능")
     p.add_argument("--reject-min-sec", type=float, default=5.0,
                    help="첫 판정 후 이 시간(초)이 지나야 reject (빠른 맥 판정에서 2~3초 만에 포기하는 것 방지)")
+    p.add_argument("--edge-grace", type=float, default=1.0,
+                   help="화면 가장자리에 걸친 박스는 판정 안 함. 단 이 시간(초) 이상 계속 걸쳐 있으면 그냥 판정 "
+                        "(가까이서 찍어 캐리어가 화면을 꽉 채우는 경우)")
     p.add_argument("--window", type=int, default=6, help="MATCH 계산에 쓰는 최근 판정 수")
     p.add_argument("--no-crops", action="store_true", help="판정한 크롭 사진을 저장하지 않음 (judgments.csv 는 항상 저장)")
     p.add_argument("--cooldown", type=float, default=30)
@@ -317,7 +320,8 @@ def draw(frame, dets, tracks, alerted):
         col = {"MATCH": (0, 230, 0), "reject": (120, 120, 120)}.get(tr.state, (0, 200, 255))
         sim = f"{tr.best_similarity:.2f}" if tr.best_similarity is not None else "..."
         busy = " *" if tr.inflight else ""          # * = 서버 판정 진행 중
-        txt = f"{'MATCH ' if tr.state == 'MATCH' else ''}ID{tid} {tr.hits}/{tr.queries} {sim}{busy}"
+        why = f" [{tr.skip}]" if getattr(tr, "skip", "") and tr.queries == 0 else ""   # 판정 안 된 이유
+        txt = f"{'MATCH ' if tr.state == 'MATCH' else ''}ID{tid} {tr.hits}/{tr.queries} {sim}{busy}{why}"
         cv2.rectangle(frame, (x1, y1), (x2, y2), col, 5 if tr.state == "MATCH" else 2)
         (tw, th), _ = cv2.getTextSize(txt, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
         ly = y1 if y1 - th - 10 >= 0 else y1 + th + 10
@@ -599,9 +603,16 @@ def main(argv=None):
 
             for b, tid, c in dets:
                 tr = tracks.setdefault(tid, TrackState(first_t=video_t))
-                if (tr.state != "pending" or tr.inflight or c < a.search_conf or touches_edge(b, W, H)
-                        or video_t - tr.last_search_t < a.judge_interval):
+                if tr.state != "pending" or tr.inflight or video_t - tr.last_search_t < a.judge_interval:
                     continue
+                # 판정을 건너뛰는 이유를 화면 라벨에 보여준다 (0/0 으로만 보이면 원인을 알 수 없음)
+                if c < a.search_conf:
+                    tr.skip = f"conf{c:.2f}"
+                    continue
+                if touches_edge(b, W, H) and video_t - tr.first_t < a.edge_grace:
+                    tr.skip = "edge"
+                    continue
+                tr.skip = ""
                 if judge.searches_full():                    # 서버가 바쁨 → 이 프레임은 건너뛰고 다음 기회에
                     n_skipped += 1
                     continue
