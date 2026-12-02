@@ -20,6 +20,7 @@
       # 맥 판정 모드: 판정을 이 PC(MPS)에서 → 1회 수십 ms. 가중치(MyCarrier/carrier_model/weights) 필요
 """
 import argparse
+import csv
 import json
 import os
 import subprocess
@@ -56,10 +57,15 @@ def parse_args(argv=None):
     p.add_argument("--conf", type=float, default=0.15, help="YOLO 탐지 신뢰도")
     p.add_argument("--search-conf", type=float, default=0.3, help="이 신뢰도 이상 박스만 서버 검색")
     p.add_argument("--imgsz", type=int, default=640)
-    p.add_argument("--stride", type=int, default=5, help="트랙당 N프레임마다 1회 검색")
+    p.add_argument("--judge-interval", type=float, default=0.5,
+                   help="같은 트랙을 다시 판정하는 간격(초). 프레임 수가 아니라 시간 기준")
     p.add_argument("--min-votes", type=int, default=2)
     p.add_argument("--min-hit-ratio", type=float, default=0.5)
-    p.add_argument("--reject-after", type=int, default=6)
+    p.add_argument("--reject-after", type=int, default=6, help="최소 이만큼 판정해야 reject 가능")
+    p.add_argument("--reject-min-sec", type=float, default=5.0,
+                   help="첫 판정 후 이 시간(초)이 지나야 reject (빠른 맥 판정에서 2~3초 만에 포기하는 것 방지)")
+    p.add_argument("--window", type=int, default=6, help="MATCH 계산에 쓰는 최근 판정 수")
+    p.add_argument("--no-crops", action="store_true", help="판정한 크롭 사진을 저장하지 않음 (judgments.csv 는 항상 저장)")
     p.add_argument("--cooldown", type=float, default=30)
     p.add_argument("--max-inflight", type=int, default=2,
                    help="동시에 진행할 서버 판정 요청 수 (가득 차면 그 프레임 크롭은 건너뜀)")
@@ -212,6 +218,91 @@ class Notifier:
         return payload
 
 
+class JudgmentLog:
+    """판정 1건마다 judgments.csv 한 줄 + (선택) 판정한 크롭 사진.
+
+    크롭 파일 이름에 결과가 붙는다: crops/t{트랙}_{n번째}_{시각}s_{유사도}_{hit|miss}.jpg
+    → 정답 캐리어가 왜 기준을 못 넘었는지 사진으로 바로 확인할 수 있다.
+    """
+
+    FIELDS = ["time_s", "track", "n", "since_first_s", "similarity", "top1_id", "accepted", "hit",
+              "track_state", "crop"]
+
+    def __init__(self, out, save_crops=True):
+        self.save_crops = save_crops
+        self.crop_dir = os.path.join(out, "crops")
+        if save_crops:
+            os.makedirs(self.crop_dir, exist_ok=True)
+        self.f = open(os.path.join(out, "judgments.csv"), "w", newline="", encoding="utf-8-sig")
+        self.w = csv.DictWriter(self.f, fieldnames=self.FIELDS)
+        self.w.writeheader()
+        self.pending = {}                                 # tid -> (임시 크롭 경로, 요청 시각)
+        self.first_req = {}                               # tid -> 첫 판정 요청 시각
+
+    def submitted(self, tid, jpeg, t):
+        path = None
+        if self.save_crops:
+            path = os.path.join(self.crop_dir, f"t{tid}_pending.jpg")
+            with open(path, "wb") as f:
+                f.write(jpeg)
+        self.pending[tid] = (path, t)
+        self.first_req.setdefault(tid, t)
+
+    def drop(self, tid):
+        path, _ = self.pending.pop(tid, (None, None))
+        if path and os.path.exists(path):
+            os.remove(path)
+
+    def write(self, tid, tr, res, now_t, state_change):
+        path, t_req = self.pending.pop(tid, (None, now_t))
+        sim = res.get("similarity")
+        hit = bool(tr.recent_hits and tr.recent_hits[-1])
+        name = ""
+        if path and os.path.exists(path):
+            name = (f"t{tid}_{tr.queries:02d}_{t_req:.1f}s_"
+                    f"{(sim if sim is not None else 0):.3f}_{'hit' if hit else 'miss'}.jpg")
+            os.replace(path, os.path.join(self.crop_dir, name))
+        self.w.writerow({"time_s": round(t_req, 2), "track": tid, "n": tr.queries,
+                         "since_first_s": round(t_req - self.first_req.get(tid, t_req), 2),
+                         "similarity": None if sim is None else round(sim, 4),
+                         "top1_id": res.get("top1_id"), "accepted": res.get("accepted"), "hit": hit,
+                         "track_state": state_change, "crop": name})
+        self.f.flush()
+
+    def close(self):
+        self.f.close()
+
+
+class TargetWatch:
+    """실행 중 대상 캐리어가 서버에서 지워졌는지 주기적으로 확인 (백그라운드 스레드).
+
+    지워진 뒤에는 어떤 판정도 hit 가 될 수 없는데 화면상으론 티가 안 나서, 화면·폰·콘솔에 경고한다.
+    """
+
+    def __init__(self, server, target, every=10.0):
+        self.url, self.target, self.every = f"{server.rstrip('/')}/carriers", target, every
+        self.missing = False
+        self._stop = threading.Event()
+        threading.Thread(target=self._loop, daemon=True).start()
+
+    def _loop(self):
+        while not self._stop.wait(self.every):
+            try:
+                ids = [c["carrier_id"] for c in requests.get(self.url, timeout=5).json()]
+            except Exception:
+                continue                                  # 서버 일시 오류는 무시
+            missing = self.target not in ids
+            if missing and not self.missing:
+                print(f"⚠️ 대상 캐리어 #{self.target} 가 서버에서 삭제됐습니다. 현재 등록: {ids}\n"
+                      f"   재등록했다면 새 번호로 다시 실행하세요 (--target 새번호).")
+            elif self.missing and not missing:
+                print(f"✅ 대상 캐리어 #{self.target} 가 다시 보입니다.")
+            self.missing = missing
+
+    def stop(self):
+        self._stop.set()
+
+
 def draw(frame, dets, tracks, alerted):
     for (x1, y1, x2, y2), tid, _ in dets:
         tr = tracks[tid]
@@ -301,7 +392,9 @@ def main(argv=None):
     from ultralytics import YOLO
     device = pick_device()
     yolo = YOLO(a.yolo)
-    cfg = DecisionConfig(a.min_votes, a.min_hit_ratio, a.reject_after, a.cooldown)
+    cfg = DecisionConfig(min_votes=a.min_votes, min_hit_ratio=a.min_hit_ratio,
+                         reject_after=a.reject_after, cooldown_sec=a.cooldown,
+                         reject_min_sec=a.reject_min_sec, window=a.window)
     gate, notifier = AlertGate(a.cooldown), Notifier(a)
 
     is_browser = str(a.source).lower() == "browser"
@@ -327,6 +420,8 @@ def main(argv=None):
     idx, start_wall = -1, time.perf_counter()
     judge = AsyncJudge(client, a.target, a.max_inflight)
     empty_warned = [False]                             # 등록 목록이 비었다고 이미 알렸는지
+    jlog = JudgmentLog(a.out, save_crops=not a.no_crops)
+    watch = TargetWatch(a.server, a.target) if a.target is not None else None
     alert_by_tid = {}                                  # 서버 알림 결과를 로컬 알림 기록에 채워 넣기용
     print(f"처리 시작 (device={device}, 입력 {fps:.0f}fps, 동시 판정 {a.max_inflight}개)")
 
@@ -345,6 +440,8 @@ def main(argv=None):
 
             tr.inflight = False
             t_search.append(sec)
+            if err is not None:
+                jlog.drop(tid)
             if isinstance(err, SearchError):
                 errors[err.reason] = errors.get(err.reason, 0) + 1
                 if "등록된 캐리어가 없습니다" in err.detail:
@@ -360,11 +457,14 @@ def main(argv=None):
                 print(f"   서버 요청 실패: {err}")
                 continue
             n_search += 1
+            prev_state = tr.state
+            new_state = apply_result(tr, res, cfg, a.target, now_t)
+            jlog.write(tid, tr, res, now_t, new_state if new_state != prev_state else "")
             if empty_warned[0]:
                 print("✅ 등록된 캐리어가 다시 생겼습니다. 판정을 이어갑니다.")
                 empty_warned[0] = False
 
-            if apply_result(tr, res, cfg, a.target) == "MATCH":
+            if new_state == "MATCH" and prev_state != "MATCH":
                 if gate.allow(now_t):
                     # 로컬 알림(콘솔/맥/webhook)은 바로, 서버 알림 저장(앱 알림 탭)은 백그라운드로
                     payload = notifier.send(tid, tr, now_t, {"pending": True})
@@ -377,59 +477,74 @@ def main(argv=None):
                 else:
                     print(f"   (트랙 {tid}도 MATCH지만 쿨다운 중이라 알림 생략: ID 전환 추정)")
 
-    while True:
-        ok, frame = reader.read()
-        if not ok:
-            if not is_file:
-                print("카메라/스트림에서 프레임이 더 오지 않습니다 (연결 끊김?). 종료합니다.")
-            break
-        if W == 0 or H == 0:                 # 일부 스트림은 크기를 미리 알려주지 않음
-            H, W = frame.shape[:2]
-        idx += 1
-        video_t = idx / fps if is_file else time.perf_counter() - start_wall
+    try:
+        while True:
+            ok, frame = reader.read()
+            if not ok:
+                if is_browser and cap.stop_requested:
+                    print("폰에서 [실험 종료]를 눌렀습니다. 결과를 저장합니다.")
+                elif not is_file:
+                    print("카메라/스트림에서 프레임이 더 오지 않습니다 (연결 끊김?). 종료합니다.")
+                break
+            if W == 0 or H == 0:                 # 일부 스트림은 크기를 미리 알려주지 않음
+                H, W = frame.shape[:2]
+            idx += 1
+            video_t = idx / fps if is_file else time.perf_counter() - start_wall
 
-        t0 = time.perf_counter()
-        r = yolo.track(frame, persist=True, tracker=tracker, classes=a.classes, conf=a.conf,
-                       imgsz=a.imgsz, device=device, verbose=False)[0]
-        t_yolo.append(time.perf_counter() - t0)
+            t0 = time.perf_counter()
+            r = yolo.track(frame, persist=True, tracker=tracker, classes=a.classes, conf=a.conf,
+                           imgsz=a.imgsz, device=device, verbose=False)[0]
+            t_yolo.append(time.perf_counter() - t0)
 
-        dets = []
-        if r.boxes is not None and r.boxes.id is not None:
-            dets = list(zip(r.boxes.xyxy.int().tolist(), r.boxes.id.int().tolist(),
-                            r.boxes.conf.tolist()))
+            dets = []
+            if r.boxes is not None and r.boxes.id is not None:
+                dets = list(zip(r.boxes.xyxy.int().tolist(), r.boxes.id.int().tolist(),
+                                r.boxes.conf.tolist()))
 
-        if is_browser:
-            cap.status["tracks"] = len(dets)
-        handle(judge.poll(), video_t)                    # 그사이 끝난 판정 결과 반영 (기다리지 않음)
+            target_gone = watch is not None and watch.missing
+            if is_browser:
+                cap.status["tracks"] = len(dets)
+                cap.status["warning"] = (f"대상 캐리어 #{a.target} 가 서버에서 삭제됨 — 재등록했다면 새 번호로 다시 실행"
+                                         if target_gone else None)
+            handle(judge.poll(), video_t)                    # 그사이 끝난 판정 결과 반영 (기다리지 않음)
 
-        for b, tid, c in dets:
-            tr = tracks.setdefault(tid, TrackState(first_t=video_t))
-            if (tr.state != "pending" or tr.inflight or c < a.search_conf or touches_edge(b, W, H)
-                    or idx - tr.last_search_frame < a.stride):
-                continue
-            if judge.searches_full():                    # 서버가 바쁨 → 이 프레임은 건너뛰고 다음 기회에
-                n_skipped += 1
-                continue
-            jpeg = encode_crop(crop(frame, b))
-            if jpeg is None:
-                continue
-            tr.last_search_frame, tr.inflight = idx, True
-            if c > tr.best_conf:
-                tr.best_conf, tr.best_crop = c, crop(frame, b, pad=0.02).copy()
-            judge.submit_search(tid, jpeg)               # 백그라운드로 보내고 바로 다음으로
+            for b, tid, c in dets:
+                tr = tracks.setdefault(tid, TrackState(first_t=video_t))
+                if (tr.state != "pending" or tr.inflight or c < a.search_conf or touches_edge(b, W, H)
+                        or video_t - tr.last_search_t < a.judge_interval):
+                    continue
+                if judge.searches_full():                    # 서버가 바쁨 → 이 프레임은 건너뛰고 다음 기회에
+                    n_skipped += 1
+                    continue
+                jpeg = encode_crop(crop(frame, b))
+                if jpeg is None:
+                    continue
+                tr.last_search_frame, tr.last_search_t, tr.inflight = idx, video_t, True
+                jlog.submitted(tid, jpeg, video_t)
+                if c > tr.best_conf:
+                    tr.best_conf, tr.best_crop = c, crop(frame, b, pad=0.02).copy()
+                judge.submit_search(tid, jpeg)               # 백그라운드로 보내고 바로 다음으로
 
-        if a.show or writer:
-            draw(frame, dets, tracks, bool(alerts))
-            if writer:
-                writer.write(frame)
-            if a.show:
-                cv2.imshow("track_search", frame)
-                if cv2.waitKey(1) & 0xFF == ord("q"):
-                    break
+            if a.show or writer:
+                draw(frame, dets, tracks, bool(alerts))
+                if target_gone:
+                    cv2.putText(frame, f"TARGET #{a.target} DELETED ON SERVER", (15, 40),
+                                cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 255), 3)
+                if writer:
+                    writer.write(frame)
+                if a.show:
+                    cv2.imshow("track_search", frame)
+                    if cv2.waitKey(1) & 0xFF == ord("q"):
+                        break
+    except KeyboardInterrupt:
+        print("\n중단했습니다 (Ctrl+C). 지금까지 결과를 저장합니다.")
 
     reader.release()
     last_t = idx / fps if is_file else time.perf_counter() - start_wall
     handle(judge.close(), last_t)                       # 남은 판정·알림 요청 마무리
+    jlog.close()
+    if watch:
+        watch.stop()
     if writer:
         writer.release()
     cv2.destroyAllWindows()

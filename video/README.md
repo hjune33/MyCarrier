@@ -8,7 +8,7 @@
 
 ```
 안드로이드 폰(IP 카메라) ─와이파이─▶ PC: YOLO11 + ByteTrack ─▶ 트랙별 크롭 ─▶ POST /match ─▶ 트랙 단위 투표 ─▶ POST /notify
-                                     (carrier_tracker.yaml)   (stride·conf·가장자리)  (서버 모델)   (decision.py)    (앱 알림 탭)
+                                     (carrier_tracker.yaml)   (간격·conf·가장자리)  (서버 모델)   (decision.py)    (앱 알림 탭)
 ```
 
 ## 파일
@@ -114,13 +114,29 @@ python -m video.track_search --source http://192.168.0.5:8080/video \
 
 - 크롭 1장에 대해 서버 `/match`가 **threshold 이상**이고 **Top-1이 `--target`**이면 **hit**입니다.
   이때 `save_notification=false`로 보내서 크롭마다 알림이 쌓이지 않습니다.
-- 트랙의 hit가 `--min-votes`(기본 2)회 이상이고 hit 비율이 `--min-hit-ratio`(기본 0.5) 이상이면 **MATCH**입니다.
+- 같은 트랙은 `--judge-interval`(기본 **0.5초**)마다 1번 판정합니다 (프레임 수가 아니라 시간 기준).
+- **최근** `--window`(기본 6)번 판정 중 hit가 `--min-votes`(기본 2)회 이상이고 비율이 `--min-hit-ratio`(기본 0.5) 이상이면 **MATCH**입니다.
+  최근 판정만 보므로, 화면에 들어오는 중이나 가려진 순간의 실패가 뒤의 판정을 깎아먹지 않습니다.
 - MATCH가 되면 `/notify`로 서버에 알림 **1건**을 저장합니다 → 주인 앱 **알림 탭**에 표시됩니다.
-- `--reject-after`(기본 6)회 판정해도 MATCH가 안 되면 reject, 그 트랙은 더 이상 판정하지 않습니다 (서버 부하 절약).
+- `--reject-after`(기본 6)회 이상 판정했고 첫 판정부터 `--reject-min-sec`(기본 **5초**)가 지나도 MATCH가 아니면 reject,
+  그 트랙은 더 이상 판정하지 않습니다. (맥 판정은 빨라서 횟수만 보면 2~3초 만에 포기하던 문제 수정)
+- 실행 중 `--target` 캐리어가 서버에서 지워지면 화면·폰·콘솔에 경고합니다 (재등록하면 번호가 바뀌므로 새 번호로 다시 실행).
 - 알림 후 `--cooldown`(기본 30초) 동안은 다른 트랙이 MATCH돼도 알림을 생략합니다 (같은 캐리어인데 트랙 ID만 바뀐 경우).
 - 실제 푸시(FCM)는 아직 없습니다. 앱 알림 탭, 콘솔, macOS 알림(`--mac-notify`), webhook(`--webhook`)을 지원합니다.
 
 서버 threshold는 `MyCarrier/main.py`의 `MATCH_THRESHOLD`(기본 0.7254, 환경변수로 변경 가능)입니다.
+
+## 결과 파일 (`--out` 폴더)
+
+| 파일 | 내용 |
+| --- | --- |
+| `summary.json` | 전체 요약: 트랙별 상태·판정 수·최고 유사도, 알림 목록 |
+| `judgments.csv` | **판정 1건마다 한 줄**: 시각, 트랙, 첫 판정 후 경과 초, 유사도, Top-1, hit 여부 |
+| `crops/` | 판정한 크롭 사진. 이름에 결과가 붙음: `t3_02_1.2s_0.810_hit.jpg` (`--no-crops`로 끔) |
+| `alerts/` | 알림 보낸 트랙의 대표 사진 |
+| `camera_link.txt` | `--source browser`에서 만든 폰 링크 |
+
+`Ctrl+C`나 폰 페이지의 **[실험 종료]** 버튼으로 끝내도 결과가 저장됩니다.
 
 ## 검증 상태와 한계
 

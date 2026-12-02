@@ -40,10 +40,16 @@ PAGE = """<!doctype html>
  #start button{font-size:20px;font-weight:700;padding:16px 28px;border:0;border-radius:14px;background:#2563EB;color:#fff}
  #start p{color:#9FB0CE;font-size:14px;line-height:1.5;margin:0}
  #err{color:#fca5a5}
+ #warn{position:fixed;left:12px;right:12px;top:calc(max(10px,env(safe-area-inset-top)) + 44px);padding:10px 12px;
+       border-radius:10px;background:#DC2626;font-size:14px;font-weight:600;display:none}
+ #stop{position:fixed;right:12px;bottom:max(20px,env(safe-area-inset-bottom));padding:10px 14px;border:0;border-radius:10px;
+       background:rgba(255,255,255,.18);color:#fff;font-size:14px;display:none}
 </style></head><body>
 <video id="v" playsinline muted autoplay></video>
 <div id="bar"><span id="st">대기 중</span><span id="fps"></span></div>
+<div id="warn"></div>
 <div id="alert"></div>
+<button id="stop">실험 종료</button>
 <div id="start">
   <div style="font-size:24px;font-weight:800">내캐리어 수취대 카메라</div>
   <p>폰을 세워 고정하고 시작을 누르세요.<br>카메라 화면이 PC로 전송되어 캐리어를 찾습니다.<br>
@@ -56,6 +62,15 @@ PAGE = """<!doctype html>
 const KEY = new URLSearchParams(location.search).get('k') || '';
 const W = 960, Q = 0.8, MIN_GAP = 80;           // 전송 해상도(가로), JPEG 품질, 최소 간격(ms)
 const v = document.getElementById('v'), c = document.getElementById('c'), ctx = c.getContext('2d');
+let running = true;
+const warnEl = document.getElementById('warn'), stopBtn = document.getElementById('stop');
+stopBtn.onclick = async () => {
+  if (!confirm('실험을 끝낼까요? PC에서 결과를 저장합니다.')) return;
+  running = false;
+  try { await fetch('stop?k=' + encodeURIComponent(KEY), {method:'POST'}); } catch(e) {}
+  if (v.srcObject) v.srcObject.getTracks().forEach(t => t.stop());
+  st.textContent = '■ 종료됨 — 이 탭을 닫아도 됩니다'; stopBtn.style.display = 'none';
+};
 const st = document.getElementById('st'), fpsEl = document.getElementById('fps'), al = document.getElementById('alert');
 let sent = 0, t0 = performance.now(), wake = null;
 
@@ -73,6 +88,7 @@ document.getElementById('go').onclick = async () => {
     v.srcObject = s; await v.play();
   } catch(e) { document.getElementById('err').textContent = '카메라 권한이 필요해요: ' + e.message; return; }
   document.getElementById('start').style.display = 'none';
+  stopBtn.style.display = 'block';
   keepAwake(); loop();
 };
 
@@ -83,7 +99,7 @@ function grab(){
 }
 
 async function loop(){
-  while (true) {
+  while (running) {
     const t = performance.now();
     if (v.videoWidth) {
       try {
@@ -94,6 +110,8 @@ async function loop(){
         sent++;
         st.textContent = res.ok ? '● 전송 중 · 탐지 ' + (j.tracks ?? 0) + '개' : '전송 거부: ' + (j.error || res.status);
         if (j.alert) { al.textContent = '🧳 ' + j.alert; al.style.display = 'block'; }
+        warnEl.textContent = j.warning ? '⚠️ ' + j.warning : ''; warnEl.style.display = j.warning ? 'block' : 'none';
+        if (j.stopped) { running = false; st.textContent = '■ PC에서 종료됨'; stopBtn.style.display = 'none'; }
       } catch(e) { st.textContent = '연결 끊김 — 재시도 중'; await new Promise(r => setTimeout(r, 1000)); }
     }
     const el = (performance.now() - t0) / 1000;
@@ -116,7 +134,8 @@ class BrowserCamera:
         self.cond = threading.Condition()
         self.frame, self.seq, self.read_seq, self.last_rx = None, 0, 0, None
         self.size = (0, 0)
-        self.status = {"alert": None, "tracks": 0}   # 폰 화면에 보여줄 상태 (track_search 가 갱신)
+        self.status = {"alert": None, "tracks": 0, "warning": None}   # 폰 화면에 보여줄 상태 (track_search 가 갱신)
+        self.stop_requested = False                  # 폰의 [실험 종료] 버튼
         self.opened = True
         self.tunnel_proc, self.public_url = None, None
         self.httpd = ThreadingHTTPServer((host, port), self._handler())
@@ -148,10 +167,16 @@ class BrowserCamera:
                     self._send(404, {"error": "not found"})
 
             def do_POST(self):
-                if urlparse(self.path).path != "/frame":
+                path = urlparse(self.path).path
+                if path not in ("/frame", "/stop"):
                     return self._send(404, {"error": "not found"})
                 if not self._key_ok():
                     return self._send(403, {"error": "링크의 키가 맞지 않습니다. PC에 표시된 링크로 다시 여세요."})
+                if path == "/stop":
+                    cam.request_stop()
+                    return self._send(200, {"stopped": True})
+                if cam.stop_requested:
+                    return self._send(200, {"stopped": True})
                 n = int(self.headers.get("Content-Length") or 0)
                 if not 0 < n <= MAX_FRAME_BYTES:
                     return self._send(413, {"error": "사진 크기 오류"})
@@ -161,6 +186,11 @@ class BrowserCamera:
                 cam._push(img)
                 self._send(200, dict(cam.status))
         return H
+
+    def request_stop(self):
+        with self.cond:
+            self.stop_requested = True
+            self.cond.notify_all()
 
     def _push(self, img):
         with self.cond:
@@ -176,6 +206,8 @@ class BrowserCamera:
         """새 프레임이 올 때까지 기다린다. 폰이 idle_timeout 초 동안 안 보내면 끝난 것으로 본다."""
         with self.cond:
             while self.opened:
+                if self.stop_requested:
+                    return False, None
                 if self.seq > self.read_seq:
                     self.read_seq = self.seq
                     return True, self.frame

@@ -1,5 +1,6 @@
 """video/ 순수 로직 테스트 — YOLO·모델·서버 없이 실행된다."""
 from pathlib import Path
+import os
 import sys
 import time
 
@@ -274,5 +275,69 @@ def test_browser_camera_receives_frames_and_checks_key():
         t0 = time.perf_counter()
         ok, _ = cam.read()                          # 새 사진이 idle_timeout 동안 없으면 종료
         assert not ok and time.perf_counter() - t0 < 3
+    finally:
+        cam.release()
+
+
+# ---------------- 시간 기준 거절 / 최근 판정 창
+def _res(hit, sim=0.8, top1=26):
+    return {"top1_id": top1, "similarity": sim, "accepted": hit, "notification_recommended": hit}
+
+
+def test_reject_waits_for_min_seconds():
+    cfg = DecisionConfig(min_votes=2, min_hit_ratio=0.5, reject_after=6, reject_min_sec=5.0, window=6)
+    tr = TrackState(first_t=0.0)
+    for i in range(8):                                  # 0.3초 간격으로 8번 miss → 2.1초: 아직 거절 X
+        assert apply_result(tr, _res(False, 0.6), cfg, 26, now_t=i * 0.3) == "pending"
+    assert apply_result(tr, _res(False, 0.6), cfg, 26, now_t=5.0) == "reject"
+
+
+def test_recent_window_lets_late_hits_match():
+    """화면에 들어오는 동안의 miss 6번 뒤에 hit 가 2번 나오면 MATCH (누적 비율 2/8 이어도)."""
+    cfg = DecisionConfig(min_votes=2, min_hit_ratio=0.5, reject_after=6, reject_min_sec=5.0, window=4)
+    tr = TrackState(first_t=0.0)
+    for i in range(6):
+        apply_result(tr, _res(False, 0.6), cfg, 26, now_t=i * 0.5)
+    assert apply_result(tr, _res(True), cfg, 26, now_t=3.0) == "pending"
+    assert apply_result(tr, _res(True), cfg, 26, now_t=3.5) == "MATCH"   # 최근 4개 중 2 hit = 0.5
+
+
+def test_old_behaviour_without_time_options():
+    cfg = DecisionConfig(min_votes=2, min_hit_ratio=0.5, reject_after=3)
+    tr = TrackState(first_t=0.0)
+    for _ in range(2):
+        apply_result(tr, _res(False), cfg, 26)
+    assert apply_result(tr, _res(False), cfg, 26) == "reject"
+
+
+def test_judgment_log_writes_csv_and_names_crop(tmp_path):
+    import csv as _csv
+    from video.track_search import JudgmentLog
+    log = JudgmentLog(str(tmp_path))
+    tr = TrackState(first_t=0.0)
+    log.submitted(3, b"\xff\xd8fakejpeg", 1.25)
+    apply_result(tr, _res(True, 0.81), DecisionConfig(), 26, now_t=1.4)
+    log.write(3, tr, _res(True, 0.81), 1.4, "")
+    log.submitted(3, b"\xff\xd8x", 1.8)
+    log.drop(3)                                          # 판정 실패 → 임시 크롭 삭제
+    log.close()
+    rows = list(_csv.DictReader(open(tmp_path / "judgments.csv", encoding="utf-8-sig")))
+    assert len(rows) == 1 and rows[0]["track"] == "3" and rows[0]["hit"] == "True"
+    assert sorted(os.listdir(tmp_path / "crops")) == ["t3_01_1.2s_0.810_hit.jpg"]
+
+
+def test_browser_stop_button_ends_reading():
+    import socket
+    import requests
+    from video.browser_source import BrowserCamera
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+    cam = BrowserCamera(port=port, host="127.0.0.1", key="k1")
+    try:
+        assert requests.post(f"http://127.0.0.1:{port}/stop?k=bad", timeout=3).status_code == 403
+        assert requests.post(f"http://127.0.0.1:{port}/stop?k=k1", timeout=3).json() == {"stopped": True}
+        ok, _ = cam.read()
+        assert not ok and cam.stop_requested
     finally:
         cam.release()
