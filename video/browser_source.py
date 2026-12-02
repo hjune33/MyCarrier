@@ -261,6 +261,19 @@ class BrowserCamera:
         exe = shutil.which("cloudflared")
         if not exe:
             raise RuntimeError("cloudflared 가 없습니다. 'brew install cloudflared' 로 설치하세요.")
+        for attempt in range(1, 4):                    # 무료 터널은 가끔 주소 발급이 실패함 → 재시도
+            try:
+                return self._start_tunnel_once(exe, timeout, dns_wait)
+            except RuntimeError as e:
+                if self.tunnel_proc:
+                    self.tunnel_proc.terminate()
+                    self.tunnel_proc = None
+                if attempt == 3:
+                    raise
+                print(f"   터널 만들기 실패({e}) → 다시 시도 {attempt + 1}/3")
+                time.sleep(2)
+
+    def _start_tunnel_once(self, exe, timeout, dns_wait):
         self.tunnel_proc = subprocess.Popen(
             [exe, "tunnel", "--no-autoupdate", "--url", f"http://127.0.0.1:{self.port}"],
             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
