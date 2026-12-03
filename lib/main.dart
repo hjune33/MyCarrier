@@ -14,6 +14,14 @@ void main() {
 class AppState {
   static final ValueNotifier<String?> flightNo = ValueNotifier(null);
   static final ValueNotifier<int> carrierCount = ValueNotifier(0);
+  static final ValueNotifier<int?> accountId = ValueNotifier(null);
+  static final ValueNotifier<String?> username = ValueNotifier(null);
+  static void logout() {
+    ApiService.accountId = null;
+    AppState.username.value = null;
+    AppState.carrierCount.value = 0;
+    AppState.accountId.value = null;
+  }
 }
 
 // ===== 색상 테마 =====
@@ -35,7 +43,155 @@ class NaeCarrierApp extends StatelessWidget {
         primaryColor: kBlue,
         colorScheme: ColorScheme.fromSeed(seedColor: kBlue),
       ),
-      home: const HomeShell(),
+      home: const AuthGate(),
+    );
+  }
+}
+
+// ===== 로그인 게이트 =====
+class AuthGate extends StatelessWidget {
+  const AuthGate({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<int?>(
+      valueListenable: AppState.accountId,
+      builder: (_, aid, __) => aid == null ? const LoginScreen() : const HomeShell(),
+    );
+  }
+}
+
+// ===== 로그인 / 회원가입 화면 =====
+class LoginScreen extends StatefulWidget {
+  const LoginScreen({super.key});
+  @override
+  State<LoginScreen> createState() => _LoginScreenState();
+}
+
+class _LoginScreenState extends State<LoginScreen> {
+  final _id = TextEditingController();
+  final _pw = TextEditingController();
+  bool _isSignup = false;
+  bool _loading = false;
+  String? _error;
+
+  Future<void> _submit() async {
+    final u = _id.text.trim();
+    final p = _pw.text;
+    if (u.isEmpty || p.isEmpty) {
+      setState(() => _error = '아이디와 비밀번호를 입력하세요.');
+      return;
+    }
+    setState(() {
+      _loading = true;
+      _error = null;
+    });
+    try {
+      final r = _isSignup
+          ? await ApiService.signup(u, p)
+          : await ApiService.login(u, p);
+      if (r['success'] == true) {
+        final aid = r['account_id'] as int;
+        ApiService.accountId = aid;
+        AppState.username.value = r['username'] as String?;
+        try {
+          final _list = await ApiService.getCarriers();
+          AppState.carrierCount.value = _list.length;
+        } catch (_) {}
+        AppState.accountId.value = aid; // → AuthGate 가 HomeShell 로 전환
+      } else {
+        setState(() {
+          _loading = false;
+          _error = r['message']?.toString() ?? '실패했어요.';
+        });
+      }
+    } catch (e) {
+      setState(() {
+        _loading = false;
+        _error = '서버 연결 실패 — 잠시 후 다시 시도하세요.';
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: kNavy,
+      body: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(28),
+          child: Container(
+            constraints: const BoxConstraints(maxWidth: 360),
+            padding: const EdgeInsets.all(24),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Text('내캐리어',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                        fontSize: 26,
+                        fontWeight: FontWeight.w800,
+                        color: kNavy)),
+                const SizedBox(height: 4),
+                Text(_isSignup ? '회원가입' : '로그인',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(color: Colors.grey, fontSize: 14)),
+                const SizedBox(height: 22),
+                TextField(
+                  controller: _id,
+                  decoration: const InputDecoration(
+                      labelText: '아이디', border: OutlineInputBorder()),
+                ),
+                const SizedBox(height: 12),
+                TextField(
+                  controller: _pw,
+                  obscureText: true,
+                  onSubmitted: (_) => _submit(),
+                  decoration: const InputDecoration(
+                      labelText: '비밀번호', border: OutlineInputBorder()),
+                ),
+                if (_error != null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 12),
+                    child: Text(_error!,
+                        style: const TextStyle(color: Colors.red, fontSize: 13)),
+                  ),
+                const SizedBox(height: 18),
+                ElevatedButton(
+                  onPressed: _loading ? null : _submit,
+                  style: ElevatedButton.styleFrom(
+                      backgroundColor: kBlue,
+                      padding: const EdgeInsets.symmetric(vertical: 14)),
+                  child: Text(
+                      _loading
+                          ? '처리 중...'
+                          : (_isSignup ? '회원가입' : '로그인'),
+                      style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold)),
+                ),
+                const SizedBox(height: 6),
+                TextButton(
+                  onPressed: _loading
+                      ? null
+                      : () => setState(() {
+                            _isSignup = !_isSignup;
+                            _error = null;
+                          }),
+                  child: Text(_isSignup
+                      ? '이미 계정이 있어요 → 로그인'
+                      : '계정이 없어요 → 회원가입'),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

@@ -330,6 +330,7 @@
     uploading=true;
     document.getElementById('loading').classList.add('show');
     var fd=new FormData(); fd.append('flight_no','');
+    var _aid=new URLSearchParams(location.search).get('account_id'); if(_aid) fd.append('account_id', _aid);
     var names=['front.jpg','side.jpg','back.jpg'];
     for (var j=0;j<3;j++) fd.append('files', shots[j], names[j]);
     fetch(API+'/register', { method:'POST', body:fd })
