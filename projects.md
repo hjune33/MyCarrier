@@ -861,3 +861,12 @@ Validation G2/K2/U60에서 후보 epoch 4의 정면·후면 → 좌우 상단 �
 4장 ↔ 하단 포함 5장은 기존 Proxy G2/K2/U36에서 epoch 4의 Top-1이 둘 다 2/2, mAP 1.0이었다. 같은 방향으로 임계값을 보정할 Validation ID가 0이어서 이 쌍의 FPIR·FNIR은 미산출이다. 새 독립 자료는 0개이며 실제 환경 모델 비교와 하단 정책 판단은 보류한다. 별도 촬영 세션의 미사용 실물·유사 미등록품과 통과 시작·종료 주석이 다음 입력이다. 통과 단위 계산과 촬영 편의성 항목을 문서에 정의했다.
 
 [방향 비교·촬영 목록](docs/last2_physical_validation_2026-12-01.md) · [성능 및 임계값](experiments/last2-physical-validation-2026-12-01/metrics.csv) · [검증 집계](experiments/last2-physical-validation-2026-12-01/summary.json). `scripts/last2_directional_study.py prepare` → `analyze`로 실행했다. 봉인 SHA `ddbe5de8b090dfffa81f247b18d78a9c574077aaa9da047ced4e73261c6ba64e`. 24개 파일 SHA, 성능 10행 및 임계값 8개를 검산했다. `scripts/last2_passage_metrics.py`의 누락 통과·프레임 집계와 Validation 전용 보정 경계를 포함한 pytest 101개가 통과했다.
+
+
+## 2026-12-07 — 5개 고정 모델 동일 Proxy 비교
+
+12/01 봉인 Validation 282장과 개발 Proxy 109장에서 Frozen·Head-only·LoRA·Last2·추가 학습 epoch 4를 같은 전처리로 MPS 추론했다. 최대 등록 장수의 뷰를 Query에서 제외해 주(1–3장) Proxy G14/K25/U36, 보조(1–4장) G8/K11/U36, 민감도(1–5장) G3/K3/U36에서 각각 공평하게 비교했다. 임계값 60개는 Validation Unknown 60장의 FPIR 5% 기준으로 봉인했다.
+
+주 Validation은 epoch 4·2장(FNIR 7/44)을 선택했다. 주 Proxy의 2장은 Top-1 25/25, FNIR 2/25, FPIR 3/36이고 같은 Query의 3장은 Top-1 25/25, FNIR 2/25, FPIR 0/36이다. 3장은 독립 평가 후속 후보이며 5장 결과는 소표본이다. 알려진 Train 누출 검증, 성능 120행과 판정 2,830건의 별도 검산을 통과했다. 모델과 봉인 자료는 보존했다.
+
+[보고서](docs/model_family_proxy_comparison_2026-12-07.md) · [성능표](experiments/model-family-proxy-2026-12-07/metrics.csv) · [발표용 요약](experiments/model-family-proxy-2026-12-07/presentation-summary.md)

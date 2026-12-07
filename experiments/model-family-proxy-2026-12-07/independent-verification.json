@@ -1,0 +1,209 @@
+{
+  "schema": "mycarrier-model-family-proxy-independent-verification-v1",
+  "passed": true,
+  "legacy_test_images_or_embeddings_read": false,
+  "scope": "frozen metadata, cached Validation/Proxy embeddings and outputs; no model inference or training",
+  "recomputed_metric_rows": 120,
+  "recomputed_thresholds": 60,
+  "recomputed_proxy_query_outcomes": 2830,
+  "maximum_recompute_abs_error": {
+    "threshold_abs_delta": 1.7763568394002505e-15,
+    "case_score_abs_delta": 1.887379141862766e-15
+  },
+  "threshold_reconstruction": "fourth-highest Validation Unknown score advanced once toward +inf; full float64",
+  "selection": {
+    "model": "last2_epoch4",
+    "photos": 2,
+    "fnir": 0.1590909090909091,
+    "mAP": 0.9659090909090909,
+    "top1": 0.9545454545454546
+  },
+  "protocol_sha256": "9b1d1332804f712f8eaecb43fe678e58ce8c45a51dfafc9e83644a15f103d813",
+  "metric_csv_sha256": "514738e2c8da7686af91b1ab5c7bdefdee83c0af4e299d0b91d0513476020714",
+  "policies_sha256": "6bd64e13e5e660f8f555f262cb79a362e1bb2ba0a09974cfede51342a5ac3316",
+  "cache_sha256": "01f02d61cca1e4900ceffbec163d2dea51d5d7f9c44ccfd7e8ea03ddda486d65",
+  "inventory_sha256": "3ac9269b8dc8739426c2d6e17cbd45737ca3dcc4a108e08e4f51d672365e3799",
+  "sealed_panel_audits": {
+    "main_1to3:validation": {
+      "population": [
+        99,
+        104
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 8
+    },
+    "main_1to3:proxy": {
+      "population": [
+        42,
+        61
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 12
+    },
+    "common_1to4:validation": {
+      "population": [
+        44,
+        71
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 10
+    },
+    "common_1to4:proxy": {
+      "population": [
+        32,
+        47
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 12
+    },
+    "sensitivity_1to5:validation": {
+      "population": [
+        55,
+        60
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 10
+    },
+    "sensitivity_1to5:proxy": {
+      "population": [
+        15,
+        39
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 12
+    }
+  },
+  "inventory_partition_audits": {
+    "original_v2_train:validation": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        1254,
+        282
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 8
+    },
+    "original_v2_train:proxy": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        1254,
+        109
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 8
+    },
+    "continuation_train:validation": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        1472,
+        282
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 8
+    },
+    "continuation_train:proxy": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        1472,
+        109
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 8
+    },
+    "sealed_v2_test_metadata_only:validation": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        289,
+        282
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 10
+    },
+    "sealed_v2_test_metadata_only:proxy": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        289,
+        109
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 10
+    },
+    "validation:proxy": {
+      "sealed_row_intersections": {
+        "source_label": 0,
+        "raw_sha256": 0,
+        "pixel_sha256": 0,
+        "view_group": 0,
+        "leakage_group": 0
+      },
+      "population": [
+        282,
+        109
+      ],
+      "raw_sha256_overlap": 0,
+      "common_inventory_pixel_sha256_overlap": 0,
+      "phash_hamming_le_6_cross_pairs": 0,
+      "min_cross_phash_hamming": 12
+    }
+  }
+}

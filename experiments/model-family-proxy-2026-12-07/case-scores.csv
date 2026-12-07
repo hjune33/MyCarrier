@@ -1,0 +1,9 @@
+case,panel,model,photos,score,threshold,outcome
+E01,main_1to3,frozen,2,0.8223982787553314,0.808043521382577,wrong_id_accepted
+E01,main_1to3,last2_epoch4,2,0.7410989636831531,0.6643371065841309,correct_accept
+E02,main_1to3,last2_epoch4,2,0.6242627272182505,0.6643371065841309,correct_rank_rejected
+E02,main_1to3,last2_epoch4,3,0.7070153707476516,0.7064936447710813,correct_accept
+E03,main_1to3,last2_epoch4,2,0.4924093413543372,0.6643371065841309,correct_rank_rejected
+E03,main_1to3,last2_epoch4,3,0.5949527217599577,0.7064936447710813,correct_rank_rejected
+E04,main_1to3,last2_epoch4,2,0.7085811803444957,0.6643371065841309,unknown_accepted
+E04,main_1to3,last2_epoch4,3,0.6453169009311794,0.7064936447710813,unknown_rejected

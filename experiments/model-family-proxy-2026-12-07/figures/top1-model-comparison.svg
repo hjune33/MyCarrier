@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960pt" height="540pt" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 960 540 
+L 960 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 233.28 429.3 
+L 873.6 429.3 
+L 873.6 122.58 
+L 233.28 122.58 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 233.28 429.3 
+L 233.28 122.58 
+" clip-path="url(#p3a77a6b55c)" style="fill: none; stroke: #dce5ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Malgun Gothic'; text-anchor: middle; fill: #44586f" x="233.28" y="445.651406" transform="rotate(-0 233.28 445.651406)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 373.701053 429.3 
+L 373.701053 122.58 
+" clip-path="url(#p3a77a6b55c)" style="fill: none; stroke: #dce5ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Malgun Gothic'; text-anchor: middle; fill: #44586f" x="373.701053" y="445.651406" transform="rotate(-0 373.701053 445.651406)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 514.122105 429.3 
+L 514.122105 122.58 
+" clip-path="url(#p3a77a6b55c)" style="fill: none; stroke: #dce5ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Malgun Gothic'; text-anchor: middle; fill: #44586f" x="514.122105" y="445.651406" transform="rotate(-0 514.122105 445.651406)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 654.543158 429.3 
+L 654.543158 122.58 
+" clip-path="url(#p3a77a6b55c)" style="fill: none; stroke: #dce5ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Malgun Gothic'; text-anchor: middle; fill: #44586f" x="654.543158" y="445.651406" transform="rotate(-0 654.543158 445.651406)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 794.964211 429.3 
+L 794.964211 122.58 
+" clip-path="url(#p3a77a6b55c)" style="fill: none; stroke: #dce5ee; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Malgun Gothic'; text-anchor: middle; fill: #44586f" x="794.964211" y="445.651406" transform="rotate(-0 794.964211 445.651406)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_6">
+      <text style="font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: end; fill: #122640" x="225.28" y="158.419129" transform="rotate(-0 225.28 158.419129)">Frozen DINOv2</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_7">
+      <text style="font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: end; fill: #122640" x="225.28" y="219.83683" transform="rotate(-0 225.28 219.83683)">Head-only</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: end; fill: #122640" x="225.28" y="281.254531" transform="rotate(-0 225.28 281.254531)">LoRA</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: end; fill: #122640" x="225.28" y="342.672232" transform="rotate(-0 225.28 342.672232)">Last2 (11/18)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: end; fill: #122640" x="225.28" y="404.089934" transform="rotate(-0 225.28 404.089934)">Last2 Epoch 4 (12/01)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 233.28 136.521818 
+L 480.421053 136.521818 
+L 480.421053 169.687377 
+L 233.28 169.687377 
+z
+" clip-path="url(#p3a77a6b55c)" style="fill: #566679"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 233.28 197.939519 
+L 727.562105 197.939519 
+L 727.562105 231.105078 
+L 233.28 231.105078 
+z
+" clip-path="url(#p3a77a6b55c)" style="fill: #1772ae"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 233.28 259.357221 
+L 750.029474 259.357221 
+L 750.029474 292.522779 
+L 233.28 292.522779 
+z
+" clip-path="url(#p3a77a6b55c)" style="fill: #a55317"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 233.28 320.774922 
+L 727.562105 320.774922 
+L 727.562105 353.940481 
+L 233.28 353.940481 
+z
+" clip-path="url(#p3a77a6b55c)" style="fill: #7746a6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 233.28 382.192623 
+L 794.964211 382.192623 
+L 794.964211 415.358182 
+L 233.28 415.358182 
+z
+" clip-path="url(#p3a77a6b55c)" style="fill: #007e76"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="491.654737" y="156.764285" transform="rotate(-0 491.654737 156.764285)">44.00%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="738.795789" y="218.181986" transform="rotate(-0 738.795789 218.181986)">88.00%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="761.263158" y="279.599688" transform="rotate(-0 761.263158 279.599688)">92.00%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="738.795789" y="341.017389" transform="rotate(-0 738.795789 341.017389)">88.00%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="806.197895" y="402.43509" transform="rotate(-0 806.197895 402.43509)">100.00%</text>
+   </g>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 27px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #122640" x="67.2" y="54.295313" transform="rotate(-0 67.2 54.295313)">2장 등록의 모델별 Top-1 Accuracy</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 13px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #44586f" x="67.2" y="84.542187" transform="rotate(-0 67.2 84.542187)">12/01 신규 Proxy  ·  Gallery 14 ID  /  Known 25장  /  Unknown 36장</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 12px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #44586f" x="67.2" y="481.14" transform="rotate(-0 67.2 481.14)">동일한 Known Query 25장에서 정답 ID를 1위로 검색한 비율</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 12px; font-family: 'Malgun Gothic'; text-anchor: start; fill: #44586f" x="67.2" y="503.82" transform="rotate(-0 67.2 503.82)">주 비교 공통 집합  ·  Mean Pooling  ·  등록 사진·Query 선택은 모델 공통</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3a77a6b55c">
+   <rect x="233.28" y="122.58" width="640.32" height="306.72"/>
+  </clipPath>
+ </defs>
+</svg>

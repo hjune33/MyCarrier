@@ -1,0 +1,79 @@
+{
+  "schema": "model-family-proxy-figures-v1",
+  "input": {
+    "file": "metrics.csv",
+    "sha256": "514738e2c8da7686af91b1ab5c7bdefdee83c0af4e299d0b91d0513476020714"
+  },
+  "split": "proxy",
+  "model_order": [
+    "frozen",
+    "head_only",
+    "lora",
+    "last2",
+    "last2_epoch4"
+  ],
+  "cohorts": {
+    "main_1to3": {
+      "gallery_ids": 14,
+      "known_queries": 25,
+      "unknown_queries": 36
+    },
+    "common_1to4": {
+      "gallery_ids": 8,
+      "known_queries": 11,
+      "unknown_queries": 36
+    },
+    "sensitivity_1to5": {
+      "gallery_ids": 3,
+      "known_queries": 3,
+      "unknown_queries": 36
+    }
+  },
+  "top1_bar": {
+    "panel": "main_1to3",
+    "photos": 2
+  },
+  "font": "Malgun Gothic",
+  "plots": [
+    {
+      "file": "top1-model-comparison.png",
+      "sha256": "e88b71a5150bdee7fe1c310a5f605ccaa6cc7be7f9d29c3f593236a4a1f58dbe",
+      "bytes": 130286
+    },
+    {
+      "file": "top1-model-comparison.svg",
+      "sha256": "ae61b1682e632dc656ae5a1bb61df2a461fcd282c0f441606a6e5c5034be9fca",
+      "bytes": 8258
+    },
+    {
+      "file": "registration-main-1to3.png",
+      "sha256": "f4d3d415620862c4e796daa0c6588a9b03b3f5a631f0bfb05486899b0e62433c",
+      "bytes": 225861
+    },
+    {
+      "file": "registration-main-1to3.svg",
+      "sha256": "aafdc40a1cdca39595d7a270869efb8afcc99f17105a748710b2f4ebe2caa9a6",
+      "bytes": 35905
+    },
+    {
+      "file": "registration-common-1to4.png",
+      "sha256": "dffe41f110bc6ea34402f31f3e55212758f629e17b65515f1f1218ed64ad4b25",
+      "bytes": 236533
+    },
+    {
+      "file": "registration-common-1to4.svg",
+      "sha256": "edd80b36efcb08a36c45e7094318909f97f0624ee6852faceacd1315c927baa8",
+      "bytes": 40430
+    },
+    {
+      "file": "registration-sensitivity-1to5.png",
+      "sha256": "3bf8f867454b0c938dcde11fc8e330f23af314414695321d7e3a4c25656077a0",
+      "bytes": 251281
+    },
+    {
+      "file": "registration-sensitivity-1to5.svg",
+      "sha256": "8feaa53b872a7126bd7041a853cd4fd1cdb9f29e13b8ef65ecf08ac8ce9e375c",
+      "bytes": 44984
+    }
+  ]
+}
