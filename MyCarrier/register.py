@@ -119,7 +119,7 @@ def _summarize(rejected):
     return problems, advice
 
 
-def register_carrier(flight_no, images, embed_fn=None):
+def register_carrier(flight_no, images, embed_fn=None, account_id=None):
     if embed_fn is None:
         from embedder import embed as embed_fn
 
@@ -151,7 +151,7 @@ def register_carrier(flight_no, images, embed_fn=None):
     thumb = make_thumbnail(good_imgs[0])             # 대표 이미지
     color_name, color_hex = dominant_color(good_imgs[0])  # 대표 색상
     user_id = db.save_user(flight_no or None)        # 편명 없으면 None
-    carrier_id = db.save_carrier(user_id, mean_vec, thumb, color_name, color_hex)
+    carrier_id = db.save_carrier(user_id, mean_vec, thumb, color_name, color_hex, account_id=account_id)
 
     # 일부 프레임이 흔들림 등으로 제외됐으면 알려주기 (등록은 성공)
     note = None

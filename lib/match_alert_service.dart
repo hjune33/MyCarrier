@@ -9,6 +9,8 @@
 //  · 앱을 켜기 전에 쌓여 있던 알림은 울리지 않음 (켠 뒤 새로 생긴 것만).
 //  · 앱이 화면에 있거나 백그라운드에 있을 때 동작. 앱을 완전히 종료하면 오지 않음.
 //    → 완전 종료 상태에서도 받으려면 나중에 Firebase(FCM) 로 바꿔야 함.
+//  · 로그인하면 내 계정 캐리어 알림만 울림 (서버 알림 목록은 전체 공용이라 앱에서 거름).
+//    로그아웃하면 확인을 멈추고, 다시 로그인하면 그 계정 기준으로 새로 시작.
 //  · 웹에서는 아무것도 하지 않음.
 // ============================================================
 import 'dart:async';
@@ -69,12 +71,29 @@ class MatchAlertService {
     _timer = Timer.periodic(pollInterval, (_) => _poll());
   }
 
+  /// 로그아웃 시 호출: 확인을 멈추고 기록을 비움 (다음 로그인 때 새 기준선)
+  static void stop() {
+    _timer?.cancel();
+    _timer = null;
+    _seenIds = null;
+    _alertedCarriers.clear();
+  }
+
   static Future<void> _poll() async {
     if (_busy) return;
     _busy = true;
     try {
       final list = await ApiService.getNotifications()
           .timeout(const Duration(seconds: 8));
+      // 로그인했으면 내 캐리어 id 만 (GET /carriers?account_id=...)
+      Set<int>? mine;
+      if (ApiService.accountId != null) {
+        final carriers = await ApiService.getCarriers()
+            .timeout(const Duration(seconds: 8));
+        mine = {
+          for (final c in carriers) ((c as Map)['carrier_id'] as num).toInt()
+        };
+      }
       final ids = <int>{};
       final carriersInList = <int>{};
       final fresh = <Map<String, dynamic>>[];
@@ -92,6 +111,7 @@ class MatchAlertService {
       // 오래된 것부터 (서버는 최신순)
       for (final n in fresh.reversed) {
         final carrierId = (n['carrier_id'] as num).toInt();
+        if (mine != null && !mine.contains(carrierId)) continue; // 남의 캐리어
         if (!_alertedCarriers.add(carrierId)) continue;
         final sim = (n['similarity'] as num?)?.toDouble();
         await _plugin.show(
