@@ -7,7 +7,18 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>Naecarrier</string>
+	<string>내캐리어</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>캐리어 등록과 매칭을 위해 사진/영상을 선택합니다.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>캐리어를 촬영해 등록하기 위해 카메라를 사용합니다.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>캐리어 영상 촬영 시 사용됩니다.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
