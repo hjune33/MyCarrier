@@ -59,7 +59,7 @@ def parse_args(argv=None):
     p.add_argument("--conf", type=float, default=0.15, help="YOLO 탐지 신뢰도")
     p.add_argument("--search-conf", type=float, default=0.3, help="이 신뢰도 이상 박스만 서버 검색")
     p.add_argument("--imgsz", type=int, default=640)
-    p.add_argument("--judge-interval", type=float, default=0.5,
+    p.add_argument("--judge-interval", type=float, default=0.2,
                    help="같은 트랙을 다시 판정하는 간격(초). 프레임 수가 아니라 시간 기준")
     p.add_argument("--min-votes", type=int, default=2)
     p.add_argument("--min-hit-ratio", type=float, default=0.5)
@@ -445,6 +445,7 @@ def main(argv=None):
                               cv2.VideoWriter_fourcc(*"mp4v"), fps, (W, H)) if a.save else None)
 
     tracks, alerts, errors = {}, [], {}
+    screen_snap = []   # 알림 난 트랙: 다음 화면을 박스·라벨 그대로 저장 (alerts/screen_*.jpg)
     t_yolo, t_search = [], []
     n_search, n_skipped = 0, 0
     idx, start_wall = -1, time.perf_counter()
@@ -548,6 +549,7 @@ def main(argv=None):
                                                f"유사도 {(tr.best_similarity or 0) * 100:.1f}%")
                     alerts.append(payload)
                     alert_by_tid[tid] = payload
+                    screen_snap.append((tid, now_t))
                     judge.submit_notify(tid, a.target, tr.best_similarity or 0)
                 else:
                     print(f"   (트랙 {tid}도 MATCH지만 쿨다운 중이라 알림 생략: ID 전환 추정)")
@@ -630,6 +632,9 @@ def main(argv=None):
                 if target_gone:
                     cv2.putText(frame, f"TARGET #{a.target} DELETED ON SERVER", (15, 40),
                                 cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 0, 255), 3)
+                while screen_snap:
+                    s_tid, s_t = screen_snap.pop()
+                    cv2.imwrite(os.path.join(a.out, "alerts", f"screen_track{s_tid}_{s_t:.1f}s.jpg"), frame)
                 if writer:
                     writer.write(frame)
                 if a.show:
