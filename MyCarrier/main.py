@@ -88,9 +88,28 @@ def health():
 
 
 # ---------- ① 등록 ----------
+@app.post("/signup")
+def signup(username: str = Form(...), password: str = Form(...)):
+    """회원가입 → account_id 발급"""
+    aid = db.create_account(username.strip(), password)
+    if aid is None:
+        return {"success": False, "message": "이미 있는 아이디예요."}
+    return {"success": True, "account_id": aid, "username": username.strip()}
+
+
+@app.post("/login")
+def login(username: str = Form(...), password: str = Form(...)):
+    """로그인 → account_id 반환"""
+    aid = db.verify_account(username.strip(), password)
+    if aid is None:
+        return {"success": False, "message": "아이디 또는 비밀번호가 올바르지 않아요."}
+    return {"success": True, "account_id": aid, "username": username.strip()}
+
+
 @app.post("/register")
 async def register(
     flight_no: str = Form(""),          # 편명 선택 (없어도 등록 가능)
+    account_id: str = Form(""),         # 로그인 유저 (없으면 공용)
     files: List[UploadFile] = File(...),
 ):
     """캐리어 사진들 업로드 → 품질 선별 → 벡터 → DB 저장"""
@@ -104,7 +123,7 @@ async def register(
     if not images:
         return {"success": False, "message": "유효한 이미지가 없습니다."}
 
-    return register_carrier(flight_no, images)
+    return register_carrier(flight_no, images, account_id=(int(account_id) if account_id else None))
 
 
 # ---------- ①-2 등록 (영상) ----------
@@ -133,9 +152,9 @@ async def register_video(
 
 # ---------- ② 갤러리 ----------
 @app.get("/carriers")
-def carriers():
-    """등록된 캐리어 전체 (매칭용). 정주③가 이걸로 매칭."""
-    return db.get_carriers()
+def carriers(account_id: int | None = None):
+    """등록된 캐리어 (account_id 주면 그 유저 것만)."""
+    return db.get_carriers(account_id)
 
 
 @app.delete("/carriers/{carrier_id}")
@@ -155,6 +174,7 @@ def delete_all_carriers():
 # ---------- ②-2 매칭 (핵심: 벨트 사진 → 내 캐리어 판정) ----------
 @app.post("/match")
 async def match(file: UploadFile = File(...),
+                account_id: str = Form(""),
                 save_notification: bool = Form(True)):
     """
     벨트(컨베이어)에서 찍은 사진 1장 업로드
@@ -171,7 +191,7 @@ async def match(file: UploadFile = File(...),
         return {"success": False, "message": "이미지를 읽지 못했습니다."}
 
     query = np.asarray(embed(img), dtype=np.float32)   # L2 정규화된 벡터
-    carriers = db.get_carriers()
+    carriers = db.get_carriers(int(account_id) if account_id else None)
     if not carriers:
         return {"success": False, "message": "등록된 캐리어가 없습니다. 먼저 등록하세요."}
 

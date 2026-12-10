@@ -16,6 +16,7 @@
 import 'dart:html' as html;
 import 'dart:ui_web' as ui_web;
 import 'package:flutter/material.dart';
+import 'api_service.dart';
 
 class CameraWebEmbed extends StatefulWidget {
   /// 카메라 페이지 주소 (같은 서버면 상대경로 그대로)
@@ -37,8 +38,12 @@ class _CameraWebEmbedState extends State<CameraWebEmbed> {
     super.initState();
     _viewType = 'carrier-cam-${_seq++}';
 
+    var _src = widget.src;
+    if (ApiService.accountId != null) {
+      _src += (_src.contains('?') ? '&' : '?') + 'account_id=' + ApiService.accountId.toString();
+    }
     _iframe = html.IFrameElement()
-      ..src = widget.src
+      ..src = _src
       ..allow = 'camera;microphone' // ★ iframe 안에서 카메라 허용
       ..style.border = 'none'
       ..style.width = '100%'

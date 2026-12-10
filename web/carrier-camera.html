@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>캐리어 촬영 등록</title>
+<!-- AI 물체인식 (캐리어 감지) -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+<style>
+  :root{ --navy:#1E2A44; --blue:#2563EB; --green:#16A34A; }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%;background:#000;color:#fff;
+    font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    overflow:hidden;overscroll-behavior:none}
+  #stage{position:fixed;inset:0}
+  video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+  canvas{display:none}
+
+  #mask{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    border-radius:22px;box-shadow:0 0 0 9999px rgba(0,0,0,.6);
+    border:3px solid #fff;transition:border-color .2s}
+  #mask.detected{border-color:#facc15}        /* 캐리어 인식됨 = 노랑 */
+  #mask.arming{border-color:var(--green)}      /* 멈춰서 촬영 임박 = 초록 */
+  .bracket{position:absolute;width:26px;height:26px;border:4px solid var(--blue);transition:border-color .2s}
+  #mask.detected .bracket{border-color:#facc15}
+  #mask.arming .bracket{border-color:var(--green)}
+  .bracket.tl{left:-2px;top:-2px;border-right:0;border-bottom:0;border-radius:18px 0 0 0}
+  .bracket.tr{right:-2px;top:-2px;border-left:0;border-bottom:0;border-radius:0 18px 0 0}
+  .bracket.bl{left:-2px;bottom:-2px;border-right:0;border-top:0;border-radius:0 0 0 18px}
+  .bracket.br{right:-2px;bottom:-2px;border-left:0;border-top:0;border-radius:0 0 18px 0}
+  #boxlabel{position:absolute;left:0;right:0;top:12px;text-align:center;
+    font-size:13px;font-weight:600;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+
+  #top{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 14px);
+    padding:0 16px;text-align:center;z-index:5}
+  #steps{display:flex;justify-content:center;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+  .chip{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:999px;
+    background:rgba(255,255,255,.18);font-size:12.5px;font-weight:600}
+  .chip.cur{background:var(--blue)} .chip.done{background:var(--green)}
+  .chip .n{font-size:11px;font-weight:700}
+  #title{font-size:18px;font-weight:800;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+  #sub{font-size:13px;color:rgba(255,255,255,.9);margin-top:4px;min-height:1.2em;
+    text-shadow:0 1px 3px rgba(0,0,0,.6)}
+
+  #ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:82px;height:82px;display:none;z-index:5}
+  #ring.show{display:block}
+  #ring svg{transform:rotate(-90deg)}
+  #ring .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font-size:14px;font-weight:700;color:#fff}
+
+  #bottom{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);
+    padding:0 16px;z-index:5}
+  #thumbs{display:flex;justify-content:center;gap:12px;margin-bottom:16px}
+  .thumb{width:62px;height:62px;border-radius:12px;border:2px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;
+    font-size:12px;color:rgba(255,255,255,.6);overflow:hidden;position:relative}
+  .thumb.cur{border-color:var(--blue)}
+  .thumb img{width:100%;height:100%;object-fit:cover}
+  .thumb .re{position:absolute;top:3px;right:3px;background:rgba(0,0,0,.55);border-radius:50%;
+    width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:12px}
+  #shutter{display:block;margin:0 auto;background:rgba(255,255,255,.9);color:var(--navy);border:0;
+    font-size:13px;font-weight:800;padding:10px 20px;border-radius:999px;cursor:pointer}
+  #err{text-align:center;color:#ff8a80;font-size:13px;margin-top:10px;min-height:1em}
+
+  #close{position:absolute;left:8px;top:calc(env(safe-area-inset-top,0px) + 8px);z-index:6;
+    background:rgba(0,0,0,.35);border:0;color:#fff;width:40px;height:40px;border-radius:50%;
+    font-size:20px;cursor:pointer}
+
+  .overlay{position:fixed;inset:0;background:rgba(15,18,33,.96);z-index:10;
+    display:none;align-items:center;justify-content:center;text-align:center;padding:28px}
+  .overlay.show{display:flex}
+  .overlay .inner{max-width:320px}
+  .spin{width:48px;height:48px;border:5px solid rgba(255,255,255,.25);border-top-color:#fff;
+    border-radius:50%;animation:sp 1s linear infinite;margin:0 auto 16px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .big{font-size:22px;font-weight:800;margin-bottom:8px}
+  .muted{color:rgba(255,255,255,.72);font-size:14px;line-height:1.6}
+  .okmark{font-size:60px;color:var(--green);margin-bottom:10px}
+  .btn{margin-top:24px;background:var(--blue);color:#fff;border:0;font-size:16px;
+    padding:13px 38px;border-radius:12px;cursor:pointer}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.4)}
+</style>
+</head>
+<body>
+
+<div id="stage">
+  <video id="video" playsinline autoplay muted></video>
+  <canvas id="canvas"></canvas>
+
+  <div id="mask">
+    <span class="bracket tl"></span><span class="bracket tr"></span>
+    <span class="bracket bl"></span><span class="bracket br"></span>
+    <div id="boxlabel">이 안에 캐리어를 넣어주세요</div>
+  </div>
+
+  <div id="ring">
+    <svg width="82" height="82"><circle cx="41" cy="41" r="34" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="5"/>
+      <circle id="ringfg" cx="41" cy="41" r="34" fill="none" stroke="#fff" stroke-width="5"
+        stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6"/></svg>
+    <div class="num" id="ringnum"></div>
+  </div>
+
+  <div id="top">
+    <div id="steps"></div>
+    <div id="title">정면을 박스 안에 맞춰주세요</div>
+    <div id="sub">카메라 준비 중...</div>
+  </div>
+
+  <button id="close" aria-label="닫기">×</button>
+
+  <div id="bottom">
+    <div id="thumbs"></div>
+    <button id="shutter">수동 촬영</button>
+    <div id="err"></div>
+  </div>
+</div>
+
+<div class="overlay" id="loading"><div class="inner">
+  <div class="spin"></div><div class="big">등록 중...</div>
+  <div class="muted">3장을 서버로 보내고 있어요</div>
+</div></div>
+
+<div class="overlay" id="success"><div class="inner">
+  <div class="okmark">✓</div><div class="big">등록 완료!</div>
+  <div class="muted" id="successmsg"></div>
+  <button class="btn" onclick="location.reload()">새로 등록</button>
+</div></div>
+
+<div class="overlay" id="fatal"><div class="inner">
+  <div class="big">카메라를 열 수 없어요</div>
+  <div class="muted" id="fatalmsg"></div>
+  <button class="btn ghost" onclick="location.reload()">다시 시도</button>
+</div></div>
+
+<script>
+(function(){
+  "use strict";
+  // ---- 설정 ----
+  var API = new URLSearchParams(location.search).get('api') || location.origin;
+  var BOX_W = 0.74, BOX_H = 0.60;      // 박스/크롭 비율
+  var HOLD_MS = 1400;                   // 인식+멈춤을 이만큼 유지하면 촬영
+  var MOTION_THRESH = 9;                // 프레임 차이가 이보다 크면 "움직이는 중"
+  var DETAIL_MIN = 7;                   // (모델 로딩 전 대체) 박스가 밋밋하면 비어있음
+  var COOLDOWN_MS = 900;                // 한 장 찍은 뒤 재감지 대기
+  var DET_SCORE = 0.45;                 // 캐리어 인식 신뢰도 하한
+  var DET_EVERY = 180;                  // 감지 주기(ms)
+  var TARGET = ['suitcase','backpack','handbag']; // 캐리어 계열 클래스
+  var STEPS = ['정면','측면','후면'];
+
+  var video=document.getElementById('video'), canvas=document.getElementById('canvas');
+  var mask=document.getElementById('mask'), ring=document.getElementById('ring');
+  var ringfg=document.getElementById('ringfg'), ringnum=document.getElementById('ringnum');
+  var titleEl=document.getElementById('title'), subEl=document.getElementById('sub');
+  var stepsEl=document.getElementById('steps'), thumbsEl=document.getElementById('thumbs');
+  var errEl=document.getElementById('err');
+  var RING_LEN=213.6;
+
+  var step=0, shots=[null,null,null], urls=[null,null,null];
+  var capturing=false, uploading=false, raf=null, lastT=0;
+
+  // 움직임 감지용 작은 샘플
+  var sample=document.createElement('canvas'); sample.width=48; sample.height=48;
+  var sctx=sample.getContext('2d',{willReadFrequently:true});
+  var prevGray=null, held=0, cooldown=0;
+
+  // AI 물체인식 상태
+  var model=null, modelLoading=true, modelFailed=false;
+  var objectDetected=false, detecting=false, lastDetect=0;
+
+  function layoutBox(){
+    mask.style.width=(window.innerWidth*BOX_W)+'px';
+    mask.style.height=(window.innerHeight*BOX_H)+'px';
+  }
+  window.addEventListener('resize', layoutBox);
+
+  function renderSteps(){
+    stepsEl.innerHTML='';
+    for (var i=0;i<3;i++){
+      var c=document.createElement('span');
+      c.className='chip'+(shots[i]?' done':(i===step?' cur':''));
+      c.innerHTML=(shots[i]?'<span class="n">✓</span>':'<span class="n">'+(i+1)+'</span>')+STEPS[i];
+      stepsEl.appendChild(c);
+    }
+    titleEl.textContent=STEPS[step]+'을(를) 박스 안에 맞춰주세요';
+  }
+  function renderThumbs(){
+    thumbsEl.innerHTML='';
+    for (var i=0;i<3;i++){
+      var t=document.createElement('div');
+      t.className='thumb'+(i===step?' cur':'');
+      if (urls[i]) t.innerHTML='<img src="'+urls[i]+'"><div class="re">↻</div>';
+      else t.textContent=STEPS[i];
+      (function(idx){ t.onclick=function(){ if(shots[idx]) retake(idx); }; })(i);
+      thumbsEl.appendChild(t);
+    }
+  }
+
+  // ---- AI 모델 로딩 ----
+  function loadModel(){
+    if (!window.cocoSsd){ modelLoading=false; modelFailed=true; return; }
+    cocoSsd.load({ base:'lite_mobilenet_v2' }).then(function(m){
+      model=m; modelLoading=false;
+    }).catch(function(){ modelLoading=false; modelFailed=true; });
+  }
+
+  function startCamera(){
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia)
+      return fail('이 브라우저는 카메라를 지원하지 않아요.');
+    navigator.mediaDevices.getUserMedia({
+      video:{ facingMode:{ ideal:'environment' } }, audio:false
+    }).then(function(stream){
+      video.srcObject=stream;
+      video.onloadedmetadata=function(){
+        video.play(); layoutBox();
+        lastT=0; prevGray=null; held=0; cooldown=0;
+        raf=requestAnimationFrame(loop);
+      };
+    }).catch(function(){
+      fail('카메라 권한이 없거나 HTTPS가 아니에요. (주소가 https인지 확인)');
+    });
+  }
+  function fail(msg){
+    document.getElementById('fatalmsg').textContent=msg;
+    document.getElementById('fatal').classList.add('show');
+  }
+
+  function setStatus(t){ subEl.textContent=t; }
+  function setMask(state){ // 'idle' | 'detected' | 'arming'
+    mask.classList.toggle('detected', state==='detected');
+    mask.classList.toggle('arming', state==='arming');
+  }
+  function setRing(p, active){
+    ring.classList.toggle('show', active);
+    ringfg.setAttribute('stroke-dashoffset', (RING_LEN*(1-p)).toFixed(1));
+    ringnum.textContent = active ? '멈춰요' : '';
+  }
+
+  // ---- AI 감지: 박스 안에 '캐리어'가 있나 ----
+  function runDetect(now){
+    if (!model || detecting || capturing || uploading || !video.videoWidth) return;
+    if (now - lastDetect < DET_EVERY) return;
+    lastDetect=now; detecting=true;
+    model.detect(video, 8).then(function(preds){
+      var found=false;
+      for (var i=0;i<preds.length;i++){
+        var p=preds[i];
+        if (TARGET.indexOf(p.class)>=0 && p.score>=DET_SCORE){
+          var cx=(p.bbox[0]+p.bbox[2]/2)/video.videoWidth;
+          var cy=(p.bbox[1]+p.bbox[3]/2)/video.videoHeight;
+          // 캐리어 중심이 박스 영역 안(살짝 여유)에 있으면 인정
+          if (Math.abs(cx-0.5) < BOX_W/2+0.08 && Math.abs(cy-0.5) < BOX_H/2+0.08){ found=true; break; }
+        }
+      }
+      objectDetected=found; detecting=false;
+    }).catch(function(){ detecting=false; });
+  }
+
+  // ---- 메인 루프 ----
+  function loop(now){
+    if (lastT===0) lastT=now;
+    var dt=now-lastT; lastT=now;
+
+    if (!capturing && !uploading && video.videoWidth){
+      // 1) 움직임 측정 (멈춤 판정용)
+      var vw=video.videoWidth, vh=video.videoHeight;
+      var cw=vw*BOX_W, ch=vh*BOX_H, sx=(vw-cw)/2, sy=(vh-ch)/2;
+      sctx.drawImage(video, sx,sy,cw,ch, 0,0,48,48);
+      var d=sctx.getImageData(0,0,48,48).data, n=48*48;
+      var gray=new Float32Array(n), sum=0;
+      for (var i=0,j=0;i<d.length;i+=4,j++){ var g=d[i]*0.299+d[i+1]*0.587+d[i+2]*0.114; gray[j]=g; sum+=g; }
+      var mean=sum/n, vsum=0, diff=0;
+      for (var k=0;k<n;k++){ var e=gray[k]-mean; vsum+=e*e; if(prevGray) diff+=Math.abs(gray[k]-prevGray[k]); }
+      var stdev=Math.sqrt(vsum/n);
+      var motion = prevGray ? diff/n : 999;
+      prevGray=gray;
+
+      // 2) AI 인식 (주기적으로)
+      runDetect(now);
+
+      // 3) 판정
+      var hasObject = model ? objectDetected : (stdev > DETAIL_MIN); // 모델 없으면 임시 휴리스틱
+      var still = motion < MOTION_THRESH;
+
+      if (cooldown>0){ cooldown-=dt; held=0; setRing(0,false); setMask('idle'); setStatus('잠시만요...'); }
+      else if (modelLoading && !model){ held=0; setRing(0,false); setMask('idle'); setStatus('AI 인식 준비 중... (곧 더 정확해져요)'); }
+      else if (!hasObject){ held=0; setRing(0,false); setMask('idle');
+        setStatus(modelFailed ? '캐리어를 박스 안에 비춰주세요' : '캐리어를 박스 안에 비춰주세요'); }
+      else if (!still){ held=0; setRing(0,false); setMask('detected'); setStatus('캐리어 인식됨 — 그대로 멈춰주세요'); }
+      else {
+        held+=dt; var pr=Math.min(held/HOLD_MS,1); setRing(pr,true); setMask('arming');
+        setStatus('좋아요! 촬영 중이에요');
+        if (held>=HOLD_MS) capture();
+      }
+    }
+    raf=requestAnimationFrame(loop);
+  }
+
+  // ---- 촬영 (박스 영역만 crop) ----
+  function capture(){
+    if (capturing || uploading || !video.videoWidth) return;
+    capturing=true; held=0; setRing(0,false); setMask('idle'); setStatus('촬영!');
+    var vw=video.videoWidth, vh=video.videoHeight;
+    var cw=Math.round(vw*BOX_W), ch=Math.round(vh*BOX_H);
+    var sx=Math.round((vw-cw)/2), sy=Math.round((vh-ch)/2);
+    canvas.width=cw; canvas.height=ch;
+    canvas.getContext('2d').drawImage(video, sx,sy,cw,ch, 0,0,cw,ch);
+    canvas.toBlob(function(blob){
+      shots[step]=blob;
+      if (urls[step]) URL.revokeObjectURL(urls[step]);
+      urls[step]=URL.createObjectURL(blob);
+      prevGray=null; cooldown=COOLDOWN_MS; objectDetected=false; capturing=false;
+      if (step<2){ step++; renderSteps(); renderThumbs(); }
+      else { renderSteps(); renderThumbs(); upload(); }
+    }, 'image/jpeg', 0.9);
+  }
+
+  function retake(i){
+    step=i;
+    if (urls[i]) { URL.revokeObjectURL(urls[i]); urls[i]=null; }
+    shots[i]=null; errEl.textContent='';
+    uploading=false; prevGray=null; held=0; cooldown=COOLDOWN_MS; objectDetected=false;
+    renderSteps(); renderThumbs();
+  }
+
+  // ---- 업로드: 3장 → /register ----
+  function upload(){
+    for (var i=0;i<3;i++){ if(!shots[i]){ step=i; renderSteps(); renderThumbs(); return; } }
+    uploading=true;
+    document.getElementById('loading').classList.add('show');
+    var fd=new FormData(); fd.append('flight_no','');
+    var _aid=new URLSearchParams(location.search).get('account_id'); if(_aid) fd.append('account_id', _aid);
+    var names=['front.jpg','side.jpg','back.jpg'];
+    for (var j=0;j<3;j++) fd.append('files', shots[j], names[j]);
+    fetch(API+'/register', { method:'POST', body:fd })
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        document.getElementById('loading').classList.remove('show');
+        if (data && data.success===true){
+          document.getElementById('successmsg').textContent=
+            '캐리어 ID #'+data.carrier_id+' · 사용 '+(data.used_frames||3)+'장';
+          document.getElementById('success').classList.add('show');
+          notifyParent({ type:'carrier-registered', carrier_id:data.carrier_id });
+        } else {
+          errEl.textContent=(data && data.message)?data.message:'등록 실패 — 썸네일을 눌러 다시 찍어주세요';
+        }
+      })
+      .catch(function(){
+        document.getElementById('loading').classList.remove('show');
+        errEl.textContent='서버 연결 실패 — 백엔드가 켜져 있는지 확인하세요.';
+      });
+  }
+
+  function inIframe(){ try { return window.self!==window.top; } catch(e){ return true; } }
+  function notifyParent(msg){ if (inIframe()){ try{ window.parent.postMessage(msg,'*'); }catch(e){} } }
+
+  document.getElementById('shutter').onclick=function(){ if(!capturing && !uploading) capture(); };
+  document.getElementById('close').onclick=function(){
+    if (inIframe()) notifyParent({ type:'carrier-camera-close' });
+    else if (history.length>1) history.back();
+    else location.href=API+'/';
+  };
+
+  layoutBox(); renderSteps(); renderThumbs(); loadModel(); startCamera();
+})();
+</script>
+</body>
+</html>

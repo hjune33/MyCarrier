@@ -5,6 +5,8 @@ db.py — SQLite 데이터베이스 (users, carriers)
 """
 import sqlite3
 import json
+import hashlib
+import os
 from datetime import datetime
 
 DB_PATH = "carriers.db"
@@ -45,11 +47,21 @@ def init_db():
             created_at TEXT
         )
     """)
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS accounts (
+            account_id    INTEGER PRIMARY KEY AUTOINCREMENT,
+            username      TEXT UNIQUE,
+            password_hash TEXT,
+            created_at    TEXT
+        )
+    """)
     # 기존 DB 마이그레이션: 없는 컬럼 자동 추가 (데이터 유지)
     cols = [r[1] for r in cur.execute("PRAGMA table_info(carriers)").fetchall()]
     for col in ["thumbnail", "color_name", "color_hex"]:
         if col not in cols:
             cur.execute(f"ALTER TABLE carriers ADD COLUMN {col} TEXT")
+    if "account_id" not in cols:
+        cur.execute("ALTER TABLE carriers ADD COLUMN account_id INTEGER")
     conn.commit()
     conn.close()
 
@@ -65,14 +77,14 @@ def save_user(flight_no):
     return uid
 
 
-def save_carrier(user_id, embedding, thumbnail=None, color_name=None, color_hex=None):
+def save_carrier(user_id, embedding, thumbnail=None, color_name=None, color_hex=None, account_id=None):
     emb_list = list(map(float, embedding))
     conn = get_conn()
     cur = conn.cursor()
     cur.execute(
-        "INSERT INTO carriers (user_id, embedding, thumbnail, color_name, color_hex, created_at) "
-        "VALUES (?, ?, ?, ?, ?, ?)",
-        (user_id, json.dumps(emb_list), thumbnail, color_name, color_hex,
+        "INSERT INTO carriers (user_id, embedding, thumbnail, color_name, color_hex, account_id, created_at) "
+        "VALUES (?, ?, ?, ?, ?, ?, ?)",
+        (user_id, json.dumps(emb_list), thumbnail, color_name, color_hex, account_id,
          datetime.now().isoformat()))
     conn.commit()
     cid = cur.lastrowid
@@ -80,13 +92,18 @@ def save_carrier(user_id, embedding, thumbnail=None, color_name=None, color_hex=
     return cid
 
 
-def get_carriers():
-    """등록된 캐리어 목록 (매칭/표시용). 썸네일·색상 포함."""
+def get_carriers(account_id=None):
+    """등록된 캐리어 목록. account_id 주면 그 유저 것만."""
     conn = get_conn()
     cur = conn.cursor()
-    cur.execute(
-        "SELECT carrier_id, user_id, embedding, thumbnail, color_name, color_hex, created_at "
-        "FROM carriers ORDER BY carrier_id DESC")
+    if account_id is None:
+        cur.execute(
+            "SELECT carrier_id, user_id, embedding, thumbnail, color_name, color_hex, created_at "
+            "FROM carriers ORDER BY carrier_id DESC")
+    else:
+        cur.execute(
+            "SELECT carrier_id, user_id, embedding, thumbnail, color_name, color_hex, created_at "
+            "FROM carriers WHERE account_id = ? ORDER BY carrier_id DESC", (account_id,))
     rows = cur.fetchall()
     conn.close()
     return [{
@@ -193,6 +210,40 @@ def get_user_by_carrier(carrier_id):
     row = cur.fetchone()
     conn.close()
     return dict(row) if row else None
+
+
+def _hash_pw(password, salt):
+    return hashlib.pbkdf2_hmac("sha256", password.encode(), bytes.fromhex(salt), 100000).hex()
+
+
+def create_account(username, password):
+    conn = get_conn()
+    cur = conn.cursor()
+    exists = cur.execute("SELECT account_id FROM accounts WHERE username = ?", (username,)).fetchone()
+    if exists:
+        conn.close()
+        return None
+    salt = os.urandom(8).hex()
+    ph = salt + "$" + _hash_pw(password, salt)
+    cur.execute("INSERT INTO accounts (username, password_hash, created_at) VALUES (?, ?, ?)",
+                (username, ph, datetime.now().isoformat()))
+    conn.commit()
+    aid = cur.lastrowid
+    conn.close()
+    return aid
+
+
+def verify_account(username, password):
+    conn = get_conn()
+    cur = conn.cursor()
+    row = cur.execute("SELECT account_id, password_hash FROM accounts WHERE username = ?", (username,)).fetchone()
+    conn.close()
+    if not row:
+        return None
+    salt, h = row["password_hash"].split("$", 1)
+    if _hash_pw(password, salt) == h:
+        return row["account_id"]
+    return None
 
 
 if __name__ == "__main__":
