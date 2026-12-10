@@ -1,17 +1,100 @@
-# naecarrier
+# 내캐리어 (MyCarrier)
 
-A new Flutter project.
+**AI 기반 캐리어 식별 서비스** — 공항 수하물 벨트에서, 사용자가 미리 등록한 캐리어가 실제로 등장한 순간을 AI가 재식별(Re-ID)해 알려줍니다.
 
-## Getting Started
+> 캡스톤디자인(1) · 04분반 · 7조 — 이준우 · 조현준 · 이정주
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📌 소개
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+공항 도착 후 승객은 자신의 짐이 언제 벨트에 나올지 알 수 없어 수취대를 계속 주시해야 합니다. 특히 피로가 쌓인 도착 시점, 심야·환승, 어린이나 고령자 동반, 짐이 많은 상황에서는 벨트에서 눈을 떼기 어렵습니다.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**내캐리어**는 사용자가 캐리어를 한 번 등록해두면, 파인튜닝한 이미지 임베딩 모델로 캐리어의 외형을 비교해 **"내 캐리어가 벨트에 나온 순간"을 자동으로 감지해 알려줍니다.** 바코드·RFID 물류 추적을 대체하는 것이 아니라, 승객이 보는 수취대에서 실물이 확인된 순간을 알려주는 보완적 서비스입니다.
+
+## ✨ 주요 기능
+
+- **실시간 카메라 등록** — 웹캠으로 캐리어를 비추면 객체 인식이 캐리어를 감지하고, 약 1.4초 멈추면 정면·측면·후면 3컷을 자동 촬영합니다.
+- **캐리어 매칭** — 등록한 캐리어와 비교해 "내 캐리어 맞음 / 유사 / 아님"을 유사도 점수와 함께 판정합니다.
+- **실시간 영상 매칭(데모)** — 수취대 유사 영상에서 YOLO로 캐리어를 탐지·추적하고, 임계값을 넘긴 동일 캐리어가 3회 연속 확인되면 알림을 생성합니다.
+- **알림** — 매칭 시 알림을 생성하며, 같은 캐리어의 중복 알림은 억제합니다.
+- **로그인·유저별 분리** — 회원가입·로그인 후 등록·조회·매칭이 모두 본인 계정 기준으로 동작합니다.
+- **항공편 조회** — 편명으로 수취대·도착 정보를 확인합니다.
+
+## 🏗 시스템 아키텍처
+
+```mermaid
+flowchart LR
+    A["클라이언트<br/>Flutter 웹 · Android"] -->|"① 사진·프레임 (HTTPS)"| B["백엔드<br/>FastAPI · AWS EC2"]
+    B -->|"② 임베딩 생성·반환"| C["AI 모델<br/>파인튜닝 DINOv2"]
+    C --> B
+    B <-->|"③ 임베딩 조회·저장"| D[("SQLite DB")]
+    B -->|"④ 판정 결과·알림"| A
+```
+
+앱이 사진·프레임을 HTTPS로 서버에 전송 → 서버가 모델로 128차원 임베딩 생성 → DB의 등록 임베딩과 **코사인 유사도** 비교 → 판정 결과와 알림을 앱으로 반환합니다.
+
+## 🧮 캐리어 매칭 방식
+
+- **임베딩** — 캐리어 사진을 파인튜닝 모델로 128차원 L2 정규화 벡터로 변환. 등록 시 정면·측면·후면 3컷의 평균을 대표 벡터로 저장.
+- **유사도** — 쿼리 벡터와 대표 벡터의 코사인 유사도를 계산.
+- **임계값** — 유사도 **0.7254** 이상이면 "내 캐리어"로 판정(개발 단계 운영점). 그보다 낮은 구간은 "유사하지만 불확실"로 구분.
+
+## 🤖 파인튜닝 모델
+
+DINOv2-base의 768차원 CLS 특징을 128차원으로 투영하고 L2 정규화한 뒤, 지도 대조 손실(SupCon)로 학습했습니다. 마지막 두 Transformer 블록·LayerNorm·헤드를 학습하는 **Last2** 방식을 채택했습니다.
+
+| 모델 | Top-1 | mAP |
+| --- | --- | --- |
+| 동결 DINOv2-base | 41.18% | 56.12% |
+| Head-only | 83.82% | 88.34% |
+| LoRA | 85.29% | 90.04% |
+| 초기 Last2 (3 epoch) | 86.76% | 92.65% |
+| **추가 학습 Last2 (4 epoch)** | **98.53%** | **99.02%** |
+
+> 기본 모델 대비 Top-1 **+57.35%p**, mAP **+42.90%p** 향상 (학습에 사용하지 않은 검색 사진 기준). 파인튜닝 상세는 [파인튜닝 저장소](https://github.com/wnsdn822/MyCarrier)를 참고하세요.
+
+## 🛠 기술 스택
+
+| 구분 | 내용 |
+| --- | --- |
+| 클라이언트 | Flutter (Dart) 웹 앱 + Android 네이티브 앱 |
+| 백엔드 | FastAPI + uvicorn |
+| 서버 | AWS EC2 (t3.micro, Ubuntu), systemd 상시 구동 |
+| 데이터베이스 | SQLite |
+| AI 모델 | 파인튜닝 DINOv2 임베더 (128차원), YOLO 탐지·추적 |
+| 실시간 등록 | TensorFlow.js 객체 인식 (웹) |
+| HTTPS | cloudflared 터널 |
+
+## 🚀 실행 방법
+
+```bash
+# 1) 백엔드 서버
+cd server
+pip install -r requirements.txt
+# 파인튜닝 모델 패키지를 지정 경로에 배치한 뒤
+uvicorn main:app --host 0.0.0.0 --port 8000
+
+# 2) 프런트엔드 (Flutter 웹)
+flutter pub get
+flutter build web
+# build/web 산출물을 서버의 정적 폴더(webapp/)로 복사해 함께 서빙
+
+# 3) HTTPS (브라우저 카메라 권한용)
+cloudflared tunnel --url http://localhost:8000
+```
+
+> 실제 폴더 이름·스크립트는 저장소 구조에 맞게 조정하세요.
+
+## 👥 팀 구성
+
+| 팀원 | 담당 |
+| --- | --- |
+| 이준우 | 파인튜닝 임베딩 모델 개발·학습 및 서버 배포 패키지 제작 |
+| 조현준 | 앱–백엔드 연동, 실시간 카메라 등록, 매칭·알림·로그인 구현, AWS 서버 배포 |
+| 이정주 | Android 네이티브 앱 개발·배포, 실시간 웹캠 연동, 영상 기반 실시간 매칭 구현 |
+
+## 🔗 관련 저장소
+
+- 앱 · 백엔드: https://github.com/hjune33/MyCarrier
+- 파인튜닝 모델: https://github.com/wnsdn822/MyCarrier
